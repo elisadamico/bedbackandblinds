@@ -74,10 +74,11 @@
     empty.hidden = cart.length > 0;
     order.hidden = cart.length === 0;
     list.innerHTML = "";
-    var subtotal = 0;
+    var subtotal = 0, parcel = 0;
     cart.forEach(function (line) {
       var item = catalog.items[line.id], each = priceOf(item);
       subtotal += each * line.qty;
+      if (item.ship === "parcel") parcel += each * line.qty;
       var row = document.createElement("div");
       row.className = "cart-line";
       row.innerHTML = '<a class="cart-thumb" href="' + item.url + '"><img alt="" src="' + item.image + '"></a>' +
@@ -95,7 +96,9 @@
       list.appendChild(row);
     });
 
-    // Free UPS shipping is offered only when everything in the cart ships free.
+    // UPS shipping is offered only when everything in the cart can ship. Bed in a Box ships free;
+    // Malouf bedding ships free once it reaches parcel.free_over, and costs parcel.fee below that.
+    var shipFee = parcel > 0 && parcel < catalog.parcel.free_over ? catalog.parcel.fee : 0;
     var canShip = cart.length > 0 && cart.every(function (i) { return catalog.items[i.id].ship; });
     shipOption.hidden = !canShip;
     if (!canShip && method() === "ship") page.querySelector("[name=method][value=pickup]").checked = true;
@@ -109,12 +112,12 @@
     }
     if (m === "ship" && zip.length === 5) {
       ok = lower48(zip);
-      zipNote.textContent = ok ? "Ships free by UPS." : "Sorry, free shipping is for the lower 48 states only.";
+      zipNote.textContent = ok ? (shipFee ? "Ships by UPS. Add " + money(catalog.parcel.free_over - parcel) + " more " + catalog.parcel.label + " for free shipping." : "Ships free by UPS.") : "Sorry, we only ship to the lower 48 states.";
     }
     var taxed = m !== "ship" || iowa(zip);
     var tax = taxed ? Math.round(subtotal * catalog.tax_rate * 100) / 100 : 0;
-    var fee = m === "delivery" && d ? d.fee : 0;
-    var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? ["UPS shipping", "Free"] : ["Delivery", d ? money(fee) : "Enter your ZIP code"];
+    var fee = m === "delivery" && d ? d.fee : m === "ship" ? shipFee : 0;
+    var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? ["UPS shipping", shipFee ? money(shipFee) : "Free"] : ["Delivery", d ? money(fee) : "Enter your ZIP code"];
     totals.innerHTML = "";
     [["Subtotal", money(subtotal)], feeRow, [catalog.tax_label, m === "ship" && zip.length < 5 ? "Enter your ZIP code" : taxed ? money(tax) : "None outside Iowa"], ["Total", money(subtotal + fee + tax)]]
       .forEach(function (r) {

@@ -44,10 +44,10 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 
 <h2>Shipping</h2>
 <ul>
-<li><strong>What ships:</strong> mattresses marked "Ships free by UPS" (our Bed in a Box mattresses) can be shipped. Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
+<li><strong>What ships:</strong> our Bed in a Box mattresses (marked "Ships free by UPS") and Malouf bedding (pillows, sheets, protectors, and toppers). Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
 <li><strong>Where:</strong> anywhere in the lower 48 states. We cannot ship to Alaska, Hawaii, U.S. territories, or military addresses. Please ship to an address in the ZIP code you entered in the cart.</li>
-<li><strong>Cost:</strong> free. Sales tax is added only when the shipping address is in Iowa.</li>
-<li><strong>How it ships:</strong> by UPS, straight from the manufacturer, compressed in a box.</li>
+<li><strong>Cost:</strong> Bed in a Box mattresses ship free. Malouf bedding ships free when it adds up to $100 or more, and shipping is $15 per order below that. Sales tax is added only when the shipping address is in Iowa.</li>
+<li><strong>How it ships:</strong> by UPS, straight from the manufacturer. Bed in a Box mattresses come compressed in a box.</li>
 <li><strong>When:</strong> ship times depend on the manufacturer. After you order, we will tell you when to expect it to ship.</li>
 <li><strong>Tracking:</strong> we will email you the UPS tracking number once your order ships.</li>
 <li><strong>Damage in transit:</strong> tell us within 48 hours of delivery, with photos. We will handle the claim with the carrier and the manufacturer.</li>

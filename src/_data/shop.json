@@ -1,12 +1,25 @@
 {
-  "note": "Online ordering. checkout_url is the address of the checkout worker (see worker/README.md); while it is empty the cart stays hidden. Delivery fees go by straight-line miles from the store to the center of the customer's ZIP code (delivery_zips.json lists every ZIP within the last max_miles). Sales tax applies to the items, not the delivery fee. Products marked ship_free in products.yml can also ship free by UPS to the lower 48 states when everything in the cart is ship_free. Shipped orders are taxed only when the ZIP code is in Iowa (ZIPs starting 500 to 528).",
+  "note": "Online ordering. checkout_url is the address of the checkout worker (see worker/README.md); while it is empty the cart stays hidden. Delivery fees go by straight-line miles from the store to the center of the customer's ZIP code (delivery_zips.json lists every ZIP within the last max_miles). Sales tax applies to the items, not the delivery fee. UPS shipping to the lower 48 states is offered when everything in the cart can ship: products marked ship_free (free), and Malouf bedding (pillows, sheets, protectors, toppers), which ships free when its total reaches parcel.free_over and costs parcel.fee below that. Shipped orders are taxed only when the ZIP code is in Iowa (ZIPs starting 500 to 528).",
   "checkout_url": "",
   "tax_rate": 0.07,
   "tax_label": "Iowa sales tax (7%)",
   "delivery": [
-    { "max_miles": 20, "fee": 50, "label": "Delivery within 20 miles" },
-    { "max_miles": 45, "fee": 100, "label": "Delivery 20 to 45 miles" }
+    {
+      "max_miles": 20,
+      "fee": 50,
+      "label": "Delivery within 20 miles"
+    },
+    {
+      "max_miles": 45,
+      "fee": 100,
+      "label": "Delivery 20 to 45 miles"
+    }
   ],
   "pickup_label": "Pick up at our store, 806 Wacker Dr, Suite 142, Dubuque",
-  "ship_label": "Free shipping by UPS"
+  "ship_label": "Shipping by UPS",
+  "parcel": {
+    "fee": 15,
+    "free_over": 100,
+    "label": "Malouf bedding"
+  }
 }

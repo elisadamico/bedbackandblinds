@@ -36,7 +36,7 @@ async function createCheckout({ items, method, zip, agreed }, env) {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
   const cents = (dollars) => Math.round(dollars * 100);
 
-  let subtotal = 0, allShip = true;
+  let subtotal = 0, parcel = 0, allShip = true;
   const lines = items.map(({ id, qty }) => {
     const item = catalog.items[id];
     if (!item) throw new Error("Something in your cart is no longer available. Please refresh the cart page.");
@@ -46,6 +46,7 @@ async function createCheckout({ items, method, zip, agreed }, env) {
     const p = item.promo;
     const each = cents(p && today >= p.start && today <= p.end ? item.price - p.off : item.price);
     subtotal += each * quantity;
+    if (item.ship === "parcel") parcel += each * quantity;
     return { price_data: { currency: "usd", unit_amount: each, product_data: { name: item.name, images: [SITE + item.image] } }, quantity };
   });
 
@@ -74,17 +75,19 @@ async function createCheckout({ items, method, zip, agreed }, env) {
     params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: zone.label, fixed_amount: { amount: cents(zone.fee), currency: "usd" } } }];
     params.custom_text = { shipping_address: { message: `Delivery is priced for ZIP code ${zip}. Please enter an address in that ZIP code. We'll call to schedule delivery and set up.` } };
   } else if (method === "ship") {
-    // Free UPS shipping from Tempur Sealy, lower 48 states only. The store orders it on the
-    // Tempur Sealy B2B portal with the shipping address from the Stripe order.
-    if (!allShip) throw new Error("Free shipping is only for items marked as shipping free. Choose pickup or delivery.");
+    // UPS shipping, lower 48 states only, straight from the manufacturer. The store places the
+    // order on the Tempur Sealy or Malouf portal with the shipping address from the Stripe order.
+    // Bed in a Box ships free; Malouf bedding ships free once it reaches parcel.free_over.
+    if (!allShip) throw new Error("Something in your cart cannot ship. Choose pickup or delivery.");
+    const shipFee = parcel > 0 && parcel < cents(catalog.parcel.free_over) ? cents(catalog.parcel.fee) : 0;
     const p = prefix;
     if (!/^\d{5}$/.test(zip) || (p >= 6 && p <= 9) || (p >= 90 && p <= 98) || p === 340 || (p >= 962 && p <= 969) || p >= 995) {
-      throw new Error("Free shipping is for the lower 48 states only.");
+      throw new Error("We only ship to the lower 48 states.");
     }
     params.metadata.zip = zip;
     params.shipping_address_collection = { allowed_countries: ["US"] };
-    params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: catalog.ship_label, fixed_amount: { amount: 0, currency: "usd" } } }];
-    params.custom_text = { shipping_address: { message: `Tax was worked out for ZIP code ${zip}, so please ship to an address in that ZIP code. Your mattress ships by UPS straight from the manufacturer.` } };
+    params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: catalog.ship_label, fixed_amount: { amount: shipFee, currency: "usd" } } }];
+    params.custom_text = { shipping_address: { message: `Tax was worked out for ZIP code ${zip}, so please ship to an address in that ZIP code. Your order ships by UPS straight from the manufacturer.` } };
   } else if (method === "pickup") {
     params.custom_text = { submit: { message: `${catalog.pickup_label}. We'll call when your order is ready.` } };
   } else {

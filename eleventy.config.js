@@ -57,7 +57,8 @@ export default function (eleventyConfig) {
       if (p.price_from && !p.options) continue;
       const promo = promos.flatMap((pr) => pr.offers.filter((o) => o.products.includes(p.slug))
         .map((o) => ({ off: o.off, start: pr.start, end: pr.end })))[0];
-      const base = { image: p.images[0], url: url(p), ...(promo && { promo }), ...(p.ship_free && { ship: true }) };
+      const base = { image: p.images[0], url: url(p), ...(promo && { promo }), ...(p.ship_free && { ship: true }),
+        ...(p.brand === "Malouf" && ["pillow", "sheets", "protector", "topper"].includes(p.type) && { ship: "parcel" }) };
       const size = p.price_label.split(" ")[0];
       const sz = maloufSizes[p.slug];
       if (sz) {
