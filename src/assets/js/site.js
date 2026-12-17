@@ -190,3 +190,34 @@ document.querySelectorAll(".spotlight-media").forEach(function (box) {
     x0 = null;
   });
 });
+
+// Malouf size and color pickers: show the price of the chosen size and set the SKU the cart adds.
+document.querySelectorAll("[data-size-pick]").forEach(function (pick) {
+  var variants = JSON.parse(pick.getAttribute("data-variants"));
+  var slug = pick.getAttribute("data-slug");
+  var box = pick.closest(".buy-box");
+  var sizeSel = pick.querySelector("[data-pick-size]");
+  var optSel = pick.querySelector("[data-pick-option]");
+  function find(size, opt) { return variants.filter(function (v) { return v.size === size && (!optSel || v.option === opt); })[0]; }
+  function update() {
+    if (optSel) {
+      // Some colors come in only some sizes: grey those out and move off one that is gone.
+      Array.prototype.forEach.call(optSel.options, function (o) { o.disabled = !find(sizeSel.value, o.value); });
+      if (optSel.selectedOptions[0].disabled) {
+        var ok = Array.prototype.filter.call(optSel.options, function (o) { return !o.disabled; })[0];
+        if (ok) optSel.value = ok.value;
+      }
+    }
+    var v = find(sizeSel.value, optSel && optSel.value);
+    if (!v) return;
+    box.querySelector("[data-size-price]").textContent = "$" + v.price.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    box.querySelector("[data-size-label]").textContent = v.size + (v.option ? ", " + v.option : "");
+    var input = box.querySelector("[data-cart-size]");
+    if (input) input.value = "p:" + slug + "|" + v.sku;
+    var added = box.querySelector("[data-cart-added]");
+    if (added) added.hidden = true;
+  }
+  sizeSel.addEventListener("change", update);
+  if (optSel) optSel.addEventListener("change", update);
+  update();
+});

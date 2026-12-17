@@ -1000,7 +1000,7 @@
     - "Available in 9\" high, 5\" low, and 2\" ultra-low profiles"
     - "10-year limited warranty"
 
-# --- Malouf bedding (from maloufhome.com, 2026-10-01). Shown on the Malouf page, not in the mattress grid. ---
+# --- Malouf bedding (from maloufhome.com, 2026-10-01; queen prices set to the 26.3 MAP price list, 2026-12-17. Every size is in malouf_sizes.json, built by scripts/import-malouf-sizes.py). Shown on the Malouf page, not in the mattress grid. ---
 - slug: malouf-quilted-convolution-pillow
   name: "Quilted Convolution Pillow"
   brand: "Malouf"
@@ -1031,7 +1031,7 @@
   collection: "Pillows"
   type: pillow
   feel: "Medium Plush"
-  price: 149.99
+  price: 139.99
   price_label: "Queen pillow"
   sku: ZZQQX1XC   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -1054,7 +1054,7 @@
   collection: "Pillows"
   type: pillow
   feel: "Medium"
-  price: 164.99
+  price: 149.99
   price_label: "Queen pillow"
   sku: ZZQQMPCCLT   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -1077,14 +1077,14 @@
   collection: "Pillows"
   type: pillow
   feel: "Medium"
-  price: 119.99
+  price: 109.99
   price_label: "Queen pillow"
   options:   # Malouf queen SKUs (2026 price list); the cart asks which one. A choice with its own price overrides the product price
     label: Infusion
     choices:
       - { name: "Bamboo charcoal", sku: ZZQQMPZB }
-      - { name: "Lavender", sku: ZZQQMPASZL }
-      - { name: "Peppermint", sku: ZZQQMPASZP }
+      - { name: "Lavender", sku: ZZQQMPASZL, price: 119.99 }
+      - { name: "Peppermint", sku: ZZQQMPASZP, price: 119.99 }
       - { name: "CBD", sku: ZZQQMPASZS, price: 149.99 }
   price_from: true
   images:
@@ -1106,15 +1106,15 @@
   collection: "Pillows"
   type: pillow
   feel: "Plush"
-  price: 119.99
+  price: 109.99
   price_label: "Queen pillow"
   options:   # Malouf queen SKUs (2026 price list); the cart asks which one. A choice with its own price overrides the product price
     label: Infusion
     choices:
       - { name: "Cooling gel", sku: ZZQQMPADZG }
       - { name: "Bamboo charcoal", sku: ZZQQMPADZB }
-      - { name: "Lavender", sku: ZZQQMPADASZL }
-      - { name: "Peppermint", sku: ZZQQMPADASZP }
+      - { name: "Lavender", sku: ZZQQMPADASZL, price: 119.99 }
+      - { name: "Peppermint", sku: ZZQQMPADASZP, price: 119.99 }
       - { name: "CBD", sku: ZZQQMPADASZS }
   price_from: true
   images:
@@ -1207,7 +1207,7 @@
   collection: "Pillows"
   type: pillow
   feel: "Plush"
-  price: 84.99
+  price: 79.99
   price_label: "Queen pillow"
   sku: ZZQQX2CG   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -1270,7 +1270,7 @@
   collection: "Pillows"
   type: pillow
   feel: "Plush"
-  price: 119.99
+  price: 109.99
   price_label: "Queen pillow"
   sku: ZZQQSCMPADZG   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -1293,7 +1293,7 @@
   collection: "Pillows"
   type: pillow
   feel: "Medium"
-  price: 179.99
+  price: 149.99
   price_label: "Queen pillow"
   sku: ZZQQSCMPCCLT   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -1316,14 +1316,14 @@
   collection: "Pillows"
   type: pillow
   feel: "Medium"
-  price: 119.99
+  price: 109.99
   price_label: "Queen pillow"
   options:   # Malouf queen SKUs (2026 price list); the cart asks which one. A choice with its own price overrides the product price
     label: Infusion
     choices:
       - { name: "Bamboo charcoal", sku: ZZQQSCMPZB }
-      - { name: "Lavender", sku: ZZQQSCMPASZL }
-      - { name: "Peppermint", sku: ZZQQSCMPASZP }
+      - { name: "Lavender", sku: ZZQQSCMPASZL, price: 119.99 }
+      - { name: "Peppermint", sku: ZZQQSCMPASZP, price: 119.99 }
       - { name: "CBD", sku: ZZQQSCMPASZS, price: 149.99 }
   price_from: true
   images:
@@ -1419,7 +1419,7 @@
   section: bedding
   collection: "Sheets"
   type: sheets
-  price: 329.99
+  price: 259.99
   price_label: "Queen sheet set"
   options:   # Malouf queen SKUs (2026 price list); the cart asks which one. A choice with its own price overrides the product price
     label: Color
@@ -1445,7 +1445,7 @@
   section: bedding
   collection: "Sheets"
   type: sheets
-  price: 139.99
+  price: 129.99
   price_label: "Queen sheet set"
   options:   # Malouf queen SKUs (2026 price list); the cart asks which one. A choice with its own price overrides the product price
     label: Color
@@ -1472,7 +1472,7 @@
   section: bedding
   collection: "Sheets"
   type: sheets
-  price: 74.99
+  price: 69.99
   price_label: "Queen sheet set"
   options:   # Malouf queen SKUs (2026 price list); the cart asks which one. A choice with its own price overrides the product price
     label: Color
@@ -1499,7 +1499,7 @@
   section: bedding
   collection: "Protectors"
   type: protector
-  price: 64.99
+  price: 59.99
   price_label: "Queen mattress protector"
   sku: SL0PQQMP   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -1521,7 +1521,7 @@
   section: bedding
   collection: "Protectors"
   type: protector
-  price: 124.99
+  price: 119.99
   price_label: "Queen mattress protector"
   sku: SLOTQQ5P   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -1543,7 +1543,7 @@
   section: bedding
   collection: "Protectors"
   type: protector
-  price: 244.99
+  price: 209.99
   price_label: "Queen mattress protector"
   sku: SLICQQ5P   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -1585,7 +1585,7 @@
   section: bedding
   collection: "Protectors"
   type: protector
-  price: 54.99
+  price: 49.99
   price_label: "Queen pillow protectors, set of 2"
   sku: SL0PQQPP   # Malouf queen SKU (2026 price list), for ordering on the WRC
   images:
@@ -2242,7 +2242,7 @@
   section: bedding
   collection: "Pillows"
   type: pillow
-  price: 119.99
+  price: 109.99
   price_label: "Queen pillow"
   options:   # Malouf queen SKUs (MAP price list 26.3); the cart asks which one. A choice with its own price overrides the product price
     label: Loft

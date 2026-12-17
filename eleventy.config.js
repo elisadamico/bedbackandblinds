@@ -26,6 +26,10 @@ export default function (eleventyConfig) {
   const promos = loadYaml(readFileSync("src/_data/promos.yml", "utf8")) || [];
   const furnitureSale = JSON.parse(readFileSync("src/_data/furniture_sale.json", "utf8"));
   const localDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+  // Every Malouf size with its SKU and minimum advertised price (scripts/import-malouf-sizes.py).
+  const maloufSizes = JSON.parse(readFileSync("src/_data/malouf_sizes.json", "utf8"));
+  eleventyConfig.addFilter("sizes", (p) => maloufSizes[p.slug] || null);
+
   eleventyConfig.addFilter("promo", (p) => {
     for (const promo of promos) {
       const offer = promo.offers.find((o) => o.products.includes(p.slug));
@@ -55,7 +59,12 @@ export default function (eleventyConfig) {
         .map((o) => ({ off: o.off, start: pr.start, end: pr.end })))[0];
       const base = { image: p.images[0], url: url(p), ...(promo && { promo }), ...(p.ship_free && { ship: true }) };
       const size = p.price_label.split(" ")[0];
-      if (p.options) {
+      const sz = maloufSizes[p.slug];
+      if (sz) {
+        for (const v of sz.variants) {
+          items[`p:${p.slug}|${v.sku}`] = { ...base, name: `${p.brand} ${p.name}, ${v.size}${v.option ? `, ${v.option}` : ""} (SKU ${v.sku})`, price: v.price };
+        }
+      } else if (p.options) {
         for (const c of p.options.choices) {
           items[`p:${p.slug}|${c.sku}`] = { ...base, name: `${p.brand} ${p.name}, ${size}, ${c.name} (SKU ${c.sku})`, price: c.price || p.price };
         }

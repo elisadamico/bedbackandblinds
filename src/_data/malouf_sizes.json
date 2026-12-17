@@ -1,0 +1,3144 @@
+{
+ "malouf-quilted-convolution-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 119.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQX2QC",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKX2QC",
+    "price": 129.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-hexcurve-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 139.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQX1XC",
+    "price": 139.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKX1XC",
+    "price": 149.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-carboncool-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 149.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQMPCCLT",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKMPCCLT",
+    "price": 169.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-zoned-dough-pillow": {
+  "label": "Pillow",
+  "option_label": "Infusion",
+  "options": [
+   "Bamboo charcoal",
+   "Lavender",
+   "Peppermint",
+   "CBD"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 109.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Bamboo charcoal",
+    "sku": "ZZQQMPZB",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": "Lavender",
+    "sku": "ZZQQMPASZL",
+    "price": 119.99
+   },
+   {
+    "size": "Queen",
+    "option": "Peppermint",
+    "sku": "ZZQQMPASZP",
+    "price": 119.99
+   },
+   {
+    "size": "Queen",
+    "option": "CBD",
+    "sku": "ZZQQMPASZS",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": "Bamboo charcoal",
+    "sku": "ZZKKMPZB",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": "Lavender",
+    "sku": "ZZKKMPASZL",
+    "price": 139.99
+   },
+   {
+    "size": "King",
+    "option": "Peppermint",
+    "sku": "ZZKKMPASZP",
+    "price": 139.99
+   },
+   {
+    "size": "King",
+    "option": "CBD",
+    "sku": "ZZKKMPASZS",
+    "price": 169.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-zoned-activedough-pillow": {
+  "label": "Pillow",
+  "option_label": "Infusion",
+  "options": [
+   "Cooling gel",
+   "Bamboo charcoal",
+   "Lavender",
+   "Peppermint",
+   "CBD"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 109.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Cooling gel",
+    "sku": "ZZQQMPADZG",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": "Bamboo charcoal",
+    "sku": "ZZQQMPADZB",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": "Lavender",
+    "sku": "ZZQQMPADASZL",
+    "price": 119.99
+   },
+   {
+    "size": "Queen",
+    "option": "Peppermint",
+    "sku": "ZZQQMPADASZP",
+    "price": 119.99
+   },
+   {
+    "size": "Queen",
+    "option": "CBD",
+    "sku": "ZZQQMPADASZS",
+    "price": 109.99
+   },
+   {
+    "size": "King",
+    "option": "Cooling gel",
+    "sku": "ZZKKMPADZG",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": "Bamboo charcoal",
+    "sku": "ZZKKMPADZB",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": "Lavender",
+    "sku": "ZZKKMPADASZL",
+    "price": 139.99
+   },
+   {
+    "size": "King",
+    "option": "Peppermint",
+    "sku": "ZZKKMPADASZP",
+    "price": 139.99
+   },
+   {
+    "size": "King",
+    "option": "CBD",
+    "sku": "ZZKKMPADASZS",
+    "price": 119.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-ice-cloud-pillow": {
+  "label": "Pillow",
+  "option_label": "Loft",
+  "options": [
+   "Mid loft",
+   "High loft",
+   "Low loft"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 179.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Mid loft",
+    "sku": "ZZQQMPICGF",
+    "price": 179.99
+   },
+   {
+    "size": "Queen",
+    "option": "High loft",
+    "sku": "ZZQQHPICGF",
+    "price": 179.99
+   },
+   {
+    "size": "Queen",
+    "option": "Low loft",
+    "sku": "ZZQQLPICGF",
+    "price": 179.99
+   },
+   {
+    "size": "King",
+    "option": "Mid loft",
+    "sku": "ZZKKMPICGF",
+    "price": 199.99
+   },
+   {
+    "size": "King",
+    "option": "High loft",
+    "sku": "ZZKKHPICGF",
+    "price": 199.99
+   },
+   {
+    "size": "King",
+    "option": "Low loft",
+    "sku": "ZZKKLPICGF",
+    "price": 199.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-flexfill-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 99.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQPEHFSD",
+    "price": 99.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKPEHFSD",
+    "price": 119.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-shoulder-flexfill-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 99.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQSCPEHFSD",
+    "price": 99.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKSCPEHFSD",
+    "price": 119.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-convolution-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 79.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQX2CG",
+    "price": 79.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKX2CG",
+    "price": 89.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-gelled-microfiber-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 59.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQ00GM",
+    "price": 59.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKK00GM",
+    "price": 69.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-zoned-talalay-latex-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 149.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQHPLX",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKHPLX",
+    "price": 169.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-shoulder-zoned-gel-activedough": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 109.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQSCMPADZG",
+    "price": 109.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKSCMPADZG",
+    "price": 119.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-shoulder-carboncool-pillow": {
+  "label": "Pillow",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 149.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "ZZQQSCMPCCLT",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "ZZKKSCMPCCLT",
+    "price": 169.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-shoulder-zoned-dough-pillow": {
+  "label": "Pillow",
+  "option_label": "Infusion",
+  "options": [
+   "Bamboo charcoal",
+   "Lavender",
+   "Peppermint",
+   "CBD"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 109.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Bamboo charcoal",
+    "sku": "ZZQQSCMPZB",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": "Lavender",
+    "sku": "ZZQQSCMPASZL",
+    "price": 119.99
+   },
+   {
+    "size": "Queen",
+    "option": "Peppermint",
+    "sku": "ZZQQSCMPASZP",
+    "price": 119.99
+   },
+   {
+    "size": "Queen",
+    "option": "CBD",
+    "sku": "ZZQQSCMPASZS",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": "Bamboo charcoal",
+    "sku": "ZZKKSCMPZB",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": "Lavender",
+    "sku": "ZZKKSCMPASZL",
+    "price": 139.99
+   },
+   {
+    "size": "King",
+    "option": "Peppermint",
+    "sku": "ZZKKSCMPASZP",
+    "price": 139.99
+   },
+   {
+    "size": "King",
+    "option": "CBD",
+    "sku": "ZZKKSCMPASZS",
+    "price": 169.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-smooth-bamboo-rayon-sheet-set": {
+  "label": "Sheet set",
+  "option_label": "Color",
+  "options": [
+   "White",
+   "Ash",
+   "Driftwood",
+   "Rain"
+  ],
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King",
+   "Split Queen",
+   "Split California King"
+  ],
+  "min": 169.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": "White",
+    "sku": "MA25TTWHBS",
+    "price": 169.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "White",
+    "sku": "MA25TXWHBS",
+    "price": 179.99
+   },
+   {
+    "size": "Full",
+    "option": "White",
+    "sku": "MA25FFWHBS",
+    "price": 189.99
+   },
+   {
+    "size": "Queen",
+    "option": "White",
+    "sku": "MA25QQWHBS",
+    "price": 199.99
+   },
+   {
+    "size": "Queen",
+    "option": "Ash",
+    "sku": "MA25QQASBS",
+    "price": 199.99
+   },
+   {
+    "size": "Queen",
+    "option": "Driftwood",
+    "sku": "MA25QQDRBS",
+    "price": 199.99
+   },
+   {
+    "size": "Queen",
+    "option": "Rain",
+    "sku": "MA25QQRABS",
+    "price": 199.99
+   },
+   {
+    "size": "King",
+    "option": "White",
+    "sku": "MA25KKWHBS",
+    "price": 209.99
+   },
+   {
+    "size": "King",
+    "option": "Ash",
+    "sku": "MA25KKASBS",
+    "price": 209.99
+   },
+   {
+    "size": "King",
+    "option": "Driftwood",
+    "sku": "MA25KKDRBS",
+    "price": 209.99
+   },
+   {
+    "size": "King",
+    "option": "Rain",
+    "sku": "MA25KKRABS",
+    "price": 209.99
+   },
+   {
+    "size": "California King",
+    "option": "White",
+    "sku": "MA25CKWHBS",
+    "price": 219.99
+   },
+   {
+    "size": "California King",
+    "option": "Ash",
+    "sku": "MA25CKASBS",
+    "price": 219.99
+   },
+   {
+    "size": "California King",
+    "option": "Driftwood",
+    "sku": "MA25CKDRBS",
+    "price": 219.99
+   },
+   {
+    "size": "California King",
+    "option": "Rain",
+    "sku": "MA25CKRABS",
+    "price": 219.99
+   },
+   {
+    "size": "Split King",
+    "option": "White",
+    "sku": "MA25SKWHBS",
+    "price": 259.99
+   },
+   {
+    "size": "Split King",
+    "option": "Ash",
+    "sku": "MA25SKASBS",
+    "price": 259.99
+   },
+   {
+    "size": "Split King",
+    "option": "Driftwood",
+    "sku": "MA25SKDRBS",
+    "price": 259.99
+   },
+   {
+    "size": "Split King",
+    "option": "Rain",
+    "sku": "MA25SKRABS",
+    "price": 259.99
+   },
+   {
+    "size": "Split Queen",
+    "option": "White",
+    "sku": "MA25SQWHBS",
+    "price": 239.99
+   },
+   {
+    "size": "Split California King",
+    "option": "White",
+    "sku": "MA25SCWHBS",
+    "price": 259.99
+   },
+   {
+    "size": "Split California King",
+    "option": "Ash",
+    "sku": "MA25SCASBS",
+    "price": 259.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-botanical-sheet-set-with-tencel-lyocell-fiber": {
+  "label": "Sheet set",
+  "option_label": "Color",
+  "options": [
+   "White",
+   "Opal",
+   "Ecru",
+   "Dusk"
+  ],
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King",
+   "Split California King"
+  ],
+  "min": 169.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": "White",
+    "sku": "MA03TTWHTS",
+    "price": 169.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "White",
+    "sku": "MA03TXWHTS",
+    "price": 179.99
+   },
+   {
+    "size": "Full",
+    "option": "White",
+    "sku": "MA03FFWHTS",
+    "price": 189.99
+   },
+   {
+    "size": "Queen",
+    "option": "White",
+    "sku": "MA03QQWHTS",
+    "price": 199.99
+   },
+   {
+    "size": "Queen",
+    "option": "Opal",
+    "sku": "MA03QQOPTS",
+    "price": 199.99
+   },
+   {
+    "size": "Queen",
+    "option": "Ecru",
+    "sku": "MA03QQECTS",
+    "price": 199.99
+   },
+   {
+    "size": "Queen",
+    "option": "Dusk",
+    "sku": "MA03QQDUTS",
+    "price": 199.99
+   },
+   {
+    "size": "King",
+    "option": "White",
+    "sku": "MA03KKWHTS",
+    "price": 209.99
+   },
+   {
+    "size": "King",
+    "option": "Opal",
+    "sku": "MA03KKOPTS",
+    "price": 209.99
+   },
+   {
+    "size": "King",
+    "option": "Ecru",
+    "sku": "MA03KKECTS",
+    "price": 209.99
+   },
+   {
+    "size": "King",
+    "option": "Dusk",
+    "sku": "MA03KKDUTS",
+    "price": 209.99
+   },
+   {
+    "size": "California King",
+    "option": "White",
+    "sku": "MA03CKWHTS",
+    "price": 219.99
+   },
+   {
+    "size": "California King",
+    "option": "Opal",
+    "sku": "MA03CKOPTS",
+    "price": 219.99
+   },
+   {
+    "size": "California King",
+    "option": "Ecru",
+    "sku": "MA03CKECTS",
+    "price": 219.99
+   },
+   {
+    "size": "California King",
+    "option": "Dusk",
+    "sku": "MA03CKDUTS",
+    "price": 219.99
+   },
+   {
+    "size": "Split King",
+    "option": "White",
+    "sku": "MA03SKWHTS",
+    "price": 259.99
+   },
+   {
+    "size": "Split King",
+    "option": "Opal",
+    "sku": "MA03SKOPTS",
+    "price": 259.99
+   },
+   {
+    "size": "Split King",
+    "option": "Ecru",
+    "sku": "MA03SKECTS",
+    "price": 259.99
+   },
+   {
+    "size": "Split King",
+    "option": "Dusk",
+    "sku": "MA03SKDUTS",
+    "price": 259.99
+   },
+   {
+    "size": "Split California King",
+    "option": "White",
+    "sku": "MA03SCWHTS",
+    "price": 259.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-natural-supima-cotton-sheet-set": {
+  "label": "Sheet set",
+  "option_label": "Color",
+  "options": [
+   "White",
+   "Smoke",
+   "Charcoal"
+  ],
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King",
+   "Split Queen",
+   "Split California King"
+  ],
+  "min": 239.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": "White",
+    "sku": "MAS6TTWHSS",
+    "price": 239.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "White",
+    "sku": "MAS6TXWHSS",
+    "price": 259.99
+   },
+   {
+    "size": "Full",
+    "option": "White",
+    "sku": "MAS6FFWHSS",
+    "price": 259.99
+   },
+   {
+    "size": "Queen",
+    "option": "White",
+    "sku": "MAS6QQWHSS",
+    "price": 259.99
+   },
+   {
+    "size": "Queen",
+    "option": "Smoke",
+    "sku": "MAS6QQSMSS",
+    "price": 259.99
+   },
+   {
+    "size": "Queen",
+    "option": "Charcoal",
+    "sku": "MAS6QQCCSS",
+    "price": 259.99
+   },
+   {
+    "size": "King",
+    "option": "White",
+    "sku": "MAS6KKWHSS",
+    "price": 329.99
+   },
+   {
+    "size": "King",
+    "option": "Smoke",
+    "sku": "MAS6KKSMSS",
+    "price": 329.99
+   },
+   {
+    "size": "King",
+    "option": "Charcoal",
+    "sku": "MAS6KKCCSS",
+    "price": 329.99
+   },
+   {
+    "size": "California King",
+    "option": "White",
+    "sku": "MAS6CKWHSS",
+    "price": 329.99
+   },
+   {
+    "size": "California King",
+    "option": "Smoke",
+    "sku": "MAS6CKSMSS",
+    "price": 329.99
+   },
+   {
+    "size": "California King",
+    "option": "Charcoal",
+    "sku": "MAS6CKCCSS",
+    "price": 329.99
+   },
+   {
+    "size": "Split King",
+    "option": "White",
+    "sku": "MAS6SKWHSS",
+    "price": 409.99
+   },
+   {
+    "size": "Split King",
+    "option": "Smoke",
+    "sku": "MAS6SKSMSS",
+    "price": 409.99
+   },
+   {
+    "size": "Split King",
+    "option": "Charcoal",
+    "sku": "MAS6SKCCSS",
+    "price": 409.99
+   },
+   {
+    "size": "Split Queen",
+    "option": "White",
+    "sku": "MAS6SQWHSS",
+    "price": 379.99
+   },
+   {
+    "size": "Split California King",
+    "option": "White",
+    "sku": "MAS6SCWHSS",
+    "price": 419.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-classic-cotton-sheet-set": {
+  "label": "Sheet set",
+  "option_label": "Color",
+  "options": [
+   "White",
+   "Cream",
+   "Charcoal",
+   "Marine"
+  ],
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "Split King"
+  ],
+  "min": 109.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": "White",
+    "sku": "MA02TTWHCS",
+    "price": 109.99
+   },
+   {
+    "size": "Twin",
+    "option": "Cream",
+    "sku": "MA02TTCRCS",
+    "price": 109.99
+   },
+   {
+    "size": "Twin",
+    "option": "Charcoal",
+    "sku": "MA02TTCHCS",
+    "price": 109.99
+   },
+   {
+    "size": "Twin",
+    "option": "Marine",
+    "sku": "MA02TTMRCS",
+    "price": 109.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "White",
+    "sku": "MA02TXWHCS",
+    "price": 109.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Cream",
+    "sku": "MA02TXCRCS",
+    "price": 109.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Charcoal",
+    "sku": "MA02TXCHCS",
+    "price": 109.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Marine",
+    "sku": "MA02TXMRCS",
+    "price": 109.99
+   },
+   {
+    "size": "Full",
+    "option": "White",
+    "sku": "MA02FFWHCS",
+    "price": 119.99
+   },
+   {
+    "size": "Full",
+    "option": "Cream",
+    "sku": "MA02FFCRCS",
+    "price": 119.99
+   },
+   {
+    "size": "Full",
+    "option": "Charcoal",
+    "sku": "MA02FFCHCS",
+    "price": 119.99
+   },
+   {
+    "size": "Full",
+    "option": "Marine",
+    "sku": "MA02FFMRCS",
+    "price": 119.99
+   },
+   {
+    "size": "Queen",
+    "option": "White",
+    "sku": "MA02QQWHCS",
+    "price": 129.99
+   },
+   {
+    "size": "Queen",
+    "option": "Cream",
+    "sku": "MA02QQCRCS",
+    "price": 129.99
+   },
+   {
+    "size": "Queen",
+    "option": "Charcoal",
+    "sku": "MA02QQCHCS",
+    "price": 129.99
+   },
+   {
+    "size": "Queen",
+    "option": "Marine",
+    "sku": "MA02QQMRCS",
+    "price": 129.99
+   },
+   {
+    "size": "King",
+    "option": "White",
+    "sku": "MA02KKWHCS",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": "Cream",
+    "sku": "MA02KKCRCS",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": "Charcoal",
+    "sku": "MA02KKCHCS",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": "Marine",
+    "sku": "MA02KKMRCS",
+    "price": 149.99
+   },
+   {
+    "size": "Split King",
+    "option": "White",
+    "sku": "MA02SKWHCS",
+    "price": 169.99
+   },
+   {
+    "size": "Split King",
+    "option": "Cream",
+    "sku": "MA02SKCRCS",
+    "price": 169.99
+   },
+   {
+    "size": "Split King",
+    "option": "Charcoal",
+    "sku": "MA02SKCHCS",
+    "price": 169.99
+   },
+   {
+    "size": "Split King",
+    "option": "Marine",
+    "sku": "MA02SKMRCS",
+    "price": 169.99
+   }
+  ],
+  "default": 12
+ },
+ "malouf-brushed-microfiber-sheet-set": {
+  "label": "Sheet set",
+  "option_label": "Color",
+  "options": [
+   "White",
+   "Ash",
+   "Driftwood",
+   "Pacific"
+  ],
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King"
+  ],
+  "min": 59.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": "White",
+    "sku": "MA90TTWHMS",
+    "price": 59.99
+   },
+   {
+    "size": "Twin",
+    "option": "Ash",
+    "sku": "MA90TTASMS",
+    "price": 59.99
+   },
+   {
+    "size": "Twin",
+    "option": "Driftwood",
+    "sku": "MA90TTDRMS",
+    "price": 59.99
+   },
+   {
+    "size": "Twin",
+    "option": "Pacific",
+    "sku": "MA90TTPAMS",
+    "price": 59.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "White",
+    "sku": "MA90TXWHMS",
+    "price": 59.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Ash",
+    "sku": "MA90TXASMS",
+    "price": 59.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Driftwood",
+    "sku": "MA90TXDRMS",
+    "price": 59.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Pacific",
+    "sku": "MA90TXPAMS",
+    "price": 59.99
+   },
+   {
+    "size": "Full",
+    "option": "White",
+    "sku": "MA90FFWHMS",
+    "price": 69.99
+   },
+   {
+    "size": "Full",
+    "option": "Ash",
+    "sku": "MA90FFASMS",
+    "price": 69.99
+   },
+   {
+    "size": "Full",
+    "option": "Driftwood",
+    "sku": "MA90FFDRMS",
+    "price": 69.99
+   },
+   {
+    "size": "Full",
+    "option": "Pacific",
+    "sku": "MA90FFPAMS",
+    "price": 69.99
+   },
+   {
+    "size": "Queen",
+    "option": "White",
+    "sku": "MA90QQWHMS",
+    "price": 69.99
+   },
+   {
+    "size": "Queen",
+    "option": "Ash",
+    "sku": "MA90QQASMS",
+    "price": 69.99
+   },
+   {
+    "size": "Queen",
+    "option": "Driftwood",
+    "sku": "MA90QQDRMS",
+    "price": 69.99
+   },
+   {
+    "size": "Queen",
+    "option": "Pacific",
+    "sku": "MA90QQPAMS",
+    "price": 69.99
+   },
+   {
+    "size": "King",
+    "option": "White",
+    "sku": "MA90KKWHMS",
+    "price": 79.99
+   },
+   {
+    "size": "King",
+    "option": "Ash",
+    "sku": "MA90KKASMS",
+    "price": 79.99
+   },
+   {
+    "size": "King",
+    "option": "Driftwood",
+    "sku": "MA90KKDRMS",
+    "price": 79.99
+   },
+   {
+    "size": "King",
+    "option": "Pacific",
+    "sku": "MA90KKPAMS",
+    "price": 79.99
+   },
+   {
+    "size": "California King",
+    "option": "White",
+    "sku": "MA90CKWHMS",
+    "price": 89.99
+   },
+   {
+    "size": "California King",
+    "option": "Ash",
+    "sku": "MA90CKASMS",
+    "price": 89.99
+   },
+   {
+    "size": "California King",
+    "option": "Driftwood",
+    "sku": "MA90CKDRMS",
+    "price": 89.99
+   },
+   {
+    "size": "California King",
+    "option": "Pacific",
+    "sku": "MA90CKPAMS",
+    "price": 89.99
+   },
+   {
+    "size": "Split King",
+    "option": "White",
+    "sku": "MA90SKWHMS",
+    "price": 89.99
+   },
+   {
+    "size": "Split King",
+    "option": "Ash",
+    "sku": "MA90SKASMS",
+    "price": 89.99
+   },
+   {
+    "size": "Split King",
+    "option": "Driftwood",
+    "sku": "MA90SKDRMS",
+    "price": 89.99
+   },
+   {
+    "size": "Split King",
+    "option": "Pacific",
+    "sku": "MA90SKPAMS",
+    "price": 89.99
+   }
+  ],
+  "default": 12
+ },
+ "malouf-prime-mattress-protector": {
+  "label": "Mattress protector",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King, 2 pieces",
+   "Split Queen, 2 pieces",
+   "Split California King, 2 pieces"
+  ],
+  "min": 49.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "SL0PTTMP",
+    "price": 49.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "SL0PTXMP",
+    "price": 49.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "SL0PFFMP",
+    "price": 59.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "SL0PQQMP",
+    "price": 59.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "SL0PKKMP",
+    "price": 69.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "SL0PCKMP",
+    "price": 69.99
+   },
+   {
+    "size": "Split King, 2 pieces",
+    "option": null,
+    "sku": "SL0PSKMP",
+    "price": 69.99
+   },
+   {
+    "size": "Split Queen, 2 pieces",
+    "option": null,
+    "sku": "SL0PSQMP",
+    "price": 69.99
+   },
+   {
+    "size": "Split California King, 2 pieces",
+    "option": null,
+    "sku": "SL0PSCMP",
+    "price": 69.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-five-sided-omniphase-mattress-protector": {
+  "label": "Mattress protector",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King, 2 pieces",
+   "Split Queen, 2 pieces",
+   "Split California King, 2 pieces"
+  ],
+  "min": 89.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "SLOTTT5P",
+    "price": 89.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "SLOTTX5P",
+    "price": 89.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "SLOTFF5P",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "SLOTQQ5P",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "SLOTKK5P",
+    "price": 119.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "SLOTCK5P",
+    "price": 129.99
+   },
+   {
+    "size": "Split King, 2 pieces",
+    "option": null,
+    "sku": "SLOTSK5P",
+    "price": 139.99
+   },
+   {
+    "size": "Split Queen, 2 pieces",
+    "option": null,
+    "sku": "SLOTSQ5P",
+    "price": 129.99
+   },
+   {
+    "size": "Split California King, 2 pieces",
+    "option": null,
+    "sku": "SLOTSC5P",
+    "price": 139.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-five-sided-hyperchill-mattress-protector": {
+  "label": "Mattress protector",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King, 2 pieces",
+   "Split Queen, 2 pieces",
+   "Split California King, 2 pieces"
+  ],
+  "min": 209.99,
+  "variants": [
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "SLICFF5P",
+    "price": 209.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "SLICQQ5P",
+    "price": 209.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "SLICKK5P",
+    "price": 269.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "SLICCK5P",
+    "price": 269.99
+   },
+   {
+    "size": "Split King, 2 pieces",
+    "option": null,
+    "sku": "SLICSK5P",
+    "price": 299.99
+   },
+   {
+    "size": "Split Queen, 2 pieces",
+    "option": null,
+    "sku": "SLICSQ5P",
+    "price": 269.99
+   },
+   {
+    "size": "Split California King, 2 pieces",
+    "option": null,
+    "sku": "SLICSC5P",
+    "price": 299.99
+   }
+  ],
+  "default": 1
+ },
+ "malouf-encase-360-mattress-protector": {
+  "label": "Mattress protector",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King, 2 pieces",
+   "Split Queen, 2 pieces"
+  ],
+  "min": 89.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "SL0PTTEP",
+    "price": 89.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "SL0PTXEP",
+    "price": 99.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "SL0PFFEP",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "SL0PQQEP",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "SL0PKKEP",
+    "price": 129.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "SL0PCKEP",
+    "price": 129.99
+   },
+   {
+    "size": "Split King, 2 pieces",
+    "option": null,
+    "sku": "SL0PSKEP",
+    "price": 149.99
+   },
+   {
+    "size": "Split Queen, 2 pieces",
+    "option": null,
+    "sku": "SL0PSQEP",
+    "price": 129.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-prime-pillow-protector": {
+  "label": "Pillow protectors, set of 2",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen, set of 2",
+   "King, set of 2"
+  ],
+  "min": 49.99,
+  "variants": [
+   {
+    "size": "Queen, set of 2",
+    "option": null,
+    "sku": "SL0PQQPP",
+    "price": 49.99
+   },
+   {
+    "size": "King, set of 2",
+    "option": null,
+    "sku": "SL0PKKPP",
+    "price": 59.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-e255-adjustable-base": {
+  "label": "Base",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split California King, one half"
+  ],
+  "min": 1049.99,
+  "variants": [
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "STMAE255TXAB",
+    "price": 1049.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "STMAE255FFAB",
+    "price": 1229.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "STMAE255QQAB",
+    "price": 1229.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "STMAE255KKAB",
+    "price": 1839.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "STMAE255CKAB",
+    "price": 1839.99
+   },
+   {
+    "size": "Split California King, one half",
+    "option": null,
+    "sku": "STMAE255SCAB",
+    "price": 1049.99
+   }
+  ],
+  "default": 2
+ },
+ "malouf-e455-smart-adjustable-base": {
+  "label": "Base",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King"
+  ],
+  "min": 1319.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "STMAE455TTAB",
+    "price": 1319.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "STMAE455TXAB",
+    "price": 1319.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "STMAE455FFAB",
+    "price": 1489.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "STMAE455QQAB",
+    "price": 1489.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "STMAE455KKAB",
+    "price": 2099.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-m455-smart-adjustable-base": {
+  "label": "Base",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "Split Queen, one half"
+  ],
+  "min": 1489.99,
+  "variants": [
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "STMAM455TXAB",
+    "price": 1489.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "STMAM455FFAB",
+    "price": 1669.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "STMAM455QQAB",
+    "price": 1669.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "STMAM455KKAB",
+    "price": 2279.99
+   },
+   {
+    "size": "Split Queen, one half",
+    "option": null,
+    "sku": "STMAM455SQAB",
+    "price": 1489.99
+   }
+  ],
+  "default": 2
+ },
+ "malouf-m555-smart-adjustable-base": {
+  "label": "Base",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split Queen, one half",
+   "Split California King, one half"
+  ],
+  "min": 1749.99,
+  "variants": [
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "STMAM555TXAB",
+    "price": 1749.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "STMAM555FFAB",
+    "price": 1929.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "STMAM555QQAB",
+    "price": 1929.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "STMAM555KKAB",
+    "price": 2539.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "STMAM555CKAB",
+    "price": 2539.99
+   },
+   {
+    "size": "Split Queen, one half",
+    "option": null,
+    "sku": "STMAM555SQAB",
+    "price": 1749.99
+   },
+   {
+    "size": "Split California King, one half",
+    "option": null,
+    "sku": "STMAM555SCAB",
+    "price": 1749.99
+   }
+  ],
+  "default": 2
+ },
+ "malouf-s655-smart-adjustable-base": {
+  "label": "Base",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "Split Queen"
+  ],
+  "min": 1929.99,
+  "variants": [
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "STMAS655TXAB",
+    "price": 1929.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "STMAS655FFAB",
+    "price": 2099.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "STMAS655QQAB",
+    "price": 2099.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "STMAS655KKAB",
+    "price": 2629.99
+   },
+   {
+    "size": "Split Queen",
+    "option": null,
+    "sku": "STMAS655SQAB",
+    "price": 1929.99
+   }
+  ],
+  "default": 2
+ },
+ "malouf-s755-smart-adjustable-base": {
+  "label": "Base",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin XL",
+   "Queen"
+  ],
+  "min": 2629.99,
+  "variants": [
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "STMAS755TXAB",
+    "price": 2629.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "STMAS755QQAB",
+    "price": 2799.99
+   }
+  ],
+  "default": 1
+ },
+ "malouf-neve-10-coolsync-mattress": {
+  "label": "Mattress",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King"
+  ],
+  "min": 799.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "MM10TTNE38GB",
+    "price": 799.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MM10TXNE38GB",
+    "price": 899.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MM10FFNE38GB",
+    "price": 1199.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MM10QQNE38GB",
+    "price": 1299.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MM10KKNE38GB",
+    "price": 1699.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-neve-12-activair-mattress": {
+  "label": "Mattress",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King"
+  ],
+  "min": 1139.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "MM12TTNE40RB",
+    "price": 1139.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MM12TXNE40RB",
+    "price": 1229.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MM12FFNE40RB",
+    "price": 1399.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MM12QQNE40RB",
+    "price": 1579.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MM12KKNE40RB",
+    "price": 2019.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-polaris-12-coolsync-hybrid-mattress": {
+  "label": "Mattress",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King"
+  ],
+  "min": 1299.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "MM12TTPO38GH",
+    "price": 1299.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MM12TXPO38GH",
+    "price": 1399.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MM12FFPO38GH",
+    "price": 1599.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MM12QQPO38GH",
+    "price": 1699.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MM12KKPO38GH",
+    "price": 2099.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-polaris-12-activair-hybrid-mattress": {
+  "label": "Mattress",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 1399.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "MM12TTPO40RH",
+    "price": 1399.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MM12TXPO40RH",
+    "price": 1489.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MM12FFPO40RH",
+    "price": 1749.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MM12QQPO40RH",
+    "price": 1929.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MM12KKPO40RH",
+    "price": 2369.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "MM12CKPO40RH",
+    "price": 2369.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-polaris-12-aeroflex-hybrid-mattress": {
+  "label": "Mattress",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King"
+  ],
+  "min": 1669.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "MM12TTPO70LH",
+    "price": 1669.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MM12TXPO70LH",
+    "price": 1749.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MM12FFPO70LH",
+    "price": 2019.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MM12QQPO70LH",
+    "price": 2189.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MM12KKPO70LH",
+    "price": 2629.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-ice-cloud-14-coolsync-hybrid-mattress": {
+  "label": "Mattress",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 2189.99,
+  "variants": [
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MM14TXIC38GH",
+    "price": 2189.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MM14FFIC38GH",
+    "price": 2449.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MM14QQIC38GH",
+    "price": 2629.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MM14KKIC38GH",
+    "price": 3069.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "MM14CKIC38GH",
+    "price": 3069.99
+   }
+  ],
+  "default": 2
+ },
+ "malouf-ice-cloud-13-activair-hybrid-mattress": {
+  "label": "Mattress",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 2399.99,
+  "variants": [
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MM13TXIC40RH",
+    "price": 2399.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MM13FFIC40RH",
+    "price": 2799.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MM13QQIC40RH",
+    "price": 2899.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MM13KKIC40RH",
+    "price": 3299.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "MM13CKIC40RH",
+    "price": 3299.99
+   }
+  ],
+  "default": 2
+ },
+ "malouf-ice-cloud-14-aeroflex-hybrid-mattress": {
+  "label": "Mattress",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 2279.99,
+  "variants": [
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MM14TXIC70LH",
+    "price": 2279.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MM14FFIC70LH",
+    "price": 2539.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MM14QQIC70LH",
+    "price": 2719.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MM14KKIC70LH",
+    "price": 3329.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "MM14CKIC70LH",
+    "price": 3329.99
+   }
+  ],
+  "default": 2
+ },
+ "malouf-carlisle-upholstered-headboard": {
+  "label": "Headboard",
+  "option_label": "Color",
+  "options": [
+   "Oat",
+   "Charcoal",
+   "Stone"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 359.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Oat",
+    "sku": "STQQOACARLHB",
+    "price": 359.99
+   },
+   {
+    "size": "Queen",
+    "option": "Charcoal",
+    "sku": "STQQCHCARLHB",
+    "price": 359.99
+   },
+   {
+    "size": "Queen",
+    "option": "Stone",
+    "sku": "STQQSTCARLHB",
+    "price": 359.99
+   },
+   {
+    "size": "King",
+    "option": "Oat",
+    "sku": "STKKOACARLHB",
+    "price": 449.99
+   },
+   {
+    "size": "King",
+    "option": "Charcoal",
+    "sku": "STKKCHCARLHB",
+    "price": 449.99
+   },
+   {
+    "size": "King",
+    "option": "Stone",
+    "sku": "STKKSTCARLHB",
+    "price": 449.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-hennessy-upholstered-headboard": {
+  "label": "Headboard",
+  "option_label": "Color",
+  "options": [
+   "Oat",
+   "Charcoal",
+   "Stone"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 359.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Oat",
+    "sku": "STQQOAHENNHB",
+    "price": 359.99
+   },
+   {
+    "size": "Queen",
+    "option": "Charcoal",
+    "sku": "STQQCHHENNHB",
+    "price": 359.99
+   },
+   {
+    "size": "Queen",
+    "option": "Stone",
+    "sku": "STQQSTHENNHB",
+    "price": 359.99
+   },
+   {
+    "size": "King",
+    "option": "Oat",
+    "sku": "STKKOAHENNHB",
+    "price": 449.99
+   },
+   {
+    "size": "King",
+    "option": "Charcoal",
+    "sku": "STKKCHHENNHB",
+    "price": 449.99
+   },
+   {
+    "size": "King",
+    "option": "Stone",
+    "sku": "STKKSTHENNHB",
+    "price": 449.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-blackwell-designer-headboard": {
+  "label": "Headboard",
+  "option_label": "Color",
+  "options": [
+   "Oat",
+   "Charcoal",
+   "Stone"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 449.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Oat",
+    "sku": "STQQOABLWBHB",
+    "price": 449.99
+   },
+   {
+    "size": "Queen",
+    "option": "Charcoal",
+    "sku": "STQQCHBLWBHB",
+    "price": 449.99
+   },
+   {
+    "size": "Queen",
+    "option": "Stone",
+    "sku": "STQQSTBLWBHB",
+    "price": 449.99
+   },
+   {
+    "size": "King",
+    "option": "Oat",
+    "sku": "STKKOABLWBHB",
+    "price": 529.99
+   },
+   {
+    "size": "King",
+    "option": "Charcoal",
+    "sku": "STKKCHBLWBHB",
+    "price": 529.99
+   },
+   {
+    "size": "King",
+    "option": "Stone",
+    "sku": "STKKSTBLWBHB",
+    "price": 529.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-scoresby-designer-headboard": {
+  "label": "Headboard",
+  "option_label": "Color",
+  "options": [
+   "Oat",
+   "Charcoal",
+   "Stone"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 389.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Oat",
+    "sku": "STQQOASCORHB",
+    "price": 389.99
+   },
+   {
+    "size": "Queen",
+    "option": "Charcoal",
+    "sku": "STQQCHSCORHB",
+    "price": 389.99
+   },
+   {
+    "size": "Queen",
+    "option": "Stone",
+    "sku": "STQQSTSCORHB",
+    "price": 389.99
+   },
+   {
+    "size": "King",
+    "option": "Oat",
+    "sku": "STKKOASCORHB",
+    "price": 479.99
+   },
+   {
+    "size": "King",
+    "option": "Charcoal",
+    "sku": "STKKCHSCORHB",
+    "price": 479.99
+   },
+   {
+    "size": "King",
+    "option": "Stone",
+    "sku": "STKKSTSCORHB",
+    "price": 479.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-eastman-upholstered-base": {
+  "label": "Upholstered base",
+  "option_label": "Color",
+  "options": [
+   "Oat",
+   "Charcoal",
+   "Stone"
+  ],
+  "sizes": [
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 529.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Oat",
+    "sku": "STQQOAEASTPL",
+    "price": 529.99
+   },
+   {
+    "size": "Queen",
+    "option": "Charcoal",
+    "sku": "STQQCHEASTPL",
+    "price": 529.99
+   },
+   {
+    "size": "Queen",
+    "option": "Stone",
+    "sku": "STQQSTEASTPL",
+    "price": 529.99
+   },
+   {
+    "size": "King",
+    "option": "Oat",
+    "sku": "STKKOAEASTPL",
+    "price": 599.99
+   },
+   {
+    "size": "King",
+    "option": "Charcoal",
+    "sku": "STKKCHEASTPL",
+    "price": 599.99
+   },
+   {
+    "size": "King",
+    "option": "Stone",
+    "sku": "STKKSTEASTPL",
+    "price": 599.99
+   },
+   {
+    "size": "California King",
+    "option": "Oat",
+    "sku": "STCKOAEASTPL",
+    "price": 599.99
+   },
+   {
+    "size": "California King",
+    "option": "Charcoal",
+    "sku": "STCKCHEASTPL",
+    "price": 599.99
+   },
+   {
+    "size": "California King",
+    "option": "Stone",
+    "sku": "STCKSTEASTPL",
+    "price": 599.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-watson-upholstered-base": {
+  "label": "Upholstered base",
+  "option_label": "Color",
+  "options": [
+   "Oat",
+   "Charcoal",
+   "Stone"
+  ],
+  "sizes": [
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 829.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "Oat",
+    "sku": "STQQOAWATSPL",
+    "price": 829.99
+   },
+   {
+    "size": "Queen",
+    "option": "Charcoal",
+    "sku": "STQQCHWATSPL",
+    "price": 829.99
+   },
+   {
+    "size": "Queen",
+    "option": "Stone",
+    "sku": "STQQSTWATSPL",
+    "price": 829.99
+   },
+   {
+    "size": "King",
+    "option": "Oat",
+    "sku": "STKKOAWATSPL",
+    "price": 979.99
+   },
+   {
+    "size": "King",
+    "option": "Charcoal",
+    "sku": "STKKCHWATSPL",
+    "price": 979.99
+   },
+   {
+    "size": "King",
+    "option": "Stone",
+    "sku": "STKKSTWATSPL",
+    "price": 979.99
+   },
+   {
+    "size": "California King",
+    "option": "Oat",
+    "sku": "STCKOAWATSPL",
+    "price": 979.99
+   },
+   {
+    "size": "California King",
+    "option": "Charcoal",
+    "sku": "STCKCHWATSPL",
+    "price": 979.99
+   },
+   {
+    "size": "California King",
+    "option": "Stone",
+    "sku": "STCKSTWATSPL",
+    "price": 979.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-highrise-lt-bed-frame": {
+  "label": "Frame",
+  "option_label": "Height",
+  "options": [
+   "14 inch",
+   "18 inch"
+  ],
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 179.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": "14 inch",
+    "sku": "ST22TTFP",
+    "price": 179.99
+   },
+   {
+    "size": "Twin",
+    "option": "18 inch",
+    "sku": "ST22TT18FP",
+    "price": 229.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "14 inch",
+    "sku": "ST22TXFP",
+    "price": 199.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "18 inch",
+    "sku": "ST22TX18FP",
+    "price": 239.99
+   },
+   {
+    "size": "Full",
+    "option": "14 inch",
+    "sku": "ST22FFFP",
+    "price": 239.99
+   },
+   {
+    "size": "Full",
+    "option": "18 inch",
+    "sku": "ST22FF18FP",
+    "price": 269.99
+   },
+   {
+    "size": "Queen",
+    "option": "14 inch",
+    "sku": "ST22QQFP",
+    "price": 259.99
+   },
+   {
+    "size": "Queen",
+    "option": "18 inch",
+    "sku": "ST22QQ18FP",
+    "price": 299.99
+   },
+   {
+    "size": "King",
+    "option": "14 inch",
+    "sku": "ST22KKFP",
+    "price": 289.99
+   },
+   {
+    "size": "King",
+    "option": "18 inch",
+    "sku": "ST22KK18FP",
+    "price": 349.99
+   },
+   {
+    "size": "California King",
+    "option": "14 inch",
+    "sku": "ST22CKFP",
+    "price": 319.99
+   },
+   {
+    "size": "California King",
+    "option": "18 inch",
+    "sku": "ST22CK18FP",
+    "price": 349.99
+   }
+  ],
+  "default": 6
+ },
+ "malouf-upholstered-highrise-bed-frame": {
+  "label": "Frame",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 349.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "MA0001UPLTTCH",
+    "price": 349.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MA0001UPLTXCH",
+    "price": 379.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MA0001UPLFFCH",
+    "price": 409.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MA0001UPLQQCH",
+    "price": 449.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MA0001UPLKKCH",
+    "price": 649.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "MA0001UPLCKCH",
+    "price": 649.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-gel-memory-foam-topper": {
+  "label": "Topper",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King"
+  ],
+  "min": 124.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "IS25TT45GT",
+    "price": 124.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "IS25TX45GT",
+    "price": 134.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "IS25FF45GT",
+    "price": 159.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "IS25QQ45GT",
+    "price": 179.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "IS25KK45GT",
+    "price": 199.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "IS25CK45GT",
+    "price": 214.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-prime-comfort-mattress-protector": {
+  "label": "Mattress protector",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King, 2 pieces",
+   "Split Queen, 2 pieces",
+   "Split California King, 2 pieces"
+  ],
+  "min": 49.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "SL00TTMP",
+    "price": 49.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "SL00TXMP",
+    "price": 59.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "SL00FFMP",
+    "price": 59.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "SL00QQMP",
+    "price": 59.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "SL00KKMP",
+    "price": 69.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "SL00CKMP",
+    "price": 69.99
+   },
+   {
+    "size": "Split King, 2 pieces",
+    "option": null,
+    "sku": "SL00SKMP",
+    "price": 79.99
+   },
+   {
+    "size": "Split Queen, 2 pieces",
+    "option": null,
+    "sku": "SL00SQMP",
+    "price": 79.99
+   },
+   {
+    "size": "Split California King, 2 pieces",
+    "option": null,
+    "sku": "SL00SCMP",
+    "price": 79.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-five-sided-mattress-protector": {
+  "label": "Mattress protector",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King",
+   "California King",
+   "Split King, 2 pieces",
+   "Split California King, 2 pieces"
+  ],
+  "min": 69.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "SL0PTT5P",
+    "price": 69.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "SL0PTX5P",
+    "price": 69.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "SL0PFF5P",
+    "price": 79.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "SL0PQQ5P",
+    "price": 89.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "SL0PKK5P",
+    "price": 99.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "SL0PCK5P",
+    "price": 99.99
+   },
+   {
+    "size": "Split King, 2 pieces",
+    "option": null,
+    "sku": "SL0PSK5P",
+    "price": 109.99
+   },
+   {
+    "size": "Split California King, 2 pieces",
+    "option": null,
+    "sku": "SL0PSC5P",
+    "price": 109.99
+   }
+  ],
+  "default": 3
+ },
+ "malouf-bed-in-a-bag": {
+  "label": "Set",
+  "option_label": "Color",
+  "options": [
+   "White",
+   "Pacific/Ash"
+  ],
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King"
+  ],
+  "min": 149.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": "White",
+    "sku": "MA01TTWHWHBB",
+    "price": 149.99
+   },
+   {
+    "size": "Twin",
+    "option": "Pacific/Ash",
+    "sku": "MA01TTPAASBB",
+    "price": 149.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "White",
+    "sku": "MA01TXWHWHBB",
+    "price": 169.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Pacific/Ash",
+    "sku": "MA01TXPAASBB",
+    "price": 169.99
+   },
+   {
+    "size": "Full",
+    "option": "White",
+    "sku": "MA01FFWHWHBB",
+    "price": 199.99
+   },
+   {
+    "size": "Full",
+    "option": "Pacific/Ash",
+    "sku": "MA01FFPAASBB",
+    "price": 199.99
+   },
+   {
+    "size": "Queen",
+    "option": "White",
+    "sku": "MA01QQWHWHBB",
+    "price": 209.99
+   },
+   {
+    "size": "Queen",
+    "option": "Pacific/Ash",
+    "sku": "MA01QQPAASBB",
+    "price": 209.99
+   },
+   {
+    "size": "King",
+    "option": "White",
+    "sku": "MA01KKWHWHBB",
+    "price": 259.99
+   },
+   {
+    "size": "King",
+    "option": "Pacific/Ash",
+    "sku": "MA01KKPAASBB",
+    "price": 259.99
+   }
+  ],
+  "default": 6
+ },
+ "malouf-zoned-gel-dough-pillow": {
+  "label": "Pillow",
+  "option_label": "Loft",
+  "options": [
+   "High loft",
+   "Mid loft",
+   "Low loft",
+   "Shoulder"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 109.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "High loft",
+    "sku": "ZZQQHPZG",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": "Mid loft",
+    "sku": "ZZQQMPZG",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": "Low loft",
+    "sku": "ZZQQLPZG",
+    "price": 109.99
+   },
+   {
+    "size": "Queen",
+    "option": "Shoulder",
+    "sku": "ZZQQSCMPZG",
+    "price": 109.99
+   },
+   {
+    "size": "King",
+    "option": "High loft",
+    "sku": "ZZKKHPZG",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": "Mid loft",
+    "sku": "ZZKKMPZG",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": "Low loft",
+    "sku": "ZZKKLPZG",
+    "price": 119.99
+   },
+   {
+    "size": "King",
+    "option": "Shoulder",
+    "sku": "ZZKKSCMPZG",
+    "price": 119.99
+   }
+  ],
+  "default": 0
+ },
+ "malouf-gel-dough-z-gel-pillow": {
+  "label": "Pillow",
+  "option_label": "Loft",
+  "options": [
+   "High loft",
+   "Mid loft",
+   "Shoulder"
+  ],
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 139.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": "High loft",
+    "sku": "ZZQQHPGL",
+    "price": 139.99
+   },
+   {
+    "size": "Queen",
+    "option": "Mid loft",
+    "sku": "ZZQQMPGL",
+    "price": 139.99
+   },
+   {
+    "size": "Queen",
+    "option": "Shoulder",
+    "sku": "ZZQQSCMPGL",
+    "price": 139.99
+   },
+   {
+    "size": "King",
+    "option": "High loft",
+    "sku": "ZZKKHPGL",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": "Mid loft",
+    "sku": "ZZKKMPGL",
+    "price": 149.99
+   },
+   {
+    "size": "King",
+    "option": "Shoulder",
+    "sku": "ZZKKSCMPGL",
+    "price": 149.99
+   }
+  ],
+  "default": 0
+ }
+}

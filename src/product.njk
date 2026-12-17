@@ -34,6 +34,19 @@ eleventyComputed:
         {% set promo = product | promo %}
         <div class="buy-box{% if promo and promo.live %} promo-live{% endif %}"{% if promo %} data-promo="{{ promo.dates }}"{% endif %}>
           {% if promo %}<p class="sale-line promo-only"><span class="sale-tag inline">Save {{ promo.off | money }}</span> {{ promo.name }} {{ promo.ends }}.{% if promo.details %} <a href="{{ promo.details }}">See offer details</a>{% endif %}</p>{% endif %}
+          {% set sz = product | sizes %}{% if sz %}{% set dv = sz.variants[sz.default] %}
+          <p class="big-price"><span data-size-price>{{ dv.price | money }}</span> <span data-size-label>{{ dv.size }}{% if dv.option %}, {{ dv.option }}{% endif %}</span></p>
+          <p class="price-note">Pick a size{% if sz.options %} and {{ sz.option_label | lower }}{% endif %} to see its price.</p>
+          <div class="size-pick" data-size-pick data-slug="{{ product.slug }}" data-variants="{{ sz.variants | dump }}">
+            <label>Size <select data-pick-size>{% for s in sz.sizes %}<option{% if s == dv.size %} selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
+            {% if sz.options %}<label>{{ sz.option_label }} <select data-pick-option>{% for o in sz.options %}<option{% if o == dv.option %} selected{% endif %}>{{ o }}</option>{% endfor %}</select></label>{% endif %}
+          </div>
+          {% if shop.checkout_url %}<div class="cart-add">
+            <input type="hidden" data-cart-size value="p:{{ product.slug }}|{{ dv.sku }}">
+            <button class="btn" type="button" data-cart-add="p:{{ product.slug }}">Add to cart</button>
+            <p class="cart-added" data-cart-added hidden>Added. <a href="/cart/">View cart</a></p>
+          </div>{% endif %}
+          {% else %}
           <p class="big-price">{% if product.price_from %}<span>From</span> {% endif %}{% if promo %}<s class="was promo-only">{{ product.price | money }}</s> <b class="promo-only">{{ (product.price - promo.off) | money }}</b><b class="promo-hide">{{ product.price | money }}</b>{% else %}{{ product.price | money }}{% endif %} <span>{{ product.price_label }}</span></p>
           <p class="price-note">{% if product.section == "bedding" %}Other sizes are available. Call or stop by for pricing.{% elif product.size_prices %}Prices for every size are listed below. Call or stop by to ask about current sales.{% else %}Other sizes are available. Call or stop by for pricing and current sales.{% endif %}</p>
           {% set sellable = (product.sku or product.options) if product.section == "bedding" else not product.price_from %}
@@ -43,6 +56,7 @@ eleventyComputed:
             <button class="btn" type="button" data-cart-add="p:{{ product.slug }}">Add to cart</button>
             <p class="cart-added" data-cart-added hidden>Added. <a href="/cart/">View cart</a></p>
           </div>{% endif %}
+          {% endif %}
           <div class="btn-row">
             <a class="btn" href="/contact/?about={{ (product.brand + ' ' + product.name) | urlencode }}#form">Ask about this {{ kind }}</a>
             <a class="btn btn-cyan" href="{{ site.phone_href }}">Call {{ site.phone }}</a>
