@@ -199,6 +199,15 @@
   feel: "Medium"
   price: 799
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin", mattress: 699 }
+    - { size: "Twin XL", mattress: 719 }
+    - { size: "Full", mattress: 749 }
+    - { size: "Queen", mattress: 799 }
+    - { size: "King", mattress: 1199 }
+    - { size: "California King", mattress: 1199 }
+    - { size: "Split King", mattress: 1438 }
+    - { size: "Split California King", mattress: 1438 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-spring-medium-tight-top-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-spring-medium-tight-top-2.jpg
@@ -220,6 +229,15 @@
   feel: "Firm"
   price: 999
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin", mattress: 899 }
+    - { size: "Twin XL", mattress: 919 }
+    - { size: "Full", mattress: 949 }
+    - { size: "Queen", mattress: 999 }
+    - { size: "King", mattress: 1399 }
+    - { size: "California King", mattress: 1399 }
+    - { size: "Split King", mattress: 1838 }
+    - { size: "Split California King", mattress: 1838 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-hybrid-firm-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-hybrid-firm-2.jpg
@@ -240,6 +258,15 @@
   feel: "Medium"
   price: 999
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin", mattress: 899 }
+    - { size: "Twin XL", mattress: 919 }
+    - { size: "Full", mattress: 949 }
+    - { size: "Queen", mattress: 999 }
+    - { size: "King", mattress: 1399 }
+    - { size: "California King", mattress: 1399 }
+    - { size: "Split King", mattress: 1838 }
+    - { size: "Split California King", mattress: 1838 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-hybrid-medium-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-hybrid-medium-2.jpg
@@ -261,6 +288,14 @@
   feel: "Firm"
   price: 2299
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2219 }
+    - { size: "Full", mattress: 2249 }
+    - { size: "Queen", mattress: 2299 }
+    - { size: "King", mattress: 2799 }
+    - { size: "California King", mattress: 2799 }
+    - { size: "Split King", mattress: 4438 }
+    - { size: "Split California King", mattress: 4438 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-brenham-ii-firm-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-brenham-ii-firm-2.jpg
@@ -282,6 +317,14 @@
   feel: "Firm"
   price: 2599
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2519 }
+    - { size: "Full", mattress: 2549 }
+    - { size: "Queen", mattress: 2599 }
+    - { size: "King", mattress: 3099 }
+    - { size: "California King", mattress: 3099 }
+    - { size: "Split King", mattress: 5038 }
+    - { size: "Split California King", mattress: 5038 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-high-point-ii-firm-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-high-point-ii-firm-2.jpg
@@ -303,6 +346,14 @@
   feel: "Medium"
   price: 1999
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 1919 }
+    - { size: "Full", mattress: 1949 }
+    - { size: "Queen", mattress: 1999 }
+    - { size: "King", mattress: 2499 }
+    - { size: "California King", mattress: 2499 }
+    - { size: "Split King", mattress: 3838 }
+    - { size: "Split California King", mattress: 3838 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-albany-ii-medium-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-albany-ii-medium-2.jpg
@@ -324,6 +375,14 @@
   feel: "Medium"
   price: 2599
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2519 }
+    - { size: "Full", mattress: 2549 }
+    - { size: "Queen", mattress: 2599 }
+    - { size: "King", mattress: 3099 }
+    - { size: "California King", mattress: 3099 }
+    - { size: "Split King", mattress: 5038 }
+    - { size: "Split California King", mattress: 5038 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-high-point-ii-medium-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-high-point-ii-medium-2.jpg
@@ -345,6 +404,14 @@
   feel: "Soft"
   price: 2299
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2219 }
+    - { size: "Full", mattress: 2249 }
+    - { size: "Queen", mattress: 2299 }
+    - { size: "King", mattress: 2799 }
+    - { size: "California King", mattress: 2799 }
+    - { size: "Split King", mattress: 4438 }
+    - { size: "Split California King", mattress: 4438 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-brenham-ii-soft-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-brenham-ii-soft-2.jpg
@@ -366,6 +433,14 @@
   feel: "Soft"
   price: 2599
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2519 }
+    - { size: "Full", mattress: 2549 }
+    - { size: "Queen", mattress: 2599 }
+    - { size: "King", mattress: 3099 }
+    - { size: "California King", mattress: 3099 }
+    - { size: "Split King", mattress: 5038 }
+    - { size: "Split California King", mattress: 5038 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-high-point-ii-soft-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-hybrid-high-point-ii-soft-2.jpg
@@ -387,6 +462,14 @@
   feel: "Firm"
   price: 1799
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 1719 }
+    - { size: "Full", mattress: 1749 }
+    - { size: "Queen", mattress: 1799 }
+    - { size: "King", mattress: 2299 }
+    - { size: "California King", mattress: 2299 }
+    - { size: "Split King", mattress: 3438 }
+    - { size: "Split California King", mattress: 3438 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-albany-ii-tight-top-firm-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-albany-ii-tight-top-firm-2.jpg
@@ -408,6 +491,14 @@
   feel: "Medium"
   price: 2099
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2019 }
+    - { size: "Full", mattress: 2049 }
+    - { size: "Queen", mattress: 2099 }
+    - { size: "King", mattress: 2599 }
+    - { size: "California King", mattress: 2599 }
+    - { size: "Split King", mattress: 4038 }
+    - { size: "Split California King", mattress: 4038 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-tight-top-medium-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-tight-top-medium-2.jpg
@@ -429,6 +520,14 @@
   feel: "Firm (Pillow Top)"
   price: 2299
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2219 }
+    - { size: "Full", mattress: 2249 }
+    - { size: "Queen", mattress: 2299 }
+    - { size: "King", mattress: 2799 }
+    - { size: "California King", mattress: 2799 }
+    - { size: "Split King", mattress: 4438 }
+    - { size: "Split California King", mattress: 4438 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-pillow-top-firm-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-pillow-top-firm-2.jpg
@@ -450,6 +549,14 @@
   feel: "Medium (Pillow Top)"
   price: 2299
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2219 }
+    - { size: "Full", mattress: 2249 }
+    - { size: "Queen", mattress: 2299 }
+    - { size: "King", mattress: 2799 }
+    - { size: "California King", mattress: 2799 }
+    - { size: "Split King", mattress: 4438 }
+    - { size: "Split California King", mattress: 4438 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-pillow-top-medium-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-pillow-top-medium-2.jpg
@@ -471,6 +578,14 @@
   feel: "Soft (Pillow Top)"
   price: 1999
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 1919 }
+    - { size: "Full", mattress: 1949 }
+    - { size: "Queen", mattress: 1999 }
+    - { size: "King", mattress: 2499 }
+    - { size: "California King", mattress: 2499 }
+    - { size: "Split King", mattress: 3838 }
+    - { size: "Split California King", mattress: 3838 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-albany-ii-pillow-top-soft-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-albany-ii-pillow-top-soft-2.jpg
@@ -492,6 +607,14 @@
   feel: "Soft (Pillow Top)"
   price: 2299
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from sealy.com (2026-12-17)
+    - { size: "Twin XL", mattress: 2219 }
+    - { size: "Full", mattress: 2249 }
+    - { size: "Queen", mattress: 2299 }
+    - { size: "King", mattress: 2799 }
+    - { size: "California King", mattress: 2799 }
+    - { size: "Split King", mattress: 4438 }
+    - { size: "Split California King", mattress: 4438 }
   images:
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-pillow-top-soft-1.jpg
     - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-pillow-top-soft-2.jpg
@@ -635,6 +758,15 @@
   feel: Medium
   price: 2299
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin", mattress: 1799 }
+    - { size: "Twin XL", mattress: 1799 }
+    - { size: "Full", mattress: 2149 }
+    - { size: "Queen", mattress: 2299 }
+    - { size: "King", mattress: 2999 }
+    - { size: "California King", mattress: 2999 }
+    - { size: "Split King", mattress: 3598 }
+    - { size: "Split California King", mattress: 3598 }
   images:
     - /assets/img/products/tp-tempur-adapt-medium.png
     - /assets/img/products/frweilxfufog.jpg
@@ -655,6 +787,15 @@
   feel: Medium
   price: 2599
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin", mattress: 2099 }
+    - { size: "Twin XL", mattress: 2099 }
+    - { size: "Full", mattress: 2449 }
+    - { size: "Queen", mattress: 2599 }
+    - { size: "King", mattress: 3299 }
+    - { size: "California King", mattress: 3299 }
+    - { size: "Split King", mattress: 4198 }
+    - { size: "Split California King", mattress: 4198 }
   images:
     - /assets/img/products/tp-tempur-adapt-medium-hybrid.png
     - /assets/img/products/screenshot-2024-05-05-at-1-36-44-pm.jpg
@@ -676,6 +817,15 @@
   feel: Soft
   price: 3499
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin", mattress: 2999 }
+    - { size: "Twin XL", mattress: 2999 }
+    - { size: "Full", mattress: 3349 }
+    - { size: "Queen", mattress: 3499 }
+    - { size: "King", mattress: 4199 }
+    - { size: "California King", mattress: 4199 }
+    - { size: "Split King", mattress: 5998 }
+    - { size: "Split California King", mattress: 5998 }
   images:
     - /assets/img/products/tp-tempur-proadapt-soft.png
     - /assets/img/products/frkrkqallujx.jpg
@@ -696,6 +846,15 @@
   feel: Medium
   price: 3499
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin", mattress: 2999 }
+    - { size: "Twin XL", mattress: 2999 }
+    - { size: "Full", mattress: 3349 }
+    - { size: "Queen", mattress: 3499 }
+    - { size: "King", mattress: 4199 }
+    - { size: "California King", mattress: 4199 }
+    - { size: "Split King", mattress: 5998 }
+    - { size: "Split California King", mattress: 5998 }
   images:
     - /assets/img/products/tp-tempur-proadapt-medium.png
     - /assets/img/products/freyugekbiyf.jpg
@@ -716,6 +875,15 @@
   feel: Medium
   price: 3499
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin", mattress: 2999 }
+    - { size: "Twin XL", mattress: 2999 }
+    - { size: "Full", mattress: 3349 }
+    - { size: "Queen", mattress: 3499 }
+    - { size: "King", mattress: 4199 }
+    - { size: "California King", mattress: 4199 }
+    - { size: "Split King", mattress: 5998 }
+    - { size: "Split California King", mattress: 5998 }
   images:
     - /assets/img/products/tp-tempur-proadapt-medium-hybrid.png
     - /assets/img/products/frqbosrhxlmw.jpg
@@ -737,6 +905,15 @@
   feel: Firm
   price: 3499
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin", mattress: 2999 }
+    - { size: "Twin XL", mattress: 2999 }
+    - { size: "Full", mattress: 3349 }
+    - { size: "Queen", mattress: 3499 }
+    - { size: "King", mattress: 4199 }
+    - { size: "California King", mattress: 4199 }
+    - { size: "Split King", mattress: 5998 }
+    - { size: "Split California King", mattress: 5998 }
   images:
     - /assets/img/products/tp-tempur-proadapt-firm.png
     - /assets/img/products/frybalaspwsg.jpg
@@ -757,6 +934,13 @@
   feel: Soft
   price: 4899
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 4399 }
+    - { size: "Queen", mattress: 4899 }
+    - { size: "King", mattress: 5599 }
+    - { size: "California King", mattress: 5599 }
+    - { size: "Split King", mattress: 8798 }
+    - { size: "Split California King", mattress: 8798 }
   images:
     - /assets/img/products/tp-tempur-luxeadapt-soft.png
     - /assets/img/products/frbyinhebsfn.jpg
@@ -783,6 +967,13 @@
   feel: Medium
   price: 4899
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 4399 }
+    - { size: "Queen", mattress: 4899 }
+    - { size: "King", mattress: 5599 }
+    - { size: "California King", mattress: 5599 }
+    - { size: "Split King", mattress: 8798 }
+    - { size: "Split California King", mattress: 8798 }
   images:
     - /assets/img/products/tp-tempur-luxeadapt-medium-hybrid.png
   features:
@@ -800,6 +991,13 @@
   feel: Firm
   price: 4899
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 4399 }
+    - { size: "Queen", mattress: 4899 }
+    - { size: "King", mattress: 5599 }
+    - { size: "California King", mattress: 5599 }
+    - { size: "Split King", mattress: 8798 }
+    - { size: "Split California King", mattress: 8798 }
   images:
     - /assets/img/products/tp-tempur-luxeadapt-firm.png
     - /assets/img/products/frcmtglcdphc.jpg
@@ -822,6 +1020,13 @@
   feel: Medium
   price: 4499
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 3999 }
+    - { size: "Queen", mattress: 4499 }
+    - { size: "King", mattress: 5199 }
+    - { size: "California King", mattress: 5199 }
+    - { size: "Split King", mattress: 7998 }
+    - { size: "Split California King", mattress: 7998 }
   images:
     - /assets/img/products/tp-tempur-probreeze-medium.png
   features:
@@ -838,6 +1043,13 @@
   feel: Medium
   price: 4499
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 3999 }
+    - { size: "Queen", mattress: 4499 }
+    - { size: "King", mattress: 5199 }
+    - { size: "California King", mattress: 5199 }
+    - { size: "Split King", mattress: 7998 }
+    - { size: "Split California King", mattress: 7998 }
   images:
     - /assets/img/products/tp-tempur-probreeze-medium-hybrid.png
   features:
@@ -855,6 +1067,13 @@
   feel: Soft
   price: 5899
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 5399 }
+    - { size: "Queen", mattress: 5899 }
+    - { size: "King", mattress: 6599 }
+    - { size: "California King", mattress: 6599 }
+    - { size: "Split King", mattress: 10798 }
+    - { size: "Split California King", mattress: 10798 }
   images:
     - /assets/img/products/tp-tempur-luxebreeze-soft.png
   features:
@@ -871,6 +1090,13 @@
   feel: Medium
   price: 5899
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 5399 }
+    - { size: "Queen", mattress: 5899 }
+    - { size: "King", mattress: 6599 }
+    - { size: "California King", mattress: 6599 }
+    - { size: "Split King", mattress: 10798 }
+    - { size: "Split California King", mattress: 10798 }
   images:
     - /assets/img/products/tp-tempur-luxebreeze-medium-hybrid.png
   features:
@@ -888,6 +1114,13 @@
   feel: Firm
   price: 5899
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 5399 }
+    - { size: "Queen", mattress: 5899 }
+    - { size: "King", mattress: 6599 }
+    - { size: "California King", mattress: 6599 }
+    - { size: "Split King", mattress: 10798 }
+    - { size: "Split California King", mattress: 10798 }
   images:
     - /assets/img/products/tp-tempur-luxebreeze-firm.png
   features:
@@ -931,6 +1164,13 @@
   feel: Medium
   price: 10598
   price_label: "Queen mattress"
+  size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
+    - { size: "Twin XL", mattress: 9898 }
+    - { size: "Queen", mattress: 10598 }
+    - { size: "King", mattress: 14597 }
+    - { size: "California King", mattress: 14597 }
+    - { size: "Split King", mattress: 19796 }
+    - { size: "Split California King", mattress: 19796 }
   images:
     - /assets/img/products/tp-tempur-activebreeze-smart-bed.png
   features:
