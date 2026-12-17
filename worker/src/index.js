@@ -91,6 +91,12 @@ async function createCheckout({ items, method, zip, agreed }, env) {
     throw new Error("Choose pickup or delivery.");
   }
 
+  // Copy the order summary onto the payment itself, so the Payments list in Stripe
+  // shows what was bought and how it goes out without opening each order.
+  const how = method === "pickup" ? "Pickup" : method === "delivery" ? `Delivery (ZIP ${zip})` : `Ship UPS (ZIP ${zip})`;
+  const what = items.map(({ id, qty }) => `${catalog.items[id].name} x${Math.floor(Number(qty))}`).join("; ");
+  params.payment_intent_data = { description: `${how}: ${what}`.slice(0, 1000), metadata: params.metadata };
+
   const stripe = await fetch("https://api.stripe.com/v1/checkout/sessions", {
     method: "POST",
     headers: { Authorization: `Bearer ${env.STRIPE_SECRET_KEY}`, "Content-Type": "application/x-www-form-urlencoded" },
