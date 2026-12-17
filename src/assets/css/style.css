@@ -442,3 +442,13 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .spotlight-body ul { padding-left: 1.2rem; margin: 0.25rem 0 1.25rem; }
 .spotlight-body li { margin-bottom: 0.35rem; }
 .spotlight-body .btn { margin-top: auto; align-self: flex-start; }
+
+/* Header cart: an outlined pill with a cart icon, so it reads as the cart and not another menu. */
+.nav-list .nav-cart a.cart-link { border: 2px solid var(--cyan-dark); border-radius: 999px; padding: 0.4rem 0.9rem; margin-left: 0.5rem; color: var(--cyan-dark); font-weight: 700; }
+.nav-list .nav-cart a.cart-link:hover, .nav-list .nav-cart a.cart-link[aria-current="page"] { background: var(--cyan-dark); color: #fff; border-color: var(--cyan-dark); }
+.nav-list .nav-cart a.cart-link:hover .cart-count { background: #fff; color: #b3283b; }
+@media (max-width: 960px) { .nav-list .nav-cart { padding-top: 0.75rem; } .nav-list .nav-cart a.cart-link { margin: 0; width: 100%; justify-content: center; } }
+/* Add to cart on product and furniture cards. */
+.card-cart { margin: auto 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.8rem; }
+.card-cart .btn { padding: 0.45rem 0.9rem; font-size: 0.95rem; }
+.card-cart .cart-added { margin: 0; font-size: 0.9rem; }

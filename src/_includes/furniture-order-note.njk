@@ -1,7 +1,7 @@
 <section class="section">
   <div class="container narrow center">
     <h2>Pricing and ordering</h2>
-    <p>Come see what's on our showroom floor, or call or stop by with any questions. If a piece isn't on our showroom floor, we can order it for you.</p>
+    <p>{% if shop.checkout_url and shop.coaster_online %}Order online for store pickup or local delivery within 45 miles of Dubuque, or come see what's on our showroom floor. Questions? Call or stop by.{% else %}Come see what's on our showroom floor, or call or stop by with any questions. If a piece isn't on our showroom floor, we can order it for you.{% endif %}</p>
     <div class="btn-row"><a class="btn" href="/contact/?about=Coaster%20furniture#form">Ask about furniture</a><a class="btn btn-cyan" href="{{ site.phone_href }}">Call {{ site.phone }}</a></div>
   </div>
 </section>

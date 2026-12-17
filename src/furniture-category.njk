@@ -18,7 +18,7 @@
 <section class="section">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/furniture/">Furniture</a> › <a href="/furniture/{{ room.slug }}/">{{ room.title }}</a> › {{ cat.title }}</nav>
-    <div class="section-head"><h1>{{ cat.title }}</h1><p>Coaster {{ cat.title | lower }}. Call or stop by for pricing, and ask us about anything that isn't on our showroom floor.</p></div>
+    <div class="section-head"><h1>{{ cat.title }}</h1><p>Coaster {{ cat.title | lower }}. {% if shop.checkout_url and shop.coaster_online %}Order online for pickup or local delivery, or stop by to see our showroom.{% else %}Call or stop by for pricing, and ask us about anything that isn't on our showroom floor.{% endif %}</p></div>
     <nav class="sub-nav" aria-label="{{ room.title }} categories">{% for c in room.cats %}<a href="/furniture/{{ room.slug }}/{{ c.slug }}/"{% if c.slug == cat.slug %} aria-current="page"{% endif %}>{{ c.title }}</a>{% endfor %}</nav>
     {% set list = furniture.items | furnitureIn(room.slug, cat.slug) %}{% set groupBy = "type" %}{% set groupLabel = "type" %}
     {% include "furniture-grid.njk" %}
