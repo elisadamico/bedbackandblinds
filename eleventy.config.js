@@ -79,7 +79,8 @@ export default function (eleventyConfig) {
         items[`p:${p.slug}`] = { ...base, name: `${p.brand} ${p.name} (${p.price_label})`, price: p.price };
       }
     }
-    for (const f of furniture.items) {
+    // Coaster furniture joins the cart only once Coaster approves online selling (shop.coaster_online).
+    for (const f of shop.coaster_online ? furniture.items : []) {
       const fp = fprices[f.sku];
       if (!fp) continue;
       // A sale price works like a promo: the regular price, less the savings between the sale dates.
@@ -87,7 +88,7 @@ export default function (eleventyConfig) {
       items[`f:${f.sku}`] = { name: `Coaster ${f.full_name} (item ${f.sku})`, price: fp.price,
         ...(fsale && { promo: fsale }), image: f.image, url: `/furniture/item/${f.slug}/` };
     }
-    const { note, checkout_url, ...settings } = shop;
+    const { note, checkout_url, coaster_online, ...settings } = shop;
     return { ...settings, zips, items };
   });
 

@@ -1,5 +1,5 @@
 {
-  "note": "Online ordering. checkout_url is the address of the checkout worker (see worker/README.md); while it is empty the cart stays hidden. Delivery fees go by straight-line miles from the store to the center of the customer's ZIP code (delivery_zips.json lists every ZIP within the last max_miles). Sales tax applies to the items, not the delivery fee. UPS shipping to the lower 48 states is offered when everything in the cart can ship: products marked ship_free (free), and Malouf bedding (pillows, sheets, protectors, toppers), which ships free when its total reaches parcel.free_over and costs parcel.fee below that. Shipped orders are taxed only when the ZIP code is in Iowa (ZIPs starting 500 to 528).",
+  "note": "Online ordering. checkout_url is the address of the checkout worker (see worker/README.md); while it is empty the cart stays hidden. Delivery fees go by straight-line miles from the store to the center of the customer's ZIP code (delivery_zips.json lists every ZIP within the last max_miles). Sales tax applies to the items, not the delivery fee. UPS shipping to the lower 48 states is offered when everything in the cart can ship: products marked ship_free (free), and Malouf bedding (pillows, sheets, protectors, toppers), which ships free when its total reaches parcel.free_over and costs parcel.fee below that. Shipped orders are taxed only when the ZIP code is in Iowa (ZIPs starting 500 to 528). coaster_online stays false until Coaster approves online selling in writing; while false, Coaster furniture shows no Add to cart button and is left out of the cart catalog.",
   "checkout_url": "",
   "tax_rate": 0.07,
   "tax_label": "Iowa sales tax (7%)",
@@ -21,5 +21,6 @@
     "fee": 15,
     "free_over": 100,
     "label": "Malouf bedding"
-  }
+  },
+  "coaster_online": false
 }
