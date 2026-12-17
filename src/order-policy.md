@@ -30,6 +30,7 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 <li>Please inspect your order when it is delivered or picked up, and note any visible damage at that time.</li>
 <li>Tell us about any damage within 48 hours, with photos. We will arrange a repair or replacement through the manufacturer.</li>
 <li>Products are covered by the manufacturer's warranty. Bed Back & Blinds does not add a separate warranty.</li>
+<li>Bed Back & Blinds handles every question about damage, delivery, and returns. Please contact us, not the manufacturer.</li>
 </ul>
 
 <h2>Delivery</h2>
