@@ -9,7 +9,13 @@ title: Graber Blinds, Shades, Shutters & Drapery
 <p class="spotlight-kicker">Featured from Graber</p>
 <div class="spotlight-grid">
 <article class="spotlight-card">
-<img src="/assets/img/windows/graber-pleated-shades-2.jpg" alt="Graber pleated shades in a home office" loading="lazy">
+<div class="spotlight-media" role="group" aria-roledescription="carousel" aria-label="Pleated shade photos">
+<img class="spotlight-slide is-active" src="/assets/img/windows/graber-featured-pleated-1.jpg" alt="White Graber pleated shades on a kitchen window and skylight">
+<img class="spotlight-slide" src="/assets/img/windows/graber-featured-pleated-2.jpg" alt="White top-down/bottom-up Graber pleated shades in a teal dining room" loading="lazy">
+<button type="button" class="spotlight-arrow prev" aria-label="Previous photo">&#8249;</button>
+<button type="button" class="spotlight-arrow next" aria-label="Next photo">&#8250;</button>
+<div class="spotlight-dots" aria-hidden="true"><span class="is-active"></span><span></span></div>
+</div>
 <div class="spotlight-body">
 <h2>Pleated Shades</h2>
 <p>Crisp pleats in a wide range of colors and patterns. Add a privacy or blackout liner for more light control, or choose top-down/bottom-up to let light in while keeping your privacy.</p>
@@ -22,7 +28,13 @@ title: Graber Blinds, Shades, Shutters & Drapery
 </div>
 </article>
 <article class="spotlight-card">
-<img src="/assets/img/windows/graber-classic-roman-shades-1.jpg" alt="Graber Fresco Roman shades in a bedroom" loading="lazy">
+<div class="spotlight-media" role="group" aria-roledescription="carousel" aria-label="Fresco roman shade photos">
+<img class="spotlight-slide is-active" src="/assets/img/windows/graber-featured-fresco-1.jpg" alt="Looped Graber Fresco Roman shade in a living room">
+<img class="spotlight-slide" src="/assets/img/windows/graber-featured-fresco-2.jpg" alt="White flat Graber Fresco Roman shades on tall windows" loading="lazy">
+<button type="button" class="spotlight-arrow prev" aria-label="Previous photo">&#8249;</button>
+<button type="button" class="spotlight-arrow next" aria-label="Next photo">&#8250;</button>
+<div class="spotlight-dots" aria-hidden="true"><span class="is-active"></span><span></span></div>
+</div>
 <div class="spotlight-body">
 <h2>Fresco Roman Shades</h2>
 <p>Soft like drapery but working like a shade, Fresco Romans bring warmth and clean lines to any room. Choose flat folds for a sleek look or looped folds for a softer, cascading one.</p>
