@@ -419,3 +419,14 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 @media (max-width: 760px) { .slide { flex-basis: 78%; } .slider-btn { display: none; } }
 .grid-head { display: flex; align-items: baseline; gap: 0.75rem; margin: 2.25rem 0 1rem; scroll-margin-top: 1rem; }
 .grid-head .count { font-family: var(--font-body); font-size: 0.95rem; font-weight: 400; color: var(--muted); }
+/* Featured products at the top of a brand page */
+.spotlight { margin: 0.5rem 0 3rem; }
+.spotlight-kicker { text-align: center; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.85rem; font-weight: 700; color: var(--cyan-dark); margin-bottom: 1rem; }
+.spotlight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 1.75rem; }
+.spotlight-card { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--cyan); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08); }
+.spotlight-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.spotlight-body { padding: 1.5rem; display: flex; flex-direction: column; flex: 1; }
+.spotlight-body h2 { font-size: 1.6rem; margin-bottom: 0.5rem; }
+.spotlight-body ul { padding-left: 1.2rem; margin: 0.25rem 0 1.25rem; }
+.spotlight-body li { margin-bottom: 0.35rem; }
+.spotlight-body .btn { margin-top: auto; align-self: flex-start; }
