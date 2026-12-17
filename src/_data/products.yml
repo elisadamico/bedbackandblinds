@@ -1608,6 +1608,7 @@
   type: protector
   price: 134.99
   price_label: "Queen pillow protector"
+  sku: SLICQQP5   # from maloufhome.com; not in the 26.3 price list
   images:
     - /assets/img/products/malouf-five-sided-hyperchill-pillow-protector-1.jpg
     - /assets/img/products/malouf-five-sided-hyperchill-pillow-protector-2.jpg

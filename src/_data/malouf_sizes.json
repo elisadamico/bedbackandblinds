@@ -533,7 +533,7 @@
    "Split Queen",
    "Split California King"
   ],
-  "min": 169.99,
+  "min": 164.99,
   "variants": [
    {
     "size": "Twin",
@@ -542,15 +542,69 @@
     "price": 169.99
    },
    {
+    "size": "Twin",
+    "option": "Ash",
+    "sku": "MA25TTASBS",
+    "price": 164.99
+   },
+   {
+    "size": "Twin",
+    "option": "Driftwood",
+    "sku": "MA25TTDRBS",
+    "price": 164.99
+   },
+   {
+    "size": "Twin",
+    "option": "Rain",
+    "sku": "MA25TTRABS",
+    "price": 164.99
+   },
+   {
     "size": "Twin XL",
     "option": "White",
     "sku": "MA25TXWHBS",
     "price": 179.99
    },
    {
+    "size": "Twin XL",
+    "option": "Ash",
+    "sku": "MA25TXASBS",
+    "price": 174.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Driftwood",
+    "sku": "MA25TXDRBS",
+    "price": 174.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Rain",
+    "sku": "MA25TXRABS",
+    "price": 174.99
+   },
+   {
     "size": "Full",
     "option": "White",
     "sku": "MA25FFWHBS",
+    "price": 189.99
+   },
+   {
+    "size": "Full",
+    "option": "Ash",
+    "sku": "MA25FFASBS",
+    "price": 189.99
+   },
+   {
+    "size": "Full",
+    "option": "Driftwood",
+    "sku": "MA25FFDRBS",
+    "price": 189.99
+   },
+   {
+    "size": "Full",
+    "option": "Rain",
+    "sku": "MA25FFRABS",
     "price": 189.99
    },
    {
@@ -668,7 +722,7 @@
     "price": 259.99
    }
   ],
-  "default": 3
+  "default": 12
  },
  "malouf-linen-blend-sheet-set": {
   "label": "Sheet set",
@@ -735,7 +789,7 @@
    "Split King",
    "Split California King"
   ],
-  "min": 169.99,
+  "min": 164.99,
   "variants": [
    {
     "size": "Twin",
@@ -744,15 +798,51 @@
     "price": 169.99
    },
    {
+    "size": "Twin",
+    "option": "Ecru",
+    "sku": "MA03TTECTS",
+    "price": 164.99
+   },
+   {
+    "size": "Twin",
+    "option": "Dusk",
+    "sku": "MA03TTDUTS",
+    "price": 164.99
+   },
+   {
     "size": "Twin XL",
     "option": "White",
     "sku": "MA03TXWHTS",
     "price": 179.99
    },
    {
+    "size": "Twin XL",
+    "option": "Ecru",
+    "sku": "MA03TXECTS",
+    "price": 174.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Dusk",
+    "sku": "MA03TXDUTS",
+    "price": 174.99
+   },
+   {
     "size": "Full",
     "option": "White",
     "sku": "MA03FFWHTS",
+    "price": 189.99
+   },
+   {
+    "size": "Full",
+    "option": "Ecru",
+    "sku": "MA03FFECTS",
+    "price": 189.99
+   },
+   {
+    "size": "Full",
+    "option": "Dusk",
+    "sku": "MA03FFDUTS",
     "price": 189.99
    },
    {
@@ -858,7 +948,7 @@
     "price": 259.99
    }
   ],
-  "default": 3
+  "default": 9
  },
  "malouf-natural-supima-cotton-sheet-set": {
   "label": "Sheet set",
@@ -894,10 +984,34 @@
     "price": 259.99
    },
    {
+    "size": "Twin XL",
+    "option": "Smoke",
+    "sku": "MAS6TXSMSS",
+    "price": 284.99
+   },
+   {
+    "size": "Twin XL",
+    "option": "Charcoal",
+    "sku": "MAS6TXCCSS",
+    "price": 284.99
+   },
+   {
     "size": "Full",
     "option": "White",
     "sku": "MAS6FFWHSS",
     "price": 259.99
+   },
+   {
+    "size": "Full",
+    "option": "Smoke",
+    "sku": "MAS6FFSMSS",
+    "price": 299.99
+   },
+   {
+    "size": "Full",
+    "option": "Charcoal",
+    "sku": "MAS6FFCCSS",
+    "price": 299.99
    },
    {
     "size": "Queen",
@@ -984,7 +1098,7 @@
     "price": 419.99
    }
   ],
-  "default": 3
+  "default": 7
  },
  "malouf-classic-cotton-sheet-set": {
   "label": "Sheet set",
@@ -1496,6 +1610,8 @@
   "option_label": null,
   "options": null,
   "sizes": [
+   "Twin",
+   "Twin XL",
    "Full",
    "Queen",
    "King",
@@ -1504,8 +1620,20 @@
    "Split Queen, 2 pieces",
    "Split California King, 2 pieces"
   ],
-  "min": 209.99,
+  "min": 179.99,
   "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "SLICTT5P",
+    "price": 179.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "SLICTX5P",
+    "price": 194.99
+   },
    {
     "size": "Full",
     "option": null,
@@ -1549,7 +1677,7 @@
     "price": 299.99
    }
   ],
-  "default": 1
+  "default": 3
  },
  "malouf-encase-360-mattress-protector": {
   "label": "Mattress protector",
@@ -1563,7 +1691,8 @@
    "King",
    "California King",
    "Split King, 2 pieces",
-   "Split Queen, 2 pieces"
+   "Split Queen, 2 pieces",
+   "Split California King"
   ],
   "min": 89.99,
   "variants": [
@@ -1614,6 +1743,12 @@
     "option": null,
     "sku": "SL0PSQEP",
     "price": 129.99
+   },
+   {
+    "size": "Split California King",
+    "option": null,
+    "sku": "SL0PSCEP",
+    "price": 149.99
    }
   ],
   "default": 3
@@ -1643,6 +1778,31 @@
   ],
   "default": 0
  },
+ "malouf-five-sided-hyperchill-pillow-protector": {
+  "label": "Pillow protector",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Queen",
+   "King"
+  ],
+  "min": 134.99,
+  "variants": [
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "SLICQQP5",
+    "price": 134.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "SLICKKP5",
+    "price": 174.99
+   }
+  ],
+  "default": 0
+ },
  "malouf-e255-adjustable-base": {
   "label": "Base",
   "option_label": null,
@@ -1653,6 +1813,7 @@
    "Queen",
    "King",
    "California King",
+   "Split King",
    "Split California King, one half"
   ],
   "min": 1049.99,
@@ -1686,6 +1847,12 @@
     "option": null,
     "sku": "STMAE255CKAB",
     "price": 1839.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "STE255SKAB",
+    "price": 2099.99
    },
    {
     "size": "Split California King, one half",
@@ -1751,6 +1918,7 @@
    "Full",
    "Queen",
    "King",
+   "Split King",
    "Split Queen, one half"
   ],
   "min": 1489.99,
@@ -1778,6 +1946,12 @@
     "option": null,
     "sku": "STMAM455KKAB",
     "price": 2279.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "STMAM455SKAB",
+    "price": 2979.99
    },
    {
     "size": "Split Queen, one half",
@@ -1857,6 +2031,7 @@
    "Full",
    "Queen",
    "King",
+   "Split King",
    "Split Queen"
   ],
   "min": 1929.99,
@@ -1884,6 +2059,12 @@
     "option": null,
     "sku": "STMAS655KKAB",
     "price": 2629.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "STS655SKAB",
+    "price": 3859.99
    },
    {
     "size": "Split Queen",
@@ -1928,7 +2109,8 @@
    "Twin XL",
    "Full",
    "Queen",
-   "King"
+   "King",
+   "Split King"
   ],
   "min": 799.99,
   "variants": [
@@ -1961,6 +2143,12 @@
     "option": null,
     "sku": "MM10KKNE38GB",
     "price": 1699.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "MM10SKNE38GB",
+    "price": 1798.09
    }
   ],
   "default": 3
@@ -1974,7 +2162,8 @@
    "Twin XL",
    "Full",
    "Queen",
-   "King"
+   "King",
+   "Split King"
   ],
   "min": 1139.99,
   "variants": [
@@ -2007,6 +2196,12 @@
     "option": null,
     "sku": "MM12KKNE40RB",
     "price": 2019.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "MM12SKNE40RB",
+    "price": 2459.99
    }
   ],
   "default": 3
@@ -2020,7 +2215,9 @@
    "Twin XL",
    "Full",
    "Queen",
-   "King"
+   "King",
+   "California King",
+   "Split King"
   ],
   "min": 1299.99,
   "variants": [
@@ -2053,6 +2250,18 @@
     "option": null,
     "sku": "MM12KKPO38GH",
     "price": 2099.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "MM12CKPO38GH",
+    "price": 2099.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "MM12SKPO38GH",
+    "price": 2798.99
    }
   ],
   "default": 3
@@ -2067,7 +2276,8 @@
    "Full",
    "Queen",
    "King",
-   "California King"
+   "California King",
+   "Split King"
   ],
   "min": 1399.99,
   "variants": [
@@ -2106,6 +2316,12 @@
     "option": null,
     "sku": "MM12CKPO40RH",
     "price": 2369.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "MM12SKPO40RH",
+    "price": 2979.99
    }
   ],
   "default": 3
@@ -2119,7 +2335,9 @@
    "Twin XL",
    "Full",
    "Queen",
-   "King"
+   "King",
+   "California King",
+   "Split King"
   ],
   "min": 1669.99,
   "variants": [
@@ -2152,6 +2370,18 @@
     "option": null,
     "sku": "MM12KKPO70LH",
     "price": 2629.99
+   },
+   {
+    "size": "California King",
+    "option": null,
+    "sku": "MM12CKPO70LH",
+    "price": 2629.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "MM12SKPO70LH",
+    "price": 3499.99
    }
   ],
   "default": 3
@@ -2165,7 +2395,8 @@
    "Full",
    "Queen",
    "King",
-   "California King"
+   "California King",
+   "Split King"
   ],
   "min": 2189.99,
   "variants": [
@@ -2198,6 +2429,12 @@
     "option": null,
     "sku": "MM14CKIC38GH",
     "price": 3069.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "MM14SKIC38GH",
+    "price": 4798.99
    }
   ],
   "default": 2
@@ -2211,7 +2448,8 @@
    "Full",
    "Queen",
    "King",
-   "California King"
+   "California King",
+   "Split King"
   ],
   "min": 2399.99,
   "variants": [
@@ -2244,6 +2482,12 @@
     "option": null,
     "sku": "MM13CKIC40RH",
     "price": 3299.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "MM13SKIC40RH",
+    "price": 4798.99
    }
   ],
   "default": 2
@@ -2257,7 +2501,8 @@
    "Full",
    "Queen",
    "King",
-   "California King"
+   "California King",
+   "Split King"
   ],
   "min": 2279.99,
   "variants": [
@@ -2290,6 +2535,12 @@
     "option": null,
     "sku": "MM14CKIC70LH",
     "price": 3329.99
+   },
+   {
+    "size": "Split King",
+    "option": null,
+    "sku": "MM14SKIC70LH",
+    "price": 4798.99
    }
   ],
   "default": 2
@@ -3001,7 +3252,8 @@
    "Twin XL",
    "Full",
    "Queen",
-   "King"
+   "King",
+   "California King"
   ],
   "min": 149.99,
   "variants": [
@@ -3064,6 +3316,12 @@
     "option": "Pacific/Ash",
     "sku": "MA01KKPAASBB",
     "price": 259.99
+   },
+   {
+    "size": "California King",
+    "option": "White",
+    "sku": "MA01CKWHBB",
+    "price": 269.99
    }
   ],
   "default": 6

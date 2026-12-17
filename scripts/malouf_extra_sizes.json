@@ -1,0 +1,341 @@
+{
+ "malouf-encase-360-mattress-protector": [
+  {
+   "code": "SC",
+   "sku": "SL0PSCEP",
+   "price": 149.99,
+   "option": null,
+   "from": "maloufhome.com/products/encase-360-mattress-protector"
+  }
+ ],
+ "malouf-m455-smart-adjustable-base": [
+  {
+   "code": "SK",
+   "sku": "STMAM455SKAB",
+   "price": 2979.99,
+   "option": null,
+   "from": "maloufhome.com/products/m455-adjustable-base"
+  }
+ ],
+ "malouf-smooth-bamboo-rayon-sheet-set": [
+  {
+   "code": "TT",
+   "sku": "MA25TTDRBS",
+   "price": 164.99,
+   "option": "Driftwood",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  },
+  {
+   "code": "TT",
+   "sku": "MA25TTASBS",
+   "price": 164.99,
+   "option": "Ash",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  },
+  {
+   "code": "TT",
+   "sku": "MA25TTRABS",
+   "price": 164.99,
+   "option": "Rain",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  },
+  {
+   "code": "TX",
+   "sku": "MA25TXDRBS",
+   "price": 174.99,
+   "option": "Driftwood",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  },
+  {
+   "code": "TX",
+   "sku": "MA25TXASBS",
+   "price": 174.99,
+   "option": "Ash",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  },
+  {
+   "code": "TX",
+   "sku": "MA25TXRABS",
+   "price": 174.99,
+   "option": "Rain",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  },
+  {
+   "code": "FF",
+   "sku": "MA25FFDRBS",
+   "price": 189.99,
+   "option": "Driftwood",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  },
+  {
+   "code": "FF",
+   "sku": "MA25FFASBS",
+   "price": 189.99,
+   "option": "Ash",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  },
+  {
+   "code": "FF",
+   "sku": "MA25FFRABS",
+   "price": 189.99,
+   "option": "Rain",
+   "from": "maloufhome.com/products/smooth-bamboo-rayon-sheet-set"
+  }
+ ],
+ "malouf-natural-supima-cotton-sheet-set": [
+  {
+   "code": "TX",
+   "sku": "MAS6TXCCSS",
+   "price": 284.99,
+   "option": "Charcoal",
+   "from": "maloufhome.com/products/natural-supima-cotton-sheet-set"
+  },
+  {
+   "code": "TX",
+   "sku": "MAS6TXSMSS",
+   "price": 284.99,
+   "option": "Smoke",
+   "from": "maloufhome.com/products/natural-supima-cotton-sheet-set"
+  },
+  {
+   "code": "FF",
+   "sku": "MAS6FFCCSS",
+   "price": 299.99,
+   "option": "Charcoal",
+   "from": "maloufhome.com/products/natural-supima-cotton-sheet-set"
+  },
+  {
+   "code": "FF",
+   "sku": "MAS6FFSMSS",
+   "price": 299.99,
+   "option": "Smoke",
+   "from": "maloufhome.com/products/natural-supima-cotton-sheet-set"
+  }
+ ],
+ "malouf-botanical-sheet-set-with-tencel-lyocell-fiber": [
+  {
+   "code": "TT",
+   "sku": "MA03TTDUTS",
+   "price": 164.99,
+   "option": "Dusk",
+   "from": "maloufhome.com/products/botanical-sheet-set-with-tencel-lyocell-fiber"
+  },
+  {
+   "code": "TT",
+   "sku": "MA03TTECTS",
+   "price": 164.99,
+   "option": "Ecru",
+   "from": "maloufhome.com/products/botanical-sheet-set-with-tencel-lyocell-fiber"
+  },
+  {
+   "code": "TX",
+   "sku": "MA03TXDUTS",
+   "price": 174.99,
+   "option": "Dusk",
+   "from": "maloufhome.com/products/botanical-sheet-set-with-tencel-lyocell-fiber"
+  },
+  {
+   "code": "TX",
+   "sku": "MA03TXECTS",
+   "price": 174.99,
+   "option": "Ecru",
+   "from": "maloufhome.com/products/botanical-sheet-set-with-tencel-lyocell-fiber"
+  },
+  {
+   "code": "FF",
+   "sku": "MA03FFDUTS",
+   "price": 189.99,
+   "option": "Dusk",
+   "from": "maloufhome.com/products/botanical-sheet-set-with-tencel-lyocell-fiber"
+  },
+  {
+   "code": "FF",
+   "sku": "MA03FFECTS",
+   "price": 189.99,
+   "option": "Ecru",
+   "from": "maloufhome.com/products/botanical-sheet-set-with-tencel-lyocell-fiber"
+  }
+ ],
+ "malouf-five-sided-hyperchill-mattress-protector": [
+  {
+   "code": "TT",
+   "sku": "SLICTT5P",
+   "price": 179.99,
+   "option": null,
+   "from": "maloufhome.com/products/five-sided-hyperchill-mattress-protector"
+  },
+  {
+   "code": "TX",
+   "sku": "SLICTX5P",
+   "price": 194.99,
+   "option": null,
+   "from": "maloufhome.com/products/five-sided-hyperchill-mattress-protector"
+  }
+ ],
+ "malouf-neve-10-coolsync-mattress": [
+  {
+   "code": "SK",
+   "sku": "MM10SKNE38GB",
+   "price": 1798.09,
+   "option": null,
+   "from": "maloufhome.com/products/neve-mattress (regular price, not the sale price)"
+  }
+ ],
+ "malouf-neve-12-activair-mattress": [
+  {
+   "code": "SK",
+   "sku": "MM12SKNE40RB",
+   "price": 2459.99,
+   "option": null,
+   "from": "maloufhome.com/products/neve-mattress (regular price, not the sale price)"
+  }
+ ],
+ "malouf-ice-cloud-13-activair-hybrid-mattress": [
+  {
+   "code": "SK",
+   "sku": "MM13SKIC40RH",
+   "price": 4798.99,
+   "option": null,
+   "from": "maloufhome.com/products/ice-cloud-hybrid-mattress"
+  }
+ ],
+ "malouf-ice-cloud-14-coolsync-hybrid-mattress": [
+  {
+   "code": "SK",
+   "sku": "MM14SKIC38GH",
+   "price": 4798.99,
+   "option": null,
+   "from": "maloufhome.com/products/ice-cloud-hybrid-mattress"
+  }
+ ],
+ "malouf-ice-cloud-14-aeroflex-hybrid-mattress": [
+  {
+   "code": "SK",
+   "sku": "MM14SKIC70LH",
+   "price": 4798.99,
+   "option": null,
+   "from": "maloufhome.com/products/ice-cloud-hybrid-mattress"
+  }
+ ],
+ "malouf-five-sided-hyperchill-pillow-protector": [
+  {
+   "code": "QQ",
+   "sku": "SLICQQP5",
+   "price": 134.99,
+   "option": null,
+   "from": "maloufhome.com/products/five-sided-hyperchill-pillow-protector"
+  },
+  {
+   "code": "KK",
+   "sku": "SLICKKP5",
+   "price": 174.99,
+   "option": null,
+   "from": "maloufhome.com/products/five-sided-hyperchill-pillow-protector"
+  }
+ ],
+ "malouf-s655-smart-adjustable-base": [
+  {
+   "code": "SK",
+   "sku": "STS655SKAB",
+   "price": 3859.99,
+   "option": null,
+   "from": "maloufhome.com/products/s655-adjustable-base"
+  }
+ ],
+ "malouf-e255-adjustable-base": [
+  {
+   "code": "SK",
+   "sku": "STE255SKAB",
+   "price": 2099.99,
+   "option": null,
+   "from": "maloufhome.com/products/e255-adjustable-base"
+  }
+ ],
+ "malouf-polaris-12-activair-hybrid-mattress": [
+  {
+   "code": "SK",
+   "sku": "MM12SKPO40RH",
+   "price": 2979.99,
+   "option": null,
+   "from": "maloufhome.com/products/polaris-hybrid-mattress"
+  }
+ ],
+ "malouf-polaris-12-coolsync-hybrid-mattress": [
+  {
+   "code": "SK",
+   "sku": "MM12SKPO38GH",
+   "price": 2798.99,
+   "option": null,
+   "from": "maloufhome.com/products/polaris-hybrid-mattress"
+  },
+  {
+   "code": "CK",
+   "sku": "MM12CKPO38GH",
+   "price": 2099.99,
+   "option": null,
+   "from": "maloufhome.com/products/polaris-hybrid-mattress"
+  }
+ ],
+ "malouf-polaris-12-aeroflex-hybrid-mattress": [
+  {
+   "code": "SK",
+   "sku": "MM12SKPO70LH",
+   "price": 3499.99,
+   "option": null,
+   "from": "maloufhome.com/products/polaris-hybrid-mattress"
+  },
+  {
+   "code": "CK",
+   "sku": "MM12CKPO70LH",
+   "price": 2629.99,
+   "option": null,
+   "from": "maloufhome.com/products/polaris-hybrid-mattress"
+  }
+ ],
+ "malouf-bed-in-a-bag": [
+  {
+   "code": "CK",
+   "sku": "MA01CKWHBB",
+   "price": 269.99,
+   "option": "White",
+   "from": "Malouf 26.3 MAP price list (White only)"
+  }
+ ],
+ "malouf-linen-blend-sheet-set": [
+  {
+   "code": "TT",
+   "sku": "MA25TTIVLS",
+   "price": 164.99,
+   "option": null,
+   "from": "maloufhome.com/products/linen-blend-sheet-set"
+  },
+  {
+   "code": "TX",
+   "sku": "MA25TXIVLS",
+   "price": 174.99,
+   "option": null,
+   "from": "maloufhome.com/products/linen-blend-sheet-set"
+  },
+  {
+   "code": "FF",
+   "sku": "MA25FFIVLS",
+   "price": 189.99,
+   "option": null,
+   "from": "maloufhome.com/products/linen-blend-sheet-set"
+  },
+  {
+   "code": "QQ",
+   "sku": "MA25QQIVLS",
+   "price": 194.99,
+   "option": null,
+   "from": "maloufhome.com/products/linen-blend-sheet-set"
+  },
+  {
+   "code": "KK",
+   "sku": "MA25KKIVLS",
+   "price": 209.99,
+   "option": null,
+   "from": "maloufhome.com/products/linen-blend-sheet-set"
+  }
+ ]
+}
