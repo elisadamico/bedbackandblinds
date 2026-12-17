@@ -513,6 +513,13 @@
   feel: "Medium"
   price: 1149
   price_label: "Queen mattress"
+  size_prices:   # mattress only, from cocoonbysealy.com/mattress/the-chill-mattress (2026-12-17)
+    - { size: "Twin", mattress: 689 }
+    - { size: "Twin XL", mattress: 839 }
+    - { size: "Full", mattress: 999 }
+    - { size: "Queen", mattress: 1149 }
+    - { size: "King", mattress: 1459 }
+    - { size: "California King", mattress: 1459 }
   # Tempur Sealy ships Cocoon free by UPS in the lower 48 states. We order it on the B2B portal
   # with the customer's address after they pay online.
   ship_free: true
@@ -538,6 +545,13 @@
   feel: "Medium"
   price: 919
   price_label: "Queen mattress"
+  size_prices:   # mattress only, from cocoonbysealy.com/mattress/the-chill-mattress (2026-12-17)
+    - { size: "Twin", mattress: 539 }
+    - { size: "Twin XL", mattress: 689 }
+    - { size: "Full", mattress: 769 }
+    - { size: "Queen", mattress: 919 }
+    - { size: "King", mattress: 1229 }
+    - { size: "California King", mattress: 1229 }
   # Tempur Sealy ships Cocoon free by UPS in the lower 48 states. We order it on the B2B portal
   # with the customer's address after they pay online.
   ship_free: true
@@ -890,6 +904,14 @@
   feel: Medium
   price: 1999
   price_label: "Queen mattress"
+  size_prices:   # mattress only, from tempurpedic.com/shop-mattresses/tempur-cloud-mattress (2026-12-17)
+    - { size: "Twin", mattress: 1699 }
+    - { size: "Twin XL", mattress: 1699 }
+    - { size: "Full", mattress: 1899 }
+    - { size: "Queen", mattress: 1999 }
+    - { size: "King", mattress: 2399 }
+    - { size: "California King", mattress: 2399 }
+    - { size: "Split King", mattress: 3398 }
   # Tempur Sealy ships TEMPUR-Cloud free by UPS anywhere in the lower 48 states. We order it on the
   # Tempur Sealy B2B portal with the customer's address after they pay online.
   ship_free: true

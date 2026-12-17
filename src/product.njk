@@ -71,8 +71,9 @@ eleventyComputed:
         {% if product.size_prices %}
         <h2 style="font-size:1.4rem">Prices by Size</h2>
         <div class="table-scroll"><table class="spec-table size-prices">
-          <thead><tr><th scope="col">Size</th><th scope="col">Mattress only</th><th scope="col">With flat foundation</th><th scope="col">With Ease<sup>®</sup> power base</th></tr></thead>
-          <tbody>{% for r in product.size_prices %}<tr><th scope="row">{{ r.size }}</th><td>{{ r.mattress | money }}</td><td>{{ r.foundation | money if r.foundation else "—" }}</td><td>{{ r.ease | money }}</td></tr>{% endfor %}</tbody>
+          {% set sets = product.size_prices[0].ease %}
+          <thead><tr><th scope="col">Size</th><th scope="col">{{ "Mattress only" if sets else "Mattress" }}</th>{% if sets %}<th scope="col">With flat foundation</th><th scope="col">With Ease<sup>®</sup> power base</th>{% endif %}</tr></thead>
+          <tbody>{% for r in product.size_prices %}<tr><th scope="row">{{ r.size }}</th><td>{{ r.mattress | money }}</td>{% if sets %}<td>{{ r.foundation | money if r.foundation else "—" }}</td><td>{{ r.ease | money }}</td>{% endif %}</tr>{% endfor %}</tbody>
         </table></div>
         {% endif %}
         {% if product.features.length %}
