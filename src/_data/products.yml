@@ -645,7 +645,7 @@
     - { size: "California King", mattress: 1459 }
   # Tempur Sealy ships Cocoon free by UPS in the lower 48 states. We order it on the B2B portal
   # with the customer's address after they pay online.
-  ship_free: true
+  # ship_free: true   # paused 2026-12-17 until Cocoon drop-ship is set up on the Tempur Sealy account; uncomment to turn UPS shipping back on
   images:
     - /assets/img/products/sealy/cocoon-by-sealy-chill-hybrid-1.jpg
     - /assets/img/products/sealy/cocoon-by-sealy-chill-hybrid-2.jpg
@@ -677,7 +677,7 @@
     - { size: "California King", mattress: 1229 }
   # Tempur Sealy ships Cocoon free by UPS in the lower 48 states. We order it on the B2B portal
   # with the customer's address after they pay online.
-  ship_free: true
+  # ship_free: true   # paused 2026-12-17 until Cocoon drop-ship is set up on the Tempur Sealy account; uncomment to turn UPS shipping back on
   images:
     - /assets/img/products/sealy/cocoon-by-sealy-chill-memory-foam-1.jpg
     - /assets/img/products/sealy/cocoon-by-sealy-chill-memory-foam-2.jpg
