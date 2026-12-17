@@ -636,6 +636,7 @@
   feel: "Medium"
   price: 1149
   price_label: "Queen mattress"
+  boxed: true   # comes compressed in a box (Bed in a Box)
   size_prices:   # mattress only, from cocoonbysealy.com/mattress/the-chill-mattress (2026-12-17)
     - { size: "Twin", mattress: 689 }
     - { size: "Twin XL", mattress: 839 }
@@ -668,6 +669,7 @@
   feel: "Medium"
   price: 919
   price_label: "Queen mattress"
+  boxed: true   # comes compressed in a box (Bed in a Box)
   size_prices:   # mattress only, from cocoonbysealy.com/mattress/the-chill-mattress (2026-12-17)
     - { size: "Twin", mattress: 539 }
     - { size: "Twin XL", mattress: 689 }
@@ -758,6 +760,7 @@
   feel: Medium
   price: 2299
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin", mattress: 1799 }
     - { size: "Twin XL", mattress: 1799 }
@@ -787,6 +790,7 @@
   feel: Medium
   price: 2599
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin", mattress: 2099 }
     - { size: "Twin XL", mattress: 2099 }
@@ -817,6 +821,7 @@
   feel: Soft
   price: 3499
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin", mattress: 2999 }
     - { size: "Twin XL", mattress: 2999 }
@@ -846,6 +851,7 @@
   feel: Medium
   price: 3499
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin", mattress: 2999 }
     - { size: "Twin XL", mattress: 2999 }
@@ -875,6 +881,7 @@
   feel: Medium
   price: 3499
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin", mattress: 2999 }
     - { size: "Twin XL", mattress: 2999 }
@@ -905,6 +912,7 @@
   feel: Firm
   price: 3499
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin", mattress: 2999 }
     - { size: "Twin XL", mattress: 2999 }
@@ -934,6 +942,7 @@
   feel: Soft
   price: 4899
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 4399 }
     - { size: "Queen", mattress: 4899 }
@@ -967,6 +976,7 @@
   feel: Medium
   price: 4899
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 4399 }
     - { size: "Queen", mattress: 4899 }
@@ -991,6 +1001,7 @@
   feel: Firm
   price: 4899
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 4399 }
     - { size: "Queen", mattress: 4899 }
@@ -1020,6 +1031,7 @@
   feel: Medium
   price: 4499
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 3999 }
     - { size: "Queen", mattress: 4499 }
@@ -1043,6 +1055,7 @@
   feel: Medium
   price: 4499
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 3999 }
     - { size: "Queen", mattress: 4499 }
@@ -1067,6 +1080,7 @@
   feel: Soft
   price: 5899
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 5399 }
     - { size: "Queen", mattress: 5899 }
@@ -1090,6 +1104,7 @@
   feel: Medium
   price: 5899
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 5399 }
     - { size: "Queen", mattress: 5899 }
@@ -1114,6 +1129,7 @@
   feel: Firm
   price: 5899
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 5399 }
     - { size: "Queen", mattress: 5899 }
@@ -1137,6 +1153,7 @@
   feel: Medium
   price: 1999
   price_label: "Queen mattress"
+  boxed: true   # comes compressed in a box (Bed in a Box)
   size_prices:   # mattress only, from tempurpedic.com/shop-mattresses/tempur-cloud-mattress (2026-12-17)
     - { size: "Twin", mattress: 1699 }
     - { size: "Twin XL", mattress: 1699 }
@@ -1164,6 +1181,7 @@
   feel: Medium
   price: 10598
   price_label: "Queen mattress"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   size_prices:   # mattress only, regular prices from tempurpedic.com (2026-12-17)
     - { size: "Twin XL", mattress: 9898 }
     - { size: "Queen", mattress: 10598 }
@@ -1186,6 +1204,7 @@
   type: base
   price: 999
   price_label: "Queen base"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   images:
     - /assets/img/products/tp-tempur-ease-power-base.png
   features:
@@ -1201,6 +1220,7 @@
   type: base
   price: 1699
   price_label: "Queen base"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   images:
     - /assets/img/products/tp-tempur-ergo-base.png
     - /assets/img/products/frspfpiabsvt.jpg
@@ -1220,6 +1240,7 @@
   type: base
   price: 2199
   price_label: "Queen base"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   images:
     - /assets/img/products/tp-tempur-ergo-smart-base.png
     - /assets/img/products/frrmazvcfuyl.jpg
@@ -1238,6 +1259,7 @@
   type: base
   price: 2699
   price_label: "Queen base"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   images:
     - /assets/img/products/tp-tempur-ergo-prosmart-base.png
   features:
@@ -1253,6 +1275,7 @@
   type: foundation
   price: 380
   price_label: "Queen foundation"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
   images:
     - /assets/img/products/tp-tempur-flat-foundation.png
     - /assets/img/products/freefybuvpmx.jpg

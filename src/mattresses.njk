@@ -14,7 +14,7 @@ sizes:
   <div class="container"><h1>Mattresses &amp; Adjustable Bases</h1><p>Tempur-Pedic, Sealy, and Malouf mattresses, adjustable bases, and foundations. Come try them in our Dubuque showroom.</p></div>
 </section>
 
-{% set boxed = products | shipsFree %}
+{% set boxed = products | boxedShip %}
 {% if boxed.length %}
 <section class="section bib" id="bed-in-a-box">
   <div class="container bib-inner">

@@ -87,7 +87,7 @@ async function createCheckout({ items, method, zip, agreed }, env) {
     params.metadata.zip = zip;
     params.shipping_address_collection = { allowed_countries: ["US"] };
     params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: catalog.ship_label, fixed_amount: { amount: shipFee, currency: "usd" } } }];
-    params.custom_text = { shipping_address: { message: `Tax was worked out for ZIP code ${zip}, so please ship to an address in that ZIP code. Your order ships by UPS straight from the manufacturer.` } };
+    params.custom_text = { shipping_address: { message: `Tax was worked out for ZIP code ${zip}, so please ship to an address in that ZIP code. Your order ships straight from the manufacturer. We'll send tracking or delivery details once it ships.` } };
   } else if (method === "pickup") {
     params.custom_text = { submit: { message: `${catalog.pickup_label}. We'll call when your order is ready.` } };
   } else {
@@ -96,7 +96,7 @@ async function createCheckout({ items, method, zip, agreed }, env) {
 
   // Copy the order summary onto the payment itself, so the Payments list in Stripe
   // shows what was bought and how it goes out without opening each order.
-  const how = method === "pickup" ? "Pickup" : method === "delivery" ? `Delivery (ZIP ${zip})` : `Ship UPS (ZIP ${zip})`;
+  const how = method === "pickup" ? "Pickup" : method === "delivery" ? `Delivery (ZIP ${zip})` : `Ship (ZIP ${zip})`;
   const what = items.map(({ id, qty }) => `${catalog.items[id].name} x${Math.floor(Number(qty))}`).join("; ");
   params.payment_intent_data = { description: `${how}: ${what}`.slice(0, 1000), metadata: params.metadata };
 

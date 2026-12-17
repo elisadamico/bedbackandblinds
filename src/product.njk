@@ -64,7 +64,7 @@ eleventyComputed:
           {% if product.section == "bedding" %}<ul class="perks"><li>Ask us about it in our Dubuque showroom</li>{% if product.brand == "Malouf" and product.type in ["pillow", "sheets", "protector", "topper"] %}<li>Ships by UPS to the lower 48 states, free on Malouf bedding orders of {{ shop.parcel.free_over | money }} or more</li>{% endif %}{% if product.type == "pillow" %}<li>We'll help you choose the right pillow for the way you sleep</li>{% endif %}</ul>{% else %}
           <ul class="perks">
             <li>{% if product.brand == "Malouf" %}Ask us about it in our Dubuque showroom{% else %}Try it in our Dubuque showroom{% endif %}</li>
-            {% if product.ship_free %}<li>Ships free by UPS anywhere in the lower 48 states</li>{% endif %}
+            {% if product.ship_free %}<li>{% if product.boxed %}Ships free by UPS anywhere in the lower 48 states{% else %}Free white-glove delivery and setup anywhere in the lower 48 states, from {{ product.brand | replace("®", "") }}{% endif %}</li>{% endif %}
             {% if promo %}<li class="promo-only">On sale in our store: free delivery or bed frame, free in-home set up, and free removal of your old mattress (ask for details)</li>{% endif %}
           </ul>{% endif %}
         </div>
