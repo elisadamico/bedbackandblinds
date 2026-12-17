@@ -1252,5 +1252,243 @@
     }
    ]
   }
+ ],
+ "norman": [
+  {
+   "title": "Shades",
+   "lines": [
+    {
+     "name": "Portrait Honeycomb Shades",
+     "summary": "Portrait is Norman's honeycomb (cellular) shade. Its insulating air pockets help keep rooms warmer in winter and cooler in summer, and Norman's D-cell construction keeps the pleats crisp over time.",
+     "features": [
+      "Light-filtering, room-darkening and sheer fabrics",
+      "Cordless and cordless top-down/bottom-up options",
+      "Vertical honeycomb shades for patio doors, with a Day & Night option",
+      "Skylight and specialty window solutions",
+      "Available with Norman Smart Motorization or AutoWand"
+     ],
+     "images": [
+      "/assets/img/windows/norman-portrait-honeycomb-shades-1.jpg"
+     ]
+    },
+    {
+     "name": "Soluna Roller Shades",
+     "summary": "Soluna roller shades have clean lines and a wide range of designer fabrics. Fabrics run from sheer and light-filtering to room-darkening and solar screen.",
+     "features": [
+      "Light-filtering, sheer, room-darkening and solar screen fabrics",
+      "Choice of valances",
+      "Cordless lift option",
+      "Available with Norman Smart Motorization"
+     ],
+     "images": [
+      "/assets/img/windows/norman-soluna-roller-shades-1.jpg"
+     ]
+    },
+    {
+     "name": "SmartFold Shades",
+     "summary": "SmartFold is exclusive to Norman. It has the folds of a Roman shade but rolls up like a roller shade, tucking behind the valance so more of the view shows when it is raised.",
+     "features": [
+      "Fold sizes of 6, 7 or 8 inches",
+      "Light-filtering and room-darkening fabrics",
+      "Cordless operation, Best for Kids certified",
+      "Spans wider windows than a traditional Roman shade",
+      "Available with Norman Smart Motorization or AutoWand"
+     ],
+     "images": [
+      "/assets/img/windows/norman-smartfold-shades-1.jpg"
+     ]
+    },
+    {
+     "name": "Centerpiece Roman Shades",
+     "summary": "Centerpiece Roman shades are tailored like custom drapery, in soft designer fabrics. There are three styles, from clean flat folds to a classic cascading look.",
+     "features": [
+      "Three Roman shade styles",
+      "Translucent or blackout lining",
+      "Edge banding, ribbon banding and Day & Night options",
+      "Cordless, Best for Kids certified",
+      "Available with Norman Smart Motorization"
+     ],
+     "images": [
+      "/assets/img/windows/norman-centerpiece-roman-1.jpg"
+     ]
+    },
+    {
+     "name": "PerfectSheer Shades",
+     "summary": "PerfectSheer has soft fabric vanes between sheer layers. Tilting the vanes moves the shade from softly filtered daylight to privacy.",
+     "features": [
+      "Adjustable fabric vanes for light and privacy",
+      "Light-filtering and room-darkening fabrics",
+      "Choice of valances",
+      "Available with Norman Smart Motorization or AutoWand"
+     ],
+     "images": [
+      "/assets/img/windows/norman-perfectsheer-shades-1.jpg"
+     ]
+    },
+    {
+     "name": "SmartDrape Shades",
+     "summary": "SmartDrape combines the soft look of drapery with the function of a vertical shade. It is made for large windows and patio doors, and you can walk through it without opening it all the way.",
+     "features": [
+      "Soft, flowing fabric vanes",
+      "Light-filtering and room-darkening fabrics in several patterns",
+      "Choice of stack and control options",
+      "Suited to patio doors and wide windows"
+     ],
+     "images": [
+      "/assets/img/windows/norman-smartdrape-shades-1.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shutters",
+   "lines": [
+    {
+     "name": "Woodlore Shutters",
+     "summary": "Woodlore is Norman's best-selling shutter, made from a wood composite that holds its shape in heat and humidity. A polypropylene finish resists cracking, chipping and yellowing.",
+     "features": [
+      "Reinforced engineered wood stiles",
+      "Durable, easy-to-clean polypropylene finish",
+      "InvisibleTilt hidden tilt option",
+      "Made from rapidly renewable wood sources"
+     ],
+     "images": [
+      "/assets/img/windows/norman-woodlore-shutters-1.jpg"
+     ]
+    },
+    {
+     "name": "Woodlore Plus Shutters",
+     "summary": "Woodlore Plus is a wood composite hybrid shutter with more colors and wider panels than Woodlore. It offers Norman's specialty shutter options, including blackout and bi-fold designs.",
+     "features": [
+      "Wider panels for a more open view",
+      "DayNite blackout option for bedrooms and media rooms",
+      "Bi-fold 180 panels for patio doors",
+      "InvisibleTilt hidden tilt",
+      "PerfectTilt motorization with a built-in solar panel"
+     ],
+     "images": [
+      "/assets/img/windows/norman-woodlore-plus-shutters-1.jpg"
+     ]
+    },
+    {
+     "name": "Brightwood Shutters",
+     "summary": "Brightwood pairs hardwood panels with a durable wood composite frame. It gives the look of a painted wood shutter at a lower price.",
+     "features": [
+      "Hardwood panels with a composite frame",
+      "Wide range of paint colors, plus custom color",
+      "Wider panels and Bi-fold 180 option",
+      "InvisibleTilt hidden tilt",
+      "PerfectTilt motorization available"
+     ],
+     "images": [
+      "/assets/img/windows/norman-brightwood-shutters-1.jpg"
+     ]
+    },
+    {
+     "name": "Normandy Shutters",
+     "summary": "Normandy shutters are made from responsibly sourced hardwood and show off the natural wood grain. They come in a long list of stains as well as painted finishes.",
+     "features": [
+      "Responsibly sourced hardwood",
+      "Stained and painted finishes, plus custom colors",
+      "Bi-fold 180 panels for patio doors",
+      "PerfectTilt G4 motorization with app and remote control"
+     ],
+     "images": [
+      "/assets/img/windows/norman-normandy-shutters-1.jpg"
+     ]
+    },
+    {
+     "name": "AquaShield Shutters",
+     "summary": "AquaShield shutters are fully waterproof, which makes them a good fit for bathrooms, kitchens and other humid rooms. The hardware is made to resist rust and corrosion.",
+     "features": [
+      "100% waterproof construction",
+      "Corrosion-resistant hardware",
+      "Wide panel design",
+      "InvisibleTilt hidden tilt",
+      "Easy to clean"
+     ],
+     "images": [
+      "/assets/img/windows/norman-aquashield-shutters-1.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Blinds",
+   "lines": [
+    {
+     "name": "Ultimate Normandy Wood Blinds",
+     "summary": "These blinds are made from sustainably sourced hardwood with quarter-sawn slats that resist warping. They come in stains, paints and premium colors.",
+     "features": [
+      "Quarter-sawn hardwood slats",
+      "Stain, paint and premium color finishes",
+      "Wider blinds for fewer breaks across the window",
+      "Cordless lift that holds its position"
+     ],
+     "images": [
+      "/assets/img/windows/norman-ultimate-normandy-wood-blinds-1.jpg"
+     ]
+    },
+    {
+     "name": "Ultimate Faux Wood Blinds",
+     "summary": "Ultimate faux wood blinds look like real wood but stand up to heat, moisture and strong sun. Norman's SmartPrivacy design closes more tightly to cut light leaks.",
+     "features": [
+      "Patented SmartPrivacy for tighter closure",
+      "Cordless lift, Best for Kids certified",
+      "Pivoting bottom rail and built-in light block",
+      "Valance-free headrail",
+      "Suited to kitchens and bathrooms"
+     ],
+     "images": [
+      "/assets/img/windows/norman-ultimate-faux-wood-blinds-1.jpg"
+     ]
+    },
+    {
+     "name": "CityLights Aluminum Blinds",
+     "summary": "CityLights are durable aluminum blinds in a wide range of colors, from soft neutrals to metallic and perforated finishes. They hold up well in kitchens and bathrooms.",
+     "features": [
+      "1-inch and 2-inch slats",
+      "SmartPrivacy on 2-inch slats",
+      "Cordless lift, Best for Kids certified",
+      "Valance-free headrail",
+      "Metallic and perforated finishes"
+     ],
+     "images": [
+      "/assets/img/windows/norman-citylights-blinds-1.jpg"
+     ]
+    },
+    {
+     "name": "Synchrony Vertical Blinds",
+     "summary": "Synchrony vertical blinds are built for large windows and patio doors. The vanes glide quietly along the track and stay evenly aligned.",
+     "features": [
+      "Smooth, quiet glide track",
+      "Fabric, textured and faux wood vane collections",
+      "Choice of stack options",
+      "Valance-free headrail"
+     ],
+     "images": [
+      "/assets/img/windows/norman-synchrony-blinds-1.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Motorization",
+   "lines": [
+    {
+     "name": "Norman Motorization",
+     "summary": "Norman Smart Motorization lets you run shades from a phone, a remote or a voice assistant, with schedules and scenes. AutoWand is a simpler option with one-touch control built into the wand, and PerfectTilt motorizes shutters.",
+     "features": [
+      "Smartphone, remote and voice control with Norman Smart Motorization",
+      "AutoWand one-touch motorized wand, no hub needed",
+      "PerfectTilt motorized shutters with a built-in solar panel",
+      "Wireless charging wand"
+     ],
+     "images": [
+      "/assets/img/windows/norman-motorization-1.jpg"
+     ]
+    }
+   ]
+  }
  ]
 }
