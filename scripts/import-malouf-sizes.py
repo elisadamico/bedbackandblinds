@@ -18,6 +18,13 @@ SIZES = {"TT": "Twin", "TX": "Twin XL", "FF": "Full", "QQ": "Queen", "KK": "King
          "CK": "California King", "SK": "Split King", "SQ": "Split Queen", "SC": "Split California King"}
 ORDER = list(SIZES)
 
+# Products missing from the price list, with sizes taken from maloufhome.com.
+EXTRA = {
+    "malouf-linen-blend-sheet-set": [  # maloufhome.com/products/linen-blend-sheet-set, 2026-12-17
+        ("TT", "MA25TTIVLS", 164.99), ("TX", "MA25TXIVLS", 174.99), ("FF", "MA25FFIVLS", 189.99),
+        ("QQ", "MA25QQIVLS", 194.99), ("KK", "MA25KKIVLS", 209.99)],
+}
+
 def note(label):
     """Extra words the price list puts after a size, such as (Set of 2)."""
     m = re.search(r'\(([^)]*)\)', label)
@@ -63,8 +70,10 @@ def main(pdf):
             continue
         opts = p.get("options")
         choices = [(None, p["sku"])] if p.get("sku") else [(c["name"], c["sku"]) for c in (opts or {}).get("choices", [])]
-        variants = []
-        for name, sku in choices:
+        variants = [{"size": SIZES[c], "code": c, "option": None, "sku": k, "price": pr} for c, k, pr in EXTRA.get(p["slug"], [])]
+        if variants:
+            choices = [(None, None)]
+        for name, sku in choices if not variants else []:
             for code, v in match(rows, sku).items():
                 if v["only"] and name and not any(name.lower().startswith(c.lower()) for c in v["only"]):
                     continue

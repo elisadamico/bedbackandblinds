@@ -1374,6 +1374,7 @@
   type: sheets
   price: 194.99
   price_label: "Queen sheet set"
+  sku: MA25QQIVLS   # from maloufhome.com; not in the 26.3 price list
   images:
     - /assets/img/products/malouf-linen-blend-sheet-set-1.jpg
     - /assets/img/products/malouf-linen-blend-sheet-set-2.jpg

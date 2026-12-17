@@ -670,6 +670,52 @@
   ],
   "default": 3
  },
+ "malouf-linen-blend-sheet-set": {
+  "label": "Sheet set",
+  "option_label": null,
+  "options": null,
+  "sizes": [
+   "Twin",
+   "Twin XL",
+   "Full",
+   "Queen",
+   "King"
+  ],
+  "min": 164.99,
+  "variants": [
+   {
+    "size": "Twin",
+    "option": null,
+    "sku": "MA25TTIVLS",
+    "price": 164.99
+   },
+   {
+    "size": "Twin XL",
+    "option": null,
+    "sku": "MA25TXIVLS",
+    "price": 174.99
+   },
+   {
+    "size": "Full",
+    "option": null,
+    "sku": "MA25FFIVLS",
+    "price": 189.99
+   },
+   {
+    "size": "Queen",
+    "option": null,
+    "sku": "MA25QQIVLS",
+    "price": 194.99
+   },
+   {
+    "size": "King",
+    "option": null,
+    "sku": "MA25KKIVLS",
+    "price": 209.99
+   }
+  ],
+  "default": 3
+ },
  "malouf-botanical-sheet-set-with-tencel-lyocell-fiber": {
   "label": "Sheet set",
   "option_label": "Color",
