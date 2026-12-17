@@ -28,7 +28,23 @@
   // --- Add to cart buttons ---
   document.querySelectorAll("[data-cart-add]").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      var size = (btn.closest(".buy-box") || btn.closest("form, div")).querySelector("[data-cart-size]");
+      var box = btn.closest(".buy-box") || btn.closest("form, div");
+      var size = box.querySelector("[data-cart-size]");
+      // On a listing card, the first click opens the size menu; the item is added once a size is chosen.
+      var pick = box.querySelector("[data-card-pick]");
+      if (pick && pick.hidden) {
+        pick.hidden = false;
+        btn.textContent = "Add";
+        (pick.querySelector("select") || {}).focus && pick.querySelector("select").focus();
+        return;
+      }
+      if (size && !size.value) {
+        var msg = box.querySelector("[data-pick-msg]");
+        var first = pick && [].filter.call(pick.querySelectorAll("select"), function (s) { return !s.value; })[0];
+        if (msg) { msg.textContent = "Please choose " + (first ? first.options[0].text.replace(/^Choose /, "") : "a size") + " first."; msg.hidden = false; }
+        if (first) first.focus();
+        return;
+      }
       var id = size ? size.value : btn.getAttribute("data-cart-add");
       var cart = load();
       var line = cart.filter(function (i) { return i.id === id; })[0];
@@ -37,6 +53,29 @@
       var done = btn.parentNode.querySelector("[data-cart-added]");
       if (done) done.hidden = false;
     });
+  });
+
+  // --- Card pickers with a size and an option (Malouf colors): match the pair to a SKU ---
+  document.querySelectorAll("[data-card-pick]").forEach(function (pick) {
+    var hidden = pick.querySelector("[data-variants]");
+    var msg = pick.querySelector("[data-pick-msg]");
+    pick.querySelectorAll("select").forEach(function (sel) {
+      sel.addEventListener("change", function () { if (msg) msg.hidden = true; });
+    });
+    if (!hidden) return;
+    var vs = JSON.parse(hidden.getAttribute("data-variants"));
+    var sSel = pick.querySelector("[data-pick-size]"), oSel = pick.querySelector("[data-pick-opt]");
+    function sync() {
+      [].forEach.call(oSel.options, function (o) {
+        if (!o.value) return;
+        o.disabled = !!sSel.value && !vs.some(function (v) { return v.s === sSel.value && v.o === o.value; });
+      });
+      if (oSel.selectedOptions[0] && oSel.selectedOptions[0].disabled) oSel.value = "";
+      var v = vs.filter(function (v) { return v.s === sSel.value && v.o === oSel.value; })[0];
+      hidden.value = v ? v.id : "";
+    }
+    sSel.addEventListener("change", sync);
+    oSel.addEventListener("change", sync);
   });
 
   // --- Cart page ---

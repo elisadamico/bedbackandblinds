@@ -452,3 +452,7 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .card-cart { margin: auto 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.8rem; }
 .card-cart .btn { padding: 0.45rem 0.9rem; font-size: 0.95rem; }
 .card-cart .cart-added { margin: 0; font-size: 0.9rem; }
+
+.card-pick { display: flex; flex-direction: column; gap: 0.4rem; width: 100%; }
+.card-pick select { width: 100%; padding: 0.4rem 0.5rem; font: inherit; font-size: 0.95rem; border: 1px solid #c9ccd1; border-radius: 6px; background: #fff; }
+.card-pick-msg { margin: 0; font-size: 0.88rem; color: #b3261e; }

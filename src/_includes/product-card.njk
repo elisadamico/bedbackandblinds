@@ -8,6 +8,17 @@
     <p class="product-price">{% if sz %}<span class="from">From</span> {{ sz.min | money }} <span>{{ sz.label }}</span></p>{% else %}{% if p.price_from %}<span class="from">From</span> {% endif %}{% if promo %}<s class="was promo-only">{{ p.price | money }}</s> <b class="promo-only">{{ (p.price - promo.off) | money }}</b><b class="promo-hide">{{ p.price | money }}</b>{% else %}{{ p.price | money }}{% endif %} <span>{{ p.price_label }}</span></p>{% endif %}
     {% if p.ship_free %}<p class="ship-badge"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 5h11v3h4l3 4v5h-2a2.5 2.5 0 0 1-5 0H9a2.5 2.5 0 0 1-5 0H3zm11 5v4h5v-1.4L17 10zM6.5 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm10 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg> {{ 'Ships free by UPS' if p.boxed else 'Free white-glove delivery' }}</p>{% endif %}
     {% set cardSellable = (p.sku or p.options or sz) if p.section == "bedding" else not p.price_from %}
-    {% if shop.checkout_url and cardSellable %}<div class="card-cart">{% if sz or p.size_prices or p.options %}<a class="btn" href="{{ p | productUrl }}">Choose {{ "a size" if (sz or p.size_prices) else "an option" }}</a>{% else %}<button class="btn" type="button" data-cart-add="p:{{ p.slug }}">Add to cart</button><p class="cart-added" data-cart-added hidden>Added. <a href="/cart/">View cart</a></p>{% endif %}</div>{% endif %}
+    {% if shop.checkout_url and cardSellable %}<div class="card-cart">
+      {% if sz or p.size_prices or p.options %}<div class="card-pick" data-card-pick hidden>
+        {% if sz and sz.options %}<select data-pick-size aria-label="Size"><option value="">Choose a size</option>{% for s in sz.sizes %}<option>{{ s }}</option>{% endfor %}</select>
+        <select data-pick-opt aria-label="{{ sz.option_label or 'Option' }}"><option value="">Choose {{ '' if (sz.option_label | lower) == 'feet' else ('an ' if (sz.option_label or 'o')[0] | lower in 'aeiou' else 'a ') }}{{ (sz.option_label or 'option') | lower }}</option>{% for o in sz.options %}<option>{{ o }}</option>{% endfor %}</select>
+        <input type="hidden" data-cart-size value="" data-variants='[{% for v in sz.variants %}{"s":{{ v.size | dump }},"o":{{ v.option | dump }},"id":"p:{{ p.slug }}|{{ v.sku }}","p":{{ v.price }}}{% if not loop.last %},{% endif %}{% endfor %}]'>
+        {% elif sz %}<select data-cart-size aria-label="Size"><option value="">Choose a size</option>{% for v in sz.variants %}<option value="p:{{ p.slug }}|{{ v.sku }}">{{ v.size }} · {{ v.price | money }}</option>{% endfor %}</select>
+        {% elif p.size_prices %}<select data-cart-size aria-label="Size"><option value="">Choose a size</option>{% for r in p.size_prices %}<option value="p:{{ p.slug }}:{{ loop.index0 }}">{{ r.size }} · {{ r.mattress | money }}</option>{% endfor %}</select>
+        {% else %}<select data-cart-size aria-label="{{ p.options.label }}"><option value="">Choose {{ '' if (p.options.label | lower) == 'feet' else ('an ' if p.options.label[0] | lower in 'aeiou' else 'a ') }}{{ p.options.label | lower }}</option>{% for c in p.options.choices %}<option value="p:{{ p.slug }}|{{ c.sku }}">{{ c.name }} · {{ (c.price or p.price) | money }}</option>{% endfor %}</select>{% endif %}
+        <p class="card-pick-msg" data-pick-msg hidden></p>
+      </div>{% endif %}
+      <button class="btn" type="button" data-cart-add="p:{{ p.slug }}">Add to cart</button><p class="cart-added" data-cart-added hidden>Added. <a href="/cart/">View cart</a></p>
+    </div>{% endif %}
   </div>
 </article>
