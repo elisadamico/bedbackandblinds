@@ -103,6 +103,15 @@ for p in sorted(products, key=lambda p: (p.get("list_position") or 0)):
         "new": bool(p.get("new_arrival")), "image": "/" + img.removeprefix("src/"), "coaster_url": p["url"],
     })
 
+# Store corrections to Coaster's wording, kept on every refresh. Keyed by set SKU.
+FIXES = {
+    # Coaster calls it "Black", but the bed is ivory fabric on a black frame.
+    "224710Q-S5": {"full_name": "Brookmead 5-piece Upholstered Queen Bedroom Set, Black Frame with Ivory Headboard",
+                   "color": "Black frame with ivory headboard", "color_family": ["Black", "Ivory"]},
+}
+for i in items:
+    i.update(FIXES.get(i["sku"], {}))
+
 titles = {(room, cat): (title, ctitle) for room, title, _, cats in ROOMS for cat, ctitle, _ in cats}
 for i in items:
     i["room_title"], i["cat_title"] = titles[(i["room"], i["cat"])]

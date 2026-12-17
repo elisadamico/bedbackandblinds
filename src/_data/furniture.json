@@ -44211,12 +44211,13 @@
 "room": "bedroom",
 "cat": "bedroom-sets",
 "name": "Brookmead Bedroom Set (Upholstered Bed)",
-"full_name": "Brookmead 5-piece Upholstered Queen Bedroom Set Black",
+"full_name": "Brookmead 5-piece Upholstered Queen Bedroom Set, Black Frame with Ivory Headboard",
 "type": "Bedroom Sets",
 "collection": "Brookmead",
-"color": null,
+"color": "Black frame with ivory headboard",
 "color_family": [
-"Black"
+"Black",
+"Ivory"
 ],
 "material": "Wood",
 "description": "Create a coordinated transitional bedroom with a set that blends wood case pieces and upholstered materials. Rubberwood, engineered wood, plywood, and oak veneer establish the construction, complemented by fabric, foam, and 100% polyester upholstery.",
