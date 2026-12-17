@@ -44,10 +44,10 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 
 <h2>Shipping</h2>
 <ul>
-<li><strong>What ships:</strong> all Tempur-Pedic mattresses, bases, and foundations, plus Malouf bedding (pillows, sheets, protectors, and toppers). Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
+<li><strong>What ships:</strong> Tempur-Pedic mattresses, bases, and foundations (except the TEMPUR-Cloud), plus Malouf bedding (pillows, sheets, protectors, and toppers). Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
 <li><strong>Where:</strong> anywhere in the lower 48 states. We cannot ship to Alaska, Hawaii, U.S. territories, or military addresses. Please ship to an address in the ZIP code you entered in the cart.</li>
 <li><strong>Cost:</strong> Tempur-Pedic ships free, including white-glove delivery. Malouf bedding ships free when it adds up to $100 or more, and shipping is $15 per order below that. Sales tax is added only when the shipping address is in Iowa.</li>
-<li><strong>How it ships:</strong> straight from the manufacturer. Malouf bedding and the TEMPUR-Cloud mattress (which comes compressed in a box) ship by UPS. Other Tempur-Pedic mattresses, bases, and foundations come with free white-glove delivery and setup. The delivery team will contact you to schedule it.</li>
+<li><strong>How it ships:</strong> straight from the manufacturer. Malouf bedding ships by UPS. Tempur-Pedic mattresses, bases, and foundations come with free white-glove delivery and setup. The delivery team will contact you to schedule it.</li>
 <li><strong>When:</strong> ship times depend on the manufacturer. After you order, we will tell you when to expect it to ship.</li>
 <li><strong>Tracking:</strong> we will email you the tracking number or delivery details once your order ships.</li>
 <li><strong>Damage in transit:</strong> tell us within 48 hours of delivery, with photos. We will handle the claim with the carrier and the manufacturer.</li>
