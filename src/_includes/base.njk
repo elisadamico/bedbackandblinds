@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/style.css?v={{ build }}">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"HomeGoodsStore","name":"{{ site.name }}","url":"{{ site.url }}","telephone":"+1-{{ site.phone }}","email":"{{ site.email }}",
    "address":{"@type":"PostalAddress","streetAddress":"806 Wacker Dr, Suite 142","addressLocality":"Dubuque","addressRegion":"IA","postalCode":"52002","addressCountry":"US"},
@@ -31,8 +31,8 @@
   </main>
   {% include "footer.njk" %}
   {% if sale.show %}<script type="application/json" id="ad-data">{{ sale.ads | dump | safe }}</script>
-  <script src="/assets/js/ad-schedule.js" defer></script>{% endif %}
-  <script src="/assets/js/site.js" defer></script>
-  {% if shop.checkout_url %}<script src="/assets/js/cart.js" defer></script>{% endif %}
+  <script src="/assets/js/ad-schedule.js?v={{ build }}" defer></script>{% endif %}
+  <script src="/assets/js/site.js?v={{ build }}" defer></script>
+  {% if shop.checkout_url %}<script src="/assets/js/cart.js?v={{ build }}" defer></script>{% endif %}
 </body>
 </html>

@@ -12,6 +12,8 @@ export default function (eleventyConfig) {
 
   // The sale ad that is live on the day the site is built. The browser checks
   // the date again (src/assets/js/site.js), so the ad changes on schedule anyway.
+  // Changes every build so browsers fetch fresh CSS and JS after each update
+  eleventyConfig.addGlobalData("build", () => Date.now().toString(36));
   eleventyConfig.addGlobalData("sale", () => {
     const { show, ads } = JSON.parse(readFileSync("src/_data/ads.json", "utf8"));
     for (const ad of Object.values(ads)) ad.alt = `${ad.ribbon} at Bed Back & Blinds. ${ad.offers || AD_OFFERS}`;
