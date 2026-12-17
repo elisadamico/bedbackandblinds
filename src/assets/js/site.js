@@ -221,3 +221,23 @@ document.querySelectorAll("[data-size-pick]").forEach(function (pick) {
   if (optSel) optSel.addEventListener("change", update);
   update();
 });
+
+// Mattress size menus (size_prices): show the chosen size's price, with any sale savings.
+document.querySelectorAll("[data-size-prices]").forEach(function (sel) {
+  var box = sel.closest(".buy-box");
+  var off = +sel.getAttribute("data-off") || 0;
+  function money(n) { return "$" + n.toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 }); }
+  function set(attr, text) { var el = box.querySelector("[" + attr + "]"); if (el) el.textContent = text; }
+  function update() {
+    var o = sel.selectedOptions[0], price = +o.getAttribute("data-price");
+    set("data-sp-reg", money(price));
+    set("data-sp-was", money(price));
+    set("data-sp-now", money(price - off));
+    set("data-sp-label", o.textContent + " mattress");
+    var added = box.querySelector("[data-cart-added]");
+    if (added) added.hidden = true;
+  }
+  sel.addEventListener("change", update);
+  update();
+});
+

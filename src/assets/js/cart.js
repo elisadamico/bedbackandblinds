@@ -28,7 +28,7 @@
   // --- Add to cart buttons ---
   document.querySelectorAll("[data-cart-add]").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      var size = btn.closest("form, div").querySelector("[data-cart-size]");
+      var size = (btn.closest(".buy-box") || btn.closest("form, div")).querySelector("[data-cart-size]");
       var id = size ? size.value : btn.getAttribute("data-cart-add");
       var cart = load();
       var line = cart.filter(function (i) { return i.id === id; })[0];
