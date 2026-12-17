@@ -2,12 +2,12 @@
 layout: base.njk
 title: Order, Cancellation, and Return Policy
 heading: Order, Cancellation, and Return Policy
-description: Bed Back & Blinds policies for online and in-store orders, cancellations, returns, delivery, and pickup.
+description: Bed Back & Blinds policies for online and in-store orders, cancellations, returns, delivery, shipping, and pickup.
 ---
 <section class="section">
 <div class="container narrow prose">
 
-<p><em>Last updated October 29, 2026.</em> This policy applies to every order placed on our website. By checking out, you agree to it. Questions before you order? Call us at <a href="{{ site.phone_href }}">{{ site.phone }}</a>.</p>
+<p><em>Last updated December 17, 2026.</em> This policy applies to every order placed on our website. By checking out, you agree to it. Questions before you order? Call us at <a href="{{ site.phone_href }}">{{ site.phone }}</a>.</p>
 
 <h2>Cancelling an order</h2>
 <ul>
@@ -40,6 +40,17 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 <li>Please measure your doors, stairways, and hallways before you order. We are not responsible if an item does not fit, and it cannot be returned for that reason.</li>
 <li>If a delivery cannot be completed because no one is home or the item cannot be brought in safely, a redelivery fee equal to the original delivery fee applies.</li>
 <li>Delivery dates depend on the manufacturer and are estimates, not guarantees.</li>
+</ul>
+
+<h2>Shipping</h2>
+<ul>
+<li><strong>What ships:</strong> mattresses marked "Ships free by UPS" (our Bed in a Box mattresses) can be shipped. Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
+<li><strong>Where:</strong> anywhere in the lower 48 states. We cannot ship to Alaska, Hawaii, U.S. territories, or military addresses. Please ship to an address in the ZIP code you entered in the cart.</li>
+<li><strong>Cost:</strong> free. Sales tax is added only when the shipping address is in Iowa.</li>
+<li><strong>How it ships:</strong> by UPS, straight from the manufacturer, compressed in a box.</li>
+<li><strong>When:</strong> ship times depend on the manufacturer. After you order, we will tell you when to expect it to ship.</li>
+<li><strong>Tracking:</strong> we will email you the UPS tracking number once your order ships.</li>
+<li><strong>Damage in transit:</strong> tell us within 48 hours of delivery, with photos. We will handle the claim with the carrier and the manufacturer.</li>
 </ul>
 
 <h2>Store pickup</h2>
