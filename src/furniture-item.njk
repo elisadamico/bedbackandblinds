@@ -40,6 +40,7 @@ eleventyComputed:
             <a class="btn" href="/contact/?about={{ ('Coaster ' + f.name + ' (' + f.sku + ')') | urlencode }}#form">Ask about this piece</a>
             <a class="btn btn-cyan" href="{{ site.phone_href }}">Call {{ site.phone }}</a>
           </div>
+          <p class="assembly-note">Need it assembled? <a href="/contact/?about={{ ('Assembly fee for Coaster ' + f.name + ' (' + f.sku + ')') | urlencode }}#form">Ask about our assembly fee</a>{% if shop.checkout_url and shop.coaster_online and fp %}, or tick the assembly box in your cart and we'll call you with a price{% endif %}.</p>
           <p class="sku">Coaster item {{ f.sku }}</p>
         </div>
         {% if f.description %}<p>{{ f.description }}</p>{% endif %}

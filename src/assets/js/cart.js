@@ -147,6 +147,10 @@
     // Alta blinds ship from Alta for a flat charge per blind.
     var altaShip = catalog.alta ? blinds * catalog.alta.ship_each : 0;
     shipOption.hidden = !canShip;
+    // Assembly is offered for furniture, mattresses, bases, and frames (not bedding that ships by UPS, or blinds).
+    var canAssemble = cart.some(function (i) { var it = itemOf(i.id); return i.id.slice(0, 2) === "f:" || (i.id.slice(0, 2) === "p:" && it.ship !== "parcel"); });
+    assemblyRow.hidden = !canAssemble;
+    if (!canAssemble) assembly.checked = false;
     if (!canShip && method() === "ship") page.querySelector("[name=method][value=pickup]").checked = true;
 
     var m = method(), zip = zipInput.value.trim(), d = null, ok = m === "pickup";
@@ -179,6 +183,7 @@
   }
 
   var agree = page.querySelector("[data-agree]");
+  var assemblyRow = page.querySelector("[data-assembly-row]"), assembly = page.querySelector("[data-assembly]");
   agree.addEventListener("change", render);
   page.querySelectorAll("[name=method]").forEach(function (r) { r.addEventListener("change", render); });
   zipInput.addEventListener("input", render);
@@ -190,7 +195,7 @@
     fetch(checkoutUrl, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ items: load(), method: method(), zip: zipInput.value.trim(), agreed: agree.checked })
+      body: JSON.stringify({ items: load(), method: method(), zip: zipInput.value.trim(), agreed: agree.checked, assembly: assembly.checked })
     }).then(function (r) { return r.json(); }).then(function (res) {
       if (!res.url) throw new Error(res.error || "Checkout is not available right now.");
       location.href = res.url;

@@ -28,7 +28,7 @@ export default {
   },
 };
 
-async function createCheckout({ items, method, zip, agreed }, env) {
+async function createCheckout({ items, method, zip, agreed, assembly }, env) {
   if (agreed !== true) throw new Error("Please agree to the order policy before checking out.");
   const res = await fetch(`${SITE}/cart-catalog.json`, { cf: { cacheTtl: 300 } });
   if (!res.ok) throw new Error("Checkout is not available right now.");
@@ -106,7 +106,9 @@ async function createCheckout({ items, method, zip, agreed }, env) {
   // shows what was bought and how it goes out without opening each order.
   const how = method === "pickup" ? "Pickup" : method === "delivery" ? `Delivery (ZIP ${zip})` : `Ship (ZIP ${zip})`;
   const what = items.map(({ id, qty }) => `${itemOf(id).name} x${Math.floor(Number(qty))}`).join("; ");
-  params.payment_intent_data = { description: `${how}: ${what}`.slice(0, 1000), metadata: params.metadata };
+  // The customer asked about assembly: flag it so the store calls with a price (nothing is charged for it here).
+  if (assembly === true) params.metadata.assembly = "Customer wants assembly. Call with the assembly fee.";
+  params.payment_intent_data = { description: `${assembly === true ? "ASSEMBLY REQUESTED. " : ""}${how}: ${what}`.slice(0, 1000), metadata: params.metadata };
 
   const stripe = await fetch("https://api.stripe.com/v1/checkout/sessions", {
     method: "POST",
