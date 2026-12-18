@@ -30,6 +30,15 @@
   fbq('init', '{{ site.meta_pixel }}');
   fbq('track', 'PageView');
   </script>{% endif %}
+  {% if site.google_tag %}<!-- Google tag (Google Ads / Analytics): page views here; cart, checkout, and purchase events in cart.js -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_tag }}"></script>
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ site.google_tag }}');
+  {% if site.google_ads_purchase %}window.bbbAdsPurchase = '{{ site.google_ads_purchase }}';{% endif %}
+  </script>{% endif %}
 </head>
 <body>
   {% if site.meta_pixel %}<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id={{ site.meta_pixel }}&ev=PageView&noscript=1"></noscript>{% endif %}

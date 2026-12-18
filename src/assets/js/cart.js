@@ -22,7 +22,16 @@
   }
 
   // Meta Pixel events (the Pixel itself loads in base.njk; without it these do nothing).
-  function track(name, data) { if (window.fbq) window.fbq("track", name, data); }
+  // Meta Pixel and the Google tag (each only if it's set up in site.json).
+  var GOOGLE = { AddToCart: "add_to_cart", InitiateCheckout: "begin_checkout", Purchase: "purchase" };
+  function track(name, data) {
+    if (window.fbq) window.fbq("track", name, data);
+    if (window.gtag && GOOGLE[name]) {
+      window.gtag("event", GOOGLE[name], data.value ? { value: data.value, currency: "USD" } : {});
+      // A Google Ads purchase conversion, once the conversion is created in Google Ads.
+      if (name === "Purchase" && window.bbbAdsPurchase) window.gtag("event", "conversion", { send_to: window.bbbAdsPurchase, value: data.value, currency: "USD" });
+    }
+  }
   var PENDING = "bbb-pending-order";
 
   // The thanks page after a paid checkout reports the purchase once, then empties the cart.
