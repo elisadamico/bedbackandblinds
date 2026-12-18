@@ -16,10 +16,12 @@
       </div>
             <form class="contact-card contact-form" action="{{ site.form_action }}" method="POST">
         <h3>Send us a message</h3>
-        <input type="hidden" name="_subject" value="New message from the Bed Back &amp; Blinds website">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="{{ site.url }}/thanks/">
-        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        {# Web3Forms (web3forms.com, signed in as the store email) sends each message to that inbox. The key is public by design. #}
+        <input type="hidden" name="access_key" value="{{ site.form_key }}">
+        <input type="hidden" name="subject" value="New message from the Bed Back &amp; Blinds website">
+        <input type="hidden" name="from_name" value="Bed Back &amp; Blinds website">
+        <input type="hidden" name="redirect" value="{{ site.url }}/thanks/">
+        <input type="checkbox" name="botcheck" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="form-row">
           <label>First name*<input type="text" name="First name" required autocomplete="given-name"></label>
           <label>Last name*<input type="text" name="Last name" required autocomplete="family-name"></label>
