@@ -3,7 +3,7 @@
 # and put its photos in src/assets/img/products/. Prices are for a Queen size.
 # The slug becomes the page address, so keep it lowercase with hyphens and no spaces.
 
-# Golden Elegance prices come from the 2026 Sealy price sheets (effective Jul 9, 2026). Featherton Soft had no sheet (taken down below).
+# Golden Elegance prices come from the 2026 Sealy price sheets (effective Jul 9, 2026).
 # Stately Firm and Soft: prices from Dad, Dec 18, 2026 (same for both; split king is 2 x $449).
 - slug: sealy-golden-elegance-stately
   name: "Golden Elegance Stately Firm"
@@ -123,29 +123,34 @@
     - "SealyStability™ Coil: Precision-engineered coils offer deep support and reduce motion transfer across the mattress."
     - "StableEdge™ Pro System: A reinforced edge system that increases the usable sleeping area and provides a solid edge for sitting."
 
-# TAKEN DOWN Dec 17, 2026: the only price is the Queen from the 2024 Sealy list, and there is no
-# 2026 Sealy sheet with other sizes (sealy.com doesn't list it either; it may be discontinued).
-# Ask the Sealy rep for a 2026 sheet. To put it back, delete the '# ' at the start of each line below.
-# - slug: sealy-golden-elegance-featherton
-#   name: "Golden Elegance Featherton Soft"
-#   brand: "Sealy®"
-#   brand_page: /sealy/
-#   collection: "Golden Elegance"
-#   type: mattress
-#   feel: Soft
-#   price: 699
-#   price_label: "Queen mattress"
-#   images:
-#     - /assets/img/products/frurakzkaxaf.jpg
-#     - /assets/img/products/froixroqszyb.jpg
-#     - /assets/img/products/frdsmewyjacg-1.jpg
-#     - /assets/img/products/frzdnyqlvhgq.jpg
-#     - /assets/img/products/frxemkemyllu.jpg
-#     - /assets/img/products/frrzhdsljhek.jpg
-#     - /assets/img/products/frntipcprmlb.jpg
-#     - /assets/img/products/frdsmewyjacg.jpg
-#   features:
-#     - "This innerspring mattress features cushioning comfort, thanks to a balance of our SealyComfort™ and SealySupport™ Gel Foams. The upgraded innerspring system reinforced with our SolidEdge™ foam border delivers soft support across the entire mattress, and the moisture-wicking, antibacterial cover helps keep you comfortable."
+# Featherton Soft: prices from Dad, Dec 18, 2026 (split king is 2 Twin XL at $549).
+- slug: sealy-golden-elegance-featherton
+  name: "Golden Elegance Featherton Soft"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: Soft
+  price: 749
+  price_label: "Queen mattress"
+  size_prices:
+    - { size: "Twin", mattress: 499 }
+    - { size: "Twin XL", mattress: 549 }
+    - { size: "Full", mattress: 649 }
+    - { size: "Queen", mattress: 749 }
+    - { size: "King / CA King", mattress: 999 }
+    - { size: "Split King", mattress: 1098 }
+  images:
+    - /assets/img/products/frurakzkaxaf.jpg
+    - /assets/img/products/froixroqszyb.jpg
+    - /assets/img/products/frdsmewyjacg-1.jpg
+    - /assets/img/products/frzdnyqlvhgq.jpg
+    - /assets/img/products/frxemkemyllu.jpg
+    - /assets/img/products/frrzhdsljhek.jpg
+    - /assets/img/products/frntipcprmlb.jpg
+    - /assets/img/products/frdsmewyjacg.jpg
+  features:
+    - "This innerspring mattress features cushioning comfort, thanks to a balance of our SealyComfort™ and SealySupport™ Gel Foams. The upgraded innerspring system reinforced with our SolidEdge™ foam border delivers soft support across the entire mattress, and the moisture-wicking, antibacterial cover helps keep you comfortable."
 
 - slug: sealy-golden-elegance-featherton-euro-pillow-top
   name: "Golden Elegance Featherton Euro Pillow Top"
