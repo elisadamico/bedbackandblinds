@@ -59,7 +59,8 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 <li><strong>Cancelling:</strong> full refund at any time before you confirm your measurements and we place the order. After that, custom blinds and shades are made to fit your windows and cannot be cancelled or returned.</li>
 <li><strong>Fit:</strong> if a blind or shade does not fit because of the measurements you confirmed, a remake is at your cost. If it does not fit because of a measurement we took or a manufacturing error, we will have it remade at no charge.</li>
 <li><strong>Colors:</strong> colors on screen can look different from the real fabric. Samples are in our Dubuque showroom, and we are happy to help you choose.</li>
-<li><strong>Getting it:</strong> pick it up at our store free, have us install it within 45 miles of Dubuque, or have Alta ship it to you anywhere in the lower 48 states for {{ shop.alta.ship_each | money }} per blind. Installation is {{ shop.alta.install.small | money }} per blind up to {{ shop.alta.install.up_to_width }} inches wide and {{ shop.alta.install.large | money }} per blind over that. An order of only blinds pays a {{ shop.alta.install.trip | money }} trip fee. With other items, the regular delivery fee covers the trip.</li>
+<li><strong>Getting it:</strong> pick it up at our store free, or have Alta ship it to you anywhere in the lower 48 states for {{ shop.alta.ship_each | money }} per blind. If you choose local delivery for your order, the blinds are dropped off with it.</li>
+<li><strong>Installing:</strong> you install your blinds and shades yourself. They come with mounting brackets, screws, and Alta's instructions. Call us with any questions.</li>
 <li><strong>Warranty:</strong> Alta's limited lifetime warranty applies. Contact us, not Alta, about any problem and we will handle it.</li>
 </ul>
 

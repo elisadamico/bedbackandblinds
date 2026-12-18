@@ -39,8 +39,7 @@ async function createCheckout({ items, method, zip, agreed }, env) {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
   const cents = (dollars) => Math.round(dollars * 100);
 
-  let subtotal = 0, parcel = 0, allShip = true, blinds = 0, others = 0;
-  const installs = {}; // installation fee in cents -> number of blinds
+  let subtotal = 0, parcel = 0, allShip = true, blinds = 0;
   const itemOf = (id) => (String(id).startsWith("a:") ? globalThis.altaItem(catalog.alta, id) : catalog.items[id]);
   const lines = items.map(({ id, qty }) => {
     const item = itemOf(id);
@@ -52,11 +51,7 @@ async function createCheckout({ items, method, zip, agreed }, env) {
     const each = cents(p && today >= p.start && today <= p.end ? item.price - p.off : item.price);
     subtotal += each * quantity;
     if (item.ship === "parcel") parcel += each * quantity;
-    if (item.alta) {
-      blinds += quantity;
-      const fee = cents(globalThis.altaInstall(catalog.alta, item));
-      installs[fee] = (installs[fee] || 0) + quantity;
-    } else others += quantity;
+    if (item.alta) blinds += quantity;
     return { price_data: { currency: "usd", unit_amount: each, product_data: { name: item.name.slice(0, 250), images: [SITE + item.image] } }, quantity };
   });
 
@@ -67,15 +62,8 @@ async function createCheckout({ items, method, zip, agreed }, env) {
     lines.push({ price_data: { currency: "usd", unit_amount: Math.round(subtotal * catalog.tax_rate), product_data: { name: catalog.tax_label } }, quantity: 1 });
   }
 
-  // Alta blinds: installation per blind when delivered, and shipping per blind when shipped.
+  // Alta blinds ship from Alta for a flat charge per blind (customers install them themselves).
   const alta = catalog.alta || {};
-  if (method === "delivery" && blinds) {
-    for (const [fee, n] of Object.entries(installs)) {
-      const name = Number(fee) === cents(alta.install.small) ? `Installation, blind up to ${alta.install.up_to_width}" wide` :
-        Number(fee) === cents(alta.install.large) ? `Installation, blind over ${alta.install.up_to_width}" wide` : "Installation, blind";
-      lines.push({ price_data: { currency: "usd", unit_amount: Number(fee), product_data: { name } }, quantity: n });
-    }
-  }
 
   const params = {
     mode: "payment",
@@ -88,10 +76,8 @@ async function createCheckout({ items, method, zip, agreed }, env) {
 
   if (method === "delivery") {
     const miles = catalog.zips[zip];
-    let zone = miles != null && catalog.delivery.find((d) => miles <= d.max_miles);
+    const zone = miles != null && catalog.delivery.find((d) => miles <= d.max_miles);
     if (!zone) throw new Error("We only deliver within 45 miles of our Dubuque store.");
-    // An order of only Alta blinds pays the installation trip fee instead of the delivery fee.
-    if (blinds && !others) zone = { fee: alta.install.trip, label: "Installation trip fee" };
     params.metadata.miles = String(miles);
     params.shipping_address_collection = { allowed_countries: ["US"] };
     params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: zone.label, fixed_amount: { amount: cents(zone.fee), currency: "usd" } } }];

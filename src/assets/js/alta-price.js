@@ -51,14 +51,7 @@
     };
   }
 
-  // Installation for one blind: small up to install.up_to_width inches wide, large above (plus motorized, when offered).
-  function altaInstall(alta, item) {
-    var f = alta.install;
-    return (item.w <= f.up_to_width ? f.small : f.large) + (item.motor ? f.motorized : 0);
-  }
-
   root.altaItem = altaItem;
-  root.altaInstall = altaInstall;
   root.altaInches = inches;
   root.altaClean = clean;
 })(typeof globalThis !== "undefined" ? globalThis : this);

@@ -112,6 +112,9 @@
      ]
     }
    ],
+   "kind": "blind",
+   "height_rule": "longest",
+   "depth": "at least 1-1/8\" deep for 2\" slats, or 1-1/4\" for 2-1/2\" slats. For the blind to sit fully inside, flush with the frame: 3-1/2\" (3-3/4\" for 2-1/2\" slats).",
    "options": [
     {
      "key": "lift",
@@ -893,6 +896,9 @@
      ]
     }
    ],
+   "kind": "shade",
+   "height_rule": "longest",
+   "depth": "at least 3/4\" deep, or 1-5/8\" for 1-1/4\" cell fabrics. For the shade to sit fully inside, flush with the frame: 2-1/8\" (3\" for 1-1/4\" cells).",
    "options": [
     {
      "key": "lift",
@@ -1151,6 +1157,9 @@
     }
    ],
    "color_note": true,
+   "kind": "blind",
+   "height_rule": "shortest",
+   "depth": "at least 2\" deep. For the headrail to sit fully inside, flush with the frame: 3-1/2\" (4-1/2\" with a valance).",
    "options": [
     {
      "key": "stack",

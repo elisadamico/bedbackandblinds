@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
       var tmp = id().split("|"); tmp[2] = material().colors[0]; item = window.altaItem(alta, tmp.join("|"));
     }
     if (item) { price.textContent = money(item.price); listEl.textContent = money(item.list); listEl.hidden = false; }
-    else { price.textContent = w.value && h.value ? "Size not available" : "Enter your size"; listEl.hidden = true; }
+    else { price.innerHTML = "<span>" + (w.value && h.value ? "We don't make that size. Check your measurements." : "Enter your size to see the price") + "</span>"; listEl.hidden = true; }
   }
   box.addEventListener("input", update);
   box.addEventListener("change", update);

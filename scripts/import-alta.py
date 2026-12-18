@@ -131,21 +131,24 @@ products = [
     {"slug": "alta-faux-wood-blinds", "name": "Faux Wood Blinds", "image": "/assets/img/windows/alta-faux-wood-blinds-1.jpg",
      "images": ["/assets/img/windows/alta-faux-wood-blinds-1.jpg", "/assets/img/windows/alta-faux-wood-blinds-2.jpg"],
      "blurb": "Moisture-resistant faux wood blinds that look like painted or stained wood, made to your measurements. Cordless with a wand tilt, and a 3\" decorative valance.",
-     "material_label": "Collection", "min_w": 12, "min_h": 12, "materials": faux,
+     "material_label": "Collection", "min_w": 12, "min_h": 12, "materials": faux, "kind": "blind", "height_rule": "longest",
+     "depth": 'at least 1-1/8" deep for 2" slats, or 1-1/4" for 2-1/2" slats. For the blind to sit fully inside, flush with the frame: 3-1/2" (3-3/4" for 2-1/2" slats).',
      "options": [{"key": "lift", "label": "Lift", "choices": [
          {"v": "xl", "label": "Cordless XL (included)", "add": 0},
          {"v": "ll", "label": "Cordless Lift & Lock", "add": 110}]}]},
     {"slug": "alta-honeycomb-shades", "name": "Honeycomb Shades", "image": "/assets/img/windows/alta-honeycomb-shades-1.jpg",
      "images": ["/assets/img/windows/alta-honeycomb-shades-1.jpg", "/assets/img/windows/alta-honeycomb-shades-2.jpg"],
      "blurb": "Cellular shades that help insulate your windows, in light-filtering, room-darkening, and blackout fabrics. Cordless and made to your measurements.",
-     "material_label": "Fabric", "min_w": 12, "min_h": 12, "materials": honeycomb,
+     "material_label": "Fabric", "min_w": 12, "min_h": 12, "materials": honeycomb, "kind": "shade", "height_rule": "longest",
+     "depth": 'at least 3/4" deep, or 1-5/8" for 1-1/4" cell fabrics. For the shade to sit fully inside, flush with the frame: 2-1/8" (3" for 1-1/4" cells).',
      "options": [{"key": "lift", "label": "Lift", "choices": [
          {"v": "cl", "label": "Cordless (included)", "add": 0},
          {"v": "td", "label": "Top-down/bottom-up, cordless", "add": 106}]}]},
     {"slug": "alta-vertical-blinds", "name": "Vertical Blinds", "image": "/assets/img/windows/alta-vertical-blinds-1.jpg",
      "images": ["/assets/img/windows/alta-vertical-blinds-1.jpg", "/assets/img/windows/alta-vertical-blinds-2.jpg"],
      "blurb": "Vertical blinds for sliding doors and wide windows, with a sculpted headrail and a traveling wand that tilts the vanes and opens the blind.",
-     "material_label": "Vane collection", "min_w": 12, "min_h": 12, "materials": vertical, "color_note": True,
+     "material_label": "Vane collection", "min_w": 12, "min_h": 12, "materials": vertical, "color_note": True, "kind": "blind", "height_rule": "shortest",
+     "depth": 'at least 2" deep. For the headrail to sit fully inside, flush with the frame: 3-1/2" (4-1/2" with a valance).',
      "options": [
          {"key": "stack", "label": "Opens to", "choices": [
              {"v": "l", "label": "Left (stacks left)", "add": 0}, {"v": "r", "label": "Right (stacks right)", "add": 0},

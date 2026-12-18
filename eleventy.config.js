@@ -91,7 +91,7 @@ export default function (eleventyConfig) {
     const { note, checkout_url, coaster_online, alta: altaShop, ...settings } = shop;
     // Made-to-measure Alta blinds are priced from Alta's grids (see assets/js/alta-price.js), not listed one by one.
     const altaCat = altaShop && altaShop.online && alta && { products: alta.products, grids: alta.grids, valance: alta.valance,
-      discount: altaShop.discount, install: altaShop.install, ship_each: altaShop.ship_each, base: altaShop.base };
+      discount: altaShop.discount, ship_each: altaShop.ship_each, base: altaShop.base };
     return { ...settings, zips, items, ...(altaCat && { alta: altaCat }) };
   });
 

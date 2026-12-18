@@ -12,7 +12,7 @@
   },
 }
 ---
-{% set off = (shop.alta.discount * 100) | round %}
+{% set off = (shop.alta.discount * 100) | round %}{% set nocolors = not ap.materials[0].colors.length %}
 <section class="section">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/window-treatments/">Window Treatments</a> › <a href="/alta-window-fashions/">Alta</a> › {{ ap.name }}</nav>
@@ -22,20 +22,13 @@
         <div class="thumbs">
           {% for img in ap.images %}<button type="button" data-thumb="{{ img }}" aria-current="{{ 'true' if loop.first else 'false' }}" aria-label="Show photo {{ loop.index }}"><img src="{{ img }}" alt="" loading="lazy"></button>{% endfor %}
         </div>
-        <div class="measure-guide">
-          <h2>How to measure</h2>
-          <p>Use a steel tape measure and measure to the nearest ⅛ inch. Measure each window, even ones that look the same.</p>
-          <p><b>Inside mount</b> (the {{ "blind" if "Blind" in ap.name else "shade" }} sits inside the window frame). Measure the width inside the frame at the top, middle, and bottom, and enter the narrowest. Measure the height at the left, center, and right, and enter the longest. Give us the exact opening. Alta makes the small deduction so it fits.</p>
-          <p><b>Outside mount</b> (it hangs on the wall or trim, over the window). Measure the area you want covered. We suggest adding about 3 inches to each side of the opening, and enough height for the headrail above it.</p>
-          <p>Not sure? Order anyway. We'll call to go over your measurements before anything is made, and we can measure for you if you're near Dubuque.</p>
-        </div>
       </div>
       <div class="product-info">
         <p class="product-brand">Alta Window Fashions · Made to measure</p>
         <h1>{{ ap.name }}</h1>
         <p>{{ ap.blurb }}</p>
         <div class="buy-box alta-order" data-alta-order data-slug="{{ ap.slug }}">
-          <p class="big-price"><b data-alta-price>Enter your size</b> <s class="was" data-alta-list hidden></s></p>
+          <p class="big-price"><b data-alta-price><span>Enter your size to see the price</span></b> <s class="was" data-alta-list hidden></s></p>
           <p class="price-note">{{ off }}% off Alta's list price. Price includes the options you pick below.</p>
 
           <label>{{ ap.material_label }}
@@ -43,14 +36,14 @@
               {% for grp, mats in ap.materials | groupby("group") %}<optgroup label="{{ grp }}">{% for m in mats %}<option value="{{ m.id }}">{{ m.label }}</option>{% endfor %}</optgroup>{% endfor %}
             </select>
           </label>
-          <label data-alta-color-pick>Color <select data-alta-color></select></label>
-          <label data-alta-color-text hidden>Color <span class="price-note">(optional)</span>
+          <label data-alta-color-pick{% if nocolors %} hidden{% endif %}>Color <select data-alta-color></select></label>
+          <label data-alta-color-text{% if not nocolors %} hidden{% endif %}>Color <span class="price-note">(optional)</span>
             <input type="text" maxlength="40" data-alta-color-free placeholder="A color from Alta's sample book, or leave blank">
           </label>
-          {% if ap.color_note %}<p class="price-note" data-alta-color-text hidden>See the vanes in our showroom, or leave the color blank and we'll help you choose when we call.</p>{% endif %}
+          {% if ap.color_note %}<p class="price-note" data-alta-color-text{% if not nocolors %} hidden{% endif %}>See the vanes in our showroom, or leave the color blank and we'll help you choose when we call.</p>{% endif %}
 
           <fieldset class="alta-size">
-            <legend>Size, in inches</legend>
+            <legend>Size, in inches <a class="measure-link" href="#measure">How to measure</a></legend>
             <div class="alta-dim"><label>Width <input type="number" inputmode="numeric" min="{{ ap.min_w }}" step="1" data-alta-w></label>
               <select data-alta-w8 aria-label="Width eighths">{% for e in range(0, 8) %}<option value="{{ e }}">{{ ["0", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e] }}</option>{% endfor %}</select></div>
             <div class="alta-dim"><label>Height <input type="number" inputmode="numeric" min="{{ ap.min_h }}" step="1" data-alta-h></label>
@@ -77,7 +70,8 @@
           <p class="cart-added" data-alta-added hidden>Added. <a href="/cart/">View cart</a>, or change the size and add another window.</p>
           <ul class="perks">
             <li>We call to confirm your measurements before we order. Nothing is made until you confirm.</li>
-            <li>Pick up at our store, have us install it near Dubuque, or ship it to you</li>
+            <li>Pick it up at our store, or have Alta ship it to you for {{ shop.alta.ship_each | money }} per {{ ap.kind }}</li>
+            <li>Easy to put up yourself. Brackets, screws, and Alta's instructions are in the box.</li>
             <li>Made to order by Alta. Custom sizes can't be returned once they're made.</li>
           </ul>
         </div>
@@ -87,6 +81,44 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="measure">
+  <div class="container narrow prose measure-guide">
+    <h2>How to measure for {{ ap.name | lower }}</h2>
+    <p>Your {{ ap.kind }}s are made to the exact sizes you enter, so take a few minutes to measure carefully. We call to go over your measurements before we order, and you're welcome to call us first with any questions at <a href="{{ site.phone_href }}">{{ site.phone }}</a>.</p>
+
+    <h3>Before you start</h3>
+    <ul>
+      <li>Use a steel tape measure. Cloth tapes stretch.</li>
+      <li>Measure to the nearest ⅛ inch, and measure the width first, then the height.</li>
+      <li>Measure every window, even ones that look the same. Windows that look alike are often a little different.</li>
+      <li>Write down each window's measurements with a room name, like "Kitchen left", and enter that name when you order.</li>
+      <li>Don't subtract anything for a good fit. Enter the measurements exactly, and Alta makes the small adjustments for the mount you choose.</li>
+    </ul>
+
+    <h3>Inside or outside mount?</h3>
+    <p><b>Inside mount</b> puts the {{ ap.kind }} inside the window frame, for a clean, built-in look. The frame needs to be deep enough: {{ ap.depth }}</p>
+    <p><b>Outside mount</b> hangs the {{ ap.kind }} on the wall or trim above the window and covers the whole opening. It's the better choice when the frame is too shallow, the window isn't square, or you want to block more light around the edges.</p>
+
+    <h3>Inside mount</h3>
+    <ol>
+      <li><b>Check the depth</b> of the frame, from the front edge to the glass or to anything in the way, like a crank handle or lock. See the depth needed above.</li>
+      <li><b>Width.</b> Measure inside the frame from side to side at the top, the middle, and the bottom. Enter the <b>narrowest</b> of the three. If it falls between eighths, round <b>down</b>.</li>
+      <li><b>Height.</b> Measure from the inside top of the frame down to the sill at the left, the center, and the right. Enter the <b>{{ ap.height_rule }}</b> of the three.{% if ap.height_rule == "shortest" %} Vertical blinds hang straight down, so the shortest height keeps the vanes from dragging.{% endif %}</li>
+      <li><b>Check it's square.</b> Measure both diagonals, corner to corner. If they differ by more than about ¼ inch, an outside mount may fit better. Tell us when we call and we'll help you decide.</li>
+    </ol>
+
+    <h3>Outside mount</h3>
+    <ol>
+      <li><b>Width.</b> Measure the width of the area you want to cover. Add at least 2 inches on each side of the opening (3 inches blocks more light), so add 4 to 6 inches to the opening's width.</li>
+      <li><b>Height.</b> Decide where the headrail will go, usually 2 to 3 inches above the opening, with about 1½ inches of flat wall or trim for the brackets. Measure from there down to where you want the {{ ap.kind }} to end{% if ap.slug == "alta-vertical-blinds" %}. For a sliding door, end it just above the floor so the vanes clear the carpet{% else %}, at least 2 inches below the opening or to the sill{% endif %}.</li>
+      <li>Enter these measurements as they are. Alta makes outside mounts to the exact size you order.</li>
+    </ol>
+
+    <h3>Putting it up</h3>
+    <p>Each {{ ap.kind }} comes with its mounting brackets, screws, and Alta's step-by-step instructions. You'll need a drill, a screwdriver, a pencil, and a level. If you get stuck, call us and we'll talk you through it.</p>
   </div>
 </section>
 <script type="application/json" id="alta-data">{{ ap | altaPageData(alta, shop) | dump | safe }}</script>
