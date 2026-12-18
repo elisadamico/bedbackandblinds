@@ -113,6 +113,31 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("boxedShip", (products) => products.filter((p) => p.ship_free && p.boxed));
   eleventyConfig.addFilter("mattressesOnly", (products) => products.filter((p) => p.section !== "bedding"));
   eleventyConfig.addFilter("inCollection", (products, c) => products.filter((p) => p.collection === c));
+  // Everything the site search looks through, built to /search-index.json and loaded by /search/.
+  // t title, b brand or kind, u address, i photo, p price, f "From" price, k extra words to match.
+  eleventyConfig.addFilter("searchIndex", (products, furniture, fprices, pages) => {
+    const clean = (x) => String(x || "").replace(/[®™]/g, "");
+    const out = [];
+    for (const p of products) {
+      const sz = maloufSizes[p.slug];
+      out.push({ t: p.name, b: clean(p.brand), y: p.type, u: `/${p.section || "mattresses"}/${p.slug}/`, i: p.images && p.images[0],
+        p: sz ? sz.min : p.price, f: !!(sz || p.size_prices || p.price_from),
+        k: [p.collection, p.type, p.feel, p.section || "mattress", p.sku, p.price_label,
+          ...(sz ? sz.sizes : []), ...(sz && sz.options ? sz.options : []), ...(p.size_prices || []).map((r) => r.size)].map(clean).join(" ") });
+    }
+    for (const f of furniture.items) {
+      const fp = fprices[f.sku];
+      out.push({ t: f.name, b: "Coaster", y: f.type, u: `/furniture/item/${f.slug}/`, i: f.image, p: fp ? fp.price : null,
+        k: [f.full_name, f.type, f.collection, f.cat_title, f.room_title, f.material, (f.color_family || []).join(" "), f.sku, "furniture"].map(clean).join(" ") });
+    }
+    for (const pg of pages) {
+      const u = pg.url;
+      if (!u || !pg.data.title || /^\/(furniture\/item|mattresses|bedding)\/./.test(u) || /cart|thanks|404/.test(u)) continue;
+      out.push({ t: pg.data.title, b: "Page", u, k: clean(pg.data.description) });
+    }
+    return out;
+  });
+
   eleventyConfig.addFilter("productUrl", (p) => `/${p.section || "mattresses"}/${p.slug}/`);
   eleventyConfig.addFilter("byBrand", (products, brand) => products.filter((p) => p.brand === brand));
   eleventyConfig.addFilter("bySlugs", (products, slugs) => slugs.map((s) => products.find((p) => p.slug === s)).filter(Boolean));

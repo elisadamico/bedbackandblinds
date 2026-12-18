@@ -456,3 +456,23 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .card-pick { display: flex; flex-direction: column; gap: 0.4rem; width: 100%; }
 .card-pick select { width: 100%; padding: 0.4rem 0.5rem; font: inherit; font-size: 0.95rem; border: 1px solid #c9ccd1; border-radius: 6px; background: #fff; }
 .card-pick-msg { margin: 0; font-size: 0.88rem; color: #b3261e; }
+
+/* Site search: the box in the header and the /search/ page */
+.nav-list .nav-search form { display: flex; align-items: center; margin-left: 0.5rem; border: 1px solid #c9ccd1; border-radius: 999px; background: #fff; overflow: hidden; }
+.nav-list .nav-search input { border: 0; outline: 0; padding: 0.4rem 0.2rem 0.4rem 0.85rem; width: 8.5rem; font: inherit; font-size: 0.95rem; background: transparent; }
+.nav-list .nav-search button { border: 0; background: transparent; padding: 0.35rem 0.7rem 0.35rem 0.4rem; color: var(--cyan-dark); cursor: pointer; display: flex; }
+.nav-list .nav-search form:focus-within { border-color: var(--cyan-dark); box-shadow: 0 0 0 2px rgba(0,0,0,0.05); }
+@media (max-width: 960px) { .nav-list .nav-search { padding-top: 0.75rem; } .nav-list .nav-search form { margin: 0; } .nav-list .nav-search input { width: 100%; } }
+.search-form { display: flex; gap: 0.5rem; max-width: 40rem; margin-bottom: 1rem; }
+.search-form input { flex: 1; padding: 0.65rem 0.9rem; font: inherit; border: 1px solid #c9ccd1; border-radius: 6px; }
+.search-status { color: #555; margin-bottom: 1rem; }
+.search-pages { list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.search-pages a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid var(--cyan-dark); border-radius: 999px; color: var(--cyan-dark); text-decoration: none; }
+.search-more { text-align: center; margin-top: 1.5rem; }
+/* Between phone and wide screens there isn't room for the box: show just the magnifier, which opens /search/. */
+.logo { min-width: 170px; }
+@media (min-width: 961px) and (max-width: 1360px) {
+  .nav-list .nav-search input { display: none; }
+  .nav-list .nav-search form { border-color: transparent; margin-left: 0; }
+  .nav-list .nav-search button { padding: 0.4rem; }
+}

@@ -1,0 +1,5 @@
+---
+permalink: /search-index.json
+eleventyExcludeFromCollections: true
+---
+{{ products | searchIndex(furniture, furniture_prices, collections.all) | dump | safe }}

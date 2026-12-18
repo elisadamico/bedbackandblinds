@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: Search
+heading: Search
+description: Search mattresses, bedding, furniture, and window treatments at Bed Back & Blinds.
+eleventyExcludeFromCollections: true
+---
+<section class="section">
+  <div class="container" data-search-page>
+    <form class="search-form" action="/search/" role="search">
+      <input type="search" name="q" placeholder="Search mattresses, bedding, furniture, blinds…" aria-label="Search" data-search-input autocomplete="off">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <p class="search-status" data-search-status aria-live="polite"></p>
+    <ul class="search-pages" data-search-pages hidden></ul>
+    <div class="product-grid" data-search-results></div>
+    <p class="search-more"><button class="btn btn-outline" type="button" data-search-more hidden>Show more</button></p>
+    <noscript><p>Search needs JavaScript. You can browse <a href="/mattresses/">mattresses</a>, <a href="/furniture/">furniture</a>, and <a href="/window-treatments/">window treatments</a>, or <a href="/contact/">contact us</a>.</p></noscript>
+  </div>
+</section>
+<script src="/assets/js/search.js?v={{ build }}" defer></script>
