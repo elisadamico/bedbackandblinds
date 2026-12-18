@@ -86,6 +86,7 @@ fab_names = {m.group(2): m.group(1).strip().rstrip("*")
 colors = {}
 for m in re.finditer(r"\b(H[A-Z]?\d+R?|HF\d+|HP\d+)\s{2,}(\d{3,4})\*?\s{2,}([A-Z][A-Za-z'\-/&. ]+?)\*?\s{2,}\d{3}\b", hc):
     c = m.group(3).strip()
+    c = {"Piccadily": "Piccadilly"}.get(c, c)  # typo in Alta's guide (H29); H28 and H39 spell it right
     if c not in colors.setdefault(m.group(1), []): colors[m.group(1)].append(c)
 
 def honeycomb_label(raw):
