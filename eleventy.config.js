@@ -154,7 +154,7 @@ export default function (eleventyConfig) {
       out.push(`<item>
 <g:id>${esc(ap.slug)}</g:id>
 <g:title>${esc(plain(title).slice(0, 150))}</g:title>
-<g:description>${esc(plain(`${ap.blurb} Made to measure: the price shown is for a ${W}" x ${H}" inside-mount ${ap.kind} in ${m.label}, ${c}. Enter your own size on our site to see your price. ${Math.round(altaCat.discount * 100)}% off Alta's list price. We call to confirm your measurements before anything is made.`).slice(0, 4900))}</g:description>
+<g:description>${esc(plain(`${ap.blurb} Made to measure: the price shown is for a ${W}" x ${H}" inside-mount ${ap.kind} in ${m.label}, ${c}. Enter your own size on our site to see your price. We call to confirm your measurements before anything is made.`).slice(0, 4900))}</g:description>
 <g:link>${esc(site.url + altaCat.base + ap.slug + "/?v=" + encodeURIComponent(id))}</g:link>
 <g:image_link>${esc(site.url + ap.image)}</g:image_link>
 <g:availability>in_stock</g:availability>
