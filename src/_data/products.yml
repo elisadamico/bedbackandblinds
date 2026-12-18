@@ -3,26 +3,29 @@
 # and put its photos in src/assets/img/products/. Prices are for a Queen size.
 # The slug becomes the page address, so keep it lowercase with hyphens and no spaces.
 
-# Golden Elegance prices come from the 2026 Sealy price sheets (effective Jul 9, 2026). Stately had no sheet.
-- slug: sealy-golden-elegance-stately
-  name: "Golden Elegance Stately"
-  brand: "Sealy®"
-  brand_page: /sealy/
-  collection: "Golden Elegance"
-  type: mattress
-  feel: Firm
-  price: 499
-  price_label: "Queen mattress"
-  images:
-    - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-silo-threequarter-feb2023-5x7-090623133843344636-1024x1024.jpg
-    - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-silo-threequarter-feb2023-10-5-190523121623938050-1024x1024.jpg
-    - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-silo-topdown-feb2023-5x7-090623133843689413-1024x1024.jpg
-    - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-styledroom-headon-feb2023-5x7-090623133845182052-1024x1024.jpg
-    - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-styledroom-threequarter-feb2023-5x7-090623133846439312-1024x1024.jpg
-  features:
-    - "Comfort and Support: Precisely engineered open coils and layers of Sealy® gel foams respond to your movement to deliver comfort and foundational support for a firm feel throughout the night."
-    - "Durable Cover: A durable, soft knit-fabric cover helps keep your mattress protected."
-    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+# Golden Elegance prices come from the 2026 Sealy price sheets (effective Jul 9, 2026). Stately and Featherton Soft had no sheet (taken down below).
+# TAKEN DOWN Dec 17, 2026: the only price is the Queen from the 2024 Sealy list, and there is no
+# 2026 Sealy sheet with other sizes (sealy.com doesn't list it either; it may be discontinued).
+# Ask the Sealy rep for a 2026 sheet. To put it back, delete the '# ' at the start of each line below.
+# - slug: sealy-golden-elegance-stately
+#   name: "Golden Elegance Stately"
+#   brand: "Sealy®"
+#   brand_page: /sealy/
+#   collection: "Golden Elegance"
+#   type: mattress
+#   feel: Firm
+#   price: 499
+#   price_label: "Queen mattress"
+#   images:
+#     - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-silo-threequarter-feb2023-5x7-090623133843344636-1024x1024.jpg
+#     - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-silo-threequarter-feb2023-10-5-190523121623938050-1024x1024.jpg
+#     - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-silo-topdown-feb2023-5x7-090623133843689413-1024x1024.jpg
+#     - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-styledroom-headon-feb2023-5x7-090623133845182052-1024x1024.jpg
+#     - /assets/img/products/goldenelegance-b2-spring-tt-f-queen-flat-styledroom-threequarter-feb2023-5x7-090623133846439312-1024x1024.jpg
+#   features:
+#     - "Comfort and Support: Precisely engineered open coils and layers of Sealy® gel foams respond to your movement to deliver comfort and foundational support for a firm feel throughout the night."
+#     - "Durable Cover: A durable, soft knit-fabric cover helps keep your mattress protected."
+#     - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
 
 - slug: sealy-golden-elegance-featherton-hybrid
   name: "Golden Elegance Featherton Hybrid"
@@ -88,26 +91,29 @@
     - "SealyStability™ Coil: Precision-engineered coils offer deep support and reduce motion transfer across the mattress."
     - "StableEdge™ Pro System: A reinforced edge system that increases the usable sleeping area and provides a solid edge for sitting."
 
-- slug: sealy-golden-elegance-featherton
-  name: "Golden Elegance Featherton Soft"
-  brand: "Sealy®"
-  brand_page: /sealy/
-  collection: "Golden Elegance"
-  type: mattress
-  feel: Soft
-  price: 699
-  price_label: "Queen mattress"
-  images:
-    - /assets/img/products/frurakzkaxaf.jpg
-    - /assets/img/products/froixroqszyb.jpg
-    - /assets/img/products/frdsmewyjacg-1.jpg
-    - /assets/img/products/frzdnyqlvhgq.jpg
-    - /assets/img/products/frxemkemyllu.jpg
-    - /assets/img/products/frrzhdsljhek.jpg
-    - /assets/img/products/frntipcprmlb.jpg
-    - /assets/img/products/frdsmewyjacg.jpg
-  features:
-    - "This innerspring mattress features cushioning comfort, thanks to a balance of our SealyComfort™ and SealySupport™ Gel Foams. The upgraded innerspring system reinforced with our SolidEdge™ foam border delivers soft support across the entire mattress, and the moisture-wicking, antibacterial cover helps keep you comfortable."
+# TAKEN DOWN Dec 17, 2026: the only price is the Queen from the 2024 Sealy list, and there is no
+# 2026 Sealy sheet with other sizes (sealy.com doesn't list it either; it may be discontinued).
+# Ask the Sealy rep for a 2026 sheet. To put it back, delete the '# ' at the start of each line below.
+# - slug: sealy-golden-elegance-featherton
+#   name: "Golden Elegance Featherton Soft"
+#   brand: "Sealy®"
+#   brand_page: /sealy/
+#   collection: "Golden Elegance"
+#   type: mattress
+#   feel: Soft
+#   price: 699
+#   price_label: "Queen mattress"
+#   images:
+#     - /assets/img/products/frurakzkaxaf.jpg
+#     - /assets/img/products/froixroqszyb.jpg
+#     - /assets/img/products/frdsmewyjacg-1.jpg
+#     - /assets/img/products/frzdnyqlvhgq.jpg
+#     - /assets/img/products/frxemkemyllu.jpg
+#     - /assets/img/products/frrzhdsljhek.jpg
+#     - /assets/img/products/frntipcprmlb.jpg
+#     - /assets/img/products/frdsmewyjacg.jpg
+#   features:
+#     - "This innerspring mattress features cushioning comfort, thanks to a balance of our SealyComfort™ and SealySupport™ Gel Foams. The upgraded innerspring system reinforced with our SolidEdge™ foam border delivers soft support across the entire mattress, and the moisture-wicking, antibacterial cover helps keep you comfortable."
 
 - slug: sealy-golden-elegance-featherton-euro-pillow-top
   name: "Golden Elegance Featherton Euro Pillow Top"
