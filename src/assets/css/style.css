@@ -496,3 +496,10 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .measure-guide h3 { font-size: 1.15rem; margin-top: 1.5rem; }
 .assembly-note { font-size: 0.95rem; margin: 0.75rem 0 0; }
 .samples-note { font-size: 0.95rem; margin: 0.6rem 0 0; }
+
+/* Alta color swatches */
+.alta-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:.5rem;margin:.5rem 0 .25rem}
+.alta-swatches button{background:none;border:2px solid transparent;border-radius:8px;padding:3px;cursor:pointer;font:inherit;font-size:.72rem;line-height:1.2;color:inherit;text-align:center}
+.alta-swatches button:hover{border-color:var(--line)}
+.alta-swatches button[aria-pressed="true"]{border-color:var(--cyan-dark)}
+.alta-swatches img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:5px;margin-bottom:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}

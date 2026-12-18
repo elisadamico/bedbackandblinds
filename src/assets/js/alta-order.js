@@ -20,9 +20,27 @@ document.addEventListener("DOMContentLoaded", function () {
     q("[data-alta-color-pick]").hidden = !has;
     box.querySelectorAll("[data-alta-color-text]").forEach(function (el) { el.hidden = has; });
     colorSel.innerHTML = '<option value="">Choose a color</option>' + m.colors.map(function (c) { return "<option>" + c + "</option>"; }).join("");
+    // Swatch pictures, where we have them: clicking one picks that color in the menu.
+    var sw = m.swatches || {};
+    swatches.innerHTML = m.colors.filter(function (c) { return sw[c]; }).map(function (c) {
+      return '<button type="button" data-color="' + c + '" title="' + c + '" aria-label="' + c + '"><img src="' + sw[c] + '" alt="" width="56" height="56" loading="lazy"><span>' + c + "</span></button>";
+    }).join("");
+    swatches.hidden = !swatches.children.length;
+    markSwatch();
     var g = alta.grids[m.grid];
     range.textContent = "Made up to " + g.w[g.w.length - 1] + '" wide and ' + g.h[g.h.length - 1] + '" tall (the widest sizes are not made in every height). Smallest: ' + p.min_w + '" x ' + p.min_h + '".';
   }
+  var swatches = q("[data-alta-swatches]");
+  function markSwatch() {
+    swatches.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.color === colorSel.value); });
+  }
+  swatches.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    colorSel.value = b.dataset.color;
+    colorSel.dispatchEvent(new Event("change", { bubbles: true }));
+  });
+  colorSel.addEventListener("change", markSwatch);
   function id() {
     var m = material();
     var color = m.colors.length ? colorSel.value : window.altaClean(colorFree.value, 40);

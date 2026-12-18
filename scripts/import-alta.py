@@ -121,15 +121,17 @@ faux = [
 ]
 
 # --- Vertical blinds: vane collections by price grid. Colors were read from Alta's website
-# (scripts/alta_vertical_colors.json), since the dealer guides don't list them. ---
+# (scripts/alta_vertical_colors.json), since the dealer guides don't list them. The swatch
+# pictures in src/assets/img/alta/vertical/ were cut from a PDF of Alta's vertical blinds page. ---
 import os
-vcolors = json.load(open(os.path.join(os.path.dirname(__file__), "alta_vertical_colors.json")))["colors"]
+_vc = json.load(open(os.path.join(os.path.dirname(__file__), "alta_vertical_colors.json")))
+vcolors, vswatches = _vc["colors"], _vc.get("swatches", {})
 vertical = []
 for n in range(1, 9):
     code = f"AVB-{n}"
     for v in re.findall(r"•\s*([A-Za-z][A-Za-z .'-]*?)(?=\s*•|$)", names[code]):
         vid = re.sub(r"\W+", "-", v.strip().lower())
-        vertical.append({"id": vid, "label": v.strip(), "group": f"Price group {n}", "grid": code, "colors": vcolors.get(vid, [])})
+        vertical.append({"id": vid, "label": v.strip(), "group": f"Price group {n}", "grid": code, "colors": vcolors.get(vid, []), "swatches": vswatches.get(vid, {})})
 
 products = [
     {"slug": "alta-faux-wood-blinds", "name": "Faux Wood Blinds", "image": "/assets/img/windows/alta-faux-wood-blinds-1.jpg",

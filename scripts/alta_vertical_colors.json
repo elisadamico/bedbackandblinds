@@ -225,5 +225,231 @@
    "Mohave",
    "Vintage"
   ]
+ },
+ "swatches": {
+  "apex": {
+   "White": "/assets/img/alta/vertical/apex-white.jpg",
+   "Gray": "/assets/img/alta/vertical/apex-gray.jpg",
+   "Snow": "/assets/img/alta/vertical/apex-snow.jpg",
+   "Eggshell": "/assets/img/alta/vertical/apex-eggshell.jpg",
+   "Sand": "/assets/img/alta/vertical/apex-sand.jpg",
+   "Smoke": "/assets/img/alta/vertical/apex-smoke.jpg",
+   "Ecru": "/assets/img/alta/vertical/apex-ecru.jpg"
+  },
+  "apex-s-curve": {
+   "Sand": "/assets/img/alta/vertical/apex-s-curve-sand.jpg",
+   "Gray": "/assets/img/alta/vertical/apex-s-curve-gray.jpg",
+   "Ecru": "/assets/img/alta/vertical/apex-s-curve-ecru.jpg",
+   "White": "/assets/img/alta/vertical/apex-s-curve-white.jpg",
+   "Smoke": "/assets/img/alta/vertical/apex-s-curve-smoke.jpg",
+   "Snow": "/assets/img/alta/vertical/apex-s-curve-snow.jpg",
+   "Eggshell": "/assets/img/alta/vertical/apex-s-curve-eggshell.jpg"
+  },
+  "apex-thin": {
+   "Sand": "/assets/img/alta/vertical/apex-thin-sand.jpg",
+   "Smoke": "/assets/img/alta/vertical/apex-thin-smoke.jpg",
+   "Ecru": "/assets/img/alta/vertical/apex-thin-ecru.jpg",
+   "White": "/assets/img/alta/vertical/apex-thin-white.jpg",
+   "Gray": "/assets/img/alta/vertical/apex-thin-gray.jpg",
+   "Snow": "/assets/img/alta/vertical/apex-thin-snow.jpg",
+   "Eggshell": "/assets/img/alta/vertical/apex-thin-eggshell.jpg"
+  },
+  "arches-lf": {
+   "Pearl": "/assets/img/alta/vertical/arches-lf-pearl.jpg",
+   "Tallow": "/assets/img/alta/vertical/arches-lf-tallow.jpg",
+   "Sesame": "/assets/img/alta/vertical/arches-lf-sesame.jpg",
+   "Taupe": "/assets/img/alta/vertical/arches-lf-taupe.jpg",
+   "Shadow": "/assets/img/alta/vertical/arches-lf-shadow.jpg"
+  },
+  "arches-rd": {
+   "Sesame": "/assets/img/alta/vertical/arches-rd-sesame.jpg",
+   "Taupe": "/assets/img/alta/vertical/arches-rd-taupe.jpg",
+   "Shadow": "/assets/img/alta/vertical/arches-rd-shadow.jpg",
+   "Pearl": "/assets/img/alta/vertical/arches-rd-pearl.jpg",
+   "Tallow": "/assets/img/alta/vertical/arches-rd-tallow.jpg"
+  },
+  "artisan": {
+   "Fallen Leaf": "/assets/img/alta/vertical/artisan-fallen-leaf.jpg",
+   "Bungalow": "/assets/img/alta/vertical/artisan-bungalow.jpg",
+   "Softer Tan": "/assets/img/alta/vertical/artisan-softer-tan.jpg",
+   "Amaretto": "/assets/img/alta/vertical/artisan-amaretto.jpg",
+   "Plateau": "/assets/img/alta/vertical/artisan-plateau.jpg"
+  },
+  "ashton-lf": {
+   "Shoreline": "/assets/img/alta/vertical/ashton-lf-shoreline.jpg",
+   "Froth": "/assets/img/alta/vertical/ashton-lf-froth.jpg",
+   "Sandy": "/assets/img/alta/vertical/ashton-lf-sandy.jpg",
+   "Coastal": "/assets/img/alta/vertical/ashton-lf-coastal.jpg",
+   "Fog": "/assets/img/alta/vertical/ashton-lf-fog.jpg",
+   "Sedona": "/assets/img/alta/vertical/ashton-lf-sedona.jpg"
+  },
+  "ashton-rd": {
+   "Sedona": "/assets/img/alta/vertical/ashton-rd-sedona.jpg",
+   "Coastal": "/assets/img/alta/vertical/ashton-rd-coastal.jpg",
+   "Froth": "/assets/img/alta/vertical/ashton-rd-froth.jpg",
+   "Shoreline": "/assets/img/alta/vertical/ashton-rd-shoreline.jpg",
+   "Sandy": "/assets/img/alta/vertical/ashton-rd-sandy.jpg",
+   "Fog": "/assets/img/alta/vertical/ashton-rd-fog.jpg"
+  },
+  "belize-bay-s-curve": {
+   "Sombrero": "/assets/img/alta/vertical/belize-bay-s-curve-sombrero.jpg",
+   "Veiled Sun": "/assets/img/alta/vertical/belize-bay-s-curve-veiled-sun.jpg",
+   "Caramel": "/assets/img/alta/vertical/belize-bay-s-curve-caramel.jpg",
+   "Rural": "/assets/img/alta/vertical/belize-bay-s-curve-rural.jpg",
+   "Cocoa Butter": "/assets/img/alta/vertical/belize-bay-s-curve-cocoa-butter.jpg",
+   "Fossil": "/assets/img/alta/vertical/belize-bay-s-curve-fossil.jpg"
+  },
+  "carleton": {
+   "Tumbleweed": "/assets/img/alta/vertical/carleton-tumbleweed.jpg",
+   "Snowcap": "/assets/img/alta/vertical/carleton-snowcap.jpg",
+   "Dunes": "/assets/img/alta/vertical/carleton-dunes.jpg",
+   "Storm": "/assets/img/alta/vertical/carleton-storm.jpg"
+  },
+  "cava": {
+   "Bark": "/assets/img/alta/vertical/cava-bark.jpg",
+   "Whitest White": "/assets/img/alta/vertical/cava-whitest-white.jpg",
+   "Distant Gray": "/assets/img/alta/vertical/cava-distant-gray.jpg",
+   "Mineral Ice": "/assets/img/alta/vertical/cava-mineral-ice.jpg",
+   "Veil": "/assets/img/alta/vertical/cava-veil.jpg"
+  },
+  "column": {
+   "Silver Gray": "/assets/img/alta/vertical/column-silver-gray.jpg",
+   "Sand": "/assets/img/alta/vertical/column-sand.jpg",
+   "Wheat": "/assets/img/alta/vertical/column-wheat.jpg",
+   "Warm White": "/assets/img/alta/vertical/column-warm-white.jpg"
+  },
+  "elegance": {
+   "Brushed Stainless": "/assets/img/alta/vertical/elegance-brushed-stainless.jpg",
+   "Bronzed": "/assets/img/alta/vertical/elegance-bronzed.jpg",
+   "White Satin": "/assets/img/alta/vertical/elegance-white-satin.jpg",
+   "Brushed Silver": "/assets/img/alta/vertical/elegance-brushed-silver.jpg",
+   "Brass": "/assets/img/alta/vertical/elegance-brass.jpg",
+   "Golden": "/assets/img/alta/vertical/elegance-golden.jpg",
+   "Dark Bronze": "/assets/img/alta/vertical/elegance-dark-bronze.jpg"
+  },
+  "environs": {
+   "Snow Capped": "/assets/img/alta/vertical/environs-snow-capped.jpg",
+   "Sandy Desert": "/assets/img/alta/vertical/environs-sandy-desert.jpg",
+   "River Flow": "/assets/img/alta/vertical/environs-river-flow.jpg",
+   "Coastal Fog": "/assets/img/alta/vertical/environs-coastal-fog.jpg",
+   "Glacier": "/assets/img/alta/vertical/environs-glacier.jpg"
+  },
+  "houndstooth-s-curve": {
+   "Eagle Rock": "/assets/img/alta/vertical/houndstooth-s-curve-eagle-rock.jpg",
+   "Antique": "/assets/img/alta/vertical/houndstooth-s-curve-antique.jpg",
+   "French White": "/assets/img/alta/vertical/houndstooth-s-curve-french-white.jpg",
+   "Stardust": "/assets/img/alta/vertical/houndstooth-s-curve-stardust.jpg",
+   "Coffeehouse": "/assets/img/alta/vertical/houndstooth-s-curve-coffeehouse.jpg"
+  },
+  "la-palma": {
+   "Powder": "/assets/img/alta/vertical/la-palma-powder.jpg",
+   "Creamy": "/assets/img/alta/vertical/la-palma-creamy.jpg",
+   "Porcelain": "/assets/img/alta/vertical/la-palma-porcelain.jpg"
+  },
+  "miramar": {
+   "Sourdough": "/assets/img/alta/vertical/miramar-sourdough.jpg",
+   "Silver Chalice": "/assets/img/alta/vertical/miramar-silver-chalice.jpg",
+   "Candelabra": "/assets/img/alta/vertical/miramar-candelabra.jpg",
+   "Toasted Wheat": "/assets/img/alta/vertical/miramar-toasted-wheat.jpg",
+   "Buttercream": "/assets/img/alta/vertical/miramar-buttercream.jpg"
+  },
+  "oakwood": {
+   "Swan": "/assets/img/alta/vertical/oakwood-swan.jpg",
+   "Cadet": "/assets/img/alta/vertical/oakwood-cadet.jpg",
+   "Pearled": "/assets/img/alta/vertical/oakwood-pearled.jpg",
+   "Blanched": "/assets/img/alta/vertical/oakwood-blanched.jpg"
+  },
+  "origins-s-curve": {
+   "Buttery Tan": "/assets/img/alta/vertical/origins-s-curve-buttery-tan.jpg",
+   "Wheat": "/assets/img/alta/vertical/origins-s-curve-wheat.jpg",
+   "Sable": "/assets/img/alta/vertical/origins-s-curve-sable.jpg",
+   "White Frosting": "/assets/img/alta/vertical/origins-s-curve-white-frosting.jpg"
+  },
+  "ridge-s-curve": {
+   "Navajo": "/assets/img/alta/vertical/ridge-s-curve-navajo.jpg",
+   "Rose": "/assets/img/alta/vertical/ridge-s-curve-rose.jpg",
+   "Bistre": "/assets/img/alta/vertical/ridge-s-curve-bistre.jpg",
+   "White Ice": "/assets/img/alta/vertical/ridge-s-curve-white-ice.jpg",
+   "Denim": "/assets/img/alta/vertical/ridge-s-curve-denim.jpg"
+  },
+  "san-simeon": {
+   "Sand Dollar": "/assets/img/alta/vertical/san-simeon-sand-dollar.jpg",
+   "Storm Gray": "/assets/img/alta/vertical/san-simeon-storm-gray.jpg",
+   "Sand Bar": "/assets/img/alta/vertical/san-simeon-sand-bar.jpg",
+   "Light Tower": "/assets/img/alta/vertical/san-simeon-light-tower.jpg",
+   "Mist": "/assets/img/alta/vertical/san-simeon-mist.jpg",
+   "Sea Salt": "/assets/img/alta/vertical/san-simeon-sea-salt.jpg"
+  },
+  "stucco": {
+   "White Desert": "/assets/img/alta/vertical/stucco-white-desert.jpg",
+   "Seashell": "/assets/img/alta/vertical/stucco-seashell.jpg",
+   "Chalk White": "/assets/img/alta/vertical/stucco-chalk-white.jpg",
+   "Cornsilk": "/assets/img/alta/vertical/stucco-cornsilk.jpg",
+   "Chiffon": "/assets/img/alta/vertical/stucco-chiffon.jpg"
+  },
+  "sublime": {
+   "Creamy Linen": "/assets/img/alta/vertical/sublime-creamy-linen.jpg",
+   "Light Tan": "/assets/img/alta/vertical/sublime-light-tan.jpg",
+   "Gray": "/assets/img/alta/vertical/sublime-gray.jpg",
+   "Silken": "/assets/img/alta/vertical/sublime-silken.jpg"
+  },
+  "summer-day": {
+   "Skipping Stones": "/assets/img/alta/vertical/summer-day-skipping-stones.jpg",
+   "Tidepool": "/assets/img/alta/vertical/summer-day-tidepool.jpg",
+   "Glade": "/assets/img/alta/vertical/summer-day-glade.jpg",
+   "Sunburst": "/assets/img/alta/vertical/summer-day-sunburst.jpg"
+  },
+  "symmetry-s-curve": {
+   "Paper Beige": "/assets/img/alta/vertical/symmetry-s-curve-paper-beige.jpg",
+   "Whipped Cream": "/assets/img/alta/vertical/symmetry-s-curve-whipped-cream.jpg",
+   "White Linen": "/assets/img/alta/vertical/symmetry-s-curve-white-linen.jpg",
+   "Cinder": "/assets/img/alta/vertical/symmetry-s-curve-cinder.jpg",
+   "Cheshire": "/assets/img/alta/vertical/symmetry-s-curve-cheshire.jpg"
+  },
+  "terra-bella": {
+   "Beige": "/assets/img/alta/vertical/terra-bella-beige.jpg",
+   "Bone": "/assets/img/alta/vertical/terra-bella-bone.jpg",
+   "Birch": "/assets/img/alta/vertical/terra-bella-birch.jpg",
+   "Brown": "/assets/img/alta/vertical/terra-bella-brown.jpg"
+  },
+  "trellis-s-curve": {
+   "Dover White": "/assets/img/alta/vertical/trellis-s-curve-dover-white.jpg",
+   "White Wisp": "/assets/img/alta/vertical/trellis-s-curve-white-wisp.jpg",
+   "Sand Dollar": "/assets/img/alta/vertical/trellis-s-curve-sand-dollar.jpg",
+   "Bisque": "/assets/img/alta/vertical/trellis-s-curve-bisque.jpg",
+   "Mocha": "/assets/img/alta/vertical/trellis-s-curve-mocha.jpg"
+  },
+  "ultimate": {
+   "Dunes": "/assets/img/alta/vertical/ultimate-dunes.jpg",
+   "Simply Gray": "/assets/img/alta/vertical/ultimate-simply-gray.jpg",
+   "Snow": "/assets/img/alta/vertical/ultimate-snow.jpg",
+   "Ivory": "/assets/img/alta/vertical/ultimate-ivory.jpg"
+  },
+  "venture": {
+   "Cream": "/assets/img/alta/vertical/venture-cream.jpg",
+   "Almond": "/assets/img/alta/vertical/venture-almond.jpg",
+   "Soft Gray": "/assets/img/alta/vertical/venture-soft-gray.jpg",
+   "Mood Gray": "/assets/img/alta/vertical/venture-mood-gray.jpg",
+   "Tan": "/assets/img/alta/vertical/venture-tan.jpg"
+  },
+  "windfall-s-curve": {
+   "Oatmeal": "/assets/img/alta/vertical/windfall-s-curve-oatmeal.jpg",
+   "Chocolate": "/assets/img/alta/vertical/windfall-s-curve-chocolate.jpg",
+   "Creamy Coffee": "/assets/img/alta/vertical/windfall-s-curve-creamy-coffee.jpg",
+   "Rainwater": "/assets/img/alta/vertical/windfall-s-curve-rainwater.jpg",
+   "Falling Snow": "/assets/img/alta/vertical/windfall-s-curve-falling-snow.jpg",
+   "Cottonball": "/assets/img/alta/vertical/windfall-s-curve-cottonball.jpg"
+  },
+  "wood-textures": {
+   "White Sand": "/assets/img/alta/vertical/wood-textures-white-sand.jpg",
+   "Warm Sand": "/assets/img/alta/vertical/wood-textures-warm-sand.jpg"
+  },
+  "wood-tones": {
+   "Fruitwood": "/assets/img/alta/vertical/wood-tones-fruitwood.jpg",
+   "Harvest": "/assets/img/alta/vertical/wood-tones-harvest.jpg",
+   "Metropolis": "/assets/img/alta/vertical/wood-tones-metropolis.jpg",
+   "Mohave": "/assets/img/alta/vertical/wood-tones-mohave.jpg",
+   "Vintage": "/assets/img/alta/vertical/wood-tones-vintage.jpg"
+  }
  }
 }
