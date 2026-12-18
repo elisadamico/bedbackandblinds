@@ -247,3 +247,27 @@ document.querySelectorAll("[data-size-prices]").forEach(function (sel) {
   update();
 });
 
+
+// Links from Google Shopping carry ?v=<cart id>: open the page on that size or SKU so the price matches.
+(function () {
+  var v = new URLSearchParams(location.search).get("v");
+  if (!v) return;
+  var pick = document.querySelector("[data-size-pick]");
+  if (pick) {
+    var sku = v.split("|")[1];
+    var hit = JSON.parse(pick.getAttribute("data-variants")).filter(function (x) { return x.sku === sku; })[0];
+    if (hit) {
+      var s = pick.querySelector("[data-pick-size]"), o = pick.querySelector("[data-pick-option]");
+      s.value = hit.size; if (o) o.value = hit.option;
+      s.dispatchEvent(new Event("change"));
+      if (o) o.dispatchEvent(new Event("change"));
+    }
+    return;
+  }
+  document.querySelectorAll("select[data-cart-size]").forEach(function (sel) {
+    if (Array.prototype.some.call(sel.options, function (o) { return o.value === v; })) {
+      sel.value = v;
+      sel.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+  });
+})();

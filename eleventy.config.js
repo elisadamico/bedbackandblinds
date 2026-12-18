@@ -95,6 +95,50 @@ export default function (eleventyConfig) {
     return { ...settings, zips, items, ...(altaCat && { alta: altaCat }) };
   });
 
+  // Google Merchant Center product feed (/google-feed.xml): everything in the cart catalog that
+  // ships (Tempur-Pedic and Malouf). Links carry ?v=<cart id> so the page opens on that size and
+  // shows the same price as the feed. Pickup-only items and made-to-measure Alta blinds are left out.
+  eleventyConfig.addFilter("googleFeed", (cat, products, site, shop) => {
+    const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const plain = (t) => String(t).replace(/[®™]/g, "").replace(/\s+/g, " ").trim();
+    const money = (n) => n.toFixed(2) + " USD";
+    const today = new Date().toISOString().slice(0, 10);
+    const bySlug = Object.fromEntries(products.map((p) => [p.slug, p]));
+    const out = [];
+    for (const [id, it] of Object.entries(cat.items)) {
+      if (!it.ship || !id.startsWith("p:")) continue;
+      const p = bySlug[id.slice(2).split(/[|:]/)[0]];
+      if (!p) continue;
+      const title = plain(it.name.replace(/ \(.*SKU [A-Za-z0-9-]+\)$/, ""));
+      const sku = (id.match(/\|(.+)$/) || [])[1] || p.sku;
+      const bedding = p.section === "bedding";
+      const shipFee = it.ship === "parcel" && it.price <= shop.parcel.free_over ? shop.parcel.fee : 0;
+      const pr = it.promo && it.promo.end >= today ? it.promo : null;
+      out.push(`<item>
+<g:id>${esc(sku && id.includes("|") ? sku : id.slice(2).replace(/[^A-Za-z0-9_-]/g, "_").slice(0, 50))}</g:id>
+<g:title>${esc(title.slice(0, 150))}</g:title>
+<g:description>${esc(plain([title + "."].concat(p.features || []).join(" ")).slice(0, 4900))}</g:description>
+<g:link>${esc(site.url + it.url + "?v=" + encodeURIComponent(id))}</g:link>
+<g:image_link>${esc(site.url + it.image)}</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:price>${money(it.price)}</g:price>${pr ? `
+<g:sale_price>${money(it.price - pr.off)}</g:sale_price>
+<g:sale_price_effective_date>${pr.start}T00:00-06:00/${pr.end}T23:59-06:00</g:sale_price_effective_date>` : ""}
+<g:brand>${esc(plain(p.brand))}</g:brand>${sku ? `
+<g:mpn>${esc(sku)}</g:mpn>` : `
+<g:identifier_exists>no</g:identifier_exists>`}
+<g:google_product_category>${bedding ? "Home &amp; Garden &gt; Linens &amp; Bedding &gt; Bedding" : "Furniture &gt; Beds &amp; Accessories &gt; Mattresses"}</g:google_product_category>
+<g:shipping><g:country>US</g:country><g:price>${money(shipFee)}</g:price></g:shipping>
+</item>`);
+    }
+    return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel>
+<title>Bed Back &amp; Blinds</title><link>${site.url}</link><description>Products from Bed Back &amp; Blinds, Dubuque, Iowa</description>
+${out.join("\n")}
+</channel></rss>`;
+  });
+
   // Furniture sale percent off, rounded down so it never overstates the savings.
   // Whether a { start, end } date range includes the day the site is built (site.js checks again in the browser).
   // "2026-12-01" -> "December 1"
