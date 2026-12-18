@@ -514,8 +514,3 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .promo-text b{font-family:var(--font-head);font-weight:400;font-size:1.3rem;color:var(--ink)}
 .promo-inner .btn{flex:none}
 @media (max-width:700px){.promo-inner{flex-wrap:wrap}.promo-inner img{display:none}.promo-inner .btn{width:100%;text-align:center}}
-
-/* Header: Shop blinds pill, next to the cart */
-.nav-list .nav-shop a { border: 2px solid var(--cyan-dark); background: var(--cyan-dark); color: #fff; border-radius: 999px; padding: 0.4rem 0.9rem; margin-left: 0.5rem; font-weight: 700; white-space: nowrap; }
-.nav-list .nav-shop a:hover { background: #fff; color: var(--cyan-dark); }
-@media (max-width: 960px) { .nav-list .nav-shop { padding-top: 0.75rem; } .nav-list .nav-shop a { margin: 0; display: block; text-align: center; } }

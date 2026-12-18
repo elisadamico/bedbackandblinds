@@ -9,7 +9,7 @@ eleventyExcludeFromCollections: true
     <noscript><p>The cart needs JavaScript. Call us at <a href="{{ site.phone_href }}">{{ site.phone }}</a> to order by phone.</p></noscript>
     <div data-cart-empty hidden>
       <p>Your cart is empty.</p>
-      <p class="btn-row"><a class="btn" href="/mattresses/">Shop mattresses</a><a class="btn btn-outline" href="/furniture/">Shop furniture</a></p>
+      <p class="btn-row"><a class="btn" href="/mattresses/">Shop mattresses</a><a class="btn btn-outline" href="/furniture/">Shop furniture</a>{% if shop.alta.online %}<a class="btn btn-outline" href="/alta-window-fashions/#order-online">Shop blinds</a>{% endif %}</p>
     </div>
     <div class="cart-layout" data-cart-order hidden>
       <div class="cart-lines" data-cart-lines></div>
