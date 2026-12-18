@@ -127,25 +127,23 @@ PRIME_COLORS = sorted([
     "Pebble", "Pewter Gray", "Polar Bear", "Pure White", "Quartz", "Raw Umber", "Sand", "Smokey Gray", "Snow Gloss",
     "Squirrel Gray", "Vanilla", "White", "White Cap"])
 
+# Online we sell Prime only: it's the collection Alta's website shows colors for (Dec 2026).
 materials = [
-    {"id": "essentials", "label": 'Essentials 1"', "group": '1" slats', "grid": "AMB-1", "colors": []},
     {"id": "prime", "label": 'Prime 1"', "group": '1" slats', "grid": "AMB-2", "colors": PRIME_COLORS},
-    {"id": "macro", "label": 'Macro 2", valance included', "group": '2" slats', "grid": "AMB-3", "colors": []},
 ]
 
 product = {
     "slug": "alta-aluminum-blinds", "name": "Aluminum Blinds",
     "image": "/assets/img/windows/alta-aluminum-blinds-1.jpg",
     "images": ["/assets/img/windows/alta-aluminum-blinds-1.jpg", "/assets/img/windows/alta-aluminum-blinds-2.jpg"],
-    "blurb": "Durable metal blinds with 1\" or 2\" slats, made to your measurements. Cordless, with a wand to tilt the slats. "
-             "The 2\" Macro blinds come with a matching valance.",
+    "blurb": "Durable metal blinds with 1\" slats, made to your measurements. Cordless, with a wand to tilt the slats.",
     "material_label": "Collection", "min_w": 13, "min_h": 12, "materials": materials, "kind": "blind", "height_rule": "longest",
-    "depth": 'at least 1-3/4" deep for 1" slats (2-1/4" with a channel valance), or 2-7/8" for 2" slats, for the blind to sit fully inside, flush with the frame. A shallower frame can still work with the blind sticking out a little. We\'ll go over it when we call.',
+    "depth": 'at least 1-3/4" deep (2-1/4" with a channel valance) for the blind to sit fully inside, flush with the frame. A shallower frame can still work with the blind sticking out a little. We\'ll go over it when we call.',
     "options": [
         {"key": "lift", "label": "Lift", "choices": [{"v": "cl", "label": "Cordless (included)", "add": 0}]},
         {"key": "val", "label": "Valance", "choices": [
             {"v": "n", "label": "No valance", "add": 0, "quiet": True},
-            {"v": "cv", "label": "Channel valance", "add": valance, "only": ["essentials", "prime"]}]}],
+            {"v": "cv", "label": "Channel valance", "add": valance}]}],
 }
 
 json.dump({"product": product, "grids": grids}, open(OUT, "w"), indent=1, ensure_ascii=False)

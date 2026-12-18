@@ -391,13 +391,29 @@
     "choices": [
      {
       "v": "cl",
-      "label": "Cordless (included)",
-      "add": 0
+      "label": "Cordless (included, up to 84\" tall)",
+      "name": "Cordless",
+      "add": 0,
+      "limit": {
+       "h": 84,
+       "unless": {
+        "key": "motor",
+        "v": "m"
+       }
+      }
      },
      {
       "v": "td",
-      "label": "Top-down/bottom-up, cordless",
-      "add": 106
+      "label": "Top-down/bottom-up, cordless (up to 84\" tall)",
+      "name": "Top-down/bottom-up, cordless",
+      "add": 106,
+      "limit": {
+       "h": 84,
+       "unless": {
+        "key": "motor",
+        "v": "m"
+       }
+      }
      }
     ]
    },

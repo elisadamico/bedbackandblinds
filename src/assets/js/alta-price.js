@@ -39,6 +39,11 @@
       var c = o.choices.filter(function (x) { return x.v === v; })[0];
       if (!c) return null;
       if (c.only && c.only.indexOf(m.id) < 0) return null;   // choice not made for this fabric/collection
+      // "limit": {w, h, unless: {key, v}} — largest size for this choice, unless another option
+      // has the given value (e.g. cordless lifts stop at 84" tall, but a motor can go taller).
+      var lim = c.limit;
+      if (lim && !(lim.unless && parts[6 + optIndex(p, lim.unless.key)] === lim.unless.v) &&
+          ((lim.w && W > lim.w) || (lim.h && H > lim.h))) return null;
       // Remote and charger only go with a motor.
       if (o.needs && v !== "n" && parts[6 + optIndex(p, o.needs)] === "n") return null;
       if (typeof c.add === "number") list += c.add;
@@ -55,7 +60,7 @@
       // (e.g. a motor replaces the cordless lift).
       if (c.allow) for (var k in c.allow) if (c.allow[k].indexOf(parts[6 + optIndex(p, k)]) < 0) return null;
       var hush = c.quiet_with && parts[6 + optIndex(p, c.quiet_with.key)] === c.quiet_with.v;
-      if (!c.quiet && !hush) picked.push(c.label.replace(" (included)", ""));
+      if (!c.quiet && !hush) picked.push(c.name || c.label.replace(" (included)", ""));   // "name": shorter wording for the order
     }
     var room = clean(parts[6 + p.options.length], 30);
     if (room !== parts[6 + p.options.length]) return null;

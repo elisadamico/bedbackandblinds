@@ -142,8 +142,8 @@ product = {
     "materials": materials,
     "options": [
         {"key": "lift", "label": "Lift", "choices": [
-            {"v": "cl", "label": "Cordless (included)", "add": 0},
-            {"v": "td", "label": "Top-down/bottom-up, cordless", "add": 106}]},
+            {"v": "cl", "label": "Cordless (included, up to 84\" tall)", "name": "Cordless", "add": 0, "limit": {"h": 84, "unless": {"key": "motor", "v": "m"}}},
+            {"v": "td", "label": "Top-down/bottom-up, cordless (up to 84\" tall)", "name": "Top-down/bottom-up, cordless", "add": 106, "limit": {"h": 84, "unless": {"key": "motor", "v": "m"}}}]},
         # BLISS Automation 2.0 rechargeable (IRB Li-Ion) motor, SoftStyle table. Rules are
         # [width to, height to, list $]; the first that fits applies. TDBU adds $50.
         {"key": "motor", "label": "Motor", "choices": [

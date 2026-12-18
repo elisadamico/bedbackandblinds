@@ -149,8 +149,8 @@ products = [
      "material_label": "Fabric", "min_w": 12, "min_h": 12, "materials": honeycomb, "kind": "shade", "height_rule": "longest",
      "depth": 'at least 3/4" deep, or 1-5/8" for 1-1/4" cell fabrics. For the shade to sit fully inside, flush with the frame: 2-1/8" (3" for 1-1/4" cells).',
      "options": [{"key": "lift", "label": "Lift", "choices": [
-         {"v": "cl", "label": "Cordless (included)", "add": 0},
-         {"v": "td", "label": "Top-down/bottom-up, cordless", "add": 106}]},
+         {"v": "cl", "label": "Cordless (included, up to 84\" tall)", "name": "Cordless", "add": 0, "limit": {"h": 84, "unless": {"key": "motor", "v": "m"}}},
+         {"v": "td", "label": "Top-down/bottom-up, cordless (up to 84\" tall)", "name": "Top-down/bottom-up, cordless", "add": 106, "limit": {"h": 84, "unless": {"key": "motor", "v": "m"}}}]},
         # BLISS Automation 2.0 rechargeable (IRB Li-Ion) motor, price guide PG-33 and PG-130.
         # Rules are [width to, height to, list $]; the first that fits applies. TDBU adds $50.
         {"key": "motor", "label": "Motor", "choices": [
