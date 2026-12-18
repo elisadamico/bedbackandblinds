@@ -164,7 +164,9 @@
   },
   "AF031": {
    "French Blue": "/assets/img/alta/roller/AF031-french-blue.jpg",
+   "Heather": "/assets/img/alta/roller/AF031-heather.jpg",
    "Rosewood": "/assets/img/alta/roller/AF031-rosewood.jpg",
+   "Soft Linen": "/assets/img/alta/roller/AF031-soft-linen.jpg",
    "Tan": "/assets/img/alta/roller/AF031-tan.jpg"
   },
   "AF032": {
@@ -197,6 +199,7 @@
   "AF038": {
    "White": "/assets/img/alta/roller/AF038-white.jpg",
    "Black Pearl": "/assets/img/alta/roller/AF038-black-pearl.jpg",
+   "Chamomile": "/assets/img/alta/roller/AF038-chamomile.jpg",
    "Ivory": "/assets/img/alta/roller/AF038-ivory.jpg"
   },
   "AF039": {
@@ -206,6 +209,7 @@
   },
   "AF040": {
    "Ivory": "/assets/img/alta/roller/AF040-ivory.jpg",
+   "Opal": "/assets/img/alta/roller/AF040-opal.jpg",
    "Cloud": "/assets/img/alta/roller/AF040-cloud.jpg"
   },
   "AF042": {
@@ -274,6 +278,7 @@
   "AS011": {
    "Black/Black": "/assets/img/alta/roller/AS011-black-black.jpg",
    "White/White": "/assets/img/alta/roller/AS011-white-white.jpg",
+   "White/Beige": "/assets/img/alta/roller/AS011-white-beige.jpg",
    "White/Grey": "/assets/img/alta/roller/AS011-white-grey.jpg",
    "Black/Bronze": "/assets/img/alta/roller/AS011-black-bronze.jpg",
    "Black/Grey": "/assets/img/alta/roller/AS011-black-grey.jpg"
@@ -321,12 +326,14 @@
   },
   "AS027": {
    "Soft Sky": "/assets/img/alta/roller/AS027-soft-sky.jpg",
+   "Amore Pink": "/assets/img/alta/roller/AS027-amore-pink.jpg",
    "Seabrook": "/assets/img/alta/roller/AS027-seabrook.jpg",
    "Silver": "/assets/img/alta/roller/AS027-silver.jpg",
    "Fair Haven": "/assets/img/alta/roller/AS027-fair-haven.jpg"
   },
   "AS028": {
-   "Sand": "/assets/img/alta/roller/AS028-sand.jpg"
+   "Sand": "/assets/img/alta/roller/AS028-sand.jpg",
+   "Sea Grass": "/assets/img/alta/roller/AS028-sea-grass.jpg"
   },
   "AS029": {
    "Evening": "/assets/img/alta/roller/AS029-evening.jpg",
@@ -385,13 +392,26 @@
    "Charcoal/Slate": "/assets/img/alta/roller/P2705-charcoal-slate.jpg"
   },
   "P4001": {
+   "Chalk": "/assets/img/alta/roller/P4001-chalk.jpg",
+   "Tobacco": "/assets/img/alta/roller/P4001-tobacco.jpg",
+   "Ebony": "/assets/img/alta/roller/P4001-ebony.jpg",
+   "Ash": "/assets/img/alta/roller/P4001-ash.jpg",
+   "Pewter": "/assets/img/alta/roller/P4001-pewter.jpg",
+   "Granite": "/assets/img/alta/roller/P4001-granite.jpg",
+   "Graystone": "/assets/img/alta/roller/P4001-graystone.jpg",
    "Pebblestone": "/assets/img/alta/roller/P4001-pebblestone.jpg",
    "Alabaster": "/assets/img/alta/roller/P4001-alabaster.jpg"
   },
   "P4100": {
    "Eco/Alabaster": "/assets/img/alta/roller/P4100-eco-alabaster.jpg",
    "Eco/Pebblestone": "/assets/img/alta/roller/P4100-eco-pebblestone.jpg",
-   "Eco/Greystone": "/assets/img/alta/roller/P4100-eco-greystone.jpg"
+   "Eco/Greystone": "/assets/img/alta/roller/P4100-eco-greystone.jpg",
+   "Eco/Granite": "/assets/img/alta/roller/P4100-eco-granite.jpg",
+   "Eco/Pewter": "/assets/img/alta/roller/P4100-eco-pewter.jpg",
+   "Eco/Tobacco": "/assets/img/alta/roller/P4100-eco-tobacco.jpg",
+   "Eco/Ash": "/assets/img/alta/roller/P4100-eco-ash.jpg",
+   "Eco/Ebony": "/assets/img/alta/roller/P4100-eco-ebony.jpg",
+   "Eco/Chalk": "/assets/img/alta/roller/P4100-eco-chalk.jpg"
   },
   "P4500": {
    "Granite": "/assets/img/alta/roller/P4500-granite.jpg",
@@ -448,13 +468,15 @@
    "Chalk": "/assets/img/alta/roller/P4903-chalk.jpg"
   },
   "P5001": {
-   "June/Parchment": "/assets/img/alta/roller/P5001-june-parchment.jpg",
+   "Jute/Parchment": "/assets/img/alta/roller/P5001-jute-parchment.jpg",
    "Jute/Smoke": "/assets/img/alta/roller/P5001-jute-smoke.jpg",
    "Jute/Coffee": "/assets/img/alta/roller/P5001-jute-coffee.jpg",
    "Jute/Latte": "/assets/img/alta/roller/P5001-jute-latte.jpg",
    "Jute/Fog": "/assets/img/alta/roller/P5001-jute-fog.jpg"
   },
   "P7200R": {
+   "Sail": "/assets/img/alta/roller/P7200R-sail.jpg",
+   "Swan": "/assets/img/alta/roller/P7200R-swan.jpg",
    "Oyster": "/assets/img/alta/roller/P7200R-oyster.jpg",
    "Chiffon": "/assets/img/alta/roller/P7200R-chiffon.jpg",
    "Chrome": "/assets/img/alta/roller/P7200R-chrome.jpg",
@@ -464,7 +486,9 @@
   },
   "P7250R": {
    "Raven": "/assets/img/alta/roller/P7250R-raven.jpg",
+   "Swan": "/assets/img/alta/roller/P7250R-swan.jpg",
    "Oyster": "/assets/img/alta/roller/P7250R-oyster.jpg",
+   "Sail": "/assets/img/alta/roller/P7250R-sail.jpg",
    "Chiffon": "/assets/img/alta/roller/P7250R-chiffon.jpg",
    "Chrome": "/assets/img/alta/roller/P7250R-chrome.jpg",
    "Earl Grey": "/assets/img/alta/roller/P7250R-earl-grey.jpg",
@@ -492,10 +516,13 @@
   },
   "P7500": {
    "Midnight": "/assets/img/alta/roller/P7500-midnight.jpg",
+   "Ice": "/assets/img/alta/roller/P7500-ice.jpg",
+   "Dune": "/assets/img/alta/roller/P7500-dune.jpg",
    "Orient": "/assets/img/alta/roller/P7500-orient.jpg",
    "MidnightX2": "/assets/img/alta/roller/P7500-midnightx2.jpg",
    "OrientX2": "/assets/img/alta/roller/P7500-orientx2.jpg",
    "Odyssey": "/assets/img/alta/roller/P7500-odyssey.jpg",
+   "Mist": "/assets/img/alta/roller/P7500-mist.jpg",
    "Cloud": "/assets/img/alta/roller/P7500-cloud.jpg",
    "Porcelain": "/assets/img/alta/roller/P7500-porcelain.jpg",
    "Limestone": "/assets/img/alta/roller/P7500-limestone.jpg",
@@ -505,16 +532,21 @@
   },
   "P7700R": {
    "Chalk": "/assets/img/alta/roller/P7700R-chalk.jpg",
+   "Onyx": "/assets/img/alta/roller/P7700R-onyx.jpg",
    "Crystal": "/assets/img/alta/roller/P7700R-crystal.jpg",
    "Graphite": "/assets/img/alta/roller/P7700R-graphite.jpg",
+   "Sand": "/assets/img/alta/roller/P7700R-sand.jpg",
    "Concrete": "/assets/img/alta/roller/P7700R-concrete.jpg",
    "Pewter": "/assets/img/alta/roller/P7700R-pewter.jpg"
   },
   "P7750R": {
+   "Sand": "/assets/img/alta/roller/P7750R-sand.jpg",
    "Crystal": "/assets/img/alta/roller/P7750R-crystal.jpg",
+   "Concrete": "/assets/img/alta/roller/P7750R-concrete.jpg",
    "Chalk": "/assets/img/alta/roller/P7750R-chalk.jpg",
    "Graphite": "/assets/img/alta/roller/P7750R-graphite.jpg",
-   "Pewter": "/assets/img/alta/roller/P7750R-pewter.jpg"
+   "Pewter": "/assets/img/alta/roller/P7750R-pewter.jpg",
+   "Onyx": "/assets/img/alta/roller/P7750R-onyx.jpg"
   },
   "R01": {
    "Beige/Pearl Gray": "/assets/img/alta/roller/R01-beige-pearl-gray.jpg",
@@ -537,6 +569,8 @@
    "Charcoal/Chestnut": "/assets/img/alta/roller/R06-charcoal-chestnut.jpg",
    "Charcoal/Alpaca": "/assets/img/alta/roller/R06-charcoal-alpaca.jpg",
    "Brite White": "/assets/img/alta/roller/R06-brite-white.jpg",
+   "Oyster": "/assets/img/alta/roller/R06-oyster.jpg",
+   "Oyster/Beige": "/assets/img/alta/roller/R06-oyster-beige.jpg",
    "Beige": "/assets/img/alta/roller/R06-beige.jpg",
    "Oyster/Pearl Gray": "/assets/img/alta/roller/R06-oyster-pearl-gray.jpg"
   },
@@ -550,7 +584,13 @@
   },
   "R09": {
    "Eco/Greystone": "/assets/img/alta/roller/R09-eco-greystone.jpg",
+   "Eco/Tobacco": "/assets/img/alta/roller/R09-eco-tobacco.jpg",
+   "Eco/Ebony": "/assets/img/alta/roller/R09-eco-ebony.jpg",
+   "Eco/Granite": "/assets/img/alta/roller/R09-eco-granite.jpg",
    "Eco/Pebblestone": "/assets/img/alta/roller/R09-eco-pebblestone.jpg",
+   "Eco/Ash": "/assets/img/alta/roller/R09-eco-ash.jpg",
+   "Eco/Pewter": "/assets/img/alta/roller/R09-eco-pewter.jpg",
+   "Eco/Chalk": "/assets/img/alta/roller/R09-eco-chalk.jpg",
    "Eco/Alabaster": "/assets/img/alta/roller/R09-eco-alabaster.jpg"
   },
   "R100": {
@@ -584,6 +624,14 @@
    "White": "/assets/img/alta/roller/R40-white.jpg",
    "Alabaster": "/assets/img/alta/roller/R40-alabaster.jpg"
   },
+  "R51": {
+   "Charcoal/Grey": "/assets/img/alta/roller/R51-charcoal-grey.jpg",
+   "White/Pearl": "/assets/img/alta/roller/R51-white-pearl.jpg",
+   "White/Linen": "/assets/img/alta/roller/R51-white-linen.jpg",
+   "White/White": "/assets/img/alta/roller/R51-white-white.jpg",
+   "Charcoal/Cocoa": "/assets/img/alta/roller/R51-charcoal-cocoa.jpg",
+   "Charcoal/Charcoal": "/assets/img/alta/roller/R51-charcoal-charcoal.jpg"
+  },
   "R56": {
    "Pale Oak": "/assets/img/alta/roller/R56-pale-oak.jpg",
    "Morning Light": "/assets/img/alta/roller/R56-morning-light.jpg",
@@ -616,6 +664,7 @@
    "Charcoal/Grey": "/assets/img/alta/roller/R80-charcoal-grey.jpg"
   },
   "R81": {
+   "Charcoal/Grey": "/assets/img/alta/roller/R81-charcoal-grey.jpg",
    "Charcoal/Cocoa": "/assets/img/alta/roller/R81-charcoal-cocoa.jpg",
    "White/Linen": "/assets/img/alta/roller/R81-white-linen.jpg",
    "White/Pearl": "/assets/img/alta/roller/R81-white-pearl.jpg",
@@ -640,6 +689,7 @@
   },
   "RB1": {
    "Rainforest": "/assets/img/alta/roller/RB1-rainforest.jpg",
+   "Night Sky": "/assets/img/alta/roller/RB1-night-sky.jpg",
    "Bunglehouse Blue": "/assets/img/alta/roller/RB1-bunglehouse-blue.jpg",
    "Manchester": "/assets/img/alta/roller/RB1-manchester.jpg"
   },
@@ -667,6 +717,7 @@
    "Tusk": "/assets/img/alta/roller/RB4-tusk.jpg"
   },
   "RB5": {
+   "Ivory": "/assets/img/alta/roller/RB5-ivory.jpg",
    "Cotton": "/assets/img/alta/roller/RB5-cotton.jpg",
    "Marble": "/assets/img/alta/roller/RB5-marble.jpg"
   },
@@ -769,9 +820,13 @@
    "Black/Copper": "/assets/img/alta/roller/RS23-black-copper.jpg"
   },
   "RS2": {
+   "Eco/Ash": "/assets/img/alta/roller/RS2-eco-ash.jpg",
    "Eco/Greystone": "/assets/img/alta/roller/RS2-eco-greystone.jpg",
+   "Eco/Granite": "/assets/img/alta/roller/RS2-eco-granite.jpg",
    "Eco/Pewter": "/assets/img/alta/roller/RS2-eco-pewter.jpg",
    "Eco/Pebblestone": "/assets/img/alta/roller/RS2-eco-pebblestone.jpg",
+   "Eco/Ebony": "/assets/img/alta/roller/RS2-eco-ebony.jpg",
+   "Eco/Tobacco": "/assets/img/alta/roller/RS2-eco-tobacco.jpg",
    "Eco/Alabaster": "/assets/img/alta/roller/RS2-eco-alabaster.jpg",
    "Eco/Chalk": "/assets/img/alta/roller/RS2-eco-chalk.jpg"
   },
