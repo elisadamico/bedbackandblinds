@@ -73,7 +73,10 @@ p { margin: 0 0 1em; }
   border: 0; font: inherit; font-size: 0.98rem; text-decoration: none; cursor: pointer; border-bottom: 2px solid transparent;
 }
 .nav-list a:hover, .sub-toggle:hover { color: var(--cyan-dark); }
-.nav-list a[aria-current="page"], .sub-toggle.is-current { border-bottom-color: var(--cyan); }
+.nav-list a[aria-current="page"], .nav-list a.top-link.is-current { border-bottom-color: var(--cyan); }
+.sub-head { display: flex; align-items: center; }
+.nav-list .sub-head .top-link { padding-right: 0.2rem; }
+.nav-list .sub-head .sub-toggle { padding: 0.5rem 0.45rem 0.5rem 0.15rem; }
 .nav-list .nav-cta a.btn { background: var(--yellow); color: #fff; border: 2px solid var(--yellow); padding: 0.55rem 1.1rem; margin-left: 0.5rem; font-weight: 700; }
 .nav-list .nav-cta a.btn:hover { background: var(--yellow-dark); border-color: var(--yellow-dark); }
 .caret { transition: transform 0.15s ease; }
@@ -85,7 +88,7 @@ p { margin: 0 0 1em; }
 }
 .sub-list a { display: block; padding: 0.5rem 0.75rem; border: 0; }
 .sub-list a:hover { background: var(--soft); }
-.sub-toggle[aria-expanded="true"] + .sub-list, .has-sub:hover .sub-list, html:not(.js) .has-sub:focus-within .sub-list { display: block; }
+.has-sub.sub-open > .sub-list, .has-sub:hover .sub-list, html:not(.js) .has-sub:focus-within .sub-list { display: block; }
 .nav-toggle { display: none; }
 
 .consult-bar { display: block; background: var(--cyan); color: #fff; text-align: center; font-weight: 700; font-size: 0.95rem; padding: 0.45rem var(--gutter); text-decoration: none; }
@@ -105,7 +108,10 @@ p { margin: 0 0 1em; }
   .nav-list { flex-direction: column; align-items: stretch; gap: 0; padding-bottom: 0.75rem; white-space: normal; }
   .nav-list a, .sub-toggle { width: 100%; justify-content: space-between; padding: 0.75rem 0.25rem; border-bottom: 1px solid var(--line); }
   .sub-list, .has-sub:hover .sub-list { position: static; box-shadow: none; border: 0; padding: 0 0 0 1rem; display: none; }
-  .sub-toggle[aria-expanded="true"] + .sub-list { display: block; }
+  .has-sub.sub-open > .sub-list { display: block; }
+  .sub-head { border-bottom: 1px solid var(--line); }
+  .nav-list .sub-head .top-link { flex: 1; border-bottom: 0; }
+  .nav-list .sub-head .sub-toggle { width: auto; flex: none; border-bottom: 0; padding: 0.75rem 0.75rem; }
   .nav-cta { padding-top: 0.75rem; }
   .nav-cta .btn { margin: 0; width: 100%; justify-content: center; }
   .topbar { font-size: 0.85rem; }
