@@ -21,8 +21,19 @@
     return p && d >= p.start && d <= p.end ? item.price - p.off : item.price;
   }
 
-  // The thanks page after a paid checkout empties the cart.
-  if (document.querySelector("[data-cart-clear]")) save([]);
+  // Meta Pixel events (the Pixel itself loads in base.njk; without it these do nothing).
+  function track(name, data) { if (window.fbq) window.fbq("track", name, data); }
+  var PENDING = "bbb-pending-order";
+
+  // The thanks page after a paid checkout reports the purchase once, then empties the cart.
+  if (document.querySelector("[data-cart-clear]")) {
+    try {
+      var pending = JSON.parse(localStorage.getItem(PENDING));
+      if (pending && pending.value) track("Purchase", { value: pending.value, currency: "USD" });
+      localStorage.removeItem(PENDING);
+    } catch (e) {}
+    save([]);
+  }
   showCount(load());
 
   // --- Add to cart buttons ---
@@ -50,6 +61,7 @@
       var line = cart.filter(function (i) { return i.id === id; })[0];
       if (line) line.qty++; else cart.push({ id: id, qty: 1 });
       save(cart);
+      track("AddToCart", { content_ids: [id], content_type: "product" });
       var done = btn.parentNode.querySelector("[data-cart-added]");
       if (done) done.hidden = false;
     });
@@ -89,7 +101,7 @@
   var totals = page.querySelector("[data-totals]");
   var payBtn = page.querySelector("[data-pay]");
   var error = page.querySelector("[data-pay-error]");
-  var catalog;
+  var catalog, orderTotal = 0;
 
   var shipOption = page.querySelector("[data-ship-option]");
   function method() { var r = page.querySelector("[name=method]:checked"); return r ? r.value : "pickup"; }
@@ -170,6 +182,7 @@
     var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? ["Shipping", shipFee + altaShip ? money(shipFee + altaShip) : "Free"] : ["Delivery", d ? money(d.fee) : "Enter your ZIP code"];
     var rows = [["Subtotal", money(subtotal)], feeRow];
     totals.innerHTML = "";
+    orderTotal = Math.round((subtotal + fee + tax) * 100) / 100;
     rows.concat([[catalog.tax_label, m === "ship" && zip.length < 5 ? "Enter your ZIP code" : taxed ? money(tax) : "None outside Iowa"], ["Total", money(subtotal + fee + tax)]])
       .forEach(function (r) {
         var row = document.createElement("div");
@@ -198,6 +211,9 @@
       body: JSON.stringify({ items: load(), method: method(), zip: zipInput.value.trim(), agreed: agree.checked, assembly: assembly.checked })
     }).then(function (r) { return r.json(); }).then(function (res) {
       if (!res.url) throw new Error(res.error || "Checkout is not available right now.");
+      // Remembered so the thanks page can report the order total to the Meta Pixel.
+      try { localStorage.setItem(PENDING, JSON.stringify({ value: orderTotal })); } catch (e) {}
+      track("InitiateCheckout", { value: orderTotal, currency: "USD", num_items: load().length });
       location.href = res.url;
     }).catch(function (e) {
       error.textContent = e.message + " Please call us and we'll take your order by phone.";

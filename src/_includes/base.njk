@@ -21,8 +21,18 @@
    "address":{"@type":"PostalAddress","streetAddress":"806 Wacker Dr, Suite 142","addressLocality":"Dubuque","addressRegion":"IA","postalCode":"52002","addressCountry":"US"},
    "openingHours":["Mo-Fr 10:00-18:00","Sa 10:00-16:00"]}
   </script>
+  {% if site.meta_pixel %}<!-- Meta Pixel: page views here; add to cart, checkout, and purchase events in cart.js -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '{{ site.meta_pixel }}');
+  fbq('track', 'PageView');
+  </script>{% endif %}
 </head>
 <body>
+  {% if site.meta_pixel %}<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id={{ site.meta_pixel }}&ev=PageView&noscript=1"></noscript>{% endif %}
   <a class="skip-link" href="#main">Skip to content</a>
   {% include "header.njk" %}
   <main id="main">
