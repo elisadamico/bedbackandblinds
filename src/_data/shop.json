@@ -25,7 +25,7 @@
   },
   "coaster_online": true,
   "alta": {
-    "online": false,
+    "online": true,
     "discount": 0.25,
     "ship_each": 15,
     "base": "/window-treatments/alta/",
