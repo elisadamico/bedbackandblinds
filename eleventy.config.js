@@ -1,3 +1,4 @@
+import "./src/assets/js/alta-price.js";   // sets globalThis.altaItem, for the Google feed
 import { readFileSync } from "node:fs";
 import { load as loadYaml } from "js-yaml";
 
@@ -130,6 +131,39 @@ export default function (eleventyConfig) {
 <g:identifier_exists>no</g:identifier_exists>`}
 <g:google_product_category>${bedding ? "Home &amp; Garden &gt; Linens &amp; Bedding &gt; Bedding" : "Furniture &gt; Beds &amp; Accessories &gt; Mattresses"}</g:google_product_category>
 <g:shipping><g:country>US</g:country><g:price>${money(shipFee)}</g:price></g:shipping>
+</item>`);
+    }
+    // Alta: one example blind per type, at a common size, in a white or neutral color. The link
+    // opens the order page filled in with it, so the page shows the same price.
+    const altaCat = cat.alta;
+    for (const ap of altaCat ? altaCat.products : []) {
+      const vert = ap.slug === "alta-vertical-blinds";
+      const [W, H] = vert ? [72, 84] : [36, 60];
+      // The lowest-priced collection that comes in a light neutral color.
+      let found = null;
+      for (const m of ap.materials) {
+        const c = m.colors.find((x) => /white|snow|alabaster|ivory|cream|linen|natural|sand|wheat|beige/i.test(x));
+        if (!c) continue;
+        const id = ["a:" + ap.slug, m.id, c, W * 8, H * 8, "inside", ...ap.options.map((o) => o.choices[0].v), ""].join("|");
+        const item = globalThis.altaItem(altaCat, id);
+        if (item && (!found || item.price < found.item.price)) found = { id, item, m, c };
+      }
+      if (!found) continue;
+      const { id, item, m, c } = found;
+      const title = `Alta ${ap.name}, ${m.label}, ${c}, ${W}" x ${H}"`;
+      out.push(`<item>
+<g:id>${esc(ap.slug)}</g:id>
+<g:title>${esc(plain(title).slice(0, 150))}</g:title>
+<g:description>${esc(plain(`${ap.blurb} Made to measure: the price shown is for a ${W}" x ${H}" inside-mount ${ap.kind} in ${m.label}, ${c}. Enter your own size on our site to see your price. ${Math.round(altaCat.discount * 100)}% off Alta's list price. We call to confirm your measurements before anything is made.`).slice(0, 4900))}</g:description>
+<g:link>${esc(site.url + altaCat.base + ap.slug + "/?v=" + encodeURIComponent(id))}</g:link>
+<g:image_link>${esc(site.url + ap.image)}</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:price>${money(item.price)}</g:price>
+<g:brand>Alta Window Fashions</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Home &amp; Garden &gt; Decor &gt; Window Treatments &gt; Window Blinds &amp; Shades</g:google_product_category>
+<g:shipping><g:country>US</g:country><g:price>${money(altaCat.ship_each)}</g:price></g:shipping>
 </item>`);
     }
     return `<?xml version="1.0" encoding="UTF-8"?>

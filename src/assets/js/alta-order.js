@@ -148,7 +148,23 @@ document.addEventListener("DOMContentLoaded", function () {
     added.hidden = false;
   });
 
-  fillColors();
+  // A link with ?v=<cart id> (from Google Shopping) opens the page filled in with that blind.
+  var pre = new URLSearchParams(location.search).get("v");
+  var pp = pre && pre.indexOf("a:" + p.slug + "|") === 0 ? pre.slice(2).split("|") : null;
+  if (pp && pp.length === 7 + p.options.length && p.materials.some(function (m) { return m.id === pp[1]; })) {
+    mat.value = pp[1];
+    fillColors();
+    if (material().colors.length) colorSel.value = pp[2]; else colorFree.value = pp[2];
+    w.value = Math.floor(pp[3] / 8); w8.value = pp[3] % 8;
+    h.value = Math.floor(pp[4] / 8); h8.value = pp[4] % 8;
+    var r = box.querySelector('input[type=radio][value="' + pp[5] + '"]'); if (r) r.checked = true;
+    opts.forEach(function (sel, j) { sel.value = pp[6 + j]; });
+    motorParts(false);
+    room.value = pp[6 + p.options.length];
+    markSwatch();
+  } else {
+    fillColors();
+  }
   fitChoices();
   update();
 });
