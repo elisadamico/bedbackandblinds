@@ -1,7 +1,7 @@
 # Manufacturer promotions shown on product cards and product pages.
 # Each one switches on by itself on its start date and comes down after its end date (both days count),
 # so it can be added ahead of time. Products are listed by slug (see products.yml).
-# "off" is dollars off the listed price.
+# "off" is dollars off the listed price. "banner" (optional) puts a sale banner at the top of the main mattress pages.
 
 # Tempur Sealy New Years Event (from the store's event sheet, Dec 18, 2026): Dec 15, 2026 to Jan 5, 2027.
 # Last day to order with Tempur Sealy is Jan 6, 2027. The amounts are the same as Black Friday, plus $300 off ActiveBreeze.
@@ -11,6 +11,12 @@
   start: "2026-12-15"
   end: "2027-01-05"
   details: /offer-details/   # the page with the offer terms
+  # The sale banner at the top of the home, Mattresses, Tempur-Pedic, and Sealy pages (shows only between the dates).
+  banner:
+    title: "New Year Savings: save up to $500 on select Tempur-Pedic & Sealy adjustable sets"
+    text: "Through January 5. Tempur-Pedic sets save up to $500, Sealy up to $400. Sale prices are on each bed, and the savings come off in the cart."
+    link: /mattresses/
+    image: /assets/img/products/tp-tempur-luxeadapt-soft.png
   offers:
     # Sealy Posturepedic High Point II Hybrid
     - off: 200

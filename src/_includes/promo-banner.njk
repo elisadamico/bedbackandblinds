@@ -1,0 +1,12 @@
+{# Sale banners from src/_data/promos.yml. Each shows only between its promo's dates (site.js), so they turn on and off by themselves.
+   Set onSalePage = true where the sale beds are already listed below: the button then opens the offer details. #}
+{% for pr in promos %}{% if pr.banner %}
+<section class="promo-banner" aria-label="{{ pr.name }}" data-promo="{{ pr.start }}|{{ pr.end }}"><div class="container promo-only">
+  <a class="promo-inner promo-sale" href="{{ pr.details if onSalePage and pr.details else pr.banner.link }}">
+    {% if pr.banner.image %}<img src="{{ pr.banner.image }}" alt="" width="160" height="107">{% endif %}
+    <span class="promo-text"><b>{{ pr.banner.title }}</b>
+      <span>{{ pr.banner.text }}</span></span>
+    <span class="btn">{% if onSalePage and pr.details %}Offer details{% else %}Shop the sale{% endif %}</span>
+  </a>
+</div></section>
+{% endif %}{% endfor %}

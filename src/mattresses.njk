@@ -13,6 +13,7 @@ sizes:
 <section class="hero" style="background-image:url('/assets/img/site/matr.jpg')">
   <div class="container"><h1>Mattresses &amp; Adjustable Bases</h1><p>Tempur-Pedic, Sealy, and Malouf mattresses, adjustable bases, and foundations. Come try them in our Dubuque showroom.</p></div>
 </section>
+{% set onSalePage = true %}{% include "promo-banner.njk" %}
 
 {% set boxed = products | boxedShip %}
 {% if boxed.length %}
