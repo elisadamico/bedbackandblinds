@@ -33,6 +33,6 @@
   {% if sale.show %}<script type="application/json" id="ad-data">{{ sale.ads | dump | safe }}</script>
   <script src="/assets/js/ad-schedule.js?v={{ build }}" defer></script>{% endif %}
   <script src="/assets/js/site.js?v={{ build }}" defer></script>
-  {% if shop.checkout_url %}<script src="/assets/js/cart.js?v={{ build }}" defer></script>{% endif %}
+  {% if shop.checkout_url %}{% if shop.alta.online %}<script src="/assets/js/alta-price.js?v={{ build }}" defer></script>{% endif %}<script src="/assets/js/cart.js?v={{ build }}" defer></script>{% endif %}
 </body>
 </html>

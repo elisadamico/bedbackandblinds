@@ -44,7 +44,7 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 
 <h2>Shipping</h2>
 <ul>
-<li><strong>What ships:</strong> Tempur-Pedic mattresses, bases, and foundations (except the TEMPUR-Cloud), plus Malouf bedding (pillows, sheets, protectors, and toppers). Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
+<li><strong>What ships:</strong> Tempur-Pedic mattresses, bases, and foundations (except the TEMPUR-Cloud), plus Malouf bedding (pillows, sheets, protectors, and toppers){% if shop.alta.online %}, and Alta made-to-measure blinds and shades{% endif %}. Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
 <li><strong>Where:</strong> anywhere in the lower 48 states. We cannot ship to Alaska, Hawaii, U.S. territories, or military addresses. Please ship to an address in the ZIP code you entered in the cart.</li>
 <li><strong>Cost:</strong> Tempur-Pedic ships free, including white-glove delivery. Malouf bedding ships free when it adds up to $100 or more, and shipping is $15 per order below that. Sales tax is added only when the shipping address is in Iowa.</li>
 <li><strong>How it ships:</strong> straight from the manufacturer. Malouf bedding ships by UPS. Tempur-Pedic mattresses, bases, and foundations come with free white-glove delivery and setup. The delivery team will contact you to schedule it.</li>
@@ -53,7 +53,17 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 <li><strong>Damage in transit:</strong> tell us within 48 hours of delivery, with photos. We will handle the claim with the carrier and the manufacturer.</li>
 </ul>
 
-<h2>Store pickup</h2>
+{% if shop.alta.online %}<h2>Made-to-measure blinds and shades</h2>
+<ul>
+<li><strong>Measurements:</strong> you enter your own measurements when you order. Before we place the order with Alta, we call you to go over them, and nothing is made until you confirm. We can also measure for you during a free in-home consultation near Dubuque.</li>
+<li><strong>Cancelling:</strong> full refund at any time before you confirm your measurements and we place the order. After that, custom blinds and shades are made to fit your windows and cannot be cancelled or returned.</li>
+<li><strong>Fit:</strong> if a blind or shade does not fit because of the measurements you confirmed, a remake is at your cost. If it does not fit because of a measurement we took or a manufacturing error, we will have it remade at no charge.</li>
+<li><strong>Colors:</strong> colors on screen can look different from the real fabric. Samples are in our Dubuque showroom, and we are happy to help you choose.</li>
+<li><strong>Getting it:</strong> pick it up at our store, have us install it within 45 miles of Dubuque (the delivery fee{% if shop.alta.install_each %}, plus {{ shop.alta.install_each | money }} per blind for installation{% endif %}), or have Alta ship it to you anywhere in the lower 48 states{% if shop.alta.ship_each %} ({{ shop.alta.ship_each | money }} per blind){% else %} (free){% endif %}.</li>
+<li><strong>Warranty:</strong> Alta's limited lifetime warranty applies. Contact us, not Alta, about any problem and we will handle it.</li>
+</ul>
+
+{% endif %}<h2>Store pickup</h2>
 <ul>
 <li>We will call you when your order is ready. Please bring your order confirmation and a vehicle that fits your items.</li>
 <li>Orders not picked up within 30 days of our call may be cancelled, with a 25% restocking fee taken from the refund.</li>

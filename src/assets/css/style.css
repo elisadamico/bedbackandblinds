@@ -476,3 +476,19 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
   .nav-list .nav-search form { border-color: transparent; margin-left: 0; }
   .nav-list .nav-search button { padding: 0.4rem; }
 }
+
+/* Alta made-to-measure order pages */
+.note-box { border-left: 4px solid var(--cyan-dark); background: var(--soft); padding: 0.75rem 1rem; border-radius: 4px; }
+.alta-order label { display: block; margin: 0.75rem 0 0; font-weight: 600; }
+.alta-order select, .alta-order input[type=text], .alta-order input[type=number] { display: block; width: 100%; margin-top: 0.3rem; padding: 0.5rem 0.6rem; font: inherit; font-weight: 400; border: 1px solid #c9ccd1; border-radius: 6px; background: #fff; }
+.alta-order fieldset { border: 0; padding: 0; margin: 0.9rem 0 0; }
+.alta-order legend { font-weight: 600; padding: 0; }
+.alta-dim { display: grid; grid-template-columns: 1fr 6rem; gap: 0.5rem; align-items: end; }
+.alta-dim label { margin-top: 0.4rem; font-weight: 400; }
+.alta-mount label { display: flex; gap: 0.5rem; align-items: center; font-weight: 400; margin-top: 0.35rem; }
+.alta-order [data-alta-add] { width: 100%; margin-top: 1rem; }
+.alta-order .big-price .was { font-family: var(--font-body); font-size: 1.1rem; color: var(--muted); margin-left: 0.4rem; }
+.measure-guide { margin-top: 1.5rem; }
+.measure-guide h2 { font-size: 1.3rem; }
+.alta-order [hidden] { display: none !important; }
+.alta-order .big-price b { font-weight: inherit; }

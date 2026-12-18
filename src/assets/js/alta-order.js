@@ -1,0 +1,67 @@
+// Alta order pages: pick a fabric, color, size, and options, see the price, and add the blind to the cart.
+// Pricing comes from alta-price.js, the same code the cart page and the checkout worker use.
+// It waits for DOMContentLoaded because alta-price.js loads after this file (with the site's other scripts).
+document.addEventListener("DOMContentLoaded", function () {
+  var box = document.querySelector("[data-alta-order]");
+  var dataEl = document.getElementById("alta-data");
+  if (!box || !dataEl || !window.altaItem) return;
+  var alta = JSON.parse(dataEl.textContent), p = alta.products[0];
+  var q = function (s) { return box.querySelector(s); };
+  var mat = q("[data-alta-mat]"), colorSel = q("[data-alta-color]"), colorFree = q("[data-alta-color-free]");
+  var w = q("[data-alta-w]"), w8 = q("[data-alta-w8]"), h = q("[data-alta-h]"), h8 = q("[data-alta-h8]");
+  var room = q("[data-alta-room]"), price = q("[data-alta-price]"), listEl = q("[data-alta-list]");
+  var range = q("[data-alta-range]"), err = q("[data-alta-error]"), added = q("[data-alta-added]");
+  var opts = box.querySelectorAll("[data-alta-opt]");
+  function money(n) { return "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function material() { return p.materials.filter(function (m) { return m.id === mat.value; })[0]; }
+
+  function fillColors() {
+    var m = material(), has = m.colors.length;
+    q("[data-alta-color-pick]").hidden = !has;
+    box.querySelectorAll("[data-alta-color-text]").forEach(function (el) { el.hidden = has; });
+    colorSel.innerHTML = '<option value="">Choose a color</option>' + m.colors.map(function (c) { return "<option>" + c + "</option>"; }).join("");
+    var g = alta.grids[m.grid];
+    range.textContent = "Made up to " + g.w[g.w.length - 1] + '" wide and ' + g.h[g.h.length - 1] + '" tall (the widest sizes are not made in every height). Smallest: ' + p.min_w + '" x ' + p.min_h + '".';
+  }
+  function id() {
+    var m = material();
+    var color = m.colors.length ? colorSel.value : window.altaClean(colorFree.value, 40);
+    var mount = box.querySelector("input[type=radio]:checked").value;
+    var parts = [p.slug, m.id, color, (parseInt(w.value, 10) || 0) * 8 + +w8.value, (parseInt(h.value, 10) || 0) * 8 + +h8.value, mount];
+    opts.forEach(function (s) { parts.push(s.value); });
+    parts.push(window.altaClean(room.value, 30));
+    return "a:" + parts.join("|");
+  }
+  function update() {
+    err.hidden = true; added.hidden = true;
+    var item = w.value && h.value ? window.altaItem(alta, id()) : null;
+    // Price shows as soon as the size fits, even before a color is chosen.
+    if (!item && w.value && h.value && material().colors.length && !colorSel.value) {
+      var tmp = id().split("|"); tmp[2] = material().colors[0]; item = window.altaItem(alta, tmp.join("|"));
+    }
+    if (item) { price.textContent = money(item.price); listEl.textContent = money(item.list); listEl.hidden = false; }
+    else { price.textContent = w.value && h.value ? "Size not available" : "Enter your size"; listEl.hidden = true; }
+  }
+  box.addEventListener("input", update);
+  box.addEventListener("change", update);
+  mat.addEventListener("change", function () { fillColors(); update(); });
+
+  q("[data-alta-add]").addEventListener("click", function () {
+    var m = material(), problem = "";
+    if (m.colors.length && !colorSel.value) problem = "Please choose a color.";
+    else if (!w.value || !h.value) problem = "Please enter the width and height.";
+    var key = id(), item = !problem && window.altaItem(alta, key);
+    if (!problem && !item) problem = "We can't make that size in this " + (p.material_label || "fabric").toLowerCase() + ". Check the measurements, or call us and we'll help.";
+    if (problem) { err.textContent = problem; err.hidden = false; return; }
+    var cart; try { cart = JSON.parse(localStorage.getItem("bbb-cart")) || []; } catch (e) { cart = []; }
+    var line = cart.filter(function (i) { return i.id === key; })[0];
+    if (line) line.qty++; else cart.push({ id: key, qty: 1 });
+    try { localStorage.setItem("bbb-cart", JSON.stringify(cart)); } catch (e) {}
+    var n = cart.reduce(function (s, i) { return s + i.qty; }, 0);
+    document.querySelectorAll("[data-cart-count]").forEach(function (el) { el.textContent = n; el.hidden = !n; });
+    added.hidden = false;
+  });
+
+  fillColors();
+  update();
+});

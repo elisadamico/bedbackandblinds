@@ -106,17 +106,21 @@
     return null;
   }
 
+  // Made-to-measure Alta blinds aren't listed in the catalog; alta-price.js prices them from Alta's grids.
+  function itemOf(id) { return id.slice(0, 2) === "a:" ? (window.altaItem ? window.altaItem(catalog.alta, id) : null) : catalog.items[id]; }
+
   function render() {
     // Drop anything that is no longer for sale on the site.
-    var cart = load().filter(function (i) { return catalog.items[i.id]; });
+    var cart = load().filter(function (i) { return itemOf(i.id); });
     save(cart);
     empty.hidden = cart.length > 0;
     order.hidden = cart.length === 0;
     list.innerHTML = "";
-    var subtotal = 0, parcel = 0;
+    var subtotal = 0, parcel = 0, blinds = 0;
     cart.forEach(function (line) {
-      var item = catalog.items[line.id], each = priceOf(item);
+      var item = itemOf(line.id), each = priceOf(item);
       subtotal += each * line.qty;
+      if (item.alta) blinds += line.qty;
       if (item.ship === "parcel") parcel += each * line.qty;
       var row = document.createElement("div");
       row.className = "cart-line";
@@ -139,7 +143,10 @@
     // Malouf bedding ships free once it reaches parcel.free_over, and costs parcel.fee below that.
     // Compare in cents so a $99.99 item reaches a 99.99 threshold despite floating-point sums.
     var shipFee = parcel > 0 && Math.round(parcel * 100) < Math.round(catalog.parcel.free_over * 100) ? catalog.parcel.fee : 0;
-    var canShip = cart.length > 0 && cart.every(function (i) { return catalog.items[i.id].ship; });
+    var canShip = cart.length > 0 && cart.every(function (i) { var it = itemOf(i.id); return it.ship || it.alta; });
+    // Alta blinds: installation per blind with delivery, shipping per blind when shipped.
+    var install = catalog.alta ? blinds * catalog.alta.install_each : 0;
+    var altaShip = catalog.alta ? blinds * catalog.alta.ship_each : 0;
     shipOption.hidden = !canShip;
     if (!canShip && method() === "ship") page.querySelector("[name=method][value=pickup]").checked = true;
 
@@ -152,14 +159,16 @@
     }
     if (m === "ship" && zip.length === 5) {
       ok = lower48(zip);
-      zipNote.textContent = ok ? (shipFee ? "Shipping is " + money(shipFee) + ". Add " + money((Math.round(catalog.parcel.free_over * 100) - Math.round(parcel * 100)) / 100) + " more " + catalog.parcel.label + " for free shipping." : "Ships free.") : "Sorry, we only ship to the lower 48 states.";
+      zipNote.textContent = ok ? (altaShip && !shipFee ? "Shipping is " + money(altaShip) + "." : shipFee ? "Shipping is " + money(shipFee) + ". Add " + money((Math.round(catalog.parcel.free_over * 100) - Math.round(parcel * 100)) / 100) + " more " + catalog.parcel.label + " for free shipping." + (altaShip ? " Alta shipping is " + money(altaShip) + "." : "") : "Ships free.") : "Sorry, we only ship to the lower 48 states.";
     }
     var taxed = m !== "ship" || iowa(zip);
     var tax = taxed ? Math.round(subtotal * catalog.tax_rate * 100) / 100 : 0;
-    var fee = m === "delivery" && d ? d.fee : m === "ship" ? shipFee : 0;
-    var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? ["Shipping", shipFee ? money(shipFee) : "Free"] : ["Delivery", d ? money(fee) : "Enter your ZIP code"];
+    var fee = m === "delivery" && d ? d.fee + install : m === "ship" ? shipFee + altaShip : 0;
+    var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? ["Shipping", shipFee + altaShip ? money(shipFee + altaShip) : "Free"] : ["Delivery", d ? money(d.fee) : "Enter your ZIP code"];
+    var rows = [["Subtotal", money(subtotal)], feeRow];
+    if (m === "delivery" && blinds) rows.push(["Installation (" + blinds + (blinds === 1 ? " blind)" : " blinds)"), install ? money(install) : "Free"]);
     totals.innerHTML = "";
-    [["Subtotal", money(subtotal)], feeRow, [catalog.tax_label, m === "ship" && zip.length < 5 ? "Enter your ZIP code" : taxed ? money(tax) : "None outside Iowa"], ["Total", money(subtotal + fee + tax)]]
+    rows.concat([[catalog.tax_label, m === "ship" && zip.length < 5 ? "Enter your ZIP code" : taxed ? money(tax) : "None outside Iowa"], ["Total", money(subtotal + fee + tax)]])
       .forEach(function (r) {
         var row = document.createElement("div");
         row.innerHTML = "<span></span><span></span>";

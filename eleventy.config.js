@@ -48,7 +48,7 @@ export default function (eleventyConfig) {
   // Everything the cart can sell, with selling prices and the delivery and tax settings.
   // Built to /cart-catalog.json, which both the cart page and the checkout worker read,
   // so the browser never decides a price. Pillows priced "From" are left out.
-  eleventyConfig.addFilter("cartCatalog", (products, furniture, fprices, shop, zips) => {
+  eleventyConfig.addFilter("cartCatalog", (products, furniture, fprices, shop, zips, alta) => {
     const items = {};
     const url = (p) => `/${p.section || "mattresses"}/${p.slug}/`;
     for (const p of products) {
@@ -88,8 +88,11 @@ export default function (eleventyConfig) {
       items[`f:${f.sku}`] = { name: `Coaster ${f.full_name} (item ${f.sku})`, price: fp.price,
         ...(fsale && { promo: fsale }), image: f.image, url: `/furniture/item/${f.slug}/` };
     }
-    const { note, checkout_url, coaster_online, ...settings } = shop;
-    return { ...settings, zips, items };
+    const { note, checkout_url, coaster_online, alta: altaShop, ...settings } = shop;
+    // Made-to-measure Alta blinds are priced from Alta's grids (see assets/js/alta-price.js), not listed one by one.
+    const altaCat = altaShop && altaShop.online && alta && { products: alta.products, grids: alta.grids, valance: alta.valance,
+      discount: altaShop.discount, install_each: altaShop.install_each, ship_each: altaShop.ship_each, base: altaShop.base };
+    return { ...settings, zips, items, ...(altaCat && { alta: altaCat }) };
   });
 
   // Furniture sale percent off, rounded down so it never overstates the savings.
@@ -137,6 +140,17 @@ export default function (eleventyConfig) {
     }
     return out;
   });
+
+  // What one Alta order page needs to price its product: the product and only its own grids.
+  eleventyConfig.addFilter("altaPageData", (ap, alta, shop) => {
+    const codes = [...new Set(ap.materials.map((m) => m.grid))];
+    const pick = (o) => Object.fromEntries(codes.filter((c) => o[c]).map((c) => [c, o[c]]));
+    return { products: [ap], grids: pick(alta.grids), valance: pick(alta.valance), discount: shop.alta.discount, base: shop.alta.base };
+  });
+
+  // The lowest price for an Alta product: its smallest size in its cheapest collection, after the discount.
+  eleventyConfig.addFilter("altaFrom", (ap, alta, shop) =>
+    Math.round(Math.min(...ap.materials.map((m) => alta.grids[m.grid].p[0][0])) * (1 - shop.alta.discount) * 100) / 100);
 
   eleventyConfig.addFilter("productUrl", (p) => `/${p.section || "mattresses"}/${p.slug}/`);
   eleventyConfig.addFilter("byBrand", (products, brand) => products.filter((p) => p.brand === brand));

@@ -25,7 +25,11 @@ title: Alta Window Fashions
 </div>
 </div>
 </section>
-{% set lines = windowlines["alta"] %}{% set lines_brand = "Alta" %}{% set lines_title = "Alta Products" %}
+{% if shop.alta.online and shop.checkout_url %}<section class="section section-soft" id="order-online"><div class="container">
+<div class="section-head"><h2>Order Alta Online</h2><p>Made to your measurements, {{ (shop.alta.discount * 100) | round }}% off Alta's list price. We call to confirm your measurements before anything is made.</p></div>
+<div class="product-grid">{% for ap in alta.products %}<article class="product-card"><a class="product-thumb" href="{{ shop.alta.base }}{{ ap.slug }}/"><img src="{{ ap.image }}" alt="Alta {{ ap.name }}" loading="lazy"></a><div class="product-body"><p class="product-brand">Alta · Made to measure</p><h3><a href="{{ shop.alta.base }}{{ ap.slug }}/">{{ ap.name }}</a></h3><p class="product-price"><span class="from">From</span> {{ ap | altaFrom(alta, shop) | money }}</p><div class="card-cart"><a class="btn" href="{{ shop.alta.base }}{{ ap.slug }}/">Price my windows</a></div></div></article>{% endfor %}</div>
+</div></section>
+{% endif %}{% set lines = windowlines["alta"] %}{% set lines_brand = "Alta" %}{% set lines_title = "Alta Products" %}
 {% include "window-lines.njk" %}
 
 <section class="section section-cyan"><div class="container center"><h2>Preview Our Innovative Dual Shades</h2>

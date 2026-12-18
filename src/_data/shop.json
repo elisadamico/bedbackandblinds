@@ -23,5 +23,13 @@
     "free_over_label": "$100",
     "label": "Malouf bedding"
   },
-  "coaster_online": true
+  "coaster_online": true,
+  "alta": {
+    "online": false,
+    "discount": 0.25,
+    "install_each": 0,
+    "ship_each": 0,
+    "base": "/window-treatments/alta/",
+    "note": "Made-to-measure Alta blinds and shades (src/_data/alta.json, built by scripts/import-alta.py). Sold at discount off Alta's suggested retail. install_each is added per blind when the customer picks delivery and installation; ship_each per blind when shipped. The store calls to confirm measurements before ordering from Alta. Order pages and Add to cart appear only while online is true."
+  }
 }

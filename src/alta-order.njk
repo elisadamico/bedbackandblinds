@@ -1,0 +1,93 @@
+---js
+{
+  layout: "base.njk",
+  // The order pages exist only while Alta online ordering is on (shop.json alta.online).
+  pagination: { data: "alta.products", size: 1, alias: "ap",
+    before: (items, data) => (data.shop.alta.online && data.shop.checkout_url ? items : []) },
+  permalink: (data) => `${data.shop.alta.base}${data.ap.slug}/`,
+  eleventyComputed: {
+    title: (data) => `Order Alta ${data.ap.name} Online`,
+    description: (data) => `Custom Alta ${data.ap.name} made to your measurements, ${Math.round(data.shop.alta.discount * 100)}% off Alta's list price, at Bed Back & Blinds in Dubuque, Iowa.`,
+    og_image: (data) => data.ap.image,
+  },
+}
+---
+{% set off = (shop.alta.discount * 100) | round %}
+<section class="section">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/window-treatments/">Window Treatments</a> › <a href="/alta-window-fashions/">Alta</a> › {{ ap.name }}</nav>
+    <div class="product-layout">
+      <div>
+        <div class="photo-main"><img data-main-photo src="{{ ap.images[0] }}" alt="Alta {{ ap.name }}"></div>
+        <div class="thumbs">
+          {% for img in ap.images %}<button type="button" data-thumb="{{ img }}" aria-current="{{ 'true' if loop.first else 'false' }}" aria-label="Show photo {{ loop.index }}"><img src="{{ img }}" alt="" loading="lazy"></button>{% endfor %}
+        </div>
+        <div class="measure-guide">
+          <h2>How to measure</h2>
+          <p>Use a steel tape measure and measure to the nearest ⅛ inch. Measure each window, even ones that look the same.</p>
+          <p><b>Inside mount</b> (the {{ "blind" if "Blind" in ap.name else "shade" }} sits inside the window frame). Measure the width inside the frame at the top, middle, and bottom, and enter the narrowest. Measure the height at the left, center, and right, and enter the longest. Give us the exact opening. Alta makes the small deduction so it fits.</p>
+          <p><b>Outside mount</b> (it hangs on the wall or trim, over the window). Measure the area you want covered. We suggest adding about 3 inches to each side of the opening, and enough height for the headrail above it.</p>
+          <p>Not sure? Order anyway. We'll call to go over your measurements before anything is made, and we can measure for you if you're near Dubuque.</p>
+        </div>
+      </div>
+      <div class="product-info">
+        <p class="product-brand">Alta Window Fashions · Made to measure</p>
+        <h1>{{ ap.name }}</h1>
+        <p>{{ ap.blurb }}</p>
+        <div class="buy-box alta-order" data-alta-order data-slug="{{ ap.slug }}">
+          <p class="big-price"><b data-alta-price>Enter your size</b> <s class="was" data-alta-list hidden></s></p>
+          <p class="price-note">{{ off }}% off Alta's list price. Price includes the options you pick below.</p>
+
+          <label>{{ ap.material_label }}
+            <select data-alta-mat>
+              {% for grp, mats in ap.materials | groupby("group") %}<optgroup label="{{ grp }}">{% for m in mats %}<option value="{{ m.id }}">{{ m.label }}</option>{% endfor %}</optgroup>{% endfor %}
+            </select>
+          </label>
+          <label data-alta-color-pick>Color <select data-alta-color></select></label>
+          <label data-alta-color-text hidden>Color <span class="price-note">(optional)</span>
+            <input type="text" maxlength="40" data-alta-color-free placeholder="A color from Alta's sample book, or leave blank">
+          </label>
+          {% if ap.color_note %}<p class="price-note" data-alta-color-text hidden>See the vanes in our showroom, or leave the color blank and we'll help you choose when we call.</p>{% endif %}
+
+          <fieldset class="alta-size">
+            <legend>Size, in inches</legend>
+            <div class="alta-dim"><label>Width <input type="number" inputmode="numeric" min="{{ ap.min_w }}" step="1" data-alta-w></label>
+              <select data-alta-w8 aria-label="Width eighths">{% for e in range(0, 8) %}<option value="{{ e }}">{{ ["0", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e] }}</option>{% endfor %}</select></div>
+            <div class="alta-dim"><label>Height <input type="number" inputmode="numeric" min="{{ ap.min_h }}" step="1" data-alta-h></label>
+              <select data-alta-h8 aria-label="Height eighths">{% for e in range(0, 8) %}<option value="{{ e }}">{{ ["0", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e] }}</option>{% endfor %}</select></div>
+            <p class="price-note" data-alta-range></p>
+          </fieldset>
+
+          <fieldset class="alta-mount">
+            <legend>Mount</legend>
+            <label><input type="radio" name="mount-{{ ap.slug }}" value="inside" checked> Inside the window frame</label>
+            <label><input type="radio" name="mount-{{ ap.slug }}" value="outside"> Outside, over the window</label>
+          </fieldset>
+
+          {% for o in ap.options %}<label>{{ o.label }}
+            <select data-alta-opt>{% for c in o.choices %}<option value="{{ c.v }}">{{ c.label }}{% if c.add > 0 %} (+{{ (c.add * (1 - shop.alta.discount)) | money }}){% endif %}</option>{% endfor %}</select>
+          </label>{% endfor %}
+
+          <label>Room <span class="price-note">(optional, so you know which is which)</span>
+            <input type="text" maxlength="30" data-alta-room placeholder="For example, Kitchen left">
+          </label>
+
+          <p class="cart-error" data-alta-error hidden role="alert"></p>
+          <button class="btn" type="button" data-alta-add>Add to cart</button>
+          <p class="cart-added" data-alta-added hidden>Added. <a href="/cart/">View cart</a>, or change the size and add another window.</p>
+          <ul class="perks">
+            <li>We call to confirm your measurements before we order. Nothing is made until you confirm.</li>
+            <li>Pick up at our store, have us install it near Dubuque, or ship it to you</li>
+            <li>Made to order by Alta. Custom sizes can't be returned once they're made.</li>
+          </ul>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-outline" href="{{ site.consultation_form }}">Book a free in-home consultation</a>
+          <a class="btn btn-cyan" href="{{ site.phone_href }}">Call {{ site.phone }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="alta-data">{{ ap | altaPageData(alta, shop) | dump | safe }}</script>
+<script src="/assets/js/alta-order.js?v={{ build }}" defer></script>
