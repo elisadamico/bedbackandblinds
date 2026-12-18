@@ -24,7 +24,13 @@
       "Textured Lily",
       "Greek Villa",
       "Gravel"
-     ]
+     ],
+     "swatches": {
+      "Lily": "/assets/img/alta/faux-wood/lily.jpg",
+      "Textured Lily": "/assets/img/alta/faux-wood/textured-lily.jpg",
+      "Greek Villa": "/assets/img/alta/faux-wood/greek-villa.jpg",
+      "Gravel": "/assets/img/alta/faux-wood/gravel.jpg"
+     }
     },
     {
      "id": "A2",
@@ -34,7 +40,11 @@
      "colors": [
       "Pecan Pie",
       "Walnut Grove"
-     ]
+     ],
+     "swatches": {
+      "Pecan Pie": "/assets/img/alta/faux-wood/pecan-pie.jpg",
+      "Walnut Grove": "/assets/img/alta/faux-wood/walnut-grove.jpg"
+     }
     },
     {
      "id": "WN2",
@@ -60,7 +70,27 @@
       "Textured Pearl",
       "Textured Pure White",
       "Textured Soft Whisper"
-     ]
+     ],
+     "swatches": {
+      "Blooming Jasmine": "/assets/img/alta/faux-wood/blooming-jasmine.jpg",
+      "Canvas": "/assets/img/alta/faux-wood/canvas.jpg",
+      "Cotton": "/assets/img/alta/faux-wood/cotton.jpg",
+      "Flannel": "/assets/img/alta/faux-wood/flannel.jpg",
+      "Gathered Gray": "/assets/img/alta/faux-wood/gathered-gray.jpg",
+      "Gray Owl": "/assets/img/alta/faux-wood/gray-owl.jpg",
+      "Old Linen": "/assets/img/alta/faux-wood/old-linen.jpg",
+      "Pearl": "/assets/img/alta/faux-wood/pearl.jpg",
+      "Silhouette": "/assets/img/alta/faux-wood/silhouette.jpg",
+      "Soft Whisper": "/assets/img/alta/faux-wood/soft-whisper.jpg",
+      "Snow": "/assets/img/alta/faux-wood/snow.jpg",
+      "Ultra White": "/assets/img/alta/faux-wood/ultra-white.jpg",
+      "Wrought Iron": "/assets/img/alta/faux-wood/wrought-iron.jpg",
+      "Textured Cotton": "/assets/img/alta/faux-wood/textured-cotton.jpg",
+      "Textured Gray Owl": "/assets/img/alta/faux-wood/textured-gray-owl.jpg",
+      "Textured Pearl": "/assets/img/alta/faux-wood/textured-pearl.jpg",
+      "Textured Pure White": "/assets/img/alta/faux-wood/textured-pure-white.jpg",
+      "Textured Soft Whisper": "/assets/img/alta/faux-wood/textured-soft-whisper.jpg"
+     }
     },
     {
      "id": "PG1",
@@ -74,7 +104,15 @@
       "Heathered",
       "Sterling Gray",
       "Slate"
-     ]
+     ],
+     "swatches": {
+      "Campfire Ash": "/assets/img/alta/faux-wood/campfire-ash.jpg",
+      "Canyon": "/assets/img/alta/faux-wood/canyon.jpg",
+      "Down Home": "/assets/img/alta/faux-wood/down-home.jpg",
+      "Heathered": "/assets/img/alta/faux-wood/heathered.jpg",
+      "Sterling Gray": "/assets/img/alta/faux-wood/sterling-gray.jpg",
+      "Slate": "/assets/img/alta/faux-wood/slate.jpg"
+     }
     },
     {
      "id": "PG2",
@@ -88,7 +126,15 @@
       "Gray Ashwood",
       "Sierra Spruce",
       "Special Walnut"
-     ]
+     ],
+     "swatches": {
+      "Blonde Hickory": "/assets/img/alta/faux-wood/blonde-hickory.jpg",
+      "Colonial Maple": "/assets/img/alta/faux-wood/colonial-maple.jpg",
+      "Early American": "/assets/img/alta/faux-wood/early-american.jpg",
+      "Gray Ashwood": "/assets/img/alta/faux-wood/gray-ashwood.jpg",
+      "Sierra Spruce": "/assets/img/alta/faux-wood/sierra-spruce.jpg",
+      "Special Walnut": "/assets/img/alta/faux-wood/special-walnut.jpg"
+     }
     },
     {
      "id": "WN25",
@@ -109,7 +155,22 @@
       "Snow",
       "Ultra White",
       "Wrought Iron"
-     ]
+     ],
+     "swatches": {
+      "Blooming Jasmine": "/assets/img/alta/faux-wood/blooming-jasmine.jpg",
+      "Canvas": "/assets/img/alta/faux-wood/canvas.jpg",
+      "Cotton": "/assets/img/alta/faux-wood/cotton.jpg",
+      "Flannel": "/assets/img/alta/faux-wood/flannel.jpg",
+      "Gathered Gray": "/assets/img/alta/faux-wood/gathered-gray.jpg",
+      "Gray Owl": "/assets/img/alta/faux-wood/gray-owl.jpg",
+      "Old Linen": "/assets/img/alta/faux-wood/old-linen.jpg",
+      "Pearl": "/assets/img/alta/faux-wood/pearl.jpg",
+      "Silhouette": "/assets/img/alta/faux-wood/silhouette.jpg",
+      "Soft Whisper": "/assets/img/alta/faux-wood/soft-whisper.jpg",
+      "Snow": "/assets/img/alta/faux-wood/snow.jpg",
+      "Ultra White": "/assets/img/alta/faux-wood/ultra-white.jpg",
+      "Wrought Iron": "/assets/img/alta/faux-wood/wrought-iron.jpg"
+     }
     }
    ],
    "kind": "blind",
@@ -161,7 +222,8 @@
       "Gray Mist",
       "Stone Paver",
       "Mountain Shadows"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H72",
@@ -177,7 +239,8 @@
       "Gray Mist",
       "Stone Paver",
       "Mountain Shadows"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H52",
@@ -193,7 +256,8 @@
       "Gray Mist",
       "Stone Paver",
       "Mountain Shadows"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H91",
@@ -209,7 +273,8 @@
       "Winter Forest",
       "Anchor",
       "Lilac Gray"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HP98",
@@ -229,7 +294,8 @@
       "Storm Clouds",
       "Weathered Fence",
       "Beach Bungalow"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H98",
@@ -249,7 +315,8 @@
       "Storm Clouds",
       "Weathered Fence",
       "Beach Bungalow"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H199",
@@ -269,7 +336,8 @@
       "Autumn Leaves",
       "Rock Garden",
       "Cozy Cabin"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HP99",
@@ -289,7 +357,8 @@
       "Autumn Leaves",
       "Rock Garden",
       "Cozy Cabin"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H99",
@@ -309,7 +378,8 @@
       "Autumn Leaves",
       "Rock Garden",
       "Cozy Cabin"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H280",
@@ -325,7 +395,8 @@
       "Pear",
       "Stone Manor",
       "Rattan"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H80",
@@ -341,7 +412,8 @@
       "Pear",
       "Stone Manor",
       "Rattan"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HP97",
@@ -361,7 +433,8 @@
       "Cocoa with Cream",
       "Moon Landing",
       "Park Bench"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H97",
@@ -381,7 +454,8 @@
       "Cocoa with Cream",
       "Moon Landing",
       "Park Bench"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H27",
@@ -394,7 +468,8 @@
       "Harvest",
       "Khaki",
       "Cape"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H47",
@@ -410,7 +485,8 @@
       "Pearly Beige",
       "Serious Gray",
       "Sugar Cane"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H145",
@@ -426,7 +502,8 @@
       "Pearly Beige",
       "Serious Gray",
       "Sugar Cane"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H45",
@@ -442,7 +519,8 @@
       "Pearly Beige",
       "Serious Gray",
       "Sugar Cane"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H92",
@@ -458,7 +536,8 @@
       "Sonora Dunes",
       "Neptune",
       "Ebony"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H39",
@@ -481,7 +560,8 @@
       "Warm Cocoa",
       "White Azalea",
       "Lily Green"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H28",
@@ -509,7 +589,8 @@
       "Tranquil Tea",
       "Warm Cocoa",
       "White Azalea"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H40",
@@ -529,7 +610,8 @@
       "Tranquil Tea",
       "Warm Cocoa",
       "White Azalea"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H196",
@@ -549,7 +631,8 @@
       "Lapis",
       "Warm Sun",
       "Zephyr"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HP96",
@@ -569,7 +652,8 @@
       "Lapis",
       "Warm Sun",
       "Zephyr"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H96",
@@ -589,7 +673,8 @@
       "Lapis",
       "Warm Sun",
       "Zephyr"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HF5",
@@ -605,7 +690,8 @@
       "Charcoal",
       "Twilight",
       "Vintage Lace"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HF8",
@@ -621,7 +707,8 @@
       "Charcoal",
       "Twilight",
       "Vintage Lace"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HF6",
@@ -637,7 +724,8 @@
       "Charcoal",
       "Twilight",
       "Vintage Lace"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H62",
@@ -648,7 +736,8 @@
       "Blanched Almond",
       "Pearl Shell",
       "Snow White"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H25",
@@ -659,7 +748,8 @@
       "Almond Veil",
       "Soft Sand",
       "White Veil"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H24",
@@ -670,7 +760,8 @@
       "Desert Sand",
       "Pale Rose",
       "White Linen"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H96R",
@@ -690,7 +781,8 @@
       "Lapis",
       "Warm Sun",
       "Zephyr"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H78",
@@ -706,7 +798,8 @@
       "Gray Mist",
       "Stone Paver",
       "Mountain Shadows"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H75",
@@ -722,7 +815,8 @@
       "Gray Mist",
       "Stone Paver",
       "Mountain Shadows"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H55",
@@ -738,7 +832,8 @@
       "Gray Mist",
       "Stone Paver",
       "Mountain Shadows"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H281",
@@ -754,7 +849,8 @@
       "Pear",
       "Stone Manor",
       "Rattan"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H81",
@@ -770,7 +866,8 @@
       "Pear",
       "Stone Manor",
       "Rattan"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H327",
@@ -783,7 +880,8 @@
       "Harvest",
       "Khaki",
       "Cape"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H146",
@@ -799,7 +897,8 @@
       "Pearly Beige",
       "Serious Gray",
       "Sugar Cane"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H46",
@@ -815,7 +914,8 @@
       "Pearly Beige",
       "Serious Gray",
       "Sugar Cane"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H29",
@@ -837,7 +937,8 @@
       "Blue Lake",
       "Lily Green",
       "Piccadily"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H41",
@@ -850,7 +951,8 @@
       "Tranquil Tea",
       "White Azalea",
       "Tuxedo"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HF9",
@@ -866,7 +968,8 @@
       "Charcoal",
       "Twilight",
       "Vintage Lace"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "HF7",
@@ -882,7 +985,8 @@
       "Charcoal",
       "Twilight",
       "Vintage Lace"
-     ]
+     ],
+     "swatches": {}
     },
     {
      "id": "H60",
@@ -893,7 +997,8 @@
       "Blanched Almond",
       "Pearl Shell",
       "Snow White"
-     ]
+     ],
+     "swatches": {}
     }
    ],
    "kind": "shade",

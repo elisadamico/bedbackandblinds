@@ -165,6 +165,14 @@ products = [
              {"v": "rd", "label": "Valance, rounded corners", "add": "valance:rd"}]}]},
 ]
 
+# Swatch pictures for faux wood and honeycomb, cut from PDFs of Alta's product pages
+# (scripts/alta_faux_wood_swatches.json, scripts/alta_honeycomb_swatches.json).
+for p, f in ((products[0], "alta_faux_wood_swatches.json"), (products[1], "alta_honeycomb_swatches.json")):
+    path = os.path.join(os.path.dirname(__file__), f)
+    sw = json.load(open(path))["swatches"] if os.path.exists(path) else {}
+    for m in p["materials"]:
+        m["swatches"] = {c: u for c, u in sw.get(m["id"], {}).items() if c in m["colors"]}
+
 used = {m["grid"] for p in products for m in p["materials"]}
 out = {"source": price_pdf.split("/")[-1], "products": products,
        "grids": {k: v for k, v in grids.items() if k in used}, "valance": valance}
