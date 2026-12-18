@@ -936,227 +936,418 @@
      "label": "Apex Thin",
      "group": "Price group 1",
      "grid": "AVB-1",
-     "colors": []
+     "colors": [
+      "Ecru",
+      "Eggshell",
+      "Gray",
+      "Sand",
+      "Smoke",
+      "Snow",
+      "White"
+     ]
     },
     {
      "id": "apex",
      "label": "Apex",
      "group": "Price group 2",
      "grid": "AVB-2",
-     "colors": []
+     "colors": [
+      "Ecru",
+      "Eggshell",
+      "Gray",
+      "Sand",
+      "Smoke",
+      "Snow",
+      "White"
+     ]
     },
     {
      "id": "apex-s-curve",
      "label": "Apex S-Curve",
      "group": "Price group 2",
      "grid": "AVB-2",
-     "colors": []
+     "colors": [
+      "Ecru",
+      "Eggshell",
+      "Gray",
+      "Sand",
+      "Smoke",
+      "Snow",
+      "White"
+     ]
     },
     {
      "id": "la-palma",
      "label": "La Palma",
      "group": "Price group 3",
      "grid": "AVB-3",
-     "colors": []
+     "colors": [
+      "Creamy",
+      "Porcelain",
+      "Powder"
+     ]
     },
     {
      "id": "oakwood",
      "label": "Oakwood",
      "group": "Price group 3",
      "grid": "AVB-3",
-     "colors": []
+     "colors": [
+      "Blanched",
+      "Cadet",
+      "Pearled",
+      "Swan"
+     ]
     },
     {
      "id": "wood-textures",
      "label": "Wood Textures",
      "group": "Price group 3",
      "grid": "AVB-3",
-     "colors": []
+     "colors": [
+      "Warm Sand",
+      "White Sand"
+     ]
     },
     {
      "id": "wood-tones",
      "label": "Wood Tones",
      "group": "Price group 3",
      "grid": "AVB-3",
-     "colors": []
+     "colors": [
+      "Fruitwood",
+      "Harvest",
+      "Metropolis",
+      "Mohave",
+      "Vintage"
+     ]
     },
     {
      "id": "ashton-lf",
      "label": "Ashton LF",
      "group": "Price group 4",
      "grid": "AVB-4",
-     "colors": []
+     "colors": [
+      "Coastal",
+      "Fog",
+      "Froth",
+      "Sandy",
+      "Sedona",
+      "Shoreline"
+     ]
     },
     {
      "id": "stucco",
      "label": "Stucco",
      "group": "Price group 4",
      "grid": "AVB-4",
-     "colors": []
+     "colors": [
+      "Chalk White",
+      "Chiffon",
+      "Cornsilk",
+      "Seashell",
+      "White Desert"
+     ]
     },
     {
      "id": "terra-bella",
      "label": "Terra Bella",
      "group": "Price group 4",
      "grid": "AVB-4",
-     "colors": []
+     "colors": [
+      "Beige",
+      "Birch",
+      "Bone",
+      "Brown"
+     ]
     },
     {
      "id": "ultimate",
      "label": "Ultimate",
      "group": "Price group 4",
      "grid": "AVB-4",
-     "colors": []
+     "colors": [
+      "Dunes",
+      "Ivory",
+      "Simply Gray",
+      "Snow"
+     ]
     },
     {
      "id": "column",
      "label": "Column",
      "group": "Price group 4",
      "grid": "AVB-4",
-     "colors": []
+     "colors": [
+      "Sand",
+      "Silver Gray",
+      "Warm White",
+      "Wheat"
+     ]
     },
     {
      "id": "symmetry-s-curve",
      "label": "Symmetry S-Curve",
      "group": "Price group 4",
      "grid": "AVB-4",
-     "colors": []
+     "colors": [
+      "Cheshire",
+      "Cinder",
+      "Paper Beige",
+      "Whipped Cream",
+      "White Linen"
+     ]
     },
     {
      "id": "trellis-s-curve",
      "label": "Trellis S-Curve",
      "group": "Price group 4",
      "grid": "AVB-4",
-     "colors": []
+     "colors": [
+      "Bisque",
+      "Dover White",
+      "Mocha",
+      "Sand Dollar",
+      "White Wisp"
+     ]
     },
     {
      "id": "arches-lf",
      "label": "Arches LF",
      "group": "Price group 5",
      "grid": "AVB-5",
-     "colors": []
+     "colors": [
+      "Pearl",
+      "Sesame",
+      "Shadow",
+      "Tallow",
+      "Taupe"
+     ]
     },
     {
      "id": "sublime",
      "label": "Sublime",
      "group": "Price group 5",
      "grid": "AVB-5",
-     "colors": []
+     "colors": [
+      "Creamy Linen",
+      "Gray",
+      "Light Tan",
+      "Silken"
+     ]
     },
     {
      "id": "windfall-s-curve",
      "label": "Windfall S-Curve",
      "group": "Price group 5",
      "grid": "AVB-5",
-     "colors": []
+     "colors": [
+      "Chocolate",
+      "Cottonball",
+      "Creamy Coffee",
+      "Falling Snow",
+      "Oatmeal",
+      "Rainwater"
+     ]
     },
     {
      "id": "environs",
      "label": "Environs",
      "group": "Price group 5",
      "grid": "AVB-5",
-     "colors": []
+     "colors": [
+      "Coastal Fog",
+      "Glacier",
+      "River Flow",
+      "Sandy Desert",
+      "Snow Capped"
+     ]
     },
     {
      "id": "venture",
      "label": "Venture",
      "group": "Price group 5",
      "grid": "AVB-5",
-     "colors": []
+     "colors": [
+      "Almond",
+      "Cream",
+      "Mood Gray",
+      "Soft Gray",
+      "Tan"
+     ]
     },
     {
      "id": "arches-rd",
      "label": "Arches RD",
      "group": "Price group 6",
      "grid": "AVB-6",
-     "colors": []
+     "colors": [
+      "Pearl",
+      "Sesame",
+      "Shadow",
+      "Tallow",
+      "Taupe"
+     ]
     },
     {
      "id": "belize-bay-s-curve",
      "label": "Belize Bay S-Curve",
      "group": "Price group 6",
      "grid": "AVB-6",
-     "colors": []
+     "colors": [
+      "Caramel",
+      "Cocoa Butter",
+      "Fossil",
+      "Rural",
+      "Sombrero",
+      "Veiled Sun"
+     ]
     },
     {
      "id": "origins-s-curve",
      "label": "Origins S-Curve",
      "group": "Price group 6",
      "grid": "AVB-6",
-     "colors": []
+     "colors": [
+      "Buttery Tan",
+      "Sable",
+      "Wheat",
+      "White Frosting"
+     ]
     },
     {
      "id": "ashton-rd",
      "label": "Ashton RD",
      "group": "Price group 6",
      "grid": "AVB-6",
-     "colors": []
+     "colors": [
+      "Coastal",
+      "Fog",
+      "Froth",
+      "Sandy",
+      "Sedona",
+      "Shoreline"
+     ]
     },
     {
      "id": "elegance",
      "label": "Elegance",
      "group": "Price group 6",
      "grid": "AVB-6",
-     "colors": []
+     "colors": [
+      "Brass",
+      "Bronzed",
+      "Brushed Silver",
+      "Brushed Stainless",
+      "Dark Bronze",
+      "Golden",
+      "White Satin"
+     ]
     },
     {
      "id": "summer-day",
      "label": "Summer Day",
      "group": "Price group 6",
      "grid": "AVB-6",
-     "colors": []
+     "colors": [
+      "Glade",
+      "Skipping Stones",
+      "Sunburst",
+      "Tidepool"
+     ]
     },
     {
      "id": "artisan",
      "label": "Artisan",
      "group": "Price group 7",
      "grid": "AVB-7",
-     "colors": []
+     "colors": [
+      "Amaretto",
+      "Bungalow",
+      "Fallen Leaf",
+      "Plateau",
+      "Softer Tan"
+     ]
     },
     {
      "id": "cava",
      "label": "Cava",
      "group": "Price group 7",
      "grid": "AVB-7",
-     "colors": []
+     "colors": [
+      "Bark",
+      "Distant Gray",
+      "Mineral Ice",
+      "Veil",
+      "Whitest White"
+     ]
     },
     {
      "id": "ridge-s-curve",
      "label": "Ridge S-Curve",
      "group": "Price group 7",
      "grid": "AVB-7",
-     "colors": []
+     "colors": [
+      "Bistre",
+      "Denim",
+      "Navajo",
+      "Rose",
+      "White Ice"
+     ]
     },
     {
      "id": "carleton",
      "label": "Carleton",
      "group": "Price group 7",
      "grid": "AVB-7",
-     "colors": []
+     "colors": [
+      "Dunes",
+      "Snowcap",
+      "Storm",
+      "Tumbleweed"
+     ]
     },
     {
      "id": "houndstooth-s-curve",
      "label": "Houndstooth S-Curve",
      "group": "Price group 7",
      "grid": "AVB-7",
-     "colors": []
+     "colors": [
+      "Antique",
+      "Coffeehouse",
+      "Eagle Rock",
+      "French White",
+      "Stardust"
+     ]
     },
     {
      "id": "miramar",
      "label": "Miramar",
      "group": "Price group 8",
      "grid": "AVB-8",
-     "colors": []
+     "colors": [
+      "Buttercream",
+      "Candelabra",
+      "Silver Chalice",
+      "Sourdough",
+      "Toasted Wheat"
+     ]
     },
     {
      "id": "san-simeon",
      "label": "San Simeon",
      "group": "Price group 8",
      "grid": "AVB-8",
-     "colors": []
+     "colors": [
+      "Light Tower",
+      "Mist",
+      "Sand Bar",
+      "Sand Dollar",
+      "Sea Salt",
+      "Storm Gray"
+     ]
     }
    ],
-   "color_note": true,
    "kind": "blind",
    "height_rule": "shortest",
    "depth": "at least 2\" deep. For the headrail to sit fully inside, flush with the frame: 3-1/2\" (4-1/2\" with a valance).",

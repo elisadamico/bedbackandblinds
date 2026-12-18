@@ -120,12 +120,16 @@ faux = [
     {"id": "WN25", "label": '2½" Whites & Neutrals', "group": '2½" slats', "grid": "AFW-WN1", "colors": WN},
 ]
 
-# --- Vertical blinds: vane collections by price grid; colors come from Alta's sample book ---
+# --- Vertical blinds: vane collections by price grid. Colors were read from Alta's website
+# (scripts/alta_vertical_colors.json), since the dealer guides don't list them. ---
+import os
+vcolors = json.load(open(os.path.join(os.path.dirname(__file__), "alta_vertical_colors.json")))["colors"]
 vertical = []
 for n in range(1, 9):
     code = f"AVB-{n}"
     for v in re.findall(r"•\s*([A-Za-z][A-Za-z .'-]*?)(?=\s*•|$)", names[code]):
-        vertical.append({"id": re.sub(r"\W+", "-", v.strip().lower()), "label": v.strip(), "group": f"Price group {n}", "grid": code, "colors": []})
+        vid = re.sub(r"\W+", "-", v.strip().lower())
+        vertical.append({"id": vid, "label": v.strip(), "group": f"Price group {n}", "grid": code, "colors": vcolors.get(vid, [])})
 
 products = [
     {"slug": "alta-faux-wood-blinds", "name": "Faux Wood Blinds", "image": "/assets/img/windows/alta-faux-wood-blinds-1.jpg",
@@ -147,7 +151,7 @@ products = [
     {"slug": "alta-vertical-blinds", "name": "Vertical Blinds", "image": "/assets/img/windows/alta-vertical-blinds-1.jpg",
      "images": ["/assets/img/windows/alta-vertical-blinds-1.jpg", "/assets/img/windows/alta-vertical-blinds-2.jpg"],
      "blurb": "Vertical blinds for sliding doors and wide windows, with a sculpted headrail and a traveling wand that tilts the vanes and opens the blind.",
-     "material_label": "Vane collection", "min_w": 12, "min_h": 12, "materials": vertical, "color_note": True, "kind": "blind", "height_rule": "shortest",
+     "material_label": "Vane collection", "min_w": 12, "min_h": 12, "materials": vertical, "kind": "blind", "height_rule": "shortest",
      "depth": 'at least 2" deep. For the headrail to sit fully inside, flush with the frame: 3-1/2" (4-1/2" with a valance).',
      "options": [
          {"key": "stack", "label": "Opens to", "choices": [
