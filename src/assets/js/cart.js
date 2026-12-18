@@ -116,11 +116,11 @@
     empty.hidden = cart.length > 0;
     order.hidden = cart.length === 0;
     list.innerHTML = "";
-    var subtotal = 0, parcel = 0, blinds = 0;
+    var subtotal = 0, parcel = 0, blinds = 0, install = 0;
     cart.forEach(function (line) {
       var item = itemOf(line.id), each = priceOf(item);
       subtotal += each * line.qty;
-      if (item.alta) blinds += line.qty;
+      if (item.alta) { blinds += line.qty; install += window.altaInstall(catalog.alta, item) * line.qty; }
       if (item.ship === "parcel") parcel += each * line.qty;
       var row = document.createElement("div");
       row.className = "cart-line";
@@ -145,8 +145,9 @@
     var shipFee = parcel > 0 && Math.round(parcel * 100) < Math.round(catalog.parcel.free_over * 100) ? catalog.parcel.fee : 0;
     var canShip = cart.length > 0 && cart.every(function (i) { var it = itemOf(i.id); return it.ship || it.alta; });
     // Alta blinds: installation per blind with delivery, shipping per blind when shipped.
-    var install = catalog.alta ? blinds * catalog.alta.install_each : 0;
+    // An order of only blinds pays the installation trip fee instead of the delivery fee.
     var altaShip = catalog.alta ? blinds * catalog.alta.ship_each : 0;
+    var onlyBlinds = blinds > 0 && cart.every(function (i) { return itemOf(i.id).alta; });
     shipOption.hidden = !canShip;
     if (!canShip && method() === "ship") page.querySelector("[name=method][value=pickup]").checked = true;
 
@@ -155,6 +156,7 @@
     zipNote.textContent = "";
     if (m === "delivery" && zip.length === 5) {
       d = delivery(zip); ok = !!d;
+      if (d && onlyBlinds) d = { fee: catalog.alta.install.trip, label: "Installation trip fee" };
       zipNote.textContent = d ? d.label + ": " + money(d.fee) : "Sorry, we only deliver within 45 miles of our Dubuque store. You can choose store pickup instead.";
     }
     if (m === "ship" && zip.length === 5) {
@@ -164,9 +166,9 @@
     var taxed = m !== "ship" || iowa(zip);
     var tax = taxed ? Math.round(subtotal * catalog.tax_rate * 100) / 100 : 0;
     var fee = m === "delivery" && d ? d.fee + install : m === "ship" ? shipFee + altaShip : 0;
-    var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? ["Shipping", shipFee + altaShip ? money(shipFee + altaShip) : "Free"] : ["Delivery", d ? money(d.fee) : "Enter your ZIP code"];
+    var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? ["Shipping", shipFee + altaShip ? money(shipFee + altaShip) : "Free"] : [onlyBlinds ? "Trip fee" : "Delivery", d ? money(d.fee) : "Enter your ZIP code"];
     var rows = [["Subtotal", money(subtotal)], feeRow];
-    if (m === "delivery" && blinds) rows.push(["Installation (" + blinds + (blinds === 1 ? " blind)" : " blinds)"), install ? money(install) : "Free"]);
+    if (m === "delivery" && blinds) rows.push(["Installation (" + blinds + (blinds === 1 ? " blind)" : " blinds)"), money(install)]);
     totals.innerHTML = "";
     rows.concat([[catalog.tax_label, m === "ship" && zip.length < 5 ? "Enter your ZIP code" : taxed ? money(tax) : "None outside Iowa"], ["Total", money(subtotal + fee + tax)]])
       .forEach(function (r) {

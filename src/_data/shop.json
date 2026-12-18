@@ -27,9 +27,15 @@
   "alta": {
     "online": false,
     "discount": 0.25,
-    "install_each": 0,
-    "ship_each": 0,
+    "ship_each": 15,
     "base": "/window-treatments/alta/",
-    "note": "Made-to-measure Alta blinds and shades (src/_data/alta.json, built by scripts/import-alta.py). Sold at discount off Alta's suggested retail. install_each is added per blind when the customer picks delivery and installation; ship_each per blind when shipped. The store calls to confirm measurements before ordering from Alta. Order pages and Add to cart appear only while online is true."
+    "note": "Made-to-measure Alta blinds and shades (src/_data/alta.json, built by scripts/import-alta.py). Sold at discount off Alta's suggested retail. Installation (delivery method): install.small per blind up to install.up_to_width inches wide, install.large above that, plus install.motorized for a motorized blind. An order of only Alta blinds pays install.trip instead of the delivery fee; with other items the regular delivery fee covers the trip. Shipping: ship_each per blind. The store calls to confirm measurements before ordering from Alta. Order pages and Add to cart appear only while online is true.",
+    "install": {
+      "up_to_width": 60,
+      "small": 15,
+      "large": 20,
+      "motorized": 5,
+      "trip": 25
+    }
   }
 }
