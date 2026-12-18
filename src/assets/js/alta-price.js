@@ -38,25 +38,30 @@
       var o = p.options[i], v = parts[6 + i];
       var c = o.choices.filter(function (x) { return x.v === v; })[0];
       if (!c) return null;
+      if (c.only && c.only.indexOf(m.id) < 0) return null;   // choice not made for this fabric/collection
       // Remote and charger only go with a motor.
       if (o.needs && v !== "n" && parts[6 + optIndex(p, o.needs)] === "n") return null;
       if (typeof c.add === "number") list += c.add;
-      else if (c.add && c.add.motor) {
-        // Motor surcharge by size: the first [width to, height to, $] rule that fits, plus any
-        // extra for a matching lift (top-down/bottom-up costs more motorized).
-        var rule = c.add.motor.filter(function (r) { return W <= r[0] && H <= r[1]; })[0];
-        if (!rule) return null;   // too big for a motor
+      else if (c.add && (c.add.motor || c.add.rules)) {
+        // A charge by size (motors, some upgrades): the first [width to, height to, $] rule that
+        // fits, plus any extra when another option has a given value (e.g. top-down/bottom-up).
+        var rule = (c.add.motor || c.add.rules).filter(function (r) { return W <= r[0] && H <= r[1]; })[0];
+        if (!rule) return null;   // too big for this option
         list += rule[2];
         if (c.add.with && parts[6 + optIndex(p, c.add.with.key)] === c.add.with.v) list += c.add.with.add;
       }
       else list += alta.valance[m.grid][c.add.split(":")[1]][wi];
-      if (!c.quiet) picked.push(c.label.replace(" (included)", ""));
+      // "allow": {otherKey: [values]} limits what another option may be alongside this choice
+      // (e.g. a motor replaces the cordless lift).
+      if (c.allow) for (var k in c.allow) if (c.allow[k].indexOf(parts[6 + optIndex(p, k)]) < 0) return null;
+      var hush = c.quiet_with && parts[6 + optIndex(p, c.quiet_with.key)] === c.quiet_with.v;
+      if (!c.quiet && !hush) picked.push(c.label.replace(" (included)", ""));
     }
     var room = clean(parts[6 + p.options.length], 30);
     if (room !== parts[6 + p.options.length]) return null;
     return {
       name: "Alta " + p.name + ", " + m.label + ", " + (color || "color to confirm") + ", " + inches(w8) + " W x " + inches(h8) + " H, " +
-        mount + " mount, " + picked.join(", ") + (room ? " (" + room + ")" : ""),
+        mount + " mount" + (picked.length ? ", " + picked.join(", ") : "") + (room ? " (" + room + ")" : ""),
       price: Math.round(list * (1 - alta.discount) * 100) / 100,
       list: list,
       w: W,

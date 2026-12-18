@@ -1,0 +1,128 @@
+{
+ "source": "Sheer Shadings.pdf from altawindowfashions.com, Dec 2026",
+ "swatches": {
+  "N6": {
+   "Playa": "/assets/img/alta/sheer/n6-playa.jpg",
+   "Washed Oak": "/assets/img/alta/sheer/n6-washed-oak.jpg",
+   "Graphite": "/assets/img/alta/sheer/n6-graphite.jpg",
+   "Castle Stone": "/assets/img/alta/sheer/n6-castle-stone.jpg",
+   "Fawn": "/assets/img/alta/sheer/n6-fawn.jpg",
+   "Coral": "/assets/img/alta/sheer/n6-coral.jpg",
+   "Cotton": "/assets/img/alta/sheer/n6-cotton.jpg",
+   "Spanish Olive": "/assets/img/alta/sheer/n6-spanish-olive.jpg"
+  },
+  "N8": {
+   "French Bread": "/assets/img/alta/sheer/n8-french-bread.jpg",
+   "Applesauce": "/assets/img/alta/sheer/n8-applesauce.jpg",
+   "Snow Cap": "/assets/img/alta/sheer/n8-snow-cap.jpg",
+   "Sun Dream": "/assets/img/alta/sheer/n8-sun-dream.jpg",
+   "Beige Glow": "/assets/img/alta/sheer/n8-beige-glow.jpg",
+   "Oak Plank": "/assets/img/alta/sheer/n8-oak-plank.jpg",
+   "Dried Basil": "/assets/img/alta/sheer/n8-dried-basil.jpg",
+   "Cityscape": "/assets/img/alta/sheer/n8-cityscape.jpg"
+  },
+  "SA3": {
+   "Silverton": "/assets/img/alta/sheer/sa3-silverton.jpg",
+   "Foam": "/assets/img/alta/sheer/sa3-foam.jpg",
+   "Sand": "/assets/img/alta/sheer/sa3-sand.jpg",
+   "Sculpting Clay": "/assets/img/alta/sheer/sa3-sculpting-clay.jpg",
+   "Hint of Rosé": "/assets/img/alta/sheer/sa3-hint-of-rose.jpg",
+   "Mystery": "/assets/img/alta/sheer/sa3-mystery.jpg",
+   "Hint of Sage": "/assets/img/alta/sheer/sa3-hint-of-sage.jpg",
+   "Summer Splash": "/assets/img/alta/sheer/sa3-summer-splash.jpg"
+  },
+  "SL12A": {
+   "Luna": "/assets/img/alta/sheer/sl12a-luna.jpg",
+   "Graphite": "/assets/img/alta/sheer/sl12a-graphite.jpg",
+   "Sugar Cookie": "/assets/img/alta/sheer/sl12a-sugar-cookie.jpg",
+   "Summer Sand": "/assets/img/alta/sheer/sl12a-summer-sand.jpg",
+   "Bedrock": "/assets/img/alta/sheer/sl12a-bedrock.jpg",
+   "Piñon": "/assets/img/alta/sheer/sl12a-pinon.jpg",
+   "Fresh Snow": "/assets/img/alta/sheer/sl12a-fresh-snow.jpg",
+   "Rocky Trail": "/assets/img/alta/sheer/sl12a-rocky-trail.jpg"
+  },
+  "SL13O": {
+   "Surfside": "/assets/img/alta/sheer/sl13o-surfside.jpg",
+   "Terra": "/assets/img/alta/sheer/sl13o-terra.jpg",
+   "Palm": "/assets/img/alta/sheer/sl13o-palm.jpg",
+   "Beach Pebbles": "/assets/img/alta/sheer/sl13o-beach-pebbles.jpg",
+   "Macadamia": "/assets/img/alta/sheer/sl13o-macadamia.jpg",
+   "Sandbar": "/assets/img/alta/sheer/sl13o-sandbar.jpg"
+  },
+  "SL14B": {
+   "Cobblestone": "/assets/img/alta/sheer/sl14b-cobblestone.jpg",
+   "Cedar Root": "/assets/img/alta/sheer/sl14b-cedar-root.jpg",
+   "Riverwalk": "/assets/img/alta/sheer/sl14b-riverwalk.jpg",
+   "Pinewood Forest": "/assets/img/alta/sheer/sl14b-pinewood-forest.jpg",
+   "Raffia": "/assets/img/alta/sheer/sl14b-raffia.jpg",
+   "Sunlight": "/assets/img/alta/sheer/sl14b-sunlight.jpg"
+  },
+  "SL15A": {
+   "Luna": "/assets/img/alta/sheer/sl15a-luna.jpg",
+   "Graphite": "/assets/img/alta/sheer/sl15a-graphite.jpg",
+   "Rocky Trail": "/assets/img/alta/sheer/sl15a-rocky-trail.jpg",
+   "Piñon": "/assets/img/alta/sheer/sl15a-pinon.jpg",
+   "Bedrock": "/assets/img/alta/sheer/sl15a-bedrock.jpg",
+   "Summer Sand": "/assets/img/alta/sheer/sl15a-summer-sand.jpg"
+  },
+  "SL16O": {
+   "Sandbar": "/assets/img/alta/sheer/sl16o-sandbar.jpg",
+   "Macadamia": "/assets/img/alta/sheer/sl16o-macadamia.jpg",
+   "Beach Pebbles": "/assets/img/alta/sheer/sl16o-beach-pebbles.jpg",
+   "Palm": "/assets/img/alta/sheer/sl16o-palm.jpg",
+   "Terra": "/assets/img/alta/sheer/sl16o-terra.jpg",
+   "Surfside": "/assets/img/alta/sheer/sl16o-surfside.jpg"
+  },
+  "SL17B": {
+   "Cedar Root": "/assets/img/alta/sheer/sl17b-cedar-root.jpg",
+   "Sunlight": "/assets/img/alta/sheer/sl17b-sunlight.jpg",
+   "Raffia": "/assets/img/alta/sheer/sl17b-raffia.jpg",
+   "Pinewood Forest": "/assets/img/alta/sheer/sl17b-pinewood-forest.jpg",
+   "Riverwalk": "/assets/img/alta/sheer/sl17b-riverwalk.jpg",
+   "Cobblestone": "/assets/img/alta/sheer/sl17b-cobblestone.jpg"
+  },
+  "SR2": {
+   "Cappuccino": "/assets/img/alta/sheer/sr2-cappuccino.jpg",
+   "Alpine": "/assets/img/alta/sheer/sr2-alpine.jpg",
+   "Antique": "/assets/img/alta/sheer/sr2-antique.jpg",
+   "Swiss Coffee": "/assets/img/alta/sheer/sr2-swiss-coffee.jpg",
+   "Nickel": "/assets/img/alta/sheer/sr2-nickel.jpg",
+   "Green Tea": "/assets/img/alta/sheer/sr2-green-tea.jpg",
+   "Whipping Cream": "/assets/img/alta/sheer/sr2-whipping-cream.jpg",
+   "Sunset": "/assets/img/alta/sheer/sr2-sunset.jpg"
+  },
+  "SR3": {
+   "Cappuccino": "/assets/img/alta/sheer/sr3-cappuccino.jpg",
+   "Whipping Cream": "/assets/img/alta/sheer/sr3-whipping-cream.jpg",
+   "Alpine": "/assets/img/alta/sheer/sr3-alpine.jpg",
+   "Antique": "/assets/img/alta/sheer/sr3-antique.jpg",
+   "Swiss Coffee": "/assets/img/alta/sheer/sr3-swiss-coffee.jpg",
+   "Nickel": "/assets/img/alta/sheer/sr3-nickel.jpg",
+   "Sunset": "/assets/img/alta/sheer/sr3-sunset.jpg",
+   "Green Tea": "/assets/img/alta/sheer/sr3-green-tea.jpg"
+  },
+  "SS2": {
+   "Mist": "/assets/img/alta/sheer/ss2-mist.jpg",
+   "Eggnog": "/assets/img/alta/sheer/ss2-eggnog.jpg",
+   "Glacier": "/assets/img/alta/sheer/ss2-glacier.jpg",
+   "Pearl Grey": "/assets/img/alta/sheer/ss2-pearl-grey.jpg",
+   "Natural Linen": "/assets/img/alta/sheer/ss2-natural-linen.jpg",
+   "Moonlight": "/assets/img/alta/sheer/ss2-moonlight.jpg",
+   "Lily": "/assets/img/alta/sheer/ss2-lily.jpg",
+   "Sandstone": "/assets/img/alta/sheer/ss2-sandstone.jpg"
+  },
+  "SS3": {
+   "Mist": "/assets/img/alta/sheer/ss3-mist.jpg",
+   "Eggnog": "/assets/img/alta/sheer/ss3-eggnog.jpg",
+   "Glacier": "/assets/img/alta/sheer/ss3-glacier.jpg",
+   "Pearl Grey": "/assets/img/alta/sheer/ss3-pearl-grey.jpg",
+   "Natural Linen": "/assets/img/alta/sheer/ss3-natural-linen.jpg",
+   "Flint": "/assets/img/alta/sheer/ss3-flint.jpg",
+   "Sandy Cove": "/assets/img/alta/sheer/ss3-sandy-cove.jpg",
+   "Foothills": "/assets/img/alta/sheer/ss3-foothills.jpg",
+   "Lily": "/assets/img/alta/sheer/ss3-lily.jpg",
+   "Moonlight": "/assets/img/alta/sheer/ss3-moonlight.jpg",
+   "Sandstone": "/assets/img/alta/sheer/ss3-sandstone.jpg"
+  }
+ }
+}

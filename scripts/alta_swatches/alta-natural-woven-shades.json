@@ -1,0 +1,165 @@
+{
+ "source": "Natural Woven Shades.pdf from altawindowfashions.com, Dec 2026",
+ "swatches": {
+  "ABE": {
+   "White Sage": "/assets/img/alta/woven/abe-white-sage.jpg",
+   "Sandstone": "/assets/img/alta/woven/abe-sandstone.jpg",
+   "Marble": "/assets/img/alta/woven/abe-marble.jpg"
+  },
+  "BAN": {
+   "Cool Gray": "/assets/img/alta/woven/ban-cool-gray.jpg",
+   "Ivory": "/assets/img/alta/woven/ban-ivory.jpg"
+  },
+  "BAR": {
+   "Sepia": "/assets/img/alta/woven/bar-sepia.jpg",
+   "White": "/assets/img/alta/woven/bar-white.jpg",
+   "Bone": "/assets/img/alta/woven/bar-bone.jpg",
+   "Caramel": "/assets/img/alta/woven/bar-caramel.jpg"
+  },
+  "BER": {
+   "Caramel": "/assets/img/alta/woven/ber-caramel.jpg",
+   "Ivory": "/assets/img/alta/woven/ber-ivory.jpg",
+   "Quarry": "/assets/img/alta/woven/ber-quarry.jpg"
+  },
+  "BIM": {
+   "White": "/assets/img/alta/woven/bim-white.jpg",
+   "Walnut": "/assets/img/alta/woven/bim-walnut.jpg"
+  },
+  "BLZ": {
+   "Charcoal": "/assets/img/alta/woven/blz-charcoal.jpg",
+   "Mocha": "/assets/img/alta/woven/blz-mocha.jpg",
+   "Limestone": "/assets/img/alta/woven/blz-limestone.jpg",
+   "White": "/assets/img/alta/woven/blz-white.jpg",
+   "Stone": "/assets/img/alta/woven/blz-stone.jpg"
+  },
+  "BOR": {
+   "Ivory": "/assets/img/alta/woven/bor-ivory.jpg",
+   "Caramel": "/assets/img/alta/woven/bor-caramel.jpg"
+  },
+  "CBR": {
+   "Pebble": "/assets/img/alta/woven/cbr-pebble.jpg",
+   "Frost": "/assets/img/alta/woven/cbr-frost.jpg",
+   "Ivory": "/assets/img/alta/woven/cbr-ivory.jpg",
+   "Sepia": "/assets/img/alta/woven/cbr-sepia.jpg",
+   "Willow": "/assets/img/alta/woven/cbr-willow.jpg"
+  },
+  "CNO": {
+   "Cream": "/assets/img/alta/woven/cno-cream.jpg"
+  },
+  "CRE": {
+   "White": "/assets/img/alta/woven/cre-white.jpg",
+   "Sand": "/assets/img/alta/woven/cre-sand.jpg",
+   "Driftwood": "/assets/img/alta/woven/cre-driftwood.jpg",
+   "Pebble": "/assets/img/alta/woven/cre-pebble.jpg"
+  },
+  "ENS": {
+   "Sable": "/assets/img/alta/woven/ens-sable.jpg",
+   "Black": "/assets/img/alta/woven/ens-black.jpg",
+   "Tranquil": "/assets/img/alta/woven/ens-tranquil.jpg"
+  },
+  "KAN": {
+   "Eggshell": "/assets/img/alta/woven/kan-eggshell.jpg",
+   "Greywood": "/assets/img/alta/woven/kan-greywood.jpg"
+  },
+  "KOM": {
+   "Silverstone": "/assets/img/alta/woven/kom-silverstone.jpg",
+   "Onyx": "/assets/img/alta/woven/kom-onyx.jpg",
+   "Natural": "/assets/img/alta/woven/kom-natural.jpg"
+  },
+  "KYO": {
+   "White": "/assets/img/alta/woven/kyo-white.jpg",
+   "Sand": "/assets/img/alta/woven/kyo-sand.jpg"
+  },
+  "LCC-2204": {
+   "Coal": "/assets/img/alta/woven/lcc-2204-coal.jpg"
+  },
+  "LCC": {
+   "Sienna": "/assets/img/alta/woven/lcc-sienna.jpg",
+   "Stone": "/assets/img/alta/woven/lcc-stone.jpg",
+   "Willow": "/assets/img/alta/woven/lcc-willow.jpg"
+  },
+  "MALI": {
+   "River Rock": "/assets/img/alta/woven/mali-river-rock.jpg",
+   "Oyster": "/assets/img/alta/woven/mali-oyster.jpg",
+   "Tan": "/assets/img/alta/woven/mali-tan.jpg",
+   "Frost": "/assets/img/alta/woven/mali-frost.jpg"
+  },
+  "MAN": {
+   "Crystal": "/assets/img/alta/woven/man-crystal.jpg",
+   "Sand": "/assets/img/alta/woven/man-sand.jpg"
+  },
+  "MAR": {
+   "Shadow": "/assets/img/alta/woven/mar-shadow.jpg",
+   "White": "/assets/img/alta/woven/mar-white.jpg"
+  },
+  "MTO": {
+   "Sage": "/assets/img/alta/woven/mto-sage.jpg",
+   "Sandstone": "/assets/img/alta/woven/mto-sandstone.jpg",
+   "Pebble": "/assets/img/alta/woven/mto-pebble.jpg",
+   "Coconut": "/assets/img/alta/woven/mto-coconut.jpg"
+  },
+  "NAG": {
+   "Natural": "/assets/img/alta/woven/nag-natural.jpg",
+   "Harvest": "/assets/img/alta/woven/nag-harvest.jpg"
+  },
+  "NAS": {
+   "Thatch": "/assets/img/alta/woven/nas-thatch.jpg",
+   "Shale": "/assets/img/alta/woven/nas-shale.jpg",
+   "White": "/assets/img/alta/woven/nas-white.jpg"
+  },
+  "NAV": {
+   "White": "/assets/img/alta/woven/nav-white.jpg",
+   "Sand": "/assets/img/alta/woven/nav-sand.jpg",
+   "Shadow": "/assets/img/alta/woven/nav-shadow.jpg",
+   "Willow": "/assets/img/alta/woven/nav-willow.jpg"
+  },
+  "NPT": {
+   "White": "/assets/img/alta/woven/npt-white.jpg",
+   "Black": "/assets/img/alta/woven/npt-black.jpg",
+   "Sand": "/assets/img/alta/woven/npt-sand.jpg"
+  },
+  "POR": {
+   "Portsmouth Cove": "/assets/img/alta/woven/por-portsmouth-cove.jpg"
+  },
+  "RIO": {
+   "White": "/assets/img/alta/woven/rio-white.jpg",
+   "Sand": "/assets/img/alta/woven/rio-sand.jpg",
+   "Gray": "/assets/img/alta/woven/rio-gray.jpg"
+  },
+  "RIV": {
+   "Platinum": "/assets/img/alta/woven/riv-platinum.jpg",
+   "Shadow": "/assets/img/alta/woven/riv-shadow.jpg",
+   "Mushroom": "/assets/img/alta/woven/riv-mushroom.jpg"
+  },
+  "SER": {
+   "Ombré Gray": "/assets/img/alta/woven/ser-ombre-gray.jpg",
+   "Sunrise": "/assets/img/alta/woven/ser-sunrise.jpg",
+   "Light Gray": "/assets/img/alta/woven/ser-light-gray.jpg",
+   "White": "/assets/img/alta/woven/ser-white.jpg"
+  },
+  "SUM": {
+   "Surprise": "/assets/img/alta/woven/sum-surprise.jpg",
+   "Jute": "/assets/img/alta/woven/sum-jute.jpg",
+   "White": "/assets/img/alta/woven/sum-white.jpg",
+   "Twilight": "/assets/img/alta/woven/sum-twilight.jpg"
+  },
+  "TAH": {
+   "White": "/assets/img/alta/woven/tah-white.jpg",
+   "Pebble": "/assets/img/alta/woven/tah-pebble.jpg",
+   "Natural": "/assets/img/alta/woven/tah-natural.jpg"
+  },
+  "TAN": {
+   "White": "/assets/img/alta/woven/tan-white.jpg",
+   "Stone": "/assets/img/alta/woven/tan-stone.jpg",
+   "Smoke": "/assets/img/alta/woven/tan-smoke.jpg"
+  },
+  "TOR": {
+   "Natural": "/assets/img/alta/woven/tor-natural.jpg",
+   "Clay": "/assets/img/alta/woven/tor-clay.jpg",
+   "White": "/assets/img/alta/woven/tor-white.jpg"
+  },
+  "VRA": {
+   "Earth": "/assets/img/alta/woven/vra-earth.jpg"
+  }
+ }
+}

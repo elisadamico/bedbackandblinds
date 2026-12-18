@@ -72,6 +72,20 @@ document.addEventListener("DOMContentLoaded", function () {
       nm[mi] = "n"; p.options.forEach(function (o, j) { if (o.needs) nm[6 + j] = "n"; });
       tooBigForMotor = !!window.altaItem(alta, nm.join("|"));
     }
+    var needs = "";
+    if (!item && !tooBigForMotor && w.value && h.value) {
+      var base = id().split("|");
+      if (!base[2] && material().colors.length) base[2] = material().colors[0];
+      p.options.forEach(function (o, j) {
+        if (needs || o.needs) return;
+        o.choices.forEach(function (c) {
+          if (needs || c.v === base[6 + j]) return;
+          var t = base.slice(); t[6 + j] = c.v;
+          if (window.altaItem(alta, t.join("|"))) needs = c.label;
+        });
+      });
+    }
+    if (needs) { price.innerHTML = "<span>For this size, choose " + needs.replace(/ \(included\)/, "") + ".</span>"; listEl.hidden = true; return; }
     if (tooBigForMotor) { price.innerHTML = '<span>Motorized shades go up to 120" wide and 108" tall. Call us about larger windows.</span>'; listEl.hidden = true; return; }
     if (item) { price.textContent = money(item.price); listEl.textContent = money(item.list); listEl.hidden = false; }
     else { price.innerHTML = "<span>" + (w.value && h.value ? "We don't make that size. Check your measurements." : "Enter your size to see the price") + "</span>"; listEl.hidden = true; }
@@ -89,11 +103,34 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     q("[data-alta-motor-note]").hidden = !on;
   }
-  if (motor) motor.addEventListener("change", function () { motorParts(true); update(); });
+  if (motor) motor.addEventListener("change", function () { motorParts(true); fitChoices(); update(); });
   motorParts(false);
   box.addEventListener("input", update);
   box.addEventListener("change", update);
-  mat.addEventListener("change", function () { fillColors(); update(); });
+  // Some choices are only made for certain collections (e.g. a valance that comes built in elsewhere).
+  // A picked choice may limit another option, e.g. a motor allows only the standard lift.
+  function allowed(key, v) {
+    var ok = true;
+    opts.forEach(function (sel, j) {
+      var c = p.options[j].choices[sel.selectedIndex];
+      if (c && c.allow && c.allow[key] && c.allow[key].indexOf(v) < 0) ok = false;
+    });
+    return ok;
+  }
+  function fitChoices() {
+    var m = material();
+    opts.forEach(function (sel, j) {
+      var o = p.options[j];
+      o.choices.forEach(function (c, k) {
+        var ok = (!c.only || c.only.indexOf(m.id) >= 0) && allowed(o.key, c.v);
+        sel.options[k].hidden = sel.options[k].disabled = !ok;
+        if (!ok && sel.selectedIndex === k) sel.selectedIndex = 0;
+      });
+      var label = sel.closest("label");
+      if (!label.hasAttribute("data-alta-needs")) label.hidden = o.choices.filter(function (c) { return (!c.only || c.only.indexOf(m.id) >= 0) && allowed(o.key, c.v); }).length < 2;
+    });
+  }
+  mat.addEventListener("change", function () { fillColors(); fitChoices(); update(); });
 
   q("[data-alta-add]").addEventListener("click", function () {
     var m = material(), problem = "";
@@ -112,5 +149,6 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   fillColors();
+  fitChoices();
   update();
 });

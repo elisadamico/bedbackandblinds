@@ -189,6 +189,24 @@ for p, f in ((products[0], "alta_faux_wood_swatches.json"), (products[1], "alta_
     for m in p["materials"]:
         m["swatches"] = {c: u for c, u in sw.get(m["id"], {}).items() if c in m["colors"]}
 
+# More product lines, one file each, written by scripts/alta_products/<slug>.py from the
+# price guide and that line's spec guide. Each file is {"product": {...}, "grids": {...}}.
+# Swatch pictures for them live in scripts/alta_swatches/<slug>.json ({"swatches": {material: {color: url}}}).
+import glob
+here = os.path.dirname(__file__)
+skip = set(filter(None, os.environ.get("ALTA_SKIP", "").split(",")))   # e.g. ALTA_SKIP=alta-roller-shades
+for f in sorted(glob.glob(os.path.join(here, "alta_products", "*.json"))):
+    if os.path.basename(f)[:-5] in skip: continue
+    extra = json.load(open(f))
+    p = extra["product"]
+    swf = os.path.join(here, "alta_swatches", p["slug"] + ".json")
+    sw = json.load(open(swf))["swatches"] if os.path.exists(swf) else {}
+    for m in p["materials"]:
+        m["swatches"] = {c: u for c, u in sw.get(m["id"], {}).items() if c in m["colors"]}
+    products.append(p)
+    grids.update(extra["grids"])
+    valance.update(extra.get("valance", {}))
+
 used = {m["grid"] for p in products for m in p["materials"]}
 out = {"source": price_pdf.split("/")[-1], "products": products,
        "grids": {k: v for k, v in grids.items() if k in used}, "valance": valance}

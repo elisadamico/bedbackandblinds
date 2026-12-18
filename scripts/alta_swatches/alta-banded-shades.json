@@ -1,0 +1,160 @@
+{
+ "source": "Banded Shades.pdf from altawindowfashions.com, Dec 2026",
+ "swatches": {
+  "AF001": {
+   "Snow Day": "/assets/img/alta/banded/af001-snow-day.jpg",
+   "Sandstone": "/assets/img/alta/banded/af001-sandstone.jpg",
+   "Concrete": "/assets/img/alta/banded/af001-concrete.jpg",
+   "Travertine": "/assets/img/alta/banded/af001-travertine.jpg"
+  },
+  "AF002": {
+   "Travertine": "/assets/img/alta/banded/af002-travertine.jpg",
+   "Concrete": "/assets/img/alta/banded/af002-concrete.jpg",
+   "Sandstone": "/assets/img/alta/banded/af002-sandstone.jpg",
+   "Snow Day": "/assets/img/alta/banded/af002-snow-day.jpg"
+  },
+  "AF003": {
+   "Chalk": "/assets/img/alta/banded/af003-chalk.jpg",
+   "Onyx": "/assets/img/alta/banded/af003-onyx.jpg",
+   "Silversmith": "/assets/img/alta/banded/af003-silversmith.jpg"
+  },
+  "AF004": {
+   "Canvas": "/assets/img/alta/banded/af004-canvas.jpg",
+   "Spun Cotton": "/assets/img/alta/banded/af004-spun-cotton.jpg"
+  },
+  "AF005": {
+   "Ashen": "/assets/img/alta/banded/af005-ashen.jpg",
+   "Baby's Breath": "/assets/img/alta/banded/af005-baby-s-breath.jpg",
+   "Ivory Keys": "/assets/img/alta/banded/af005-ivory-keys.jpg"
+  },
+  "AF006": {
+   "Ivory Keys": "/assets/img/alta/banded/af006-ivory-keys.jpg",
+   "Ashen": "/assets/img/alta/banded/af006-ashen.jpg",
+   "Baby's Breath": "/assets/img/alta/banded/af006-baby-s-breath.jpg"
+  },
+  "AF007": {
+   "Powdered Sugar": "/assets/img/alta/banded/af007-powdered-sugar.jpg",
+   "Cookie Sheet": "/assets/img/alta/banded/af007-cookie-sheet.jpg",
+   "Irish Cream": "/assets/img/alta/banded/af007-irish-cream.jpg",
+   "Canyon": "/assets/img/alta/banded/af007-canyon.jpg"
+  },
+  "AF008": {
+   "Lace": "/assets/img/alta/banded/af008-lace.jpg",
+   "Vanilla": "/assets/img/alta/banded/af008-vanilla.jpg",
+   "Mist": "/assets/img/alta/banded/af008-mist.jpg"
+  },
+  "AF009": {
+   "Fine China": "/assets/img/alta/banded/af009-fine-china.jpg",
+   "Mother of Pearl": "/assets/img/alta/banded/af009-mother-of-pearl.jpg",
+   "Brownstone": "/assets/img/alta/banded/af009-brownstone.jpg",
+   "Sterling": "/assets/img/alta/banded/af009-sterling.jpg"
+  },
+  "AF010": {
+   "White Diamond": "/assets/img/alta/banded/af010-white-diamond.jpg",
+   "Mother of Pearl": "/assets/img/alta/banded/af010-mother-of-pearl.jpg",
+   "Sterling": "/assets/img/alta/banded/af010-sterling.jpg",
+   "Slate": "/assets/img/alta/banded/af010-slate.jpg"
+  },
+  "AF011": {
+   "Opal": "/assets/img/alta/banded/af011-opal.jpg",
+   "Ivory": "/assets/img/alta/banded/af011-ivory.jpg",
+   "Cloud": "/assets/img/alta/banded/af011-cloud.jpg"
+  },
+  "AF012": {
+   "Veil": "/assets/img/alta/banded/af012-veil.jpg",
+   "Flaxen": "/assets/img/alta/banded/af012-flaxen.jpg",
+   "Dove": "/assets/img/alta/banded/af012-dove.jpg"
+  },
+  "AF013": {
+   "Linen": "/assets/img/alta/banded/af013-linen.jpg",
+   "Winter Solstice": "/assets/img/alta/banded/af013-winter-solstice.jpg",
+   "Swiss Coffee": "/assets/img/alta/banded/af013-swiss-coffee.jpg",
+   "Snow": "/assets/img/alta/banded/af013-snow.jpg",
+   "Weathered Gray": "/assets/img/alta/banded/af013-weathered-gray.jpg"
+  },
+  "AF014": {
+   "Praline": "/assets/img/alta/banded/af014-praline.jpg",
+   "Slate": "/assets/img/alta/banded/af014-slate.jpg",
+   "Moonstone": "/assets/img/alta/banded/af014-moonstone.jpg",
+   "Seashells": "/assets/img/alta/banded/af014-seashells.jpg",
+   "Glacier": "/assets/img/alta/banded/af014-glacier.jpg",
+   "Chestnut": "/assets/img/alta/banded/af014-chestnut.jpg"
+  },
+  "AF015": {
+   "Granite": "/assets/img/alta/banded/af015-granite.jpg",
+   "Obsidian": "/assets/img/alta/banded/af015-obsidian.jpg",
+   "Ice White": "/assets/img/alta/banded/af015-ice-white.jpg",
+   "Maple Glaze": "/assets/img/alta/banded/af015-maple-glaze.jpg"
+  },
+  "AR003": {
+   "SilverLake": "/assets/img/alta/banded/ar003-silverlake.jpg",
+   "Snowfall": "/assets/img/alta/banded/ar003-snowfall.jpg",
+   "Autumn Sky": "/assets/img/alta/banded/ar003-autumn-sky.jpg"
+  },
+  "AR004": {
+   "Dove": "/assets/img/alta/banded/ar004-dove.jpg",
+   "Flaxen": "/assets/img/alta/banded/ar004-flaxen.jpg",
+   "Antique Veil": "/assets/img/alta/banded/ar004-antique-veil.jpg"
+  },
+  "AR005": {
+   "Sand Dune": "/assets/img/alta/banded/ar005-sand-dune.jpg",
+   "Platinum": "/assets/img/alta/banded/ar005-platinum.jpg",
+   "Sea Pearl": "/assets/img/alta/banded/ar005-sea-pearl.jpg",
+   "Lace": "/assets/img/alta/banded/ar005-lace.jpg",
+   "Caramel": "/assets/img/alta/banded/ar005-caramel.jpg",
+   "French Roast": "/assets/img/alta/banded/ar005-french-roast.jpg"
+  },
+  "AR006": {
+   "Olympus": "/assets/img/alta/banded/ar006-olympus.jpg",
+   "Ecru": "/assets/img/alta/banded/ar006-ecru.jpg",
+   "Mahogany": "/assets/img/alta/banded/ar006-mahogany.jpg",
+   "Sandcastle": "/assets/img/alta/banded/ar006-sandcastle.jpg",
+   "Tungsten": "/assets/img/alta/banded/ar006-tungsten.jpg"
+  },
+  "AR007": {
+   "Whisper": "/assets/img/alta/banded/ar007-whisper.jpg",
+   "Mohair": "/assets/img/alta/banded/ar007-mohair.jpg",
+   "Antique": "/assets/img/alta/banded/ar007-antique.jpg",
+   "Porpoise": "/assets/img/alta/banded/ar007-porpoise.jpg"
+  },
+  "AR008": {
+   "Mink": "/assets/img/alta/banded/ar008-mink.jpg",
+   "White Tiger": "/assets/img/alta/banded/ar008-white-tiger.jpg",
+   "Bottlenose Dolphin": "/assets/img/alta/banded/ar008-bottlenose-dolphin.jpg",
+   "Seashell": "/assets/img/alta/banded/ar008-seashell.jpg",
+   "Mustang": "/assets/img/alta/banded/ar008-mustang.jpg"
+  },
+  "DS50": {
+   "Shadow White": "/assets/img/alta/banded/ds50-shadow-white.jpg",
+   "Autumn Sky": "/assets/img/alta/banded/ds50-autumn-sky.jpg",
+   "SilverLake": "/assets/img/alta/banded/ds50-silverlake.jpg",
+   "Snowfall": "/assets/img/alta/banded/ds50-snowfall.jpg"
+  },
+  "DS53": {
+   "Powdered Sugar": "/assets/img/alta/banded/ds53-powdered-sugar.jpg",
+   "Canyon": "/assets/img/alta/banded/ds53-canyon.jpg",
+   "Irish Cream": "/assets/img/alta/banded/ds53-irish-cream.jpg",
+   "Cookie Sheet": "/assets/img/alta/banded/ds53-cookie-sheet.jpg"
+  },
+  "DS59": {
+   "Cavernous": "/assets/img/alta/banded/ds59-cavernous.jpg",
+   "Simply White": "/assets/img/alta/banded/ds59-simply-white.jpg"
+  },
+  "DS60": {
+   "White Linen": "/assets/img/alta/banded/ds60-white-linen.jpg",
+   "Gray Mist": "/assets/img/alta/banded/ds60-gray-mist.jpg",
+   "Bone China": "/assets/img/alta/banded/ds60-bone-china.jpg"
+  },
+  "DS62": {
+   "Gray Whisper": "/assets/img/alta/banded/ds62-gray-whisper.jpg",
+   "Saharan Sands": "/assets/img/alta/banded/ds62-saharan-sands.jpg",
+   "Rustic Taupe": "/assets/img/alta/banded/ds62-rustic-taupe.jpg",
+   "Milk": "/assets/img/alta/banded/ds62-milk.jpg"
+  },
+  "DS64": {
+   "Satin Pearl": "/assets/img/alta/banded/ds64-satin-pearl.jpg",
+   "Diamond": "/assets/img/alta/banded/ds64-diamond.jpg",
+   "Gray Noise": "/assets/img/alta/banded/ds64-gray-noise.jpg"
+  }
+ }
+}
