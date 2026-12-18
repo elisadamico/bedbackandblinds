@@ -32,8 +32,16 @@ document.addEventListener("DOMContentLoaded", function () {
     parts.push(window.altaClean(room.value, 30));
     return "a:" + parts.join("|");
   }
+  // The samples link carries the fabric and color picked so far to the contact form.
+  var samples = q("[data-alta-samples]");
+  function samplesLink() {
+    var m = material(), c = m.colors.length ? colorSel.value : window.altaClean(colorFree.value, 40);
+    var what = "Alta " + p.name + ", " + m.label + (c ? ", " + c : "");
+    samples.href = "/contact/?samples=" + encodeURIComponent(what) + "#form";
+  }
   function update() {
     err.hidden = true; added.hidden = true;
+    samplesLink();
     var item = w.value && h.value ? window.altaItem(alta, id()) : null;
     // Price shows as soon as the size fits, even before a color is chosen.
     if (!item && w.value && h.value && material().colors.length && !colorSel.value) {

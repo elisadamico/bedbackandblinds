@@ -42,6 +42,8 @@
           </label>
           {% if ap.color_note %}<p class="price-note" data-alta-color-text{% if not nocolors %} hidden{% endif %}>See the vanes in our showroom, or leave the color blank and we'll help you choose when we call.</p>{% endif %}
 
+          <p class="samples-note">Want to see the colors in person? <a data-alta-samples href="/contact/?samples={{ ('Alta ' + ap.name) | urlencode }}#form">Request samples from Donna</a>, or stop by our Dubuque showroom.</p>
+
           <fieldset class="alta-size">
             <legend>Size, in inches <a class="measure-link" href="#measure">How to measure</a></legend>
             <div class="alta-dim"><label>Width <input type="number" inputmode="numeric" min="{{ ap.min_w }}" step="1" data-alta-w></label>

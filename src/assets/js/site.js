@@ -141,7 +141,13 @@
   // --- Contact form: fill in the product someone asked about ---
   var about = new URLSearchParams(location.search).get("about");
   var msg = document.querySelector("[data-message]");
-  if (about && msg && !msg.value) msg.value = "Hi, I have a question about the " + about + ".\n\n";
+  var params = new URLSearchParams(location.search);
+  if (params.get("samples") && msg && !msg.value) {
+    // Sample requests from the Alta order pages go to Donna.
+    msg.value = "Hi Donna, I'd like samples of " + params.get("samples") + ".\nPlease send them to:\n\n";
+    var topic = document.querySelector('select[name="Interested in"]');
+    if (topic) topic.value = "Alta samples (for Donna)";
+  } else if (about && msg && !msg.value) msg.value = "Hi, I have a question about the " + about + ".\n\n";
 
   // --- Gallery viewer ---
   var viewer = document.querySelector("[data-viewer]");

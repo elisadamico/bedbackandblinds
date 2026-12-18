@@ -495,3 +495,4 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .measure-link { font-weight: 400; font-size: 0.9rem; margin-left: 0.5rem; }
 .measure-guide h3 { font-size: 1.15rem; margin-top: 1.5rem; }
 .assembly-note { font-size: 0.95rem; margin: 0.75rem 0 0; }
+.samples-note { font-size: 0.95rem; margin: 0.6rem 0 0; }
