@@ -4,6 +4,9 @@
 # Pieces not listed here show "Call or stop by for pricing" instead.
 # Regular prices: twice the CH (Illinois branch) column of the 2026-27 Coaster Pricebook, Tier 1 (sales/2026-27_Pricebook_07T1.pdf).
 # Sale pieces: twice the regular and sale prices on Coaster promo HP0226 (sales/coaster.pdf).
+# Dec 18, 2026: Coaster December Branch Specials Round 2 (promo BRANCH, Dec 14, 2026 to Jan 1, 2027;
+# sales/coaster-branch-specials-dec-2026.pdf): sale = twice Coaster's sale price, regular price unchanged.
+# Where the HP0226 sale price was already lower, it was kept.
 # Only selling prices go in this file, never costs, because the site's files are public.
 
 "305770Q-S5": { price: 1918 }  # Viana 5-Piece Queen Platform Bedroom Set Grey and White High Gloss
@@ -37,7 +40,7 @@
 "182480": { price: 422 }  # Ritter Round LED Bar Wine Storage Cabinet Rustic Oak
 "3512": { price: 88 }  # Palmer 2-tier Rectangular Wood Bar Cart Merlot
 "CB48RD-6": { price: 140 }  # Glass Tops 48-inch 6mm Round Clear Tempered Glass Top
-"800789": { price: 598 }  # Hogan 1-drawer Lift Top L-shape Computer Writing Desk Mango
+"800789": { price: 598, sale: 498 }  # Hogan 1-drawer Lift Top L-shape Computer Writing Desk Mango
 "460627": { price: 184 }  # Evren 4-cubby Horizontal Bookcase with Natural Interior Off White
 "800894": { price: 168 }  # Skylar 3-drawer Home Office Mobile File Cabinet Cappuccino
 "910412": { price: 342 }  # Summer Upholstered Channel Accent Bench Green
@@ -61,8 +64,8 @@
 "511263": { price: 712 }  # Delroy Stationary Accent Chair Aubergine Polyester Upholstery
 "360237": { price: 302 }  # Jenson Upholstered Tufted Convertible Sofa Bed Dark Coffee
 "551453": { price: 392 }  # Hobson Square Upholstered Ottoman Ivory
-"706628-S3": { price: 614 }  # Pavone 3-Piece Coffee and End Table Set with Open Shelves Dark Rustic Mango
-"701833": { price: 466 }  # Medina 4-Door TV Stand for TVs up to 85 Inches Dark Rustic Mango
+"706628-S3": { price: 614, sale: 498 }  # Pavone 3-Piece Coffee and End Table Set with Open Shelves Dark Rustic Mango
+"701833": { price: 466, sale: 390 }  # Medina 4-Door TV Stand for TVs up to 85 Inches Dark Rustic Mango
 "704639": { price: 910 }  # Leandro 2-drawer Entryway Sofa Console Table Burnished Black
 "962922": { price: 146 }  # Marlene 3-Panel Room Divider Folding Screen Rustic Tobacco
 "115480DWA-S5": { price: 1306 }  # Naser 5-piece 48-inch Round Dining Table Set Grey and Dark Walnut
@@ -105,13 +108,13 @@
 "107452": { price: 252 }  # Cresswell Upholstered Dining Side Chair Tan (Set of 2)
 "107249WAL": { price: 154 }  # Jeffries 2-Piece Curved Spindle-Back Counter Chair Set Walnut
 "107455": { price: 2778 }  # Cresswell 2-door 3-drawer Buffet and Hutch Weathered Taupe
-"182355": { price: 554 }  # Araceli Freestanding LED Home Bar Cabinet White High Gloss
+"182355": { price: 554, sale: 398 }  # Araceli Freestanding LED Home Bar Cabinet White High Gloss
 "802041-SET": { price: 1734 }  # Fabian 4-piece Computer Desk and Bookshelf Set Distressed Light Brown
 "802043": { price: 890 }  # Fabian 2-piece 4-shelf Bookshelf with Drawer Distressed Light Brown
 "805882": { price: 194 }  # Loomis 3-drawer Home Office File Cabinet Whitewashed Grey
 "919230": { price: 266 }  # Farrell Faux Leather Upholstered Bench Brown
 "983271": { price: 94 }  # Margaret Solid Wood Coat Rack Clothing Hanger Natural Oak
-"960954": { price: 458 }  # Spector 1-drawer Lighted Full-Length Floor Mirror White High Gloss
+"960954": { price: 458, sale: 378 }  # Spector 1-drawer Lighted Full-Length Floor Mirror White High Gloss
 "225111Q-S5": { price: 1638 }  # Farre 5-piece Queen Bedroom Set Washed Grey
 "225111Q": { price: 406 }  # Farre Queen Upholstered Panel Bed Washed Grey
 "300007QB1": { price: 466 }  # Chloe Upholstered Queen Panel Headboard Oatmeal
@@ -286,7 +289,7 @@
 "182865CHR": { price: 174 }  # Rainer Fabric Upholstered Swivel Bar Chair Charcoal (Set of 2)
 "130515": { price: 934 }  # Tyler 3-door Solid Wood Sideboard Buffet Cabinet Mango Brown
 "182798": { price: 570 }  # Risley 2-door Circular LED Wine Cabinet White High Gloss
-"801076": { price: 478 }  # Besler 47-inch SmartTop™ Writing Desk with Shelf Grey Stone and Black
+"801076": { price: 478, sale: 358 }  # Besler 47-inch SmartTop™ Writing Desk with Shelf Grey Stone and Black
 "805883": { price: 334 }  # Loomis 72-inch 4-shelf Bookshelf Whitewashed Grey
 "300644": { price: 274 }  # Barzini Velvet Upholstered Tufted Storage Bench Black
 "960962": { price: 342 }  # Windrose 28 x 67 Inch Tempered LED Standing Mirror Black
@@ -298,10 +301,10 @@
 "225184": { price: 224 }  # Lucaire Arched Dresser Mirror Sandstone
 "950443": { price: 466 }  # Arvida 2-door Bedroom Wardrobe Storage Cabinet Armoire Latte
 "935933": { price: 72, sale: 58 }  # Umbridge Upholstered Square Padded Cushion Vanity Stool
-"552061-S3": { price: 2534 }  # Christine 3-piece Upholstered Sloped Arm Sofa Set Beige
+"552061-S3": { price: 2534, sale: 1998 }  # Christine 3-piece Upholstered Sloped Arm Sofa Set Beige
 "551751-SET": { price: 3618 }  # Raleigh 6-piece Boucle Upholstered Modular Sectional Ivory
-"509871": { price: 1310 }  # Isabella Sherpa Upholstered Sofa Natural
-"509872": { price: 1112 }  # Isabella Sherpa Upholstered Loveseat Natural
+"509871": { price: 1310, sale: 1078 }  # Isabella Sherpa Upholstered Sofa Natural
+"509872": { price: 1112, sale: 940 }  # Isabella Sherpa Upholstered Loveseat Natural
 "903261": { price: 590 }  # Eimer Geometric Jacquard Accent Chair Camel
 "706398-S3": { price: 1174 }  # Coffey 3-piece Round Coffee and End Table Set Light Brown
 "723323": { price: 770 }  # Beasley 2-Door 71-Inch Wood TV Stand Media Console Golden Oak
@@ -312,7 +315,7 @@
 "190139CHR": { price: 172 }  # Rainer Fabric Upholstered Swivel Counter Height Chair Charcoal (Set of 2)
 "105145": { price: 1302 }  # Ortega 4-door Marble Top Sideboard Buffet Cabinet Natural
 "101065": { price: 434 }  # Amarillo Freestanding Glass Top Home Bar Wine Cabinet Black
-"800866": { price: 798 }  # Graham 4-Drawer Lift-Top Computer Desk Black
+"800866": { price: 798, sale: 658 }  # Graham 4-Drawer Lift-Top Computer Desk Black
 "800136": { price: 238 }  # Theo 71-inch 6-shelf Bookshelf White
 "205337": { price: 306 }  # Franco Fabric Upholstered Bench with Shelf Distressed White
 "223400": { price: 574 }  # Evangeline Full Length LED Light Floor Mirror Silver Oak
@@ -324,7 +327,7 @@
 "225183M": { price: 1540 }  # Lucaire 6-drawer Dresser Cabinet with Mirror Sandstone
 "950441LOK": { price: 446 }  # Noble 2-door Bedroom Wardrobe Storage Cabinet Armoire Latte
 "224307-SET": { price: 758 }  # Arini 2-piece Makeup Vanity Table and Mirror Set Sand Wash
-"509871-S3": { price: 3178 }  # Isabella 3-piece Sherpa Upholstered Sofa Set Natural
+"509871-S3": { price: 3178, sale: 2598 }  # Isabella 3-piece Sherpa Upholstered Sofa Set Natural
 "504778": { price: 1318, sale: 998 }  # Storey Upholstered Sleeper Sectional Chaise Sofa Camel
 "506864": { price: 934 }  # Sophia Upholstered Channel Tufted Sofa Grey
 "506865": { price: 848 }  # Sophia Upholstered Channel Tufted Loveseat Grey
@@ -361,7 +364,7 @@
 "193582": { price: 152 }  # Mueller Upholstered Dining Side Chair Brown and Beige (Set of 2)
 "193999LGR": { price: 170 }  # Mellor Fabric Upholstered Swivel Counter Chair Grey (Set of 2)
 "109385": { price: 1090 }  # Kailani 4-door Cane Sideboard Buffet Cabinet Beige Oak
-"182757": { price: 430 }  # Gallimore 2-door Bar Cabinet Wine Storage White High Gloss
+"182757": { price: 430, sale: 330 }  # Gallimore 2-door Bar Cabinet Wine Storage White High Gloss
 "802061": { price: 398 }  # Vermes 55-inch 3-drawer Writing Desk with Power Outlet Light Ash
 "800285": { price: 138 }  # Eliam 71-inch 8-shelf Bookcase Cappuccino
 "223396": { price: 498 }  # Evangeline Curved Fabric Upholstered Bench Silver Oak
@@ -440,7 +443,7 @@
 "223131Q-S5": { price: 3022 }  # Leanne 5-piece Queen Bedroom Set Light Oak
 "222801Q": { price: 1358 }  # Stillwater Queen Platform Bed
 "460332BLK": { price: 490 }  # Campus Metal Twin Workstation Loft Bed with Desk Matte Black
-"223132": { price: 396 }  # Leanne 2-drawer Sinter Stone Top Nightstand Light Oak
+"223132": { price: 396, sale: 300 }  # Leanne 2-drawer Sinter Stone Top Nightstand Light Oak
 "225163M": { price: 924 }  # Doherty 6-drawer Dresser with Mirror Rustic Brown
 "222805": { price: 1048 }  # Stillwater 4-drawer Chest
 "300290": { price: 302 }  # Harvey Vanity Set with Lift-Top Stool White
@@ -489,7 +492,7 @@
 "610281-S3": { price: 2582 }  # Brentwood 3-piece Upholstered Reclining Sofa Set Taupe
 "551321-SET": { price: 3154 }  # Serene 6-piece Upholstered Modular Sectional Sofa Beige
 "610244": { price: 1046 }  # Camila Upholstered Motion Reclining Sofa Black
-"552062": { price: 912 }  # Christine Upholstered Sloped Arm Loveseat Beige
+"552062": { price: 912, sale: 760 }  # Christine Upholstered Sloped Arm Loveseat Beige
 "551911": { price: 512 }  # Amara Upholstered Armless Chair
 "701690": { price: 390 }  # Comisso Contemporary 3-Piece Tempered Glass Coffee Table Set Gold
 "736273": { price: 478 }  # Madra 2-door Engineered Wood 79-inch TV Stand Dark Pine
@@ -521,13 +524,13 @@
 "800518": { price: 446 }  # Yvette 60-inch 3-drawer L-Shape Computer Desk Weathered Grey
 "801418": { price: 166 }  # Baxter 67-inch 4-shelf Bookshelf White and Chrome
 "222491Q-S5": { price: 4142 }  # Leandro 5-piece Queen Bedroom Set Burnished Black
-"223131Q": { price: 770 }  # Leanne Queen LED Panel Bed Off White and Light Oak
+"223131Q": { price: 770, sale: 558 }  # Leanne Queen LED Panel Bed Off White and Light Oak
 "225062": { price: 100 }  # Trenton 2-drawer Nightstand Bedside Table Rustic Cream
 "225124": { price: 92 }  # Etienne Rectangular Dresser Mirror Walnut
 "223135": { price: 748 }  # Leanne 5-drawer Sinter Stone Top Chest of Drawers Light Oak
 "603191-S3": { price: 2690 }  # Raelynn 3-piece Upholstered Reclining Sofa Set Grey
 "609610PP": { price: 3938 }  # Hewitt Leather Dual Power Reclining Sectional Sofa Black
-"552061": { price: 1022 }  # Christine Upholstered Sloped Arm Sofa Beige
+"552061": { price: 1022, sale: 798 }  # Christine Upholstered Sloped Arm Sofa Beige
 "651355": { price: 1190 }  # Greer Upholstered Motion Reclining Loveseat Brown
 "902546": { price: 510 }  # Duvall Contemporary Fabric Deep-Seated High-Back Accent Chair Beige
 "706667": { price: 134 }  # Aragon Round Panel Base End Table Mango
@@ -550,7 +553,7 @@
 "508281": { price: 818 }  # Ellington Upholstered Padded Arm Sofa Dark Brown
 "610282": { price: 1014 }  # Brentwood Upholstered Motion Reclining Loveseat Taupe
 "902473": { price: 510 }  # Gerley Chenille Upholstered Swivel Accent Chair Beige
-"706628": { price: 234 }  # Pavone Rectangular Coffee Table with Open Lower Shelf Dark Rustic Mango
+"706628": { price: 234, sale: 194 }  # Pavone Rectangular Coffee Table with Open Lower Shelf Dark Rustic Mango
 "723263": { price: 422 }  # Brockton 2-door Engineered Wood 71-inch TV Stand Grey Driftwood
 "950171": { price: 246 }  # Cyclamen 4-tier Clear Glass Curio Display Cabinet Black
 "193938WAL-S5C": { price: 1366 }  # Hamlyn 5-piece Round Wood Counter Height Dining Set Black and Walnut
@@ -570,7 +573,7 @@
 "610264P": { price: 1266 }  # Greenfield Upholstered Power Reclining Sofa Saddle Brown
 "610245": { price: 910 }  # Camila Upholstered Motion Reclining Loveseat Black
 "902487": { price: 554 }  # Arnaud Chenille Upholstered Swivel Accent Chair Green
-"706627": { price: 190 }  # Pavone Transitional Square End Table with Lower Shelf Dark Rustic Mango
+"706627": { price: 190, sale: 158 }  # Pavone Transitional Square End Table with Lower Shelf Dark Rustic Mango
 "701025": { price: 270 }  # Burke 2-door Engineered Wood 71-inch TV Stand Grey Driftwood
 "950179": { price: 166 }  # Cyclamen 3-tier Clear Glass Curio Display Cabinet Black
 "193938WAL-S5B": { price: 1390 }  # Hamlyn 5-piece Round Wood Counter Height Dining Set Cream and Walnut
@@ -696,7 +699,7 @@
 "509131-S2": { price: 1866 }  # Jade 2-piece Chenille Upholstered Sofa Set Green
 "609541P": { price: 1890 }  # Bahrain Upholstered Power Sofa Charcoal
 "509132": { price: 876 }  # Jade Chenille Upholstered Modern Track Arm Loveseat Green
-"600001": { price: 798 }  # Cyrus Upholstered Track Arm Recliner Black
+"600001": { price: 798, sale: 598 }  # Cyrus Upholstered Track Arm Recliner Black
 "710958": { price: 578 }  # Macedo Round Ribbed Rattan Drum Coffee Table Black
 "724114": { price: 326 }  # Laughlin 4-shelf Engineered Wood Media Tower White
 "950400": { price: 430 }  # Carrillo LED 4-Shelf Glass Curio Display Cabinet Black
@@ -727,7 +730,7 @@
 "603251PP-S3": { price: 4502 }  # Zuma 3-Piece Dual Power Reclining Sofa Set with Bluetooth Black
 "603504": { price: 1190 }  # Lawrence Upholstered Padded Arm Reclining Sofa Charcoal
 "552092": { price: 1144 }  # Ashlyn Fabric Upholstered Track Arm Loveseat Sand
-"905739": { price: 434 }  # Dave Upholstered Barrel Back Swivel Club Chair Beige
+"905739": { price: 434, sale: 358 }  # Dave Upholstered Barrel Back Swivel Club Chair Beige
 "710978": { price: 278 }  # Ingram 2-Drawer Rectangular Coffee Table with Open Shelf Latte
 "705802": { price: 326 }  # Rutland 59-inch 3-drawer TV Stand Media Console Black
 "950276": { price: 342 }  # Zahavah 4-shelf Hexagonal Clear Glass Curio Cabinet Black
@@ -737,12 +740,12 @@
 "800325": { price: 266 }  # Brennan 47-inch 3-drawer Office Computer Desk White
 "223161Q-S5B": { price: 3230 }  # Lorient 5-piece Queen Bedroom Set Black
 "401980T": { price: 950 }  # Carlsbad Wood Twin Captains Bed With Trundle Navy Blue
-"200712": { price: 272 }  # Jessica 2-drawer Nightstand Cappuccino
+"200712": { price: 272, sale: 212 }  # Jessica 2-drawer Nightstand Cappuccino
 "215913M": { price: 504 }  # Valen 6-drawer Bedroom Dresser and Mirror Light Taupe
 "224305": { price: 980 }  # Arini 5-drawer Bedroom Chest Sand Wash
 "509131": { price: 990 }  # Jade Chenille Upholstered Modern Track Arm Sofa Green
 "603435PPP": { price: 1478 }  # Brickston Triple Power Reclining Loveseat Mushroom
-"509873": { price: 756 }  # Isabella Sherpa Upholstered Accent Chair Natural
+"509873": { price: 756, sale: 620 }  # Isabella Sherpa Upholstered Accent Chair Natural
 "711018": { price: 310 }  # Alsina Rectangular Coffee Table with Open Shelf Greige
 "705803": { price: 354 }  # Rutland 78-inch 3-drawer TV Stand Media Console Black
 "951072": { price: 222 }  # Bellatrix 3-shelf Clear Glass Curio Cabinet White
@@ -935,7 +938,7 @@
 "108889": { price: 152 }  # Patterson Upholstered Counter Chair Mango Oak (Set of 2)
 "224921Q-S5": { price: 3334 }  # Granada 5-piece Queen Bedroom Set Natural Pine
 "300643Q": { price: 930 }  # Barzini Upholstered Queen Wingback Bed Black
-"224712": { price: 372 }  # Brookmead 2-drawer Nightstand Black
+"224712": { price: 372, sale: 240 }  # Brookmead 2-drawer Nightstand Black
 "225063": { price: 336 }  # Trenton 6-drawer Bedroom Dresser Rustic Cream
 "224785": { price: 400 }  # Caraway 4-drawer Bedroom Chest Black
 "509897": { price: 548 }  # Blaine Corduroy Armless Chair with Reversible Cushions Sand
@@ -1005,7 +1008,7 @@
 "224982": { price: 164 }  # Fenwick 2-drawer Nightstand Bedside Table Grey Oak
 "222663FB": { price: 1016 }  # Lorient 8-drawer LED Bedroom Flame Box Dresser Ivory Camel
 "225015": { price: 788 }  # Glenwood 4-drawer Chest of Drawers Warm Brown
-"552063": { price: 600 }  # Christine Upholstered Sloped Arm Accent Chair Beige
+"552063": { price: 600, sale: 500 }  # Christine Upholstered Sloped Arm Accent Chair Beige
 "706538": { price: 302 }  # Strouse Contemporary Round Coffee Table in Black
 "710043": { price: 622 }  # Payne 70-inch TV Stand Media Console Distressed Brown
 "108571-S7": { price: 1410 }  # Crestmore 7-piece Rectangular Dining Table Set Walnut
@@ -1021,7 +1024,7 @@
 "100958-S5": { price: 870 }  # Jaden 5-piece Square Counter Height Dining Set Espresso
 "121231": { price: 1094 }  # Phelps 123-inch Extension Leaf Dining Table Distressed Noir
 "107042": { price: 104 }  # Coleman Dining Side Chair Rustic Golden Brown (Set of 2)
-"224710Q-S5": { price: 3342 }  # Brookmead 5-piece Upholstered Queen Bedroom Set Black
+"224710Q-S5": { price: 3342, sale: 2198 }  # Brookmead 5-piece Upholstered Queen Bedroom Set Black
 "224421Q": { price: 422 }  # Wilkes Queen Vertical-Channel Upholstered Panel Bed Dark Cocoa
 "205132": { price: 316 }  # Robyn 2-drawer Nightstand Bedside Table Dark Walnut
 "222494": { price: 196 }  # Leandro Dresser Mirror Burnished Black
@@ -1052,7 +1055,7 @@
 "701972": { price: 278 }  # Casey 2-drawer Engineered Wood 60-inch TV Stand White
 "109150-S5": { price: 1134 }  # Danvers 5-piece Dining Table Set Brown Oak and Latte
 "109152": { price: 136 }  # Danvers Wood Dining Side Chair Brown Oak (Set of 2)
-"224711Q-S5": { price: 3342 }  # Brookmead 5-piece Queen Bedroom Set Black
+"224711Q-S5": { price: 3342, sale: 2258 }  # Brookmead 5-piece Queen Bedroom Set Black
 "224402": { price: 180 }  # Kendall 2-drawer Nightstand White
 "200703": { price: 732 }  # Briana 8-drawer Dresser Black
 "224735": { price: 456 }  # Lucia 5-drawer Bedroom Chest of Drawers White
@@ -1075,7 +1078,7 @@
 "302052Q": { price: 850 }  # Wren Upholstered Queen Panel Bed Grey
 "223522": { price: 356 }  # Antonella Upholstered 3-drawer Nightstand Ivory and Camel
 "205114": { price: 120 }  # Miranda Dresser Mirror White
-"224715": { price: 892 }  # Brookmead 5-drawer Bedroom Chest Black
+"224715": { price: 892, sale: 600 }  # Brookmead 5-drawer Bedroom Chest Black
 "903058": { price: 466 }  # Dempsy Upholstered Accent Chair with Casters Beige
 "706457": { price: 186 }  # Bradley Round SmartTop™ End Side Table Smokey Grey and Dark Brown
 "105361-S5": { price: 826 }  # Jedda 5-piece Oval Dining Table Set Dark Walnut
@@ -1113,10 +1116,10 @@
 "400415T": { price: 386 }  # Jones Wood Twin Open Frame Bed White
 "223322": { price: 384 }  # Maderia 2-drawer Nightstand Bedside Table Walnut
 "205893": { price: 668 }  # Barzini 7-drawer Dresser White
-"200715": { price: 668 }  # Jessica 5-drawer Bedroom Chest Cappuccino
+"200715": { price: 668, sale: 540 }  # Jessica 5-drawer Bedroom Chest Cappuccino
 "508823": { price: 892 }  # Corliss Upholstered Curved Track Arm Chair Beige
 "736057": { price: 278 }  # Marcelo Wood End Table with Drawer and Shelf Light Elm
-"105351-S7": { price: 1446 }  # Malone 7-piece Rectangular Dining Table Set Dark Walnut
+"105351-S7": { price: 1446, sale: 1138 }  # Malone 7-piece Rectangular Dining Table Set Dark Walnut
 "108570": { price: 410 }  # Crestmore 46-inch Round Wood Dining Table Walnut
 "108442": { price: 94 }  # Elowen Wood Dining Side Chair Light Walnut (Set of 2)
 "222631Q-S5": { price: 2122 }  # Woodmont 5-piece Queen Bedroom Set Rustic Golden Brown
@@ -1130,7 +1133,7 @@
 "102068": { price: 798 }  # Stanton Square 54-inch Counter Height Dining Table Black
 "106583": { price: 154 }  # Spring Creek Upholstered Dining Chair Taupe (Set of 2)
 "224731Q-S5": { price: 1694 }  # Lucia 5-piece Queen Bedroom Set Beige and White
-"224711Q": { price: 770 }  # Brookmead Wood Queen Panel Bed Black
+"224711Q": { price: 770, sale: 598 }  # Brookmead Wood Queen Panel Bed Black
 "223442": { price: 180 }  # Welsley 2-drawer Nightstand Bedside Table Walnut
 "223394": { price: 456 }  # Evangeline Dresser Mirror Silver Oak
 "222935": { price: 356 }  # Marceline 5-drawer Bedroom Chest White
@@ -1159,7 +1162,7 @@
 "100770-S7A": { price: 1026 }  # Gabriel 7-Piece Upholstered-Back Oval Extension Dining Set Cappuccino
 "109150": { price: 590 }  # Danvers Round 54-inch Wood Dining Table Brown Oak
 "102672": { price: 118 }  # Lavon Wood Dining Side Chair Black and Espresso (Set of 2)
-"200719Q-S4": { price: 1918 }  # Jessica 4-piece Queen Bedroom Set Cappuccino
+"200719Q-S4": { price: 1918, sale: 1458 }  # Jessica 4-piece Queen Bedroom Set Cappuccino
 "205110Q": { price: 354 }  # Miranda 54-inch Upholstered Queen Panel Bed White
 "204193": { price: 424 }  # Kauffman 6-drawer Dresser Washed Taupe
 "223325": { price: 956 }  # Maderia 5-drawer Chest of Drawers Walnut
@@ -1177,7 +1180,7 @@
 "102061-S7": { price: 1782 }  # Stanton 7-piece Rectangular Dining Table Set Grey
 "102723": { price: 192 }  # Dalila Faux Leather Upholstered Wood Dining Bench Cappuccino
 "200711Q-S5": { price: 2722 }  # Jessica 5-piece Queen LED Bedroom Set Cappuccino
-"200714": { price: 128 }  # Jessica Dresser Mirror Cappuccino
+"200714": { price: 128, sale: 80 }  # Jessica Dresser Mirror Cappuccino
 "223445": { price: 400 }  # Welsley 4-drawer Chest of Drawers Walnut
 "603506": { price: 666 }  # Lawrence Upholstered Padded Arm Glider Recliner Charcoal
 "702068": { price: 510 }  # Booker Rectangular Mango Wood Coffee Table Natural
@@ -1236,7 +1239,7 @@
 "902453": { price: 550, sale: 398 }  # Serra Full-Circle Swivel Glider Chair with Shelter Arms Sandy Beige
 "710908-S3": { price: 422 }  # Beller 3-piece Round Tempered Glass Top Coffee Table Set Chrome
 "106381-S6": { price: 1218 }  # Alston 6-piece Rectangular Dining Table Set Knotty Nutmeg
-"105351": { price: 618 }  # Malone Rectangular 78-inch Wood Dining Table Dark Walnut
+"105351": { price: 618, sale: 498 }  # Malone Rectangular 78-inch Wood Dining Table Dark Walnut
 "100515WHT": { price: 128 }  # Montclair Upholstered Dining Side Chair White (Set of 4)
 "300762Q-S5": { price: 1178 }  # Dorian 5-piece Queen Bedroom Set Dark Cocoa
 "302053Q": { price: 790 }  # Knox Queen Bouclé Upholstered Platform Bed Cream
@@ -1250,9 +1253,9 @@
 "224423": { price: 572 }  # Wilkes Transitional 6-Drawer Dresser with Metal Knobs Dark Cocoa
 "552093": { price: 780 }  # Ashlyn Fabric Upholstered Track Arm Accent Chair Sand
 "930292": { price: 134 }  # Ralston C-Shaped Lift-Top Sofa Side Table With Casters Mango
-"182525": { price: 534 }  # Natividad 5-piece Pub Height Bar Table Set White High Gloss
+"182525": { price: 534, sale: 398 }  # Natividad 5-piece Pub Height Bar Table Set White High Gloss
 "108440": { price: 338 }  # Elowen Round 42-inch Solid Wood Dining Table Light Walnut
-"105352": { price: 138 }  # Malone Padded Wood Dining Arm Chair Dark Walnut (Set of 2)
+"105352": { price: 138, sale: 112 }  # Malone Padded Wood Dining Arm Chair Dark Walnut (Set of 2)
 "202411Q-S5": { price: 1078 }  # Louis Philippe 5-piece Queen Bedroom Set Cappuccino
 "223250Q": { price: 1314 }  # Winslow Wood Queen Panel Bed Smokey Walnut and Coffee Bean
 "224424": { price: 120 }  # Wilkes Transitional Rectangular Wood-Framed Dresser Mirror Dark Cocoa
@@ -1309,7 +1312,7 @@
 "106251-S7": { price: 2362 }  # Catherine 7-piece Rectangular Dining Table Set Black
 "108291": { price: 182 }  # Aviano Round Metal Dining Table Base Gunmetal
 "193662": { price: 154 }  # Ottowa Upholstered Dining Side Chair Brown (Set of 2)
-"200719Q": { price: 726 }  # Jessica Wood Queen LED Storage Bookcase Bed Cappuccino
+"200719Q": { price: 726, sale: 578 }  # Jessica Wood Queen LED Storage Bookcase Bed Cappuccino
 "710738-S3": { price: 978 }  # Hermas 3-piece Round Marble Coffee and End Table Set White
 "100438-S9A": { price: 1774 }  # Gabriel 9-Piece Upholstered-Back Counter Height Dining Set Cappuccino
 "100438": { price: 670 }  # Gabriel Square Counter Height Dining Table with Storage Cappuccino
@@ -1408,7 +1411,7 @@
 "108931-S9W": { price: 3182 }  # Arini 9-piece Extension Leaf Dining Table Set Sand Wash
 "193820": { price: 630 }  # Franklin 50-inch Round SmartTop™ Dining Table Grey and Dark Oak
 "223321Q": { price: 694 }  # Maderia 57-inch Upholstered Queen Panel Bed Walnut
-"224713M": { price: 1308 }  # Brookmead 8-drawer Dresser with Mirror Black
+"224713M": { price: 1308, sale: 880 }  # Brookmead 8-drawer Dresser with Mirror Black
 "930615": { price: 202 }  # Perth 17-inch Side Table with Cloud-Shaped Top Off White
 "193660-S5": { price: 1090 }  # Ottowa 5-piece Round Wood Dining Room Table Set Brown
 "122178": { price: 194 }  # Paxton Square Wood Counter Height Dining Table Base Brown
@@ -1455,11 +1458,11 @@
 "224403M": { price: 604 }  # Kendall 6-drawer Dresser with Mirror White
 "709667": { price: 394 }  # Astoria Round Genuine Marble Side End Table White
 "108231-S9A": { price: 2642 }  # Brookmead 9-piece Extension Leaf Dining Table Set Black
-"200713M": { price: 920 }  # Jessica 6-drawer Dresser with Mirror Cappuccino
+"200713M": { price: 920, sale: 720 }  # Jessica 6-drawer Dresser with Mirror Cappuccino
 "707698": { price: 390 }  # Tobin Square Marble Top Coffee Table White and Black
 "200704": { price: 140 }  # Briana Dresser Mirror Black
 "707697": { price: 222 }  # Tobin Square Marble Top End Table White and Black
-"224713": { price: 1152 }  # Brookmead 8-drawer Dresser Black
+"224713": { price: 1152, sale: 770 }  # Brookmead 8-drawer Dresser Black
 "708418": { price: 614 }  # Odilia Square Solid Wood Coffee Table Auburn
 "224853M": { price: 1096 }  # Kenora 6-drawer Dresser and Mirror Barley Brown
 "708417": { price: 274 }  # Odilia Rectangular Solid Wood End Table Auburn
@@ -1521,11 +1524,11 @@
 "723777": { price: 154 }  # Byers 1-drawer Square Engineered Wood End Table Brown Oak
 "205113": { price: 516 }  # Miranda 9-drawer Dresser White
 "723778": { price: 266 }  # Byers Engineered Wood Lift Top Coffee Table Brown Oak
-"224714": { price: 156 }  # Brookmead Dresser Mirror Black
+"224714": { price: 156, sale: 100 }  # Brookmead Dresser Mirror Black
 "702447": { price: 386 }  # Laney 1-shelf Glass Top Square End Table Dark Merlot
 "223393M": { price: 1604 }  # Evangeline 9-drawer Dresser with Mirror Silver Oak
 "702448": { price: 542 }  # Laney 1-shelf Glass Top Rectangular Coffee Table Dark Merlot
-"200713": { price: 792 }  # Jessica 6-drawer Dresser Cappuccino
+"200713": { price: 792, sale: 640 }  # Jessica 6-drawer Dresser Cappuccino
 "931246": { price: 74 }  # Beck Engineered Wood C-Shape Sofa Side Table Antique Nutmeg
 "204194": { price: 104 }  # Kauffman Dresser Mirror Washed Taupe
 "704987": { price: 194 }  # Danville Rectangular U-Shaped Glass Top Side End Table Chrome
