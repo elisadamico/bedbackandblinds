@@ -12,6 +12,11 @@
     return (whole ? whole : "") + (r ? (whole ? " " : "") + (r / g) + "/" + (8 / g) : "") + '"';
   }
 
+  function optIndex(p, key) {
+    for (var j = 0; j < p.options.length; j++) if (p.options[j].key === key) return j;
+    return -1;
+  }
+
   function altaItem(alta, id) {
     if (!alta || typeof id !== "string" || id.slice(0, 2) !== "a:") return null;
     var parts = id.slice(2).split("|");
@@ -33,9 +38,19 @@
       var o = p.options[i], v = parts[6 + i];
       var c = o.choices.filter(function (x) { return x.v === v; })[0];
       if (!c) return null;
+      // Remote and charger only go with a motor.
+      if (o.needs && v !== "n" && parts[6 + optIndex(p, o.needs)] === "n") return null;
       if (typeof c.add === "number") list += c.add;
+      else if (c.add && c.add.motor) {
+        // Motor surcharge by size: the first [width to, height to, $] rule that fits, plus any
+        // extra for a matching lift (top-down/bottom-up costs more motorized).
+        var rule = c.add.motor.filter(function (r) { return W <= r[0] && H <= r[1]; })[0];
+        if (!rule) return null;   // too big for a motor
+        list += rule[2];
+        if (c.add.with && parts[6 + optIndex(p, c.add.with.key)] === c.add.with.v) list += c.add.with.add;
+      }
       else list += alta.valance[m.grid][c.add.split(":")[1]][wi];
-      picked.push(c.label.replace(" (included)", ""));
+      if (!c.quiet) picked.push(c.label.replace(" (included)", ""));
     }
     var room = clean(parts[6 + p.options.length], 30);
     if (room !== parts[6 + p.options.length]) return null;

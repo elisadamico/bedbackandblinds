@@ -1460,6 +1460,97 @@
        "add": 106
       }
      ]
+    },
+    {
+     "key": "motor",
+     "label": "Motor",
+     "choices": [
+      {
+       "v": "n",
+       "label": "No motor",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "m",
+       "label": "Motorized, rechargeable battery",
+       "add": {
+        "motor": [
+         [
+          30,
+          60,
+          275
+         ],
+         [
+          120,
+          60,
+          325
+         ],
+         [
+          48,
+          108,
+          325
+         ],
+         [
+          120,
+          108,
+          375
+         ]
+        ],
+        "with": {
+         "key": "lift",
+         "v": "td",
+         "add": 50
+        }
+       }
+      }
+     ]
+    },
+    {
+     "key": "remote",
+     "label": "Remote",
+     "needs": "motor",
+     "choices": [
+      {
+       "v": "n",
+       "label": "No remote (I have one)",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "w",
+       "label": "5-channel remote, white",
+       "add": 50
+      },
+      {
+       "v": "b",
+       "label": "5-channel remote, black",
+       "add": 50
+      }
+     ]
+    },
+    {
+     "key": "charger",
+     "label": "Charger",
+     "needs": "motor",
+     "choices": [
+      {
+       "v": "n",
+       "label": "No charger (I have one)",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "c10",
+       "label": "Plug-in charger, 10 ft cord",
+       "add": 30
+      },
+      {
+       "v": "c16",
+       "label": "Plug-in charger, 16 ft cord",
+       "add": 35
+      }
+     ]
     }
    ]
   },

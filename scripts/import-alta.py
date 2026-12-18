@@ -150,7 +150,22 @@ products = [
      "depth": 'at least 3/4" deep, or 1-5/8" for 1-1/4" cell fabrics. For the shade to sit fully inside, flush with the frame: 2-1/8" (3" for 1-1/4" cells).',
      "options": [{"key": "lift", "label": "Lift", "choices": [
          {"v": "cl", "label": "Cordless (included)", "add": 0},
-         {"v": "td", "label": "Top-down/bottom-up, cordless", "add": 106}]}]},
+         {"v": "td", "label": "Top-down/bottom-up, cordless", "add": 106}]},
+        # BLISS Automation 2.0 rechargeable (IRB Li-Ion) motor, price guide PG-33 and PG-130.
+        # Rules are [width to, height to, list $]; the first that fits applies. TDBU adds $50.
+        {"key": "motor", "label": "Motor", "choices": [
+         {"v": "n", "label": "No motor", "add": 0, "quiet": True},
+         {"v": "m", "label": "Motorized, rechargeable battery", "add": {
+             "motor": [[30, 60, 275], [120, 60, 325], [48, 108, 325], [120, 108, 375]],
+             "with": {"key": "lift", "v": "td", "add": 50}}}]},
+        {"key": "remote", "label": "Remote", "needs": "motor", "choices": [
+         {"v": "n", "label": "No remote (I have one)", "add": 0, "quiet": True},
+         {"v": "w", "label": "5-channel remote, white", "add": 50},
+         {"v": "b", "label": "5-channel remote, black", "add": 50}]},
+        {"key": "charger", "label": "Charger", "needs": "motor", "choices": [
+         {"v": "n", "label": "No charger (I have one)", "add": 0, "quiet": True},
+         {"v": "c10", "label": "Plug-in charger, 10 ft cord", "add": 30},
+         {"v": "c16", "label": "Plug-in charger, 16 ft cord", "add": 35}]}]},
     {"slug": "alta-vertical-blinds", "name": "Vertical Blinds", "image": "/assets/img/windows/alta-vertical-blinds-1.jpg",
      "images": ["/assets/img/windows/alta-vertical-blinds-1.jpg", "/assets/img/windows/alta-vertical-blinds-2.jpg"],
      "blurb": "Vertical blinds for sliding doors and wide windows, with a sculpted headrail and a traveling wand that tilts the vanes and opens the blind.",

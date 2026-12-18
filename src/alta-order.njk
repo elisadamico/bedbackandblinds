@@ -60,9 +60,10 @@
             <label><input type="radio" name="mount-{{ ap.slug }}" value="outside"> Outside, over the window</label>
           </fieldset>
 
-          {% for o in ap.options %}<label>{{ o.label }}
-            <select data-alta-opt>{% for c in o.choices %}<option value="{{ c.v }}">{{ c.label }}{% if c.add > 0 %} (+{{ (c.add * (1 - shop.alta.discount)) | money }}){% endif %}</option>{% endfor %}</select>
-          </label>{% endfor %}
+          {% for o in ap.options %}<label{% if o.needs %} data-alta-needs="{{ o.needs }}" hidden{% endif %}>{{ o.label }}
+            <select data-alta-opt data-key="{{ o.key }}">{% for c in o.choices %}<option value="{{ c.v }}">{{ c.label }}{% if c.add > 0 %} (+{{ (c.add * (1 - shop.alta.discount)) | money }}){% elif c.add.motor %} (+{{ (c.add.motor[0][2] * (1 - shop.alta.discount)) | money }} and up, by size){% endif %}</option>{% endfor %}</select>
+          </label>{% if o.key == "motor" %}
+          <p class="price-note" data-alta-motor-note hidden>A quiet motor with a built-in rechargeable battery, so there's no wiring. Run it with the remote, and recharge it now and then with the plug-in charger. If you already have a remote or charger from another Alta shade, you can skip them.</p>{% endif %}{% endfor %}
 
           <label>Room <span class="price-note">(optional, so you know which is which)</span>
             <input type="text" maxlength="30" data-alta-room placeholder="For example, Kitchen left">

@@ -65,9 +65,32 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!item && w.value && h.value && material().colors.length && !colorSel.value) {
       var tmp = id().split("|"); tmp[2] = material().colors[0]; item = window.altaItem(alta, tmp.join("|"));
     }
+    var tooBigForMotor = false;
+    if (!item && motor && motor.value !== "n" && w.value && h.value) {
+      var nm = id().split("|"), mi = 6 + p.options.map(function (o) { return o.key; }).indexOf("motor");
+      if (!nm[2] && material().colors.length) nm[2] = material().colors[0];
+      nm[mi] = "n"; p.options.forEach(function (o, j) { if (o.needs) nm[6 + j] = "n"; });
+      tooBigForMotor = !!window.altaItem(alta, nm.join("|"));
+    }
+    if (tooBigForMotor) { price.innerHTML = '<span>Motorized shades go up to 120" wide and 108" tall. Call us about larger windows.</span>'; listEl.hidden = true; return; }
     if (item) { price.textContent = money(item.price); listEl.textContent = money(item.list); listEl.hidden = false; }
     else { price.innerHTML = "<span>" + (w.value && h.value ? "We don't make that size. Check your measurements." : "Enter your size to see the price") + "</span>"; listEl.hidden = true; }
   }
+  // Remote and charger show only with a motor; choosing a motor suggests a white remote and the 10 ft charger.
+  var motor = q('[data-key="motor"]');
+  function motorParts(fresh) {
+    if (!motor) return;
+    var on = motor.value !== "n";
+    box.querySelectorAll("[data-alta-needs]").forEach(function (l) {
+      var s = l.querySelector("select");
+      l.hidden = !on;
+      if (!on) s.value = "n";
+      else if (fresh && s.value === "n") s.selectedIndex = 1;
+    });
+    q("[data-alta-motor-note]").hidden = !on;
+  }
+  if (motor) motor.addEventListener("change", function () { motorParts(true); update(); });
+  motorParts(false);
   box.addEventListener("input", update);
   box.addEventListener("change", update);
   mat.addEventListener("change", function () { fillColors(); update(); });
