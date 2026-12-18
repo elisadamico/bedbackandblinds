@@ -3,14 +3,14 @@
 # so it can be added ahead of time. Products are listed by slug (see products.yml).
 # "off" is dollars off the listed price.
 
-# Tempur Sealy Black Friday promo (from Tim Giles, Tempur Sealy, and sales/FINAL BFE_2026_1000_Promo_Overview.pdf).
-# The official dates are Nov 3 to Dec 1, but the store started it early on the site. Last day to order is Dec 2 by 9 AM.
-# Not listed here because the site doesn't carry them: the Tempur pillows ($25 off ProHi, ProLo, and
-# ProAdjust) and Stearns & Foster. The ActiveBreeze offer is for select retailers only and wasn't in Tim's list.
-- name: "Black Friday Savings"
-  start: "2026-10-29"
-  end: "2026-12-01"
-  details: /offer-details/   # the page with Tempur Sealy's required legal wording
+# Tempur Sealy New Years Event (from the store's event sheet, Dec 18, 2026): Dec 15, 2026 to Jan 5, 2027.
+# Last day to order with Tempur Sealy is Jan 6, 2027. The amounts are the same as Black Friday, plus $300 off ActiveBreeze.
+# The Black Friday entry (Oct 29 to Dec 1, 2026) was replaced by this one; it is in git history.
+# Not listed here because the site doesn't carry it: Stearns & Foster.
+- name: "New Year Savings"
+  start: "2026-12-15"
+  end: "2027-01-05"
+  details: /offer-details/   # the page with the offer terms
   offers:
     # Sealy Posturepedic High Point II Hybrid
     - off: 200
@@ -30,7 +30,7 @@
         - sealy-posturepedic-elite-hybrid-albany-ii-medium
         - sealy-posturepedic-elite-spring-albany-ii-tight-top-firm
         - sealy-posturepedic-elite-spring-albany-ii-pillow-top-soft
-    # TEMPUR-LuxeAdapt, ProBreeze, and LuxeBreeze
+    # TEMPUR-LuxeAdapt, ProBreeze, LuxeBreeze, and ActiveBreeze
     - off: 300
       products:
         - tempur-luxeadapt-soft
@@ -41,6 +41,7 @@
         - tempur-luxebreeze-soft
         - tempur-luxebreeze-medium-hybrid
         - tempur-luxebreeze-firm
+        - tempur-activebreeze-smart-bed
     # TEMPUR-ProAdapt and Adapt, and the Ergo Smart and ProSmart bases
     - off: 200
       products:

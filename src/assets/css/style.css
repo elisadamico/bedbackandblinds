@@ -514,3 +514,6 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .promo-text b{font-family:var(--font-head);font-weight:400;font-size:1.3rem;color:var(--ink)}
 .promo-inner .btn{flex:none}
 @media (max-width:700px){.promo-inner{flex-wrap:wrap}.promo-inner img{display:none}.promo-inner .btn{width:100%;text-align:center}}
+.promo-sale{border-left-color:#b3283b}
+.promo-sale .promo-text b{color:#b3283b}
+.promo-banner + .promo-banner{padding-top:.75rem}
