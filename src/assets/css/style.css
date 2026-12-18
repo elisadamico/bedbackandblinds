@@ -503,3 +503,19 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .alta-swatches button:hover{border-color:var(--line)}
 .alta-swatches button[aria-pressed="true"]{border-color:var(--cyan-dark)}
 .alta-swatches img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:5px;margin-bottom:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+
+/* Home page banner: Alta online ordering */
+.promo-banner{padding:1.25rem 0 0}
+.promo-banner + .sale{padding-top:1.25rem}
+.promo-inner{display:flex;align-items:center;gap:1.25rem;background:var(--soft);border:1px solid var(--line);border-left:5px solid var(--cyan);border-radius:8px;padding:.9rem 1.25rem;color:var(--text);text-decoration:none}
+.promo-inner:hover{border-color:var(--cyan)}
+.promo-inner img{width:120px;height:80px;object-fit:cover;border-radius:5px;flex:none}
+.promo-text{flex:1;display:flex;flex-direction:column;gap:.2rem}
+.promo-text b{font-family:var(--font-head);font-weight:400;font-size:1.3rem;color:var(--ink)}
+.promo-inner .btn{flex:none}
+@media (max-width:700px){.promo-inner{flex-wrap:wrap}.promo-inner img{display:none}.promo-inner .btn{width:100%;text-align:center}}
+
+/* Header: Shop blinds pill, next to the cart */
+.nav-list .nav-shop a { border: 2px solid var(--cyan-dark); background: var(--cyan-dark); color: #fff; border-radius: 999px; padding: 0.4rem 0.9rem; margin-left: 0.5rem; font-weight: 700; white-space: nowrap; }
+.nav-list .nav-shop a:hover { background: #fff; color: var(--cyan-dark); }
+@media (max-width: 960px) { .nav-list .nav-shop { padding-top: 0.75rem; } .nav-list .nav-shop a { margin: 0; display: block; text-align: center; } }

@@ -27,6 +27,7 @@
         {% endif %}
         {% endfor %}
         <li class="nav-search"><form action="/search/" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the site"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></button></form></li>
+        {% if shop.checkout_url and shop.alta.online %}<li class="nav-shop"><a href="/alta-window-fashions/#order-online">Shop blinds</a></li>{% endif %}
         {% if shop.checkout_url %}<li class="nav-cart"><a class="cart-link" href="/cart/"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.2 4l-.4-2H1v2h2.2l3.1 10.6A2 2 0 0 0 8.2 16H19v-2H8.6l-.5-2H18a2 2 0 0 0 1.9-1.4L22 5H5.2z"/></svg> Cart <span class="cart-count" data-cart-count hidden>0</span></a></li>{% endif %}
         <li class="nav-cta"><a class="btn" href="/contact/">Contact us</a></li>
       </ul>

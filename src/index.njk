@@ -2,9 +2,21 @@
 layout: base.njk
 featured: [sealy-golden-elegance-featherton-hybrid, tempur-adapt-medium, tempur-proadapt-medium, tempur-ergo-smart-base]
 ---
+{% if shop.alta.online and shop.checkout_url %}
+<section class="promo-banner" aria-label="Blinds and shades online"><div class="container">
+  <a class="promo-inner" href="/alta-window-fashions/#order-online">
+    <img src="/assets/img/windows/alta-honeycomb-shades-1.jpg" alt="" width="160" height="107">
+    <span class="promo-text"><b>New: order custom blinds and shades online</b>
+      <span>Enter your window size and see your price. {{ (shop.alta.discount * 100) | round }}% off Alta's list price, and we call to confirm your measurements before anything is made.</span></span>
+    <span class="btn">Price my windows</span>
+  </a>
+</div></section>
+{% endif %}
+
 {% if sale.show %}
 <section class="sale" aria-label="Current sale"><div class="container"><img src="{{ sale.image }}" alt="{{ sale.alt }}" width="996" height="672" data-sale-img></div></section>
 {% endif %}
+
 
 <section class="hero" style="background-image:url('/assets/img/site/temp-store-dark2.jpg')">
   <div class="container">
@@ -72,6 +84,18 @@ featured: [sealy-golden-elegance-featherton-hybrid, tempur-adapt-medium, tempur-
     <p class="center" style="margin-top:2rem"><a class="btn" href="/mattresses/">See all mattresses and bases</a></p>
   </div>
 </section>
+
+{% if shop.alta.online and shop.checkout_url %}
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Blinds &amp; Shades, Made to Measure</h2><p>Order online at {{ (shop.alta.discount * 100) | round }}% off Alta's list price. Pick up at our store or have it shipped. We call to confirm your measurements first.</p></div>
+    <div class="product-grid">
+      {% for slug in ["alta-honeycomb-shades", "alta-faux-wood-blinds", "alta-roller-shades", "alta-natural-woven-shades"] %}{% for ap in alta.products %}{% if ap.slug == slug %}<article class="product-card"><a class="product-thumb" href="{{ shop.alta.base }}{{ ap.slug }}/"><img src="{{ ap.image }}" alt="Alta {{ ap.name }}" loading="lazy"></a><div class="product-body"><p class="product-brand">Alta · Made to measure</p><h3><a href="{{ shop.alta.base }}{{ ap.slug }}/">{{ ap.name }}</a></h3><p class="product-price"><span class="from">From</span> {{ ap | altaFrom(alta, shop) | money }}</p><div class="card-cart"><a class="btn" href="{{ shop.alta.base }}{{ ap.slug }}/">Price my windows</a></div></div></article>{% endif %}{% endfor %}{% endfor %}
+    </div>
+    <p class="center" style="margin-top:2rem"><a class="btn" href="/alta-window-fashions/#order-online">See all {{ alta.products.length }} types</a></p>
+  </div>
+</section>
+{% endif %}
 
 <section class="section">
   <div class="container">
