@@ -7,7 +7,7 @@
   permalink: (data) => `${data.shop.alta.base}${data.ap.slug}/`,
   eleventyComputed: {
     title: (data) => `Order Alta ${data.ap.name} Online`,
-    description: (data) => `Custom Alta ${data.ap.name} made to your measurements, ${Math.round(data.shop.alta.discount * 100)}% off Alta's list price, at Bed Back & Blinds in Dubuque, Iowa.`,
+    description: (data) => `Custom Alta ${data.ap.name} made to your measurements, at Bed Back & Blinds in Dubuque, Iowa.`,
     og_image: (data) => data.ap.image,
   },
 }
@@ -28,8 +28,8 @@
         <h1>{{ ap.name }}</h1>
         <p>{{ ap.blurb }}</p>
         <div class="buy-box alta-order" data-alta-order data-slug="{{ ap.slug }}">
-          <p class="big-price"><b data-alta-price><span>Enter your size to see the price</span></b> <s class="was" data-alta-list hidden></s></p>
-          <p class="price-note">{{ off }}% off Alta's list price. Price includes the options you pick below.</p>
+          <p class="big-price"><b data-alta-price><span>Enter your size to see the price</span></b></p>
+          <p class="price-note">Price includes the options you pick below.</p>
 
           <label>{{ ap.material_label }}
             <select data-alta-mat>

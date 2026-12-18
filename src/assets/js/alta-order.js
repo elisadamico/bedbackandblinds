@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var q = function (s) { return box.querySelector(s); };
   var mat = q("[data-alta-mat]"), colorSel = q("[data-alta-color]"), colorFree = q("[data-alta-color-free]");
   var w = q("[data-alta-w]"), w8 = q("[data-alta-w8]"), h = q("[data-alta-h]"), h8 = q("[data-alta-h8]");
-  var room = q("[data-alta-room]"), price = q("[data-alta-price]"), listEl = q("[data-alta-list]");
+  var room = q("[data-alta-room]"), price = q("[data-alta-price]"), listEl = q("[data-alta-list]") || { hidden: true };
   var range = q("[data-alta-range]"), err = q("[data-alta-error]"), added = q("[data-alta-added]");
   var opts = box.querySelectorAll("[data-alta-opt]");
   function money(n) { return "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }

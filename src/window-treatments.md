@@ -20,7 +20,7 @@ With our motorization options, we offer state of the art technology such as sola
 From our experienced decorator to our professional installation service, we are sure that you will be pleased with our services. Schedule a complimentary consultation with an experienced decorator below or call {{ site.consult_contact }} at <a href="tel:+15632131141">{{ site.consult_phone }}</a> for more information.
 
 <p class="btn-row"><a class="btn" href="{{ site.consultation_form }}">Schedule a Complimentary Consultation</a></p>
-{% if shop.alta.online and shop.checkout_url %}<p class="note-box">Know your window sizes? <a href="/alta-window-fashions/#order-online">Order Alta faux wood blinds, honeycomb shades, and vertical blinds online</a>, {{ (shop.alta.discount * 100) | round }}% off Alta's list price.</p>{% endif %}
+{% if shop.alta.online and shop.checkout_url %}<p class="note-box">Know your window sizes? <a href="/alta-window-fashions/#order-online">Order Alta faux wood blinds, honeycomb shades, and vertical blinds online</a>.</p>{% endif %}
 
 </div>
 <div>
