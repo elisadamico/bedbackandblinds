@@ -137,7 +137,8 @@
 
     // UPS shipping is offered only when everything in the cart can ship. Tempur-Pedic and Bed in a Box ship free;
     // Malouf bedding ships free once it reaches parcel.free_over, and costs parcel.fee below that.
-    var shipFee = parcel > 0 && parcel < catalog.parcel.free_over ? catalog.parcel.fee : 0;
+    // Compare in cents so a $99.99 item reaches a 99.99 threshold despite floating-point sums.
+    var shipFee = parcel > 0 && Math.round(parcel * 100) < Math.round(catalog.parcel.free_over * 100) ? catalog.parcel.fee : 0;
     var canShip = cart.length > 0 && cart.every(function (i) { return catalog.items[i.id].ship; });
     shipOption.hidden = !canShip;
     if (!canShip && method() === "ship") page.querySelector("[name=method][value=pickup]").checked = true;
@@ -151,7 +152,7 @@
     }
     if (m === "ship" && zip.length === 5) {
       ok = lower48(zip);
-      zipNote.textContent = ok ? (shipFee ? "Shipping is " + money(shipFee) + ". Add " + money(catalog.parcel.free_over - parcel) + " more " + catalog.parcel.label + " for free shipping." : "Ships free.") : "Sorry, we only ship to the lower 48 states.";
+      zipNote.textContent = ok ? (shipFee ? "Shipping is " + money(shipFee) + ". Add " + money((Math.round(catalog.parcel.free_over * 100) - Math.round(parcel * 100)) / 100) + " more " + catalog.parcel.label + " for free shipping." : "Ships free.") : "Sorry, we only ship to the lower 48 states.";
     }
     var taxed = m !== "ship" || iowa(zip);
     var tax = taxed ? Math.round(subtotal * catalog.tax_rate * 100) / 100 : 0;

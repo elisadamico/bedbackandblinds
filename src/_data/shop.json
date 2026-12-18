@@ -19,7 +19,8 @@
   "ship_label": "Ship to your home",
   "parcel": {
     "fee": 15,
-    "free_over": 100,
+    "free_over": 99.99,
+    "free_over_label": "$100",
     "label": "Malouf bedding"
   },
   "coaster_online": true
