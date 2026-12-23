@@ -1,0 +1,498 @@
+{
+ "note": "Written by scripts/sync-tsi.py from Tempur Sealy's S1 product API. Don't edit by hand.",
+ "updated": "2026-12-23",
+ "models": {
+  "brenham ii euro pillow top firm": {
+   "name": "Brenham II Euro Pillow Top Firm",
+   "brand": "Sealy",
+   "pricing": "",
+   "sizes": {
+    "California King": 2799.0,
+    "Full": 2249.0,
+    "King": 2799.0,
+    "Queen": 2299.0,
+    "Split California King half": 2219.0,
+    "Twin XL": 2219.0
+   }
+  },
+  "brenham ii euro pillow top medium": {
+   "name": "Brenham II Euro Pillow Top Medium",
+   "brand": "Sealy",
+   "pricing": "",
+   "sizes": {
+    "California King": 2799.0,
+    "Full": 2249.0,
+    "King": 2799.0,
+    "Queen": 2299.0,
+    "Split California King half": 2219.0,
+    "Twin XL": 2219.0
+   }
+  },
+  "brenham ii euro pillow top soft": {
+   "name": "Brenham II Euro Pillow Top Soft",
+   "brand": "Sealy",
+   "pricing": "",
+   "sizes": {
+    "California King": 2799.0,
+    "Full": 2249.0,
+    "King": 2799.0,
+    "Queen": 2299.0,
+    "Split California King half": 2219.0,
+    "Twin XL": 2219.0
+   }
+  },
+  "brenham ii tight top medium": {
+   "name": "Brenham II Tight Top Medium",
+   "brand": "Sealy",
+   "pricing": "",
+   "sizes": {
+    "California King": 2599.0,
+    "Full": 2049.0,
+    "King": 2599.0,
+    "Queen": 2099.0,
+    "Split California King half": 2019.0,
+    "Twin XL": 2019.0
+   }
+  },
+  "brenham ii tight top ultra firm": {
+   "name": "Brenham II Tight Top Ultra Firm",
+   "brand": "Sealy",
+   "pricing": "",
+   "sizes": {
+    "California King": 2599.0,
+    "Full": 2049.0,
+    "King": 2599.0,
+    "Queen": 2099.0,
+    "Split California King half": 2019.0,
+    "Twin XL": 2019.0
+   }
+  },
+  "bridgerton firm tight top": {
+   "name": "Bridgerton Firm Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 949.0,
+    "Full": 659.0,
+    "King": 949.0,
+    "Queen": 699.0,
+    "Split California King half": 529.0,
+    "Twin": 509.0,
+    "Twin XL": 529.0
+   }
+  },
+  "bridgerton medium foam": {
+   "name": "Bridgerton Medium Foam",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 1049.0,
+    "Full": 759.0,
+    "King": 1049.0,
+    "Queen": 799.0,
+    "Twin": 609.0,
+    "Twin XL": 629.0
+   }
+  },
+  "bridgerton medium hybrid": {
+   "name": "Bridgerton Medium Hybrid",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 1049.0,
+    "Full": 759.0,
+    "King": 1049.0,
+    "Queen": 799.0,
+    "Split California King half": 629.0,
+    "Twin": 599.0,
+    "Twin XL": 629.0
+   }
+  },
+  "bridgerton soft euro pillow top": {
+   "name": "Bridgerton Soft Euro Pillow Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 1049.0,
+    "Full": 759.0,
+    "King": 1049.0,
+    "Queen": 799.0,
+    "Split California King half": 629.0,
+    "Twin": 609.0,
+    "Twin XL": 629.0
+   }
+  },
+  "erie foam tight top": {
+   "name": "Erie Foam Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 519.0,
+    "Full": 279.0,
+    "King": 519.0,
+    "Queen": 299.0,
+    "Twin": 179.0,
+    "Twin XL": 199.0
+   }
+  },
+  "featherton firm hybrid": {
+   "name": "Featherton Firm Hybrid",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 849.0,
+    "Full": 559.0,
+    "King": 849.0,
+    "Queen": 599.0,
+    "Split California King half": 429.0,
+    "Twin": 399.0,
+    "Twin XL": 429.0
+   }
+  },
+  "featherton firm tight top": {
+   "name": "Featherton Firm Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 849.0,
+    "Full": 559.0,
+    "King": 849.0,
+    "Queen": 599.0,
+    "Split California King half": 429.0,
+    "Twin": 409.0,
+    "Twin XL": 429.0
+   }
+  },
+  "featherton soft euro pillow top": {
+   "name": "Featherton Soft Euro Pillow Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 949.0,
+    "Full": 659.0,
+    "King": 949.0,
+    "Queen": 699.0,
+    "Split California King half": 529.0,
+    "Twin": 499.0,
+    "Twin XL": 529.0
+   }
+  },
+  "featherton soft tight top": {
+   "name": "Featherton Soft Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 849.0,
+    "Full": 559.0,
+    "King": 849.0,
+    "Queen": 599.0,
+    "Split California King half": 429.0,
+    "Twin": 409.0,
+    "Twin XL": 429.0
+   }
+  },
+  "remmington medium tight top": {
+   "name": "Remmington Medium Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 1149.0,
+    "Full": 859.0,
+    "King": 1149.0,
+    "Queen": 899.0,
+    "Split California King half": 729.0,
+    "Twin": 709.0,
+    "Twin XL": 729.0
+   }
+  },
+  "remmington soft euro pillow top": {
+   "name": "Remmington Soft Euro Pillow Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 1249.0,
+    "Full": 959.0,
+    "King": 1249.0,
+    "Queen": 999.0,
+    "Split California King half": 829.0,
+    "Twin": 809.0,
+    "Twin XL": 829.0
+   }
+  },
+  "remmington soft hybrid": {
+   "name": "Remmington Soft Hybrid",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 1249.0,
+    "Full": 959.0,
+    "King": 1249.0,
+    "Queen": 999.0,
+    "Split California King half": 829.0,
+    "Twin": 799.0,
+    "Twin XL": 829.0
+   }
+  },
+  "remmington soft tight top": {
+   "name": "Remmington Soft Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 1149.0,
+    "Full": 859.0,
+    "King": 1149.0,
+    "Queen": 899.0,
+    "Split California King half": 729.0,
+    "Twin": 709.0,
+    "Twin XL": 729.0
+   }
+  },
+  "remmington ultra firm tight top": {
+   "name": "Remmington Ultra Firm Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 1149.0,
+    "Full": 859.0,
+    "King": 1149.0,
+    "Queen": 899.0,
+    "Split California King half": 729.0,
+    "Twin": 709.0,
+    "Twin XL": 729.0
+   }
+  },
+  "stately firm tight top": {
+   "name": "Stately Firm Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 649.0,
+    "Full": 379.0,
+    "King": 649.0,
+    "Queen": 399.0,
+    "Split California King half": 309.0,
+    "Twin": 299.0,
+    "Twin XL": 309.0
+   }
+  },
+  "stately foam medium": {
+   "name": "Stately Foam Medium",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 849.0,
+    "Full": 559.0,
+    "King": 849.0,
+    "Queen": 599.0,
+    "Twin": 409.0,
+    "Twin XL": 429.0
+   }
+  },
+  "stately soft tight top": {
+   "name": "Stately Soft Tight Top",
+   "brand": "Sealy",
+   "pricing": "Non-MAPP",
+   "sizes": {
+    "California King": 749.0,
+    "Full": 469.0,
+    "King": 749.0,
+    "Queen": 499.0,
+    "Split California King half": 409.0,
+    "Twin": 399.0,
+    "Twin XL": 409.0
+   }
+  },
+  "tempur-activebreeze® medium hybrid": {
+   "name": "TEMPUR-ActiveBreeze® Medium Hybrid",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 7599.0,
+    "King": 7599.0,
+    "Queen": 6899.0,
+    "Split California King half": 6399.0,
+    "Twin XL": 6399.0
+   }
+  },
+  "tempur-adapt® medium": {
+   "name": "TEMPUR-Adapt® Medium",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 2999.0,
+    "Full": 2149.0,
+    "King": 2999.0,
+    "Queen": 2299.0,
+    "Split California King half": 1799.0,
+    "Twin": 1799.0,
+    "Twin XL": 1799.0
+   }
+  },
+  "tempur-adapt® medium hybrid": {
+   "name": "TEMPUR-Adapt® Medium Hybrid",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 3299.0,
+    "Full": 2449.0,
+    "King": 3299.0,
+    "Queen": 2599.0,
+    "Split California King half": 2099.0,
+    "Twin": 2099.0,
+    "Twin XL": 2099.0
+   }
+  },
+  "tempur-luxeadapt® firm": {
+   "name": "TEMPUR-LuxeAdapt® Firm",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 5599.0,
+    "King": 5599.0,
+    "Queen": 4899.0,
+    "Split California King half": 4399.0,
+    "Twin XL": 4399.0
+   }
+  },
+  "tempur-luxeadapt® medium hybrid": {
+   "name": "TEMPUR-LuxeAdapt® Medium Hybrid",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 5599.0,
+    "King": 5599.0,
+    "Queen": 4899.0,
+    "Split California King half": 4399.0,
+    "Twin XL": 4399.0
+   }
+  },
+  "tempur-luxeadapt® soft": {
+   "name": "TEMPUR-LuxeAdapt® Soft",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 5599.0,
+    "King": 5599.0,
+    "Queen": 4899.0,
+    "Split California King half": 4399.0,
+    "Twin XL": 4399.0
+   }
+  },
+  "tempur-luxebreeze® firm": {
+   "name": "Tempur-LuxeBreeze® Firm",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 6599.0,
+    "King": 6599.0,
+    "Queen": 5899.0,
+    "Split California King half": 5399.0,
+    "Twin XL": 5399.0
+   }
+  },
+  "tempur-luxebreeze® medium hybrid": {
+   "name": "Tempur-LuxeBreeze® Medium Hybrid",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 6599.0,
+    "King": 6599.0,
+    "Queen": 5899.0,
+    "Split California King half": 5399.0,
+    "Twin XL": 5399.0
+   }
+  },
+  "tempur-luxebreeze® soft": {
+   "name": "Tempur-LuxeBreeze® Soft",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 6599.0,
+    "King": 6599.0,
+    "Queen": 5899.0,
+    "Split California King half": 5399.0,
+    "Twin XL": 5399.0
+   }
+  },
+  "tempur-proadapt® firm": {
+   "name": "TEMPUR-ProAdapt® Firm",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 4199.0,
+    "Full": 3349.0,
+    "King": 4199.0,
+    "Queen": 3499.0,
+    "Split California King half": 2999.0,
+    "Twin": 2999.0,
+    "Twin XL": 2999.0
+   }
+  },
+  "tempur-proadapt® medium": {
+   "name": "TEMPUR-ProAdapt® Medium",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 4199.0,
+    "Full": 3349.0,
+    "King": 4199.0,
+    "Queen": 3499.0,
+    "Split California King half": 2999.0,
+    "Twin": 2999.0,
+    "Twin XL": 2999.0
+   }
+  },
+  "tempur-proadapt® medium hybrid": {
+   "name": "TEMPUR-ProAdapt® Medium Hybrid",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 4199.0,
+    "Full": 3349.0,
+    "King": 4199.0,
+    "Queen": 3499.0,
+    "Split California King half": 2999.0,
+    "Twin": 2999.0,
+    "Twin XL": 2999.0
+   }
+  },
+  "tempur-proadapt® soft": {
+   "name": "TEMPUR-ProAdapt® Soft",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 4199.0,
+    "Full": 3349.0,
+    "King": 4199.0,
+    "Queen": 3499.0,
+    "Split California King half": 2999.0,
+    "Twin": 2999.0,
+    "Twin XL": 2999.0
+   }
+  },
+  "tempur-probreeze® medium": {
+   "name": "Tempur-ProBreeze® Medium",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 5199.0,
+    "King": 5199.0,
+    "Queen": 4499.0,
+    "Split California King half": 3999.0,
+    "Twin XL": 3999.0
+   }
+  },
+  "tempur-probreeze® medium hybrid": {
+   "name": "Tempur-ProBreeze® Medium Hybrid",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {
+    "California King": 5199.0,
+    "King": 5199.0,
+    "Queen": 4499.0,
+    "Split California King half": 3999.0,
+    "Twin XL": 3999.0
+   }
+  }
+ }
+}

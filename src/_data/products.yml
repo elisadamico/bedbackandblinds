@@ -526,6 +526,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-spring-brenham-ii-tight-top-medium
+  tsi: "Brenham II Tight Top Medium"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "Posturepedic Elite Spring Brenham II Tight Top Medium"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -555,6 +556,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-spring-brenham-ii-pillow-top-firm
+  tsi: "Brenham II Euro Pillow Top Firm"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "Posturepedic Elite Spring Brenham II Pillow Top Firm"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -584,6 +586,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-spring-brenham-ii-pillow-top-medium
+  tsi: "Brenham II Euro Pillow Top Medium"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "Posturepedic Elite Spring Brenham II Pillow Top Medium"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -642,6 +645,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-spring-brenham-ii-pillow-top-soft
+  tsi: "Brenham II Euro Pillow Top Soft"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "Posturepedic Elite Spring Brenham II Pillow Top Soft"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -795,6 +799,7 @@
     - "10-year warranty"
 
 - slug: tempur-adapt-medium
+  tsi: "TEMPUR-Adapt® Medium"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-Adapt® Medium"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -825,6 +830,7 @@
     - "Motion cancellation, so a partner's movements won't wake you"
 
 - slug: tempur-adapt-medium-hybrid
+  tsi: "TEMPUR-Adapt® Medium Hybrid"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-Adapt® Medium Hybrid"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -856,6 +862,7 @@
     - "Hybrid adds premium spring coils for extra bounce and edge support."
 
 - slug: tempur-proadapt-soft
+  tsi: "TEMPUR-ProAdapt® Soft"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-ProAdapt® Soft"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -886,6 +893,7 @@
     - "TEMPUR-Material™ that adapts to your body and absorbs motion"
 
 - slug: tempur-proadapt-medium
+  tsi: "TEMPUR-ProAdapt® Medium"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-ProAdapt® Medium"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -916,6 +924,7 @@
     - "TEMPUR-Material™ that adapts to your body and absorbs motion"
 
 - slug: tempur-proadapt-medium-hybrid
+  tsi: "TEMPUR-ProAdapt® Medium Hybrid"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-ProAdapt® Medium Hybrid"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -947,6 +956,7 @@
     - "Hybrid adds premium spring coils for extra bounce and edge support."
 
 - slug: tempur-proadapt-firm
+  tsi: "TEMPUR-ProAdapt® Firm"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-ProAdapt® Firm"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -977,6 +987,7 @@
     - "TEMPUR-Material™ that adapts to your body and absorbs motion"
 
 - slug: tempur-luxeadapt-soft
+  tsi: "TEMPUR-LuxeAdapt® Soft"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-LuxeAdapt® Soft"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1011,6 +1022,7 @@
     - "Layers of TEMPUR-Material™ that cradle pressure points"
 
 - slug: tempur-luxeadapt-medium-hybrid
+  tsi: "TEMPUR-LuxeAdapt® Medium Hybrid"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-LuxeAdapt® Medium Hybrid"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1036,6 +1048,7 @@
     - "Hybrid adds premium spring coils for extra bounce and edge support."
 
 - slug: tempur-luxeadapt-firm
+  tsi: "TEMPUR-LuxeAdapt® Firm"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-LuxeAdapt® Firm"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1066,6 +1079,7 @@
     - "Layers of TEMPUR-Material™ that cradle pressure points"
 
 - slug: tempur-probreeze-medium
+  tsi: "Tempur-ProBreeze® Medium"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-ProBreeze® Medium"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1090,6 +1104,7 @@
     - "Adaptive TEMPUR-Material™ pressure relief"
 
 - slug: tempur-probreeze-medium-hybrid
+  tsi: "Tempur-ProBreeze® Medium Hybrid"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-ProBreeze® Medium Hybrid"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1115,6 +1130,7 @@
     - "Hybrid adds premium spring coils for extra bounce and edge support."
 
 - slug: tempur-luxebreeze-soft
+  tsi: "Tempur-LuxeBreeze® Soft"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-LuxeBreeze® Soft"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1139,6 +1155,7 @@
     - "Adaptive TEMPUR-Material™ pressure relief"
 
 - slug: tempur-luxebreeze-medium-hybrid
+  tsi: "Tempur-LuxeBreeze® Medium Hybrid"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-LuxeBreeze® Medium Hybrid"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1164,6 +1181,7 @@
     - "Hybrid adds premium spring coils for extra bounce and edge support."
 
 - slug: tempur-luxebreeze-firm
+  tsi: "Tempur-LuxeBreeze® Firm"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
   name: "TEMPUR-LuxeBreeze® Firm"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/

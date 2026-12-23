@@ -9,7 +9,28 @@ const AD_OFFERS = "Save up to $500 on select adjustable mattress sets, buy more 
 
 export default function (eleventyConfig) {
   // Data files can be written as YAML (src/_data/*.yml), which is easier to edit by hand.
-  eleventyConfig.addDataExtension("yml", (contents) => loadYaml(contents));
+  // products.yml: Tempur-Pedic and Sealy Posturepedic prices come from Tempur Sealy's product data
+  // (src/_data/tsi.json, refreshed daily by scripts/sync-tsi.py) for every product with a `tsi:` name.
+  // Golden Elegance is Non-MAPP, so the store's own prices stay. Split sizes are two of the halves.
+  eleventyConfig.addDataExtension("yml", (contents, filePath) => {
+    const data = loadYaml(contents);
+    if (!String(filePath).endsWith("products.yml") || !Array.isArray(data)) return data;
+    let tsi = {};
+    try { tsi = JSON.parse(readFileSync("src/_data/tsi.json", "utf8")).models || {}; } catch { return data; }
+    const norm = (s) => s.toLowerCase().split(/\s+/).join(" ").trim();
+    for (const p of data) {
+      const m = p.tsi && tsi[norm(p.tsi)];
+      if (!m || /non-?mapp/i.test(m.pricing) || !p.size_prices) continue;
+      const half = { "Split King": m.sizes["Twin XL"], "Split California King": m.sizes["Split California King half"] };
+      for (const r of p.size_prices) {
+        const price = m.sizes[r.size] ?? (half[r.size] && half[r.size] * 2);
+        if (price && price !== r.mattress) { console.log(`[tsi] ${p.slug} ${r.size}: ${r.mattress} -> ${price}`); r.mattress = price; }
+      }
+      const q = p.size_prices.find((r) => r.size === "Queen");
+      if (q) p.price = q.mattress;
+    }
+    return data;
+  });
 
   // The sale ad that is live on the day the site is built. The browser checks
   // the date again (src/assets/js/site.js), so the ad changes on schedule anyway.

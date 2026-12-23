@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "30 16 * * *"   # daily, after Tempur Sealy's 10 a.m. Eastern data sync: fresh prices and promo dates
 
 permissions:
   contents: read
@@ -24,6 +26,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Tempur Sealy prices (S1 API; keeps the saved prices if the API is down)
+        run: python3 scripts/sync-tsi.py
+        env:
+          S1_API_KEY: ${{ secrets.S1_API_KEY }}
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
