@@ -8,7 +8,8 @@ on:
     - cron: "30 16 * * *"   # daily, after Tempur Sealy's 10 a.m. Eastern data sync: fresh prices and promo dates
 
 permissions:
-  contents: read
+  contents: write   # to save the day's Tempur Sealy data (src/_data/tsi.json)
+  issues: write
   pages: write
   id-token: write
 
@@ -30,6 +31,19 @@ jobs:
         run: python3 scripts/sync-tsi.py
         env:
           S1_API_KEY: ${{ secrets.S1_API_KEY }}
+      - name: Tell us when Tempur Sealy prices or sales change (opens a GitHub issue, which emails the owner)
+        if: hashFiles('tsi-changes.md') != ''
+        run: gh issue create --title "Tempur Sealy price or sale change ($(date +%Y-%m-%d))" --body-file tsi-changes.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save the new Tempur Sealy data, so tomorrow only reports new changes
+        run: |
+          if ! git diff --quiet -- src/_data/tsi.json; then
+            git config user.name "bbb-price-sync"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Tempur Sealy prices and sales, $(date +%Y-%m-%d)" -- src/_data/tsi.json
+            git push
+          fi
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

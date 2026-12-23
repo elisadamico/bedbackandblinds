@@ -1274,6 +1274,7 @@
     - "Wireless remote"
 
 - slug: tempur-ergo-base
+  tsi: "TEMPUR-Ergo®"   # Tempur Sealy sales apply automatically (scripts/sync-tsi.py)
   name: "TEMPUR-Ergo® Power Base"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1294,6 +1295,7 @@
     - "Quiet operation (QuietMode™) and wireless remote"
 
 - slug: tempur-ergo-smart-base
+  tsi: "TEMPUR-Ergo® Smart Base"   # Tempur Sealy sales apply automatically (scripts/sync-tsi.py)
   name: "TEMPUR-Ergo® Smart Base"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -1313,6 +1315,7 @@
     - "Sleep tracking, sleep coaching, and a smart alarm"
 
 - slug: tempur-ergo-prosmart-base
+  tsi: "TEMPUR-Ergo® ProSmart™ Base"   # Tempur Sealy sales apply automatically (scripts/sync-tsi.py)
   name: "TEMPUR-Ergo® ProSmart® Base"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/

@@ -13,6 +13,18 @@
     "Queen": 2299.0,
     "Split California King half": 2219.0,
     "Twin XL": 2219.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 100
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "brenham ii euro pillow top medium": {
@@ -26,6 +38,18 @@
     "Queen": 2299.0,
     "Split California King half": 2219.0,
     "Twin XL": 2219.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 100
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "brenham ii euro pillow top soft": {
@@ -39,6 +63,18 @@
     "Queen": 2299.0,
     "Split California King half": 2219.0,
     "Twin XL": 2219.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 100
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "brenham ii tight top medium": {
@@ -52,6 +88,18 @@
     "Queen": 2099.0,
     "Split California King half": 2019.0,
     "Twin XL": 2019.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 100
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "brenham ii tight top ultra firm": {
@@ -65,6 +113,18 @@
     "Queen": 2099.0,
     "Split California King half": 2019.0,
     "Twin XL": 2019.0
+   },
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 100
+    }
    }
   },
   "bridgerton firm tight top": {
@@ -79,7 +139,8 @@
     "Split California King half": 529.0,
     "Twin": 509.0,
     "Twin XL": 529.0
-   }
+   },
+   "promos": {}
   },
   "bridgerton medium foam": {
    "name": "Bridgerton Medium Foam",
@@ -92,7 +153,8 @@
     "Queen": 799.0,
     "Twin": 609.0,
     "Twin XL": 629.0
-   }
+   },
+   "promos": {}
   },
   "bridgerton medium hybrid": {
    "name": "Bridgerton Medium Hybrid",
@@ -106,7 +168,8 @@
     "Split California King half": 629.0,
     "Twin": 599.0,
     "Twin XL": 629.0
-   }
+   },
+   "promos": {}
   },
   "bridgerton soft euro pillow top": {
    "name": "Bridgerton Soft Euro Pillow Top",
@@ -120,7 +183,8 @@
     "Split California King half": 629.0,
     "Twin": 609.0,
     "Twin XL": 629.0
-   }
+   },
+   "promos": {}
   },
   "erie foam tight top": {
    "name": "Erie Foam Tight Top",
@@ -133,7 +197,8 @@
     "Queen": 299.0,
     "Twin": 179.0,
     "Twin XL": 199.0
-   }
+   },
+   "promos": {}
   },
   "featherton firm hybrid": {
    "name": "Featherton Firm Hybrid",
@@ -147,7 +212,8 @@
     "Split California King half": 429.0,
     "Twin": 399.0,
     "Twin XL": 429.0
-   }
+   },
+   "promos": {}
   },
   "featherton firm tight top": {
    "name": "Featherton Firm Tight Top",
@@ -161,7 +227,8 @@
     "Split California King half": 429.0,
     "Twin": 409.0,
     "Twin XL": 429.0
-   }
+   },
+   "promos": {}
   },
   "featherton soft euro pillow top": {
    "name": "Featherton Soft Euro Pillow Top",
@@ -175,7 +242,8 @@
     "Split California King half": 529.0,
     "Twin": 499.0,
     "Twin XL": 529.0
-   }
+   },
+   "promos": {}
   },
   "featherton soft tight top": {
    "name": "Featherton Soft Tight Top",
@@ -189,7 +257,8 @@
     "Split California King half": 429.0,
     "Twin": 409.0,
     "Twin XL": 429.0
-   }
+   },
+   "promos": {}
   },
   "remmington medium tight top": {
    "name": "Remmington Medium Tight Top",
@@ -203,7 +272,8 @@
     "Split California King half": 729.0,
     "Twin": 709.0,
     "Twin XL": 729.0
-   }
+   },
+   "promos": {}
   },
   "remmington soft euro pillow top": {
    "name": "Remmington Soft Euro Pillow Top",
@@ -217,7 +287,8 @@
     "Split California King half": 829.0,
     "Twin": 809.0,
     "Twin XL": 829.0
-   }
+   },
+   "promos": {}
   },
   "remmington soft hybrid": {
    "name": "Remmington Soft Hybrid",
@@ -231,7 +302,8 @@
     "Split California King half": 829.0,
     "Twin": 799.0,
     "Twin XL": 829.0
-   }
+   },
+   "promos": {}
   },
   "remmington soft tight top": {
    "name": "Remmington Soft Tight Top",
@@ -245,7 +317,8 @@
     "Split California King half": 729.0,
     "Twin": 709.0,
     "Twin XL": 729.0
-   }
+   },
+   "promos": {}
   },
   "remmington ultra firm tight top": {
    "name": "Remmington Ultra Firm Tight Top",
@@ -259,7 +332,8 @@
     "Split California King half": 729.0,
     "Twin": 709.0,
     "Twin XL": 729.0
-   }
+   },
+   "promos": {}
   },
   "stately firm tight top": {
    "name": "Stately Firm Tight Top",
@@ -273,7 +347,8 @@
     "Split California King half": 309.0,
     "Twin": 299.0,
     "Twin XL": 309.0
-   }
+   },
+   "promos": {}
   },
   "stately foam medium": {
    "name": "Stately Foam Medium",
@@ -286,7 +361,8 @@
     "Queen": 599.0,
     "Twin": 409.0,
     "Twin XL": 429.0
-   }
+   },
+   "promos": {}
   },
   "stately soft tight top": {
    "name": "Stately Soft Tight Top",
@@ -300,7 +376,8 @@
     "Split California King half": 409.0,
     "Twin": 399.0,
     "Twin XL": 409.0
-   }
+   },
+   "promos": {}
   },
   "tempur-activebreeze® medium hybrid": {
    "name": "TEMPUR-ActiveBreeze® Medium Hybrid",
@@ -312,6 +389,18 @@
     "Queen": 6899.0,
     "Split California King half": 6399.0,
     "Twin XL": 6399.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    }
    }
   },
   "tempur-adapt® medium": {
@@ -326,6 +415,18 @@
     "Split California King half": 1799.0,
     "Twin": 1799.0,
     "Twin XL": 1799.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "tempur-adapt® medium hybrid": {
@@ -340,6 +441,108 @@
     "Split California King half": 2099.0,
     "Twin": 2099.0,
     "Twin XL": 2099.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
+   }
+  },
+  "tempur-ergo®": {
+   "name": "TEMPUR-Ergo®",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {},
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 100
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 100
+    }
+   }
+  },
+  "tempur-ergo® prosmart® air base": {
+   "name": "TEMPUR-Ergo® ProSmart® Air Base",
+   "brand": "Tempur-Pedic",
+   "pricing": "",
+   "sizes": {},
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    }
+   }
+  },
+  "tempur-ergo® prosmart™ base": {
+   "name": "TEMPUR-Ergo® ProSmart™ Base",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {},
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    }
+   }
+  },
+  "tempur-ergo® smart base": {
+   "name": "TEMPUR-Ergo® Smart Base",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {},
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    }
+   }
+  },
+  "tempur-ergo® smart base split": {
+   "name": "TEMPUR-Ergo® Smart Base SPLIT",
+   "brand": "Tempur-Pedic",
+   "pricing": "UPP",
+   "sizes": {},
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "tempur-luxeadapt® firm": {
@@ -352,6 +555,18 @@
     "Queen": 4899.0,
     "Split California King half": 4399.0,
     "Twin XL": 4399.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    }
    }
   },
   "tempur-luxeadapt® medium hybrid": {
@@ -364,6 +579,18 @@
     "Queen": 4899.0,
     "Split California King half": 4399.0,
     "Twin XL": 4399.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    }
    }
   },
   "tempur-luxeadapt® soft": {
@@ -376,6 +603,18 @@
     "Queen": 4899.0,
     "Split California King half": 4399.0,
     "Twin XL": 4399.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    }
    }
   },
   "tempur-luxebreeze® firm": {
@@ -388,6 +627,36 @@
     "Queen": 5899.0,
     "Split California King half": 5399.0,
     "Twin XL": 5399.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    }
+   }
+  },
+  "tempur-luxebreeze® firm split head": {
+   "name": "Tempur-LuxeBreeze® Firm Split Head",
+   "brand": "Tempur-Pedic",
+   "pricing": "",
+   "sizes": {},
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 600
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 600
+    }
    }
   },
   "tempur-luxebreeze® medium hybrid": {
@@ -400,6 +669,36 @@
     "Queen": 5899.0,
     "Split California King half": 5399.0,
     "Twin XL": 5399.0
+   },
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    }
+   }
+  },
+  "tempur-luxebreeze® medium hybrid split head": {
+   "name": "Tempur-LuxeBreeze® Medium Hybrid Split Head",
+   "brand": "Tempur-Pedic",
+   "pricing": "",
+   "sizes": {},
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 600
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 600
+    }
    }
   },
   "tempur-luxebreeze® soft": {
@@ -412,6 +711,36 @@
     "Queen": 5899.0,
     "Split California King half": 5399.0,
     "Twin XL": 5399.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    }
+   }
+  },
+  "tempur-luxebreeze® soft split head": {
+   "name": "Tempur-LuxeBreeze® Soft Split Head",
+   "brand": "Tempur-Pedic",
+   "pricing": "",
+   "sizes": {},
+   "promos": {
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 600
+    },
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 600
+    }
    }
   },
   "tempur-proadapt® firm": {
@@ -426,6 +755,18 @@
     "Split California King half": 2999.0,
     "Twin": 2999.0,
     "Twin XL": 2999.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "tempur-proadapt® medium": {
@@ -440,6 +781,18 @@
     "Split California King half": 2999.0,
     "Twin": 2999.0,
     "Twin XL": 2999.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "tempur-proadapt® medium hybrid": {
@@ -454,6 +807,18 @@
     "Split California King half": 2999.0,
     "Twin": 2999.0,
     "Twin XL": 2999.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "tempur-proadapt® soft": {
@@ -468,6 +833,18 @@
     "Split California King half": 2999.0,
     "Twin": 2999.0,
     "Twin XL": 2999.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 200
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 200
+    }
    }
   },
   "tempur-probreeze® medium": {
@@ -480,6 +857,18 @@
     "Queen": 4499.0,
     "Split California King half": 3999.0,
     "Twin XL": 3999.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    }
    }
   },
   "tempur-probreeze® medium hybrid": {
@@ -492,6 +881,18 @@
     "Queen": 4499.0,
     "Split California King half": 3999.0,
     "Twin XL": 3999.0
+   },
+   "promos": {
+    "New Years Event 2026": {
+     "start": "2026-12-15",
+     "end": "2027-01-05",
+     "off": 300
+    },
+    "Presidents' Day Event 2027": {
+     "start": "2027-01-26",
+     "end": "2027-03-02",
+     "off": 300
+    }
    }
   }
  }

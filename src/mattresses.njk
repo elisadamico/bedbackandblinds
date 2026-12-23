@@ -51,7 +51,7 @@ sizes:
       </div>
     </div>
     <p class="price-note">Prices shown are for Queen size. Call or stop by for other sizes and current sales.</p>
-    {% for pr in promos %}{% if pr.details %}<p class="price-note" data-promo="{{ pr.start }}|{{ pr.end }}"><span class="promo-only">{{ pr.name }} on select models. <a href="{{ pr.details }}">See offer details</a></span></p>{% endif %}{% endfor %}
+    {% for pr in salePromos %}{% if pr.details %}<p class="price-note" data-promo="{{ pr.start }}|{{ pr.end }}"><span class="promo-only">{{ pr.name }} on select models. <a href="{{ pr.details }}">See offer details</a></span></p>{% endif %}{% endfor %}
     <h2 id="mattresses" class="grid-head">Mattresses <span class="count" data-count></span></h2>
     <div class="product-grid" data-product-grid>
       {% for p in products | mattressesOnly | ofType(["mattress"]) %}{% include "product-card.njk" %}{% endfor %}

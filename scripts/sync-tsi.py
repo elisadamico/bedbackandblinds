@@ -57,28 +57,65 @@ def main():
         print("S1 API failed (%s); keeping %s" % (type(e).__name__, OUT)); return
     models = {}
     for r in recs:
-        if r.get("attributeSetName") != "Mattresses" or r.get("status") != "Active":
+        kind = r.get("attributeSetName")
+        if r.get("status") != "Active" or (kind not in ("Mattresses", "Adjustable Bed Frames") and "Ergo" not in r.get("name", "")):
             continue
         size = SIZES.get(attr(r, "Size") or "")
-        msrp = next((p["price"] for p in r.get("currentPricePoints") or [] if p.get("name") == "MSRP"), None)
-        if not size or not msrp:
-            continue
+        # The regular price (pricePoints), so a sale shows as savings and not as a new price.
+        msrp = next((p["price"] for p in r.get("pricePoints") or [] if p.get("name") == "MSRP"), None)
         name = r["name"].strip()
-        for s in sorted(SIZES, key=len, reverse=True):
+        for s in sorted(list(SIZES) + ["Split King", "Split Queen", "California King", "Split California King"], key=len, reverse=True):
             if name.endswith(" " + s):
                 name = name[: -len(s) - 1].strip(); break
         m = models.setdefault(" ".join(name.lower().split()), {"name": name, "brand": r.get("brandName"),
-                              "pricing": attr(r, "Pricing Structure") or "", "sizes": {}})
-        m["sizes"][size] = msrp
+                              "pricing": attr(r, "Pricing Structure") or "", "sizes": {}, "promos": {}})
+        if kind == "Mattresses" and size and msrp:
+            m["sizes"][size] = msrp
+        # Tempur Sealy's national promotions (mainland prices only): the savings on each size.
+        for pr in r.get("promotions") or []:
+            if "HGA" in pr.get("name", "") or not msrp or not pr.get("value") or pr.get("type") != "Promo Price":
+                continue
+            pname = pr["name"].replace("(Mainland)", "").replace("President's", "Presidents'").strip()
+            entry = m["promos"].setdefault(pname, {"start": pr["startDate"][:10], "end": pr["endDate"][:10], "offs": []})
+            off = round(msrp - pr["value"])
+            if off > 0:
+                entry["offs"].append(off)
+    today = datetime.date.today().isoformat()
+    for m in models.values():
+        for pname in list(m["promos"]):
+            pr = m["promos"][pname]
+            if pr["end"] < today or not pr["offs"]:
+                del m["promos"][pname]; continue
+            pr["off"] = max(set(pr["offs"]), key=pr["offs"].count)  # the usual savings across sizes
+            del pr["offs"]
     if len(models) < 10:
         print("Only %d models came back; keeping %s" % (len(models), OUT)); return
     out = {"note": "Written by scripts/sync-tsi.py from Tempur Sealy's S1 product API. Don't edit by hand.",
            "updated": datetime.date.today().isoformat(), "models": dict(sorted(models.items()))}
-    old = open(OUT).read() if os.path.exists(OUT) else ""
-    new = json.dumps(out, indent=1, ensure_ascii=False) + "\n"
-    if json.loads(old or "{}").get("models") != out["models"]:
-        open(OUT, "w").write(new); print("Updated", OUT, "with", len(models), "models")
+    old = json.loads(open(OUT).read()) if os.path.exists(OUT) else {}
+    oldm = old.get("models", {})
+    notes = []
+    for k, m in out["models"].items():
+        o = oldm.get(k, {})
+        for size, price in m["sizes"].items():
+            was = (o.get("sizes") or {}).get(size)
+            if was is not None and was != price:
+                notes.append("- Price change: %s %s, $%g to $%g" % (m["name"], size, was, price))
+        for pname, pr in m["promos"].items():
+            if pname not in (o.get("promos") or {}):
+                notes.append("- Sale: %s, $%g off %s, %s to %s" % (pname, pr["off"], m["name"], pr["start"], pr["end"]))
+            elif (o["promos"][pname]) != pr:
+                notes.append("- Sale changed: %s on %s, now $%g off, %s to %s" % (pname, m["name"], pr["off"], pr["start"], pr["end"]))
+    if oldm != out["models"]:
+        open(OUT, "w").write(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+        print("Updated", OUT, "with", len(models), "models")
     else:
         print("No price changes")
+    if notes and oldm:
+        # Read by the GitHub workflow, which opens an issue so the change is noticed.
+        with open("tsi-changes.md", "w") as f:
+            f.write("Tempur Sealy's product data changed today. The website already uses the new numbers "
+                    "for products that sync (Golden Elegance keeps the store's prices).\n\n" + "\n".join(sorted(set(notes))) + "\n")
+        print("\n".join(sorted(set(notes))))
 
 main()

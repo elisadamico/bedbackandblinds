@@ -45,17 +45,55 @@ export default function (eleventyConfig) {
 
   // The manufacturer promotion a product is in (src/_data/promos.yml), if any. "live" is for the
   // day the site is built. The browser checks the dates again (site.js), so promos switch on schedule.
-  const promos = loadYaml(readFileSync("src/_data/promos.yml", "utf8")) || [];
+  const manualPromos = loadYaml(readFileSync("src/_data/promos.yml", "utf8")) || [];
+  // Tempur Sealy's national sales from its product data (src/_data/tsi.json), for every product
+  // with a `tsi:` name. A sale entered by hand in promos.yml wins for its products and dates
+  // (it carries the banner and the offer details page).
+  const tsiModels = (() => { try { return JSON.parse(readFileSync("src/_data/tsi.json", "utf8")).models || {}; } catch { return {}; } })();
+  const tsiNorm = (s) => s.toLowerCase().split(/\s+/).join(" ").trim();
+  const autoPromos = {};
+  for (const p of loadYaml(readFileSync("src/_data/products.yml", "utf8")) || []) {
+    const m = p.tsi && tsiModels[tsiNorm(p.tsi)];
+    for (const [name, pr] of Object.entries((m && m.promos) || {})) {
+      const covered = manualPromos.some((mp) => mp.start <= pr.end && pr.start <= mp.end && mp.offers.some((o) => o.products.includes(p.slug)));
+      if (covered) continue;
+      const key = `${name}|${pr.start}|${pr.end}`;
+      const ap = autoPromos[key] ||= { name: name.replace(/\s+20\d\d$/, ""), start: pr.start, end: pr.end, auto: true, offers: [] };
+      let o = ap.offers.find((x) => x.off === pr.off);
+      if (!o) ap.offers.push(o = { off: pr.off, products: [] });
+      o.products.push(p.slug);
+    }
+  }
+  const promos = [...manualPromos, ...Object.values(autoPromos)].sort((a, b) => a.start.localeCompare(b.start));
+  // The sale for a product: the one running today, or else the next one coming up.
+  const todayStr = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  const promoFor = (slug) => {
+    const t = todayStr();
+    for (const pr of promos) {
+      if (pr.end < t) continue;
+      const offer = pr.offers.find((o) => o.products.includes(slug));
+      if (offer) return { pr, offer };
+    }
+    return null;
+  };
   const furnitureSale = JSON.parse(readFileSync("src/_data/furniture_sale.json", "utf8"));
   const localDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+  for (const ap of promos.filter((x) => x.auto)) {
+    const top = Math.max(...ap.offers.map((o) => o.off));
+    const end = localDay(ap.end);
+    ap.banner = { title: `${ap.name}: save up to $${top} on select Tempur-Pedic & Sealy mattresses and bases`,
+      text: `Through ${end.toLocaleString("en-US", { month: "long" })} ${end.getDate()}. Sale prices are on each bed, and the savings come off in the cart.`,
+      link: "/mattresses/", image: "/assets/img/products/tp-tempur-luxeadapt-soft.png" };
+  }
+  eleventyConfig.addGlobalData("salePromos", promos);
   // Every Malouf size with its SKU and minimum advertised price (scripts/import-malouf-sizes.py).
   const maloufSizes = JSON.parse(readFileSync("src/_data/malouf_sizes.json", "utf8"));
   eleventyConfig.addFilter("sizes", (p) => maloufSizes[p.slug] || null);
 
   eleventyConfig.addFilter("promo", (p) => {
-    for (const promo of promos) {
-      const offer = promo.offers.find((o) => o.products.includes(p.slug));
-      if (!offer) continue;
+    const found = promoFor(p.slug);
+    if (found) {
+      const { pr: promo, offer } = found;
       const today = new Date(); today.setHours(0, 0, 0, 0);
       const end = localDay(promo.end);
       return {
@@ -77,8 +115,8 @@ export default function (eleventyConfig) {
       // Bedding needs a Malouf SKU (or a choice of SKUs) so the order can be placed on the WRC.
       if (p.section === "bedding" && !p.sku && !p.options) continue;
       if (p.price_from && !p.options) continue;
-      const promo = promos.flatMap((pr) => pr.offers.filter((o) => o.products.includes(p.slug))
-        .map((o) => ({ off: o.off, start: pr.start, end: pr.end })))[0];
+      const found = promoFor(p.slug);
+      const promo = found && { off: found.offer.off, start: found.pr.start, end: found.pr.end };
       const base = { image: p.images[0], url: url(p), ...(promo && { promo }), ...(p.ship_free && { ship: true }),
         ...(p.brand === "Malouf" && ["pillow", "sheets", "protector", "topper"].includes(p.type) && { ship: "parcel" }) };
       const size = p.price_label.split(" ")[0];
