@@ -43,7 +43,7 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 
 <h2>Shipping</h2>
 <ul>
-<li><strong>What ships:</strong> Tempur-Pedic mattresses, bases, and foundations, plus Malouf mattresses and bedding (pillows, sheets, protectors, and toppers){% if shop.alta.online %}, and Alta made-to-measure blinds and shades{% endif %}. Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
+<li><strong>What ships:</strong> Tempur-Pedic mattresses, bases, and foundations, plus Malouf mattresses and bedding (pillows, sheets, protectors, and toppers){% if shop.alta.online or shop.graber.online %}, and made-to-measure blinds and shades{% endif %}. Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
 <li><strong>Where:</strong> anywhere in the lower 48 states. We cannot ship to Alaska, Hawaii, U.S. territories, or military addresses. Please ship to an address in the ZIP code you entered in the cart.</li>
 <li><strong>Cost:</strong> Tempur-Pedic ships free, including white-glove delivery. Malouf mattresses ship free. Malouf bedding ships free when it adds up to $100 or more, and shipping is $15 per order below that. Sales tax is added only when the shipping address is in Iowa, at the rate for that address.</li>
 <li><strong>How it ships:</strong> straight from the manufacturer. Malouf mattresses arrive compressed in a box, and Malouf bedding ships by UPS. Tempur-Pedic mattresses, bases, and foundations come with free white-glove delivery and setup. The delivery team will contact you to schedule it.</li>
@@ -52,15 +52,15 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 <li><strong>Damage in transit:</strong> tell us within 48 hours of delivery, with photos. We will handle the claim with the carrier and the manufacturer.</li>
 </ul>
 
-{% if shop.alta.online %}<h2>Made-to-measure blinds and shades</h2>
+{% if shop.alta.online or shop.graber.online %}<h2>Made-to-measure blinds and shades</h2>
 <ul>
 <li><strong>Measurements:</strong> you enter your own measurements when you order. Blinds and shades are made to the exact sizes you enter, so please follow the measuring guide on each order page. If you would rather we measure, book a free in-home consultation near Dubuque.</li>
-<li><strong>Final sale:</strong> blinds and shades ordered online are custom made and are final sale. Once you pay, we place the order with Alta, and it cannot be canceled, returned, or exchanged.</li>
+<li><strong>Final sale:</strong> blinds and shades ordered online are custom made and are final sale. Once you pay, we place the order with the manufacturer (Alta or Graber), and it cannot be canceled, returned, or exchanged.</li>
 <li><strong>Fit:</strong> if a blind or shade does not fit because of the measurements you entered, a remake is at your cost. If it does not fit because of a manufacturing error, or a measurement we took during an in-home consultation, we will have it remade at no charge.</li>
 <li><strong>Colors:</strong> colors on screen can look different from the real fabric. Samples are in our Dubuque showroom.</li>
-<li><strong>Getting it:</strong> Alta ships your blinds and shades to your home anywhere in the lower 48 states. Shipping and handling is {{ shop.alta.ship_first | money }} for the first blind in your order and {{ shop.alta.ship_each | money }} for each one after. Sales tax applies to the blinds only, not to shipping and handling. Store pickup and local delivery are not offered for an order of only blinds. If your order also has furniture or a mattress, the blinds come with that pickup or delivery at no extra charge.</li>
-<li><strong>Installing:</strong> you install your blinds and shades yourself. They come with mounting brackets and screws, and installation videos are on <a href="https://www.youtube.com/c/altawindowfashions" target="_blank" rel="noopener">Alta's YouTube channel</a>.</li>
-<li><strong>Warranty:</strong> Alta's limited lifetime warranty applies. Contact us, not Alta, about any problem and we will handle it.</li>
+<li><strong>Getting it:</strong> the manufacturer ships your blinds and shades to your home anywhere in the lower 48 states. Shipping and handling is {{ shop.alta.ship_first | money }} for the first blind in your order and {{ shop.alta.ship_each | money }} for each one after, counting Alta and Graber together{% if shop.graber.online %}, plus {{ shop.graber.oversize_fee | money }} for each Graber blind or shade over {{ shop.graber.oversize_w }}" wide{% endif %}. Sales tax applies to the blinds only, not to shipping and handling. Store pickup and local delivery are not offered for an order of only blinds. If your order also has furniture or a mattress, the blinds come with that pickup or delivery at no extra charge.</li>
+<li><strong>Installing:</strong> you install your blinds and shades yourself. They come with mounting brackets and screws, and installation videos are on <a href="https://www.youtube.com/c/altawindowfashions" target="_blank" rel="noopener">Alta's YouTube channel</a>{% if shop.graber.online %} and <a href="https://www.youtube.com/user/GraberBlinds" target="_blank" rel="noopener">Graber's YouTube channel</a>{% endif %}.</li>
+<li><strong>Warranty:</strong> the manufacturer's warranty applies. Contact us, not the manufacturer, about any problem and we will handle it.</li>
 </ul>
 
 {% endif %}<h2>Store pickup</h2>

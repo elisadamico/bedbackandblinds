@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var box = document.querySelector("[data-alta-order]");
   var dataEl = document.getElementById("alta-data");
   if (!box || !dataEl || !window.altaItem) return;
-  var alta = JSON.parse(dataEl.textContent), p = alta.products[0];
+  var alta = JSON.parse(dataEl.textContent), p = alta.products[0], pre = alta.prefix || "a:", brand = alta.brand || "Alta";
   var q = function (s) { return box.querySelector(s); };
   var mat = q("[data-alta-mat]"), colorSel = q("[data-alta-color]"), colorFree = q("[data-alta-color-free]");
   var w = q("[data-alta-w]"), w8 = q("[data-alta-w8]"), h = q("[data-alta-h]"), h8 = q("[data-alta-h8]");
@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
     swatches.hidden = !swatches.children.length;
     markSwatch();
     var g = alta.grids[m.grid];
-    range.textContent = "Made up to " + g.w[g.w.length - 1] + '" wide and ' + g.h[g.h.length - 1] + '" tall (the widest sizes are not made in every height). Smallest: ' + p.min_w + '" x ' + p.min_h + '".';
+    range.textContent = "Made up to " + (p.max_w || g.w[g.w.length - 1]) + '" wide and ' + (p.max_h || g.h[g.h.length - 1]) + '" tall (the widest sizes are not made in every height). Smallest: ' + p.min_w + '" x ' + p.min_h + '".';
   }
   var swatches = q("[data-alta-swatches]");
   function markSwatch() {
@@ -48,7 +48,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var parts = [p.slug, m.id, color, (parseInt(w.value, 10) || 0) * 8 + +w8.value, (parseInt(h.value, 10) || 0) * 8 + +h8.value, mount];
     opts.forEach(function (s) { parts.push(s.value); });
     parts.push(window.altaClean(room.value, 30));
-    return "a:" + parts.join("|");
+    return pre + parts.join("|");
   }
   function update() {
     err.hidden = true; added.hidden = true;
@@ -127,7 +127,7 @@ document.addEventListener("DOMContentLoaded", function () {
   q("[data-alta-add]").addEventListener("click", function () {
     var m = material(), problem = "";
     if (m.colors.length && !colorSel.value) problem = "Please choose a color.";
-    else if (!m.colors.length && !window.altaClean(colorFree.value, 40)) problem = "Please enter a color from Alta's sample book.";
+    else if (!m.colors.length && !window.altaClean(colorFree.value, 40)) problem = "Please enter a color from " + brand + "'s sample book.";
     else if (!w.value || !h.value) problem = "Please enter the width and height.";
     var key = id(), item = !problem && window.altaItem(alta, key);
     if (!problem && !item) problem = "We cannot make that size in this " + (p.material_label || "fabric").toLowerCase() + ". Check the measurements and this fabric's size limits.";
@@ -142,8 +142,8 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   // A link with ?v=<cart id> (from Google Shopping) opens the page filled in with that blind.
-  var pre = new URLSearchParams(location.search).get("v");
-  var pp = pre && pre.indexOf("a:" + p.slug + "|") === 0 ? pre.slice(2).split("|") : null;
+  var given = new URLSearchParams(location.search).get("v");
+  var pp = given && given.indexOf(pre + p.slug + "|") === 0 ? given.slice(2).split("|") : null;
   if (pp && pp.length === 7 + p.options.length && p.materials.some(function (m) { return m.id === pp[1]; })) {
     mat.value = pp[1];
     fillColors();

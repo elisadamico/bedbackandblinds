@@ -43,8 +43,11 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
   const cents = (dollars) => Math.round(dollars * 100);
 
-  let subtotal = 0, parcel = 0, allShip = true, blinds = 0;
-  const itemOf = (id) => (String(id).startsWith("a:") ? globalThis.altaItem(catalog.alta, id) : catalog.items[id]);
+  let subtotal = 0, parcel = 0, allShip = true, blinds = 0, oversize = 0;
+  const itemOf = (id) => {
+    const k = String(id).slice(0, 2);
+    return k === "a:" ? globalThis.altaItem(catalog.alta, id) : k === "g:" ? globalThis.altaItem(catalog.graber, id) : catalog.items[id];
+  };
   const lines = items.map(({ id, qty }) => {
     const item = itemOf(id);
     if (!item) throw new Error("Something in your cart is no longer available. Please refresh the cart page.");
@@ -56,6 +59,7 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     subtotal += each * quantity;
     if (item.ship === "parcel") parcel += each * quantity;
     if (item.alta) blinds += quantity;
+    if (item.oversize) oversize += quantity;
     return { price_data: { currency: "usd", unit_amount: each, product_data: { name: item.name.slice(0, 250), images: [SITE + item.image], tax_code: GOODS } , tax_behavior: "exclusive" }, quantity };
   });
 
@@ -68,8 +72,10 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     lines.push({ price_data: { currency: "usd", unit_amount: Math.round(subtotal * catalog.tax_rate), product_data: { name: catalog.tax_label, tax_code: NONTAXABLE }, tax_behavior: "exclusive" }, quantity: 1 });
   }
 
-  // Alta blinds ship from Alta for a flat charge per blind (customers install them themselves).
-  const alta = catalog.alta || {};
+  // Blinds ship from Alta or Graber (customers install them themselves): ship_first for the first
+  // blind, ship_each for each one after, plus Graber's oversize fee for each blind over its long-box width.
+  const alta = catalog.alta || catalog.graber || {};
+  const oversizeFee = oversize && catalog.graber ? oversize * cents(catalog.graber.oversize_fee) : 0;
 
   const params = {
     mode: "payment",
@@ -80,8 +86,8 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     metadata: { method, zip: method === "delivery" ? zip : "", agreed_to_policy: `${SITE}/order-policy/ (${today})` },
   };
 
-  if (method !== "ship" && blinds > 0 && items.every(({ id }) => String(id).startsWith("a:")))
-    throw new Error("Blinds and shades ship to your home from Alta. Please choose shipping.");
+  if (method !== "ship" && blinds > 0 && items.every(({ id }) => /^[ag]:/.test(String(id))))
+    throw new Error("Blinds and shades ship to your home from the manufacturer. Please choose shipping.");
   if (method === "delivery") {
     const miles = catalog.zips[zip];
     const zone = miles != null && catalog.delivery.find((d) => miles <= d.max_miles);
@@ -96,7 +102,7 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     // order on the Tempur Sealy or Malouf portal with the shipping address from the Stripe order.
     // Bed in a Box ships free; Malouf bedding ships free once it reaches parcel.free_over.
     if (!allShip) throw new Error("Something in your cart cannot ship. Choose pickup or delivery.");
-    const shipFee = (parcel > 0 && parcel < cents(catalog.parcel.free_over) ? cents(catalog.parcel.fee) : 0) + (blinds ? cents(alta.ship_first || alta.ship_each || 0) + (blinds - 1) * cents(alta.ship_each || 0) : 0);
+    const shipFee = (parcel > 0 && parcel < cents(catalog.parcel.free_over) ? cents(catalog.parcel.fee) : 0) + (blinds ? cents(alta.ship_first || alta.ship_each || 0) + (blinds - 1) * cents(alta.ship_each || 0) + oversizeFee : 0);
     const p = prefix;
     if (!/^\d{5}$/.test(zip) || (p >= 6 && p <= 9) || (p >= 90 && p <= 98) || p === 340 || (p >= 962 && p <= 969) || p >= 995) {
       throw new Error("We only ship to the lower 48 states.");

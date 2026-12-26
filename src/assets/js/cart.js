@@ -127,8 +127,11 @@
     return null;
   }
 
-  // Made-to-measure Alta blinds aren't listed in the catalog; alta-price.js prices them from Alta's grids.
-  function itemOf(id) { return id.slice(0, 2) === "a:" ? (window.altaItem ? window.altaItem(catalog.alta, id) : null) : catalog.items[id]; }
+  // Made-to-measure Alta ("a:") and Graber ("g:") blinds aren't listed in the catalog; alta-price.js prices them from the grids.
+  function itemOf(id) {
+    var k = id.slice(0, 2), cat = k === "a:" ? catalog.alta : k === "g:" ? catalog.graber : null;
+    return cat || k === "a:" || k === "g:" ? (window.altaItem ? window.altaItem(cat, id) : null) : catalog.items[id];
+  }
 
   function render() {
     // Drop anything that is no longer for sale on the site.
@@ -137,11 +140,12 @@
     empty.hidden = cart.length > 0;
     order.hidden = cart.length === 0;
     list.innerHTML = "";
-    var subtotal = 0, parcel = 0, blinds = 0;
+    var subtotal = 0, parcel = 0, blinds = 0, oversize = 0;
     cart.forEach(function (line) {
       var item = itemOf(line.id), each = priceOf(item);
       subtotal += each * line.qty;
       if (item.alta) blinds += line.qty;
+      if (item.oversize) oversize += line.qty;
       if (item.ship === "parcel") parcel += each * line.qty;
       var row = document.createElement("div");
       row.className = "cart-line";
@@ -165,9 +169,10 @@
     // Compare in cents so a $99.99 item reaches a 99.99 threshold despite floating-point sums.
     var shipFee = parcel > 0 && Math.round(parcel * 100) < Math.round(catalog.parcel.free_over * 100) ? catalog.parcel.fee : 0;
     var canShip = cart.length > 0 && cart.every(function (i) { var it = itemOf(i.id); return it.ship || it.alta; });
-    // Alta blinds ship from Alta for a flat charge per blind.
-    // Alta shipping: ship_first for the first blind, then ship_each for each one after.
-    var altaShip = catalog.alta && blinds ? catalog.alta.ship_first + (blinds - 1) * catalog.alta.ship_each : 0;
+    // Blinds ship from Alta or Graber: ship_first for the first blind in the order, then ship_each for
+    // each one after, plus an oversize fee for each Graber blind wider than its long-box limit.
+    var mtm = catalog.alta || catalog.graber;
+    var altaShip = mtm && blinds ? mtm.ship_first + (blinds - 1) * mtm.ship_each + (oversize && catalog.graber ? oversize * catalog.graber.oversize_fee : 0) : 0;
     shipOption.hidden = !canShip;
     // An order of only blinds ships from Alta (no pickup or local delivery). With furniture or a
     // mattress in the order, the blinds come along with that pickup or delivery at no extra charge.

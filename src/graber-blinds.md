@@ -57,7 +57,11 @@ title: Graber Blinds, Shades, Shutters & Drapery
 <p class="center" style="margin-top:1.5rem"><a class="btn" href="{{ site.consultation_form }}">Schedule a Complimentary Consultation</a></p>
 </div>
 </section>
-{% set lines = windowlines["graber"] %}{% set lines_brand = "Graber" %}{% set lines_title = "Graber Products" %}
+{% if shop.graber.online and shop.checkout_url %}<section class="section section-soft" id="order-online"><div class="container">
+<div class="section-head"><h2>Order Graber Online</h2><p>Made to your measurements. Each order page has a step-by-step measuring guide. Online orders are final sale.</p></div>
+<div class="product-grid">{% for ap in graber.products %}<article class="product-card"><a class="product-thumb" href="{{ shop.graber.base }}{{ ap.slug }}/"><img src="{{ ap.image }}" alt="Graber {{ ap.name }}" loading="lazy"></a><div class="product-body"><p class="product-brand">Graber · Made to measure</p><h3><a href="{{ shop.graber.base }}{{ ap.slug }}/">{{ ap.name }}</a></h3><p class="product-price"><span class="from">From</span> {{ ap | altaFrom(graber, shop.graber) | money }}</p><div class="card-cart"><a class="btn" href="{{ shop.graber.base }}{{ ap.slug }}/">Price my windows</a></div></div></article>{% endfor %}</div>
+</div></section>
+{% endif %}{% set lines = windowlines["graber"] %}{% set lines_brand = "Graber" %}{% set lines_title = "Graber Products" %}
 {% include "window-lines.njk" %}
 
 <section class="section section-cyan"><div class="container center"><h2>Preview the Roman Shade Option</h2>

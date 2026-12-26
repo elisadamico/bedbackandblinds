@@ -1,0 +1,127 @@
+---js
+{
+  layout: "base.njk",
+  // Graber order pages: the same page as Alta (alta-order.njk), with Graber data. They exist only while shop.json graber.online is true.
+  pagination: { data: "graber.products", size: 1, alias: "ap",
+    before: (items, data) => (data.shop.graber.online && data.shop.checkout_url ? items : []) },
+  permalink: (data) => `${data.shop.graber.base}${data.ap.slug}/`,
+  eleventyComputed: {
+    title: (data) => `Order Graber ${data.ap.name} Online`,
+    description: (data) => `Custom Graber ${data.ap.name} made to your measurements, at Bed Back & Blinds in Dubuque, Iowa.`,
+    og_image: (data) => data.ap.image,
+  },
+}
+---
+{% set cfg = shop.graber %}{% set nocolors = not ap.materials[0].colors.length %}
+<section class="section">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/window-treatments/">Window Treatments</a> › <a href="/graber-blinds/">Graber</a> › {{ ap.name }}</nav>
+    <div class="product-layout">
+      <div>
+        <div class="photo-main"><img data-main-photo src="{{ ap.images[0] }}" alt="Graber {{ ap.name }}"></div>
+        <div class="thumbs">
+          {% for img in ap.images %}<button type="button" data-thumb="{{ img }}" aria-current="{{ 'true' if loop.first else 'false' }}" aria-label="Show photo {{ loop.index }}"><img src="{{ img }}" alt="" loading="lazy"></button>{% endfor %}
+        </div>
+      </div>
+      <div class="product-info">
+        <p class="product-brand">Graber · Made to measure</p>
+        <h1>{{ ap.name }}</h1>
+        <p>{{ ap.blurb }}</p>
+        <div class="buy-box alta-order" data-alta-order data-slug="{{ ap.slug }}">
+          <p class="big-price"><b data-alta-price><span>Enter your size to see the price</span></b></p>
+          <p class="price-note">Price includes the options you pick below.</p>
+
+          <label>{{ ap.material_label }}
+            <select data-alta-mat>
+              {% for grp, mats in ap.materials | groupby("group") %}<optgroup label="{{ grp }}">{% for m in mats %}<option value="{{ m.id }}">{{ m.label }}</option>{% endfor %}</optgroup>{% endfor %}
+            </select>
+          </label>
+          <label data-alta-color-pick{% if nocolors %} hidden{% endif %}>Color <select data-alta-color></select></label>
+          <div class="alta-swatches" data-alta-swatches hidden></div>
+          <label data-alta-color-text{% if not nocolors %} hidden{% endif %}>Color
+            <input type="text" maxlength="40" data-alta-color-free placeholder="A color from Graber's sample book">
+          </label>
+          {% if ap.color_note %}<p class="price-note" data-alta-color-text{% if not nocolors %} hidden{% endif %}>Colors on screen can look different from the real vanes, so check Graber's sample book or our showroom before you order.</p>{% endif %}
+
+          <p class="samples-note">Want to see the colors in person? Stop by our Dubuque showroom.</p>
+
+          <fieldset class="alta-size">
+            <legend>Size, in inches <a class="measure-link" href="#measure">How to measure</a></legend>
+            <div class="alta-dim"><label>Width <input type="number" inputmode="numeric" min="{{ ap.min_w }}" step="1" data-alta-w></label>
+              <select data-alta-w8 aria-label="Width eighths">{% for e in range(0, 8) %}<option value="{{ e }}">{{ ["0", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e] }}</option>{% endfor %}</select></div>
+            <div class="alta-dim"><label>Height <input type="number" inputmode="numeric" min="{{ ap.min_h }}" step="1" data-alta-h></label>
+              <select data-alta-h8 aria-label="Height eighths">{% for e in range(0, 8) %}<option value="{{ e }}">{{ ["0", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e] }}</option>{% endfor %}</select></div>
+            <p class="price-note" data-alta-range></p>
+          </fieldset>
+
+          <fieldset class="alta-mount">
+            <legend>Mount</legend>
+            <label><input type="radio" name="mount-{{ ap.slug }}" value="inside" checked> Inside the window frame</label>
+            <label><input type="radio" name="mount-{{ ap.slug }}" value="outside"> Outside, over the window</label>
+          </fieldset>
+
+          {% for o in ap.options %}<label{% if o.needs %} data-alta-needs="{{ o.needs }}" hidden{% endif %}>{{ o.label }}
+            <select data-alta-opt data-key="{{ o.key }}">{% for c in o.choices %}<option value="{{ c.v }}">{{ c.label }}{% if c.add > 0 %} (+{{ (c.add * (1 - cfg.discount)) | money }}){% elif c.add.motor %} (+{{ (c.add.motor[0][2] * (1 - cfg.discount)) | money }} and up, by size){% endif %}</option>{% endfor %}</select>
+          </label>{% if o.key == "motor" %}
+          <p class="price-note" data-alta-motor-note hidden>A quiet motor with a built-in rechargeable battery, so there is no wiring. Run it with the remote, and recharge it now and then with the plug-in charger. If you already have a remote or charger from another Graber shade, you can skip them.</p>{% endif %}{% endfor %}
+
+          <label>Room <span class="price-note">(optional, so you know which is which)</span>
+            <input type="text" maxlength="30" data-alta-room placeholder="For example, Kitchen left">
+          </label>
+
+          <p class="cart-error" data-alta-error hidden role="alert"></p>
+          <button class="btn" type="button" data-alta-add>Add to cart</button>
+          <p class="cart-added" data-alta-added hidden>Added. <a href="/cart/">View cart</a>, or change the size and add another window.</p>
+          <ul class="perks">
+            <li><strong>Final sale.</strong> Your {{ ap.kind }}s are made to the size you enter, so please follow our <a href="#measure">measuring guide</a>. Custom orders cannot be canceled, returned, or exchanged.</li>
+            <li>Graber ships it to your home. Shipping and handling is {{ cfg.ship_first | money }}, plus {{ cfg.ship_each | money }} for each additional {{ ap.kind }} in your order, and {{ cfg.oversize_fee | money }} more for each {{ ap.kind }} over {{ cfg.oversize_w }}" wide. It is not taxed.</li>
+            <li>Easy to put up yourself. Brackets and screws are in the box, and installation videos are on <a href="https://www.youtube.com/user/GraberBlinds" target="_blank" rel="noopener">Graber's YouTube channel</a>.</li>
+          </ul>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-outline" href="{{ site.consultation_form }}">Prefer full service? Book an in-home consultation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="measure">
+  <div class="container narrow prose measure-guide">
+    <h2>How to measure for {{ ap.name | lower }}</h2>
+    <p>Your {{ ap.kind }}s are made to the exact sizes you enter, so take a few minutes to measure carefully and follow each step below. Online orders are final sale.</p>
+
+    <h3>Before you start</h3>
+    <ul>
+      <li>Use a steel tape measure. Cloth tapes stretch.</li>
+      <li>Measure to the nearest ⅛ inch, and measure the width first, then the height.</li>
+      <li>Measure every window, even ones that look the same. Windows that look alike are often a little different.</li>
+      <li>Write down each window's measurements with a room name, like "Kitchen left", and enter that name when you order.</li>
+      <li>Do not subtract anything for a good fit. Enter the measurements exactly, and Graber makes the small adjustments for the mount you choose.</li>
+    </ul>
+
+    <h3>Inside or outside mount?</h3>
+    <p><b>Inside mount</b> puts the {{ ap.kind }} inside the window frame, for a clean, built-in look. The frame needs to be deep enough: {{ ap.depth }}</p>
+    <p><b>Outside mount</b> hangs the {{ ap.kind }} on the wall or trim above the window and covers the whole opening. It is the better choice when the frame is too shallow, the window is not square, or you want to block more light around the edges.</p>
+
+    <h3>Inside mount</h3>
+    <ol>
+      <li><b>Check the depth</b> of the frame, from the front edge to the glass or to anything in the way, like a crank handle or lock. See the depth needed above.</li>
+      <li><b>Width.</b> Measure inside the frame from side to side at the top, the middle, and the bottom. Enter the <b>narrowest</b> of the three. If it falls between eighths, round <b>down</b>.</li>
+      <li><b>Height.</b> Measure from the inside top of the frame down to the sill at the left, the center, and the right. Enter the <b>{{ ap.height_rule }}</b> of the three.{% if ap.height_rule == "shortest" %} Vertical blinds hang straight down, so the shortest height keeps the vanes from dragging.{% endif %}</li>
+      <li><b>Check that it is square.</b> Measure both diagonals, corner to corner. If they differ by more than about ¼ inch, an outside mount may fit better.</li>
+    </ol>
+
+    <h3>Outside mount</h3>
+    <ol>
+      <li><b>Width.</b> Measure the width of the area you want to cover. Add at least 2 inches on each side of the opening (3 inches blocks more light), so add 4 to 6 inches to the opening's width.</li>
+      <li><b>Height.</b> Decide where the headrail will go, {% if ap.slug == "alta-vertical-blinds" %}3 inches above the opening (we recommend leaving 3 inches of space above the window for verticals){% else %}usually 2 to 3 inches above the opening{% endif %}, with about 1½ inches of flat wall or trim for the brackets. Measure from there down to where you want the {{ ap.kind }} to end{% if ap.slug == "alta-vertical-blinds" %}. For a sliding door, end it just above the floor so the vanes clear the carpet{% else %}, at least 2 inches below the opening or to the sill{% endif %}.</li>
+      <li>Enter these measurements as they are. Graber makes outside mounts to the exact size you order.</li>
+    </ol>
+
+    <h3>Putting it up</h3>
+    <p>Each {{ ap.kind }} comes with its mounting brackets and screws. Step-by-step installation videos are on <a href="https://www.youtube.com/user/GraberBlinds" target="_blank" rel="noopener">Graber's YouTube channel</a>. You will need a drill, a screwdriver, a pencil, and a level.</p>
+  </div>
+</section>
+<script type="application/json" id="alta-data">{{ ap | altaPageData(graber, shop.graber) | dump | safe }}</script>
+<script src="/assets/js/alta-order.js?v={{ build }}" defer></script>

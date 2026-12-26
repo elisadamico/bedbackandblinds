@@ -1,4 +1,4 @@
-// Prices one made-to-measure Alta blind or shade from its cart id. The cart page, the Alta
+// Prices one made-to-measure blind or shade (Alta, or Graber with the "g:" prefix) from its cart id. The cart page, the Alta
 // order pages, and the checkout worker all use this same file, so they always agree.
 //
 // A cart id looks like  a:alta-honeycomb-shades|H52|Farina|276|480|inside|cl|Kitchen
@@ -18,7 +18,7 @@
   }
 
   function altaItem(alta, id) {
-    if (!alta || typeof id !== "string" || id.slice(0, 2) !== "a:") return null;
+    if (!alta || typeof id !== "string" || id.slice(0, 2) !== (alta.prefix || "a:")) return null;
     var parts = id.slice(2).split("|");
     var p = alta.products.filter(function (x) { return x.slug === parts[0]; })[0];
     if (!p || parts.length !== 7 + p.options.length) return null;
@@ -69,14 +69,16 @@
     var room = clean(parts[6 + p.options.length], 30);
     if (room !== parts[6 + p.options.length]) return null;
     return {
-      name: "Alta " + p.name + ", " + m.label + ", " + (color || "color to confirm") + ", " + inches(w8) + " W x " + inches(h8) + " H, " +
+      name: (alta.brand || "Alta") + " " + p.name + ", " + m.label + ", " + (color || "color to confirm") + ", " + inches(w8) + " W x " + inches(h8) + " H, " +
         mount + " mount" + (picked.length ? ", " + picked.join(", ") : "") + (room ? " (" + room + ")" : ""),
       price: Math.round(list * (1 - alta.discount) * 100) / 100,
       list: list,
       w: W,
       image: p.image,
       url: alta.base + p.slug + "/",
-      alta: true,
+      alta: true,   // made to measure (any brand)
+      brand: alta.brand || "Alta",
+      oversize: !!(alta.oversize_w && W > alta.oversize_w),   // wider than the long-box limit: extra shipping
     };
   }
 

@@ -31,5 +31,17 @@
     "ship_each": 15,
     "base": "/window-treatments/alta/",
     "note": "Made-to-measure Alta blinds and shades (src/_data/alta.json, built by scripts/import-alta.py). Sold at discount off Alta's suggested retail. Customers measure and install them themselves (no installation is sold online). Shipping: ship_first for the first blind in an order, then ship_each for each one after. With local delivery, blinds are dropped off with the regular delivery fee. Online Alta orders are final sale. The cart asks the customer to confirm they followed the measuring guide. Order pages and Add to cart appear only while online is true."
+  },
+  "graber": {
+    "online": true,
+    "brand": "Graber",
+    "prefix": "g:",
+    "discount": 0.22,
+    "ship_first": 33,
+    "ship_each": 15,
+    "oversize_w": 90,
+    "oversize_fee": 90,
+    "base": "/window-treatments/graber/",
+    "note": "Made-to-measure Graber blinds and shades (src/_data/graber.json, built by scripts/graber_products/). Sold at discount off Graber's Designer list price. Same terms as Alta online: customers measure and install them themselves, final sale, shipped to the customer's home. Shipping and handling is counted across all Alta and Graber blinds in the order (ship_first, then ship_each), plus oversize_fee for each Graber blind wider than oversize_w inches."
   }
 }
