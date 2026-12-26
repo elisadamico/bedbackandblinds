@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
     swatches.hidden = !swatches.children.length;
     markSwatch();
     var g = alta.grids[m.grid];
-    range.textContent = "Made up to " + (p.max_w || g.w[g.w.length - 1]) + '" wide and ' + (p.max_h || g.h[g.h.length - 1]) + '" tall (the widest sizes are not made in every height). Smallest: ' + p.min_w + '" x ' + p.min_h + '".';
+    range.textContent = "Made up to " + (m.max_w || p.max_w || g.w[g.w.length - 1]) + '" wide and ' + (m.max_h || p.max_h || g.h[g.h.length - 1]) + '" tall (the widest sizes are not made in every height). Smallest: ' + (m.min_w || p.min_w) + '" x ' + (m.min_h || p.min_h) + '".';
   }
   var swatches = q("[data-alta-swatches]");
   function markSwatch() {
@@ -116,8 +116,11 @@ document.addEventListener("DOMContentLoaded", function () {
       o.choices.forEach(function (c, k) {
         var ok = (!c.only || c.only.indexOf(m.id) >= 0) && allowed(o.key, c.v);
         sel.options[k].hidden = sel.options[k].disabled = !ok;
-        if (!ok && sel.selectedIndex === k) sel.selectedIndex = 0;
       });
+      // If the picked choice is not offered here, pick the first one that is.
+      if (sel.options[sel.selectedIndex].disabled) {
+        for (var k = 0; k < sel.options.length; k++) if (!sel.options[k].disabled) { sel.selectedIndex = k; break; }
+      }
       var label = sel.closest("label");
       if (!label.hasAttribute("data-alta-needs")) label.hidden = o.choices.filter(function (c) { return (!c.only || c.only.indexOf(m.id) >= 0) && allowed(o.key, c.v); }).length < 2;
     });
