@@ -22,7 +22,6 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 <li><strong>Mattresses, pillows, bedding, and protectors</strong> cannot be returned or exchanged once delivered, picked up, or opened, for health and hygiene reasons. Where a manufacturer offers its own comfort exchange or trial, it is handled under that manufacturer's terms, and we will help you with it.</li>
 <li><strong>Furniture</strong> cannot be returned once delivered or picked up, except for defects covered under warranty.</li>
 <li><strong>Clearance, floor models, and items sold as-is</strong> are final sale.</li>
-<li><strong>TEMPUR-Cloud® mattresses shipped by UPS</strong> come straight from Tempur-Pedic. Any trial or return is under Tempur-Pedic's terms. Please call us before starting one.</li>
 </ul>
 
 <h2>Damage and defects</h2>
@@ -44,7 +43,7 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 
 <h2>Shipping</h2>
 <ul>
-<li><strong>What ships:</strong> Tempur-Pedic mattresses, bases, and foundations (except the TEMPUR-Cloud), plus Malouf bedding (pillows, sheets, protectors, and toppers){% if shop.alta.online %}, and Alta made-to-measure blinds and shades{% endif %}. Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
+<li><strong>What ships:</strong> Tempur-Pedic mattresses, bases, and foundations, plus Malouf bedding (pillows, sheets, protectors, and toppers){% if shop.alta.online %}, and Alta made-to-measure blinds and shades{% endif %}. Everything else is local delivery or store pickup. If your cart has an item that cannot ship, the cart offers delivery or pickup instead.</li>
 <li><strong>Where:</strong> anywhere in the lower 48 states. We cannot ship to Alaska, Hawaii, U.S. territories, or military addresses. Please ship to an address in the ZIP code you entered in the cart.</li>
 <li><strong>Cost:</strong> Tempur-Pedic ships free, including white-glove delivery. Malouf bedding ships free when it adds up to $100 or more, and shipping is $15 per order below that. Sales tax is added only when the shipping address is in Iowa.</li>
 <li><strong>How it ships:</strong> straight from the manufacturer. Malouf bedding ships by UPS. Tempur-Pedic mattresses, bases, and foundations come with free white-glove delivery and setup. The delivery team will contact you to schedule it.</li>

@@ -674,72 +674,6 @@
     - "SealyChill cooling cover"
     - "Coil edge support"
 
-- slug: cocoon-by-sealy-chill-hybrid
-  name: "Cocoon by Sealy Chill Hybrid"
-  brand: "Sealy®"
-  brand_page: /sealy/
-  collection: "Cocoon by Sealy"
-  type: mattress
-  feel: "Medium"
-  price: 1149
-  price_label: "Queen mattress"
-  boxed: true   # comes compressed in a box (Bed in a Box)
-  size_prices:   # mattress only, from cocoonbysealy.com/mattress/the-chill-mattress (2026-12-17)
-    - { size: "Twin", mattress: 689 }
-    - { size: "Twin XL", mattress: 839 }
-    - { size: "Full", mattress: 999 }
-    - { size: "Queen", mattress: 1149 }
-    - { size: "King", mattress: 1459 }
-    - { size: "California King", mattress: 1459 }
-  # Tempur Sealy ships Cocoon free by UPS in the lower 48 states. We order it on the B2B portal
-  # with the customer's address after they pay online.
-  # ship_free: true   # paused 2026-12-17 until Cocoon drop-ship is set up on the Tempur Sealy account; uncomment to turn UPS shipping back on
-  images:
-    - /assets/img/products/sealy/cocoon-by-sealy-chill-hybrid-1.jpg
-    - /assets/img/products/sealy/cocoon-by-sealy-chill-hybrid-2.jpg
-    - /assets/img/products/sealy/cocoon-by-sealy-chill-hybrid-3.jpg
-    - /assets/img/products/sealy/cocoon-by-sealy-chill-hybrid-4.jpg
-  features:
-    - "12\" hybrid (memory foam over coils)"
-    - "Medium feel"
-    - "Over 900 individually encased coils"
-    - "Quantum Edge reinforced perimeter"
-    - "Cool-to-the-touch cover with phase change material"
-    - "10-year limited warranty"
-
-- slug: cocoon-by-sealy-chill-memory-foam
-  name: "Cocoon by Sealy Chill Memory Foam"
-  brand: "Sealy®"
-  brand_page: /sealy/
-  collection: "Cocoon by Sealy"
-  type: mattress
-  feel: "Medium"
-  price: 919
-  price_label: "Queen mattress"
-  boxed: true   # comes compressed in a box (Bed in a Box)
-  size_prices:   # mattress only, from cocoonbysealy.com/mattress/the-chill-mattress (2026-12-17)
-    - { size: "Twin", mattress: 539 }
-    - { size: "Twin XL", mattress: 689 }
-    - { size: "Full", mattress: 769 }
-    - { size: "Queen", mattress: 919 }
-    - { size: "King", mattress: 1229 }
-    - { size: "California King", mattress: 1229 }
-  # Tempur Sealy ships Cocoon free by UPS in the lower 48 states. We order it on the B2B portal
-  # with the customer's address after they pay online.
-  # ship_free: true   # paused 2026-12-17 until Cocoon drop-ship is set up on the Tempur Sealy account; uncomment to turn UPS shipping back on
-  images:
-    - /assets/img/products/sealy/cocoon-by-sealy-chill-memory-foam-1.jpg
-    - /assets/img/products/sealy/cocoon-by-sealy-chill-memory-foam-2.jpg
-    - /assets/img/products/sealy/cocoon-by-sealy-chill-memory-foam-3.jpg
-    - /assets/img/products/sealy/cocoon-by-sealy-chill-memory-foam-4.jpg
-  features:
-    - "10\" all-foam mattress"
-    - "Medium feel"
-    - "Cool-to-the-touch cover with phase change material"
-    - "Perfect Fit memory foam over 8\" of support foam"
-    - "Ships compressed via UPS"
-    - "10-year limited warranty"
-
 - slug: sealy-ease-power-base
   name: "Ease Power Base"
   brand: "Sealy®"
@@ -1204,34 +1138,6 @@
     - "Feels up to 10° cooler"
     - "Pure Cool® Plus material and cool-to-the-touch covers, Tempur-Pedic's most advanced cooling"
     - "Adaptive TEMPUR-Material™ pressure relief"
-
-- slug: tempur-cloud-medium
-  name: "TEMPUR-Cloud® Medium"
-  brand: "Tempur-Pedic®"
-  brand_page: /tempur-pedic/
-  collection: "TEMPUR-Cloud®"
-  type: mattress
-  feel: Medium
-  price: 1999
-  price_label: "Queen mattress"
-  boxed: true   # comes compressed in a box (Bed in a Box)
-  size_prices:   # mattress only, from tempurpedic.com/shop-mattresses/tempur-cloud-mattress (2026-12-17)
-    - { size: "Twin", mattress: 1699 }
-    - { size: "Twin XL", mattress: 1699 }
-    - { size: "Full", mattress: 1899 }
-    - { size: "Queen", mattress: 1999 }
-    - { size: "King", mattress: 2399 }
-    - { size: "California King", mattress: 2399 }
-    - { size: "Split King", mattress: 3398 }
-  # Tempur Sealy ships TEMPUR-Cloud free by UPS anywhere in the lower 48 states. We order it on the
-  # Tempur Sealy B2B portal with the customer's address after they pay online.
-  # ship_free: true   # paused 2026-12-17 with the other Bed in a Box mattresses; uncomment to ship free by UPS again
-  images:
-    - /assets/img/products/tp-tempur-cloud-medium.png
-  features:
-    - "A mix of soft and firm TEMPUR-Material™ for a medium feel"
-    - "Conforming comfort and motion isolation"
-    - "360° stretch cover that wicks moisture"
 
 - slug: tempur-activebreeze-smart-bed
   name: "TEMPUR-ActiveBreeze® Smart Bed"
@@ -2108,6 +2014,7 @@
   section: mattresses
   collection: "Mattresses"
   type: mattress
+  boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
   feel: "Medium Firm"
   price: 1299.99
   price_label: "Queen mattress"
@@ -2128,6 +2035,7 @@
   section: mattresses
   collection: "Mattresses"
   type: mattress
+  boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
   feel: "Medium"
   price: 1579.99
   price_label: "Queen mattress"
@@ -2149,6 +2057,7 @@
   section: mattresses
   collection: "Mattresses"
   type: mattress
+  boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
   feel: "Medium"
   price: 1699.99
   price_label: "Queen mattress"
@@ -2170,6 +2079,7 @@
   section: mattresses
   collection: "Mattresses"
   type: mattress
+  boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
   feel: "Medium Plush"
   price: 1929.99
   price_label: "Queen mattress"
@@ -2191,6 +2101,7 @@
   section: mattresses
   collection: "Mattresses"
   type: mattress
+  boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
   feel: "Firm"
   price: 2189.99
   price_label: "Queen mattress"
@@ -2212,6 +2123,7 @@
   section: mattresses
   collection: "Mattresses"
   type: mattress
+  boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
   feel: "Medium Plush"
   price: 2629.99
   price_label: "Queen mattress"
@@ -2233,6 +2145,7 @@
   section: mattresses
   collection: "Mattresses"
   type: mattress
+  boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
   feel: "Ultra Plush"
   price: 2899.99
   price_label: "Queen mattress"
@@ -2254,6 +2167,7 @@
   section: mattresses
   collection: "Mattresses"
   type: mattress
+  boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
   feel: "Medium"
   price: 2719.99
   price_label: "Queen mattress"
