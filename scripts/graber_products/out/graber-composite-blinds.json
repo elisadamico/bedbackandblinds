@@ -1,0 +1,173 @@
+{
+ "product": {
+  "slug": "graber-composite-blinds",
+  "name": "Composite Blinds",
+  "kind": "blind",
+  "image": "/assets/img/windows/graber-composite-blinds-1.jpg",
+  "images": [
+   "/assets/img/windows/graber-composite-blinds-1.jpg",
+   "/assets/img/windows/graber-composite-blinds-2.jpg",
+   "/assets/img/windows/graber-composite-blinds-3.jpg"
+  ],
+  "blurb": "Strong, moisture-resistant composite slats with the look of painted wood, a good fit for kitchens and bathrooms. Made to your measurements, cordless with a wand tilt, and finished with a matching valance.",
+  "material_label": "Collection",
+  "min_w": 12,
+  "min_h": 12,
+  "max_w": 66,
+  "max_h": 72,
+  "depth": "at least ¾ inch to partly recess the headrail, or about 2¾ inches for it to sit flush with the frame.",
+  "height_rule": "longest",
+  "materials": [
+   {
+    "id": "K2",
+    "label": "Traditions 2\" composite",
+    "group": "Traditions",
+    "grid": "GCB-K",
+    "colors": [
+     "Antique White",
+     "Creamy White",
+     "Silk White",
+     "Base White",
+     "Seattle Grey"
+    ],
+    "swatches": {
+     "Antique White": "/assets/img/graber/composite/antique-white.jpg",
+     "Creamy White": "/assets/img/graber/composite/creamy-white.jpg",
+     "Silk White": "/assets/img/graber/composite/silk-white.jpg",
+     "Base White": "/assets/img/graber/composite/base-white.jpg",
+     "Seattle Grey": "/assets/img/graber/composite/seattle-grey.jpg"
+    },
+    "min_w": 12,
+    "max_w": 66,
+    "min_h": 12,
+    "max_h": 72
+   }
+  ],
+  "options": [
+   {
+    "key": "valance",
+    "label": "Valance",
+    "choices": [
+     {
+      "v": "mj",
+      "label": "3\" Majestic valance (included)",
+      "name": "Majestic valance",
+      "add": 0
+     },
+     {
+      "v": "cl",
+      "label": "3\" Classic valance (included)",
+      "name": "Classic valance",
+      "add": 0
+     }
+    ]
+   }
+  ]
+ },
+ "grids": {
+  "GCB-K": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66
+   ],
+   "h": [
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72
+   ],
+   "p": [
+    [
+     251,
+     290,
+     329,
+     369,
+     408,
+     447,
+     486,
+     526
+    ],
+    [
+     270,
+     314,
+     358,
+     402,
+     446,
+     491,
+     534,
+     579
+    ],
+    [
+     289,
+     339,
+     388,
+     436,
+     485,
+     534,
+     583,
+     632
+    ],
+    [
+     309,
+     362,
+     416,
+     470,
+     524,
+     578,
+     632,
+     686
+    ],
+    [
+     328,
+     387,
+     446,
+     504,
+     563,
+     621,
+     681,
+     739
+    ],
+    [
+     347,
+     411,
+     475,
+     538,
+     602,
+     665,
+     729,
+     792
+    ],
+    [
+     367,
+     435,
+     503,
+     572,
+     640,
+     709,
+     777,
+     845
+    ],
+    [
+     387,
+     460,
+     533,
+     606,
+     680,
+     753,
+     826,
+     900
+    ]
+   ]
+  }
+ }
+}

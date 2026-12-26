@@ -1,0 +1,4843 @@
+{
+ "product": {
+  "slug": "graber-vertical-blinds",
+  "name": "Vertical Blinds",
+  "kind": "blind",
+  "image": "/assets/img/windows/graber-vertical-blinds-1.jpg",
+  "images": [
+   "/assets/img/windows/graber-vertical-blinds-1.jpg",
+   "/assets/img/windows/graber-vertical-blinds-2.jpg",
+   "/assets/img/windows/graber-vertical-blinds-3.jpg",
+   "/assets/img/windows/graber-vertical-blinds-4.jpg"
+  ],
+  "blurb": "Vertical blinds for sliding doors and wide windows, in fabric, crown vinyl, or S-shaped vinyl vanes. One slim wand turns the vanes and draws the blind open, with no cords to tangle.",
+  "material_label": "Vane collection",
+  "min_w": 5,
+  "min_h": 12,
+  "max_w": 191,
+  "max_h": 126,
+  "depth": "at least 1⅜ inches (2⅜ inches for the G-98 headrail). For the headrail to sit flush with the frame: 2¼ inches (2 11/16 inches for G-98), or 3½ inches with a valance (4⅝ inches for G-98).",
+  "height_rule": "shortest",
+  "materials": [
+   {
+    "id": "crown",
+    "label": "Crown (vinyl)",
+    "group": "Price group A",
+    "grid": "GVB-A",
+    "colors": [
+     "Alabaster",
+     "Ivory",
+     "White",
+     "Candelabra",
+     "Misty Gray",
+     "Carob",
+     "Tan"
+    ],
+    "swatches": {
+     "Alabaster": "/assets/img/graber/vertical/crown-alabaster.jpg",
+     "Ivory": "/assets/img/graber/vertical/crown-ivory.jpg",
+     "White": "/assets/img/graber/vertical/crown-white.jpg",
+     "Candelabra": "/assets/img/graber/vertical/crown-candelabra.jpg",
+     "Misty Gray": "/assets/img/graber/vertical/crown-misty-gray.jpg",
+     "Carob": "/assets/img/graber/vertical/crown-carob.jpg",
+     "Tan": "/assets/img/graber/vertical/crown-tan.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "grotto",
+    "label": "Grotto (vinyl)",
+    "group": "Price group A",
+    "grid": "GVB-A",
+    "colors": [
+     "Alabaster",
+     "Stormcloud",
+     "White",
+     "Ivory"
+    ],
+    "swatches": {
+     "Alabaster": "/assets/img/graber/vertical/grotto-alabaster.jpg",
+     "Stormcloud": "/assets/img/graber/vertical/grotto-stormcloud.jpg",
+     "White": "/assets/img/graber/vertical/grotto-white.jpg",
+     "Ivory": "/assets/img/graber/vertical/grotto-ivory.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "cachet",
+    "label": "Cachet (vinyl)",
+    "group": "Price group B",
+    "grid": "GVB-B",
+    "colors": [
+     "Ivory",
+     "Shimmer Sage",
+     "Tan",
+     "Satin White",
+     "Silver Dollar",
+     "White"
+    ],
+    "swatches": {
+     "Ivory": "/assets/img/graber/vertical/cachet-ivory.jpg",
+     "Shimmer Sage": "/assets/img/graber/vertical/cachet-shimmer-sage.jpg",
+     "Tan": "/assets/img/graber/vertical/cachet-tan.jpg",
+     "Satin White": "/assets/img/graber/vertical/cachet-satin-white.jpg",
+     "Silver Dollar": "/assets/img/graber/vertical/cachet-silver-dollar.jpg",
+     "White": "/assets/img/graber/vertical/cachet-white.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "fiber",
+    "label": "Fiber (vinyl)",
+    "group": "Price group B",
+    "grid": "GVB-B",
+    "colors": [
+     "Buttercream",
+     "Pebble",
+     "White",
+     "Cinnamon",
+     "Sandstone",
+     "Midnight",
+     "Shale"
+    ],
+    "swatches": {
+     "Buttercream": "/assets/img/graber/vertical/fiber-buttercream.jpg",
+     "Pebble": "/assets/img/graber/vertical/fiber-pebble.jpg",
+     "White": "/assets/img/graber/vertical/fiber-white.jpg",
+     "Cinnamon": "/assets/img/graber/vertical/fiber-cinnamon.jpg",
+     "Sandstone": "/assets/img/graber/vertical/fiber-sandstone.jpg",
+     "Midnight": "/assets/img/graber/vertical/fiber-midnight.jpg",
+     "Shale": "/assets/img/graber/vertical/fiber-shale.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "quantum",
+    "label": "Quantum (vinyl)",
+    "group": "Price group B",
+    "grid": "GVB-B",
+    "colors": [
+     "Chevre",
+     "Model",
+     "Shipwreck",
+     "Cream"
+    ],
+    "swatches": {
+     "Chevre": "/assets/img/graber/vertical/quantum-chevre.jpg",
+     "Model": "/assets/img/graber/vertical/quantum-model.jpg",
+     "Shipwreck": "/assets/img/graber/vertical/quantum-shipwreck.jpg",
+     "Cream": "/assets/img/graber/vertical/quantum-cream.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "stowe",
+    "label": "Stowe (vinyl)",
+    "group": "Price group B",
+    "grid": "GVB-B",
+    "colors": [
+     "Bone",
+     "Embankment",
+     "Willow",
+     "Cocoa",
+     "Resort",
+     "Yew"
+    ],
+    "swatches": {
+     "Willow": "/assets/img/graber/vertical/stowe-willow.jpg",
+     "Resort": "/assets/img/graber/vertical/stowe-resort.jpg",
+     "Yew": "/assets/img/graber/vertical/stowe-yew.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "window-weaves",
+    "label": "Window Weaves (vinyl)",
+    "group": "Price group B",
+    "grid": "GVB-B",
+    "colors": [
+     "Deep Walnut",
+     "Melting Snow",
+     "Pilaf",
+     "Heath",
+     "Millet",
+     "Rice Paper"
+    ],
+    "swatches": {
+     "Deep Walnut": "/assets/img/graber/vertical/window-weaves-deep-walnut.jpg",
+     "Melting Snow": "/assets/img/graber/vertical/window-weaves-melting-snow.jpg",
+     "Pilaf": "/assets/img/graber/vertical/window-weaves-pilaf.jpg",
+     "Heath": "/assets/img/graber/vertical/window-weaves-heath.jpg",
+     "Millet": "/assets/img/graber/vertical/window-weaves-millet.jpg",
+     "Rice Paper": "/assets/img/graber/vertical/window-weaves-rice-paper.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "channel-panel",
+    "label": "Channel Panel (vinyl)",
+    "group": "Price group B",
+    "grid": "GVB-B",
+    "colors": [
+     "Ivory",
+     "White"
+    ],
+    "swatches": {},
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "baskerville",
+    "label": "Baskerville (fabric)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Caffeine",
+     "Havarti",
+     "Provolone",
+     "Gouda"
+    ],
+    "swatches": {
+     "Caffeine": "/assets/img/graber/vertical/baskerville-caffeine.jpg",
+     "Havarti": "/assets/img/graber/vertical/baskerville-havarti.jpg",
+     "Provolone": "/assets/img/graber/vertical/baskerville-provolone.jpg",
+     "Gouda": "/assets/img/graber/vertical/baskerville-gouda.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "harmony",
+    "label": "Harmony (fabric)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Cityscape",
+     "Pebble",
+     "Tassel",
+     "Glacial"
+    ],
+    "swatches": {
+     "Cityscape": "/assets/img/graber/vertical/harmony-cityscape.jpg",
+     "Pebble": "/assets/img/graber/vertical/harmony-pebble.jpg",
+     "Tassel": "/assets/img/graber/vertical/harmony-tassel.jpg",
+     "Glacial": "/assets/img/graber/vertical/harmony-glacial.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "sheffield",
+    "label": "Sheffield (fabric)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Chelsea",
+     "Meadow",
+     "Windsor",
+     "Eclipse",
+     "Tuscon",
+     "Henley",
+     "Weathered"
+    ],
+    "swatches": {
+     "Chelsea": "/assets/img/graber/vertical/sheffield-chelsea.jpg",
+     "Meadow": "/assets/img/graber/vertical/sheffield-meadow.jpg",
+     "Windsor": "/assets/img/graber/vertical/sheffield-windsor.jpg",
+     "Eclipse": "/assets/img/graber/vertical/sheffield-eclipse.jpg",
+     "Tuscon": "/assets/img/graber/vertical/sheffield-tuscon.jpg",
+     "Henley": "/assets/img/graber/vertical/sheffield-henley.jpg",
+     "Weathered": "/assets/img/graber/vertical/sheffield-weathered.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "homespun-ii",
+    "label": "Homespun II (vinyl)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Beach",
+     "Chocolate",
+     "Ivory",
+     "Butterscotch"
+    ],
+    "swatches": {
+     "Beach": "/assets/img/graber/vertical/homespun-ii-beach.jpg",
+     "Chocolate": "/assets/img/graber/vertical/homespun-ii-chocolate.jpg",
+     "Ivory": "/assets/img/graber/vertical/homespun-ii-ivory.jpg",
+     "Butterscotch": "/assets/img/graber/vertical/homespun-ii-butterscotch.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "lake-forest",
+    "label": "Lake Forest (vinyl)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Cognac",
+     "Natural",
+     "Wheat",
+     "Golden Oak"
+    ],
+    "swatches": {
+     "Cognac": "/assets/img/graber/faux-wood/cognac.jpg",
+     "Natural": "/assets/img/graber/faux-wood/natural.jpg",
+     "Wheat": "/assets/img/graber/faux-wood/wheat.jpg",
+     "Golden Oak": "/assets/img/graber/faux-wood/golden-oak.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "rapture",
+    "label": "Rapture (vinyl)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Bleach",
+     "Heather",
+     "Steel"
+    ],
+    "swatches": {
+     "Bleach": "/assets/img/graber/vertical/rapture-bleach.jpg",
+     "Heather": "/assets/img/graber/vertical/rapture-heather.jpg",
+     "Steel": "/assets/img/graber/vertical/rapture-steel.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "satin-stripe",
+    "label": "Satin Stripe (vinyl)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Imperial",
+     "Sand",
+     "Snow",
+     "Ivory",
+     "Silversmith"
+    ],
+    "swatches": {
+     "Imperial": "/assets/img/graber/vertical/satin-stripe-imperial.jpg",
+     "Sand": "/assets/img/graber/vertical/satin-stripe-sand.jpg",
+     "Snow": "/assets/img/graber/vertical/satin-stripe-snow.jpg",
+     "Ivory": "/assets/img/graber/vertical/satin-stripe-ivory.jpg",
+     "Silversmith": "/assets/img/graber/vertical/satin-stripe-silversmith.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "linen-s",
+    "label": "Linen S (S-shaped vinyl)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Café",
+     "Granite",
+     "Snow",
+     "Cream",
+     "Lakebed",
+     "Ebony",
+     "Lichen"
+    ],
+    "swatches": {
+     "Café": "/assets/img/graber/vertical/linen-s-cafe.jpg",
+     "Granite": "/assets/img/graber/vertical/linen-s-granite.jpg",
+     "Snow": "/assets/img/graber/vertical/linen-s-snow.jpg",
+     "Cream": "/assets/img/graber/vertical/linen-s-cream.jpg",
+     "Lakebed": "/assets/img/graber/vertical/linen-s-lakebed.jpg",
+     "Ebony": "/assets/img/graber/vertical/linen-s-ebony.jpg",
+     "Lichen": "/assets/img/graber/vertical/linen-s-lichen.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "quantum-s",
+    "label": "Quantum S (S-shaped vinyl)",
+    "group": "Price group C",
+    "grid": "GVB-C",
+    "colors": [
+     "Chevre",
+     "Model",
+     "Shipwreck",
+     "Cream"
+    ],
+    "swatches": {
+     "Chevre": "/assets/img/graber/vertical/quantum-s-chevre.jpg",
+     "Model": "/assets/img/graber/vertical/quantum-s-model.jpg",
+     "Shipwreck": "/assets/img/graber/vertical/quantum-s-shipwreck.jpg",
+     "Cream": "/assets/img/graber/vertical/quantum-s-cream.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "devon",
+    "label": "Devon (fabric)",
+    "group": "Price group D",
+    "grid": "GVB-D",
+    "colors": [
+     "Abbot",
+     "Plymouth",
+     "Torbay",
+     "Newton"
+    ],
+    "swatches": {
+     "Abbot": "/assets/img/graber/vertical/devon-abbot.jpg",
+     "Plymouth": "/assets/img/graber/vertical/devon-plymouth.jpg",
+     "Torbay": "/assets/img/graber/vertical/devon-torbay.jpg",
+     "Newton": "/assets/img/graber/vertical/devon-newton.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "grasses",
+    "label": "Grasses (fabric)",
+    "group": "Price group D",
+    "grid": "GVB-D",
+    "colors": [
+     "Chestnut",
+     "Maple",
+     "Twig",
+     "Hardwood"
+    ],
+    "swatches": {
+     "Chestnut": "/assets/img/graber/vertical/grasses-chestnut.jpg",
+     "Maple": "/assets/img/graber/vertical/grasses-maple.jpg",
+     "Twig": "/assets/img/graber/vertical/grasses-twig.jpg",
+     "Hardwood": "/assets/img/graber/vertical/grasses-hardwood.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "tahiti-weave",
+    "label": "Tahiti Weave (fabric)",
+    "group": "Price group D",
+    "grid": "GVB-D",
+    "colors": [
+     "Autumn",
+     "Bourbon",
+     "Tortoise Shell",
+     "Basket Weave",
+     "Hudson"
+    ],
+    "swatches": {
+     "Autumn": "/assets/img/graber/vertical/tahiti-weave-autumn.jpg",
+     "Bourbon": "/assets/img/graber/vertical/tahiti-weave-bourbon.jpg",
+     "Tortoise Shell": "/assets/img/graber/vertical/tahiti-weave-tortoise-shell.jpg",
+     "Basket Weave": "/assets/img/graber/vertical/tahiti-weave-basket-weave.jpg",
+     "Hudson": "/assets/img/graber/vertical/tahiti-weave-hudson.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "thatch",
+    "label": "Thatch (fabric)",
+    "group": "Price group D",
+    "grid": "GVB-D",
+    "colors": [
+     "Coffee",
+     "Natural",
+     "Toffee"
+    ],
+    "swatches": {
+     "Coffee": "/assets/img/graber/vertical/thatch-coffee.jpg",
+     "Natural": "/assets/img/graber/vertical/thatch-natural.jpg",
+     "Toffee": "/assets/img/graber/vertical/thatch-toffee.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "chenille",
+    "label": "Chenille (vinyl)",
+    "group": "Price group D",
+    "grid": "GVB-D",
+    "colors": [
+     "Aluminum",
+     "Cream",
+     "Off White",
+     "Chantarelle",
+     "Filigree",
+     "Syrah"
+    ],
+    "swatches": {
+     "Aluminum": "/assets/img/graber/vertical/chenille-aluminum.jpg",
+     "Cream": "/assets/img/graber/vertical/chenille-cream.jpg",
+     "Off White": "/assets/img/graber/vertical/chenille-off-white.jpg",
+     "Chantarelle": "/assets/img/graber/vertical/chenille-chantarelle.jpg",
+     "Filigree": "/assets/img/graber/vertical/chenille-filigree.jpg",
+     "Syrah": "/assets/img/graber/vertical/chenille-syrah.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "parallels",
+    "label": "Parallels (vinyl)",
+    "group": "Price group D",
+    "grid": "GVB-D",
+    "colors": [
+     "Amaretto",
+     "Spice",
+     "Waterloo",
+     "Mesa"
+    ],
+    "swatches": {
+     "Amaretto": "/assets/img/graber/vertical/parallels-amaretto.jpg",
+     "Spice": "/assets/img/graber/vertical/parallels-spice.jpg",
+     "Waterloo": "/assets/img/graber/vertical/parallels-waterloo.jpg",
+     "Mesa": "/assets/img/graber/vertical/parallels-mesa.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "safari",
+    "label": "Safari (vinyl)",
+    "group": "Price group D",
+    "grid": "GVB-D",
+    "colors": [
+     "Buffalo",
+     "Moccasin",
+     "Stormy Sage",
+     "Hearthstone",
+     "Quarry"
+    ],
+    "swatches": {
+     "Moccasin": "/assets/img/graber/vertical/safari-moccasin.jpg",
+     "Stormy Sage": "/assets/img/graber/vertical/safari-stormy-sage.jpg",
+     "Hearthstone": "/assets/img/graber/vertical/safari-hearthstone.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "homespun-ii-s",
+    "label": "Homespun II S (S-shaped vinyl)",
+    "group": "Price group D",
+    "grid": "GVB-D",
+    "colors": [
+     "Beach",
+     "Chocolate",
+     "Ivory",
+     "Butterscotch"
+    ],
+    "swatches": {
+     "Beach": "/assets/img/graber/vertical/homespun-ii-s-beach.jpg",
+     "Chocolate": "/assets/img/graber/vertical/homespun-ii-s-chocolate.jpg",
+     "Ivory": "/assets/img/graber/vertical/homespun-ii-s-ivory.jpg",
+     "Butterscotch": "/assets/img/graber/vertical/homespun-ii-s-butterscotch.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "allure",
+    "label": "Allure (fabric)",
+    "group": "Price group E",
+    "grid": "GVB-E",
+    "colors": [
+     "Fog",
+     "Latte",
+     "Titanium",
+     "Glimmer",
+     "Still Water"
+    ],
+    "swatches": {
+     "Fog": "/assets/img/graber/vertical/allure-fog.jpg",
+     "Latte": "/assets/img/graber/vertical/allure-latte.jpg",
+     "Titanium": "/assets/img/graber/vertical/allure-titanium.jpg",
+     "Glimmer": "/assets/img/graber/vertical/allure-glimmer.jpg",
+     "Still Water": "/assets/img/graber/vertical/allure-still-water.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "royale",
+    "label": "Royale (fabric)",
+    "group": "Price group E",
+    "grid": "GVB-E",
+    "colors": [
+     "Granite",
+     "Saddle",
+     "Storm",
+     "Ivory"
+    ],
+    "swatches": {
+     "Granite": "/assets/img/graber/vertical/royale-granite.jpg",
+     "Saddle": "/assets/img/graber/vertical/royale-saddle.jpg",
+     "Storm": "/assets/img/graber/vertical/royale-storm.jpg",
+     "Ivory": "/assets/img/graber/vertical/royale-ivory.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "tuvalu",
+    "label": "Tuvalu (fabric)",
+    "group": "Price group E",
+    "grid": "GVB-E",
+    "colors": [
+     "Cream Caramel",
+     "Cream Silk",
+     "French Silk"
+    ],
+    "swatches": {
+     "Cream Caramel": "/assets/img/graber/vertical/tuvalu-cream-caramel.jpg",
+     "Cream Silk": "/assets/img/graber/vertical/tuvalu-cream-silk.jpg",
+     "French Silk": "/assets/img/graber/vertical/tuvalu-french-silk.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "urban-loft",
+    "label": "Urban Loft (fabric)",
+    "group": "Price group E",
+    "grid": "GVB-E",
+    "colors": [
+     "Ductwork",
+     "Rooftop",
+     "Skyline",
+     "Exposed Brick"
+    ],
+    "swatches": {
+     "Ductwork": "/assets/img/graber/vertical/urban-loft-ductwork.jpg",
+     "Rooftop": "/assets/img/graber/vertical/urban-loft-rooftop.jpg",
+     "Skyline": "/assets/img/graber/vertical/urban-loft-skyline.jpg",
+     "Exposed Brick": "/assets/img/graber/vertical/urban-loft-exposed-brick.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "acropolis",
+    "label": "Acropolis (vinyl)",
+    "group": "Price group E",
+    "grid": "GVB-E",
+    "colors": [
+     "Laurel Wreath",
+     "Olympus",
+     "Poseidon",
+     "Olive Oil",
+     "Parthenon"
+    ],
+    "swatches": {
+     "Laurel Wreath": "/assets/img/graber/vertical/acropolis-laurel-wreath.jpg",
+     "Olympus": "/assets/img/graber/vertical/acropolis-olympus.jpg",
+     "Poseidon": "/assets/img/graber/vertical/acropolis-poseidon.jpg",
+     "Olive Oil": "/assets/img/graber/vertical/acropolis-olive-oil.jpg",
+     "Parthenon": "/assets/img/graber/vertical/acropolis-parthenon.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "coronation",
+    "label": "Coronation (vinyl)",
+    "group": "Price group E",
+    "grid": "GVB-E",
+    "colors": [
+     "Decree",
+     "Proclamation",
+     "Sceptre",
+     "Princess",
+     "Royal Coach"
+    ],
+    "swatches": {
+     "Decree": "/assets/img/graber/vertical/coronation-decree.jpg",
+     "Proclamation": "/assets/img/graber/vertical/coronation-proclamation.jpg",
+     "Sceptre": "/assets/img/graber/vertical/coronation-sceptre.jpg",
+     "Princess": "/assets/img/graber/vertical/coronation-princess.jpg",
+     "Royal Coach": "/assets/img/graber/vertical/coronation-royal-coach.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "kensington",
+    "label": "Kensington (vinyl)",
+    "group": "Price group E",
+    "grid": "GVB-E",
+    "colors": [
+     "Bellhop",
+     "Passport",
+     "Titanium",
+     "Fresh Linens",
+     "Room Key"
+    ],
+    "swatches": {
+     "Bellhop": "/assets/img/graber/vertical/kensington-bellhop.jpg",
+     "Passport": "/assets/img/graber/vertical/kensington-passport.jpg",
+     "Titanium": "/assets/img/graber/vertical/kensington-titanium.jpg",
+     "Fresh Linens": "/assets/img/graber/vertical/kensington-fresh-linens.jpg",
+     "Room Key": "/assets/img/graber/vertical/kensington-room-key.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "georgetown-s",
+    "label": "Georgetown S (S-shaped vinyl)",
+    "group": "Price group E",
+    "grid": "GVB-E",
+    "colors": [
+     "Capitol Hill",
+     "National Mall",
+     "Tawny",
+     "Flax",
+     "Smithsonian",
+     "White"
+    ],
+    "swatches": {
+     "Capitol Hill": "/assets/img/graber/vertical/georgetown-s-capitol-hill.jpg",
+     "National Mall": "/assets/img/graber/vertical/georgetown-s-national-mall.jpg",
+     "Tawny": "/assets/img/graber/vertical/georgetown-s-tawny.jpg",
+     "Flax": "/assets/img/graber/vertical/georgetown-s-flax.jpg",
+     "Smithsonian": "/assets/img/graber/vertical/georgetown-s-smithsonian.jpg",
+     "White": "/assets/img/graber/vertical/georgetown-s-white.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "compass",
+    "label": "Compass (fabric)",
+    "group": "Price group F",
+    "grid": "GVB-F",
+    "colors": [
+     "Due North",
+     "South Seas",
+     "True West"
+    ],
+    "swatches": {
+     "Due North": "/assets/img/graber/vertical/compass-due-north.jpg",
+     "South Seas": "/assets/img/graber/vertical/compass-south-seas.jpg",
+     "True West": "/assets/img/graber/vertical/compass-true-west.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "crossweave",
+    "label": "Crossweave (fabric)",
+    "group": "Price group F",
+    "grid": "GVB-F",
+    "colors": [
+     "Beechwood",
+     "Tahiti",
+     "Thatched Roof"
+    ],
+    "swatches": {
+     "Beechwood": "/assets/img/graber/vertical/crossweave-beechwood.jpg",
+     "Tahiti": "/assets/img/graber/vertical/crossweave-tahiti.jpg",
+     "Thatched Roof": "/assets/img/graber/vertical/crossweave-thatched-roof.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "network",
+    "label": "Network (fabric)",
+    "group": "Price group F",
+    "grid": "GVB-F",
+    "colors": [
+     "Medallion",
+     "Quicksilver",
+     "Seashell"
+    ],
+    "swatches": {
+     "Medallion": "/assets/img/graber/vertical/network-medallion.jpg",
+     "Quicksilver": "/assets/img/graber/vertical/network-quicksilver.jpg",
+     "Seashell": "/assets/img/graber/vertical/network-seashell.jpg"
+    },
+    "max_w": 191,
+    "max_h": 126
+   },
+   {
+    "id": "prescott",
+    "label": "Prescott (fabric)",
+    "group": "Price group F",
+    "grid": "GVB-F",
+    "colors": [
+     "Dune",
+     "Fossil",
+     "Mirage"
+    ],
+    "swatches": {},
+    "max_w": 191,
+    "max_h": 126
+   }
+  ],
+  "options": [
+   {
+    "key": "stack",
+    "label": "Opens to",
+    "choices": [
+     {
+      "v": "l",
+      "label": "Left (vanes stack on the left)",
+      "name": "Stacks left",
+      "add": 0
+     },
+     {
+      "v": "r",
+      "label": "Right (vanes stack on the right)",
+      "name": "Stacks right",
+      "add": 0
+     },
+     {
+      "v": "s",
+      "label": "Split (opens from the center to both sides)",
+      "name": "Split stack",
+      "add": 48,
+      "min_w": 12.875
+     }
+    ]
+   },
+   {
+    "key": "ctrl",
+    "label": "Control",
+    "choices": [
+     {
+      "v": "wand",
+      "label": "One Touch wand (included)",
+      "name": "One Touch wand",
+      "add": 0
+     }
+    ]
+   },
+   {
+    "key": "head",
+    "label": "Headrail",
+    "choices": [
+     {
+      "v": "et",
+      "label": "Easy Track (included)",
+      "name": "Easy Track headrail",
+      "add": 0
+     },
+     {
+      "v": "g98a",
+      "label": "G-98 Ultra-Vue aluminum headrail, up to 144\" wide and 104\" tall",
+      "name": "G-98 Ultra-Vue headrail",
+      "add": {
+       "rules": [
+        [
+         25,
+         48,
+         67
+        ],
+        [
+         38,
+         48,
+         88
+        ],
+        [
+         50,
+         48,
+         116
+        ],
+        [
+         63,
+         48,
+         140
+        ],
+        [
+         75,
+         48,
+         170
+        ],
+        [
+         85,
+         48,
+         193
+        ],
+        [
+         88,
+         48,
+         201
+        ],
+        [
+         100,
+         48,
+         223
+        ],
+        [
+         113,
+         48,
+         249
+        ],
+        [
+         120,
+         48,
+         260
+        ],
+        [
+         132,
+         48,
+         288
+        ],
+        [
+         144,
+         48,
+         313
+        ],
+        [
+         25,
+         60,
+         74
+        ],
+        [
+         38,
+         60,
+         78
+        ],
+        [
+         50,
+         60,
+         121
+        ],
+        [
+         63,
+         60,
+         145
+        ],
+        [
+         75,
+         60,
+         173
+        ],
+        [
+         85,
+         60,
+         197
+        ],
+        [
+         88,
+         60,
+         205
+        ],
+        [
+         100,
+         60,
+         234
+        ],
+        [
+         113,
+         60,
+         249
+        ],
+        [
+         120,
+         60,
+         276
+        ],
+        [
+         132,
+         60,
+         292
+        ],
+        [
+         144,
+         60,
+         320
+        ],
+        [
+         25,
+         72,
+         64
+        ],
+        [
+         38,
+         72,
+         90
+        ],
+        [
+         50,
+         72,
+         126
+        ],
+        [
+         63,
+         72,
+         153
+        ],
+        [
+         75,
+         72,
+         178
+        ],
+        [
+         85,
+         72,
+         190
+        ],
+        [
+         88,
+         72,
+         211
+        ],
+        [
+         100,
+         72,
+         238
+        ],
+        [
+         113,
+         72,
+         264
+        ],
+        [
+         120,
+         72,
+         270
+        ],
+        [
+         132,
+         72,
+         305
+        ],
+        [
+         144,
+         72,
+         329
+        ],
+        [
+         25,
+         84,
+         79
+        ],
+        [
+         38,
+         84,
+         99
+        ],
+        [
+         50,
+         84,
+         131
+        ],
+        [
+         63,
+         84,
+         153
+        ],
+        [
+         75,
+         84,
+         179
+        ],
+        [
+         85,
+         84,
+         201
+        ],
+        [
+         88,
+         84,
+         218
+        ],
+        [
+         100,
+         84,
+         241
+        ],
+        [
+         113,
+         84,
+         264
+        ],
+        [
+         120,
+         84,
+         280
+        ],
+        [
+         132,
+         84,
+         310
+        ],
+        [
+         144,
+         84,
+         335
+        ],
+        [
+         25,
+         96,
+         77
+        ],
+        [
+         38,
+         96,
+         91
+        ],
+        [
+         50,
+         96,
+         138
+        ],
+        [
+         63,
+         96,
+         157
+        ],
+        [
+         75,
+         96,
+         187
+        ],
+        [
+         85,
+         96,
+         213
+        ],
+        [
+         88,
+         96,
+         219
+        ],
+        [
+         100,
+         96,
+         246
+        ],
+        [
+         113,
+         96,
+         270
+        ],
+        [
+         120,
+         96,
+         295
+        ],
+        [
+         132,
+         96,
+         326
+        ],
+        [
+         144,
+         96,
+         347
+        ],
+        [
+         25,
+         104,
+         71
+        ],
+        [
+         38,
+         104,
+         94
+        ],
+        [
+         50,
+         104,
+         139
+        ],
+        [
+         63,
+         104,
+         161
+        ],
+        [
+         75,
+         104,
+         197
+        ],
+        [
+         85,
+         104,
+         214
+        ],
+        [
+         88,
+         104,
+         227
+        ],
+        [
+         100,
+         104,
+         252
+        ],
+        [
+         113,
+         104,
+         286
+        ],
+        [
+         120,
+         104,
+         300
+        ],
+        [
+         132,
+         104,
+         325
+        ],
+        [
+         144,
+         104,
+         359
+        ]
+       ]
+      },
+      "only": [
+       "crown",
+       "grotto"
+      ],
+      "min_w": 9,
+      "limit": {
+       "w": 144,
+       "h": 104
+      }
+     },
+     {
+      "v": "g98b",
+      "label": "G-98 Ultra-Vue aluminum headrail, up to 144\" wide and 104\" tall",
+      "name": "G-98 Ultra-Vue headrail",
+      "add": {
+       "rules": [
+        [
+         25,
+         48,
+         75
+        ],
+        [
+         38,
+         48,
+         95
+        ],
+        [
+         50,
+         48,
+         124
+        ],
+        [
+         63,
+         48,
+         150
+        ],
+        [
+         75,
+         48,
+         173
+        ],
+        [
+         85,
+         48,
+         195
+        ],
+        [
+         88,
+         48,
+         209
+        ],
+        [
+         100,
+         48,
+         238
+        ],
+        [
+         113,
+         48,
+         256
+        ],
+        [
+         120,
+         48,
+         278
+        ],
+        [
+         132,
+         48,
+         304
+        ],
+        [
+         144,
+         48,
+         324
+        ],
+        [
+         25,
+         60,
+         72
+        ],
+        [
+         38,
+         60,
+         94
+        ],
+        [
+         50,
+         60,
+         133
+        ],
+        [
+         63,
+         60,
+         159
+        ],
+        [
+         75,
+         60,
+         178
+        ],
+        [
+         85,
+         60,
+         204
+        ],
+        [
+         88,
+         60,
+         219
+        ],
+        [
+         100,
+         60,
+         241
+        ],
+        [
+         113,
+         60,
+         266
+        ],
+        [
+         120,
+         60,
+         281
+        ],
+        [
+         132,
+         60,
+         313
+        ],
+        [
+         144,
+         60,
+         337
+        ],
+        [
+         25,
+         72,
+         74
+        ],
+        [
+         38,
+         72,
+         96
+        ],
+        [
+         50,
+         72,
+         134
+        ],
+        [
+         63,
+         72,
+         158
+        ],
+        [
+         75,
+         72,
+         183
+        ],
+        [
+         85,
+         72,
+         216
+        ],
+        [
+         88,
+         72,
+         227
+        ],
+        [
+         100,
+         72,
+         250
+        ],
+        [
+         113,
+         72,
+         279
+        ],
+        [
+         120,
+         72,
+         285
+        ],
+        [
+         132,
+         72,
+         323
+        ],
+        [
+         144,
+         72,
+         345
+        ],
+        [
+         25,
+         84,
+         86
+        ],
+        [
+         38,
+         84,
+         104
+        ],
+        [
+         50,
+         84,
+         136
+        ],
+        [
+         63,
+         84,
+         168
+        ],
+        [
+         75,
+         84,
+         198
+        ],
+        [
+         85,
+         84,
+         219
+        ],
+        [
+         88,
+         84,
+         222
+        ],
+        [
+         100,
+         84,
+         257
+        ],
+        [
+         113,
+         84,
+         282
+        ],
+        [
+         120,
+         84,
+         293
+        ],
+        [
+         132,
+         84,
+         326
+        ],
+        [
+         144,
+         84,
+         358
+        ],
+        [
+         25,
+         96,
+         84
+        ],
+        [
+         38,
+         96,
+         102
+        ],
+        [
+         50,
+         96,
+         143
+        ],
+        [
+         63,
+         96,
+         164
+        ],
+        [
+         75,
+         96,
+         197
+        ],
+        [
+         85,
+         96,
+         218
+        ],
+        [
+         88,
+         96,
+         235
+        ],
+        [
+         100,
+         96,
+         262
+        ],
+        [
+         113,
+         96,
+         287
+        ],
+        [
+         120,
+         96,
+         308
+        ],
+        [
+         132,
+         96,
+         338
+        ],
+        [
+         144,
+         96,
+         366
+        ],
+        [
+         25,
+         104,
+         77
+        ],
+        [
+         38,
+         104,
+         112
+        ],
+        [
+         50,
+         104,
+         148
+        ],
+        [
+         63,
+         104,
+         179
+        ],
+        [
+         75,
+         104,
+         207
+        ],
+        [
+         85,
+         104,
+         224
+        ],
+        [
+         88,
+         104,
+         237
+        ],
+        [
+         100,
+         104,
+         271
+        ],
+        [
+         113,
+         104,
+         300
+        ],
+        [
+         120,
+         104,
+         308
+        ],
+        [
+         132,
+         104,
+         343
+        ],
+        [
+         144,
+         104,
+         372
+        ]
+       ]
+      },
+      "only": [
+       "cachet",
+       "fiber",
+       "quantum",
+       "stowe",
+       "window-weaves",
+       "channel-panel"
+      ],
+      "min_w": 9,
+      "limit": {
+       "w": 144,
+       "h": 104
+      }
+     },
+     {
+      "v": "g98c",
+      "label": "G-98 Ultra-Vue aluminum headrail, up to 144\" wide and 104\" tall",
+      "name": "G-98 Ultra-Vue headrail",
+      "add": {
+       "rules": [
+        [
+         25,
+         48,
+         82
+        ],
+        [
+         38,
+         48,
+         120
+        ],
+        [
+         50,
+         48,
+         157
+        ],
+        [
+         63,
+         48,
+         165
+        ],
+        [
+         75,
+         48,
+         193
+        ],
+        [
+         85,
+         48,
+         217
+        ],
+        [
+         88,
+         48,
+         232
+        ],
+        [
+         100,
+         48,
+         257
+        ],
+        [
+         113,
+         48,
+         284
+        ],
+        [
+         120,
+         48,
+         295
+        ],
+        [
+         132,
+         48,
+         327
+        ],
+        [
+         144,
+         48,
+         350
+        ],
+        [
+         25,
+         60,
+         80
+        ],
+        [
+         38,
+         60,
+         107
+        ],
+        [
+         50,
+         60,
+         146
+        ],
+        [
+         63,
+         60,
+         168
+        ],
+        [
+         75,
+         60,
+         199
+        ],
+        [
+         85,
+         60,
+         226
+        ],
+        [
+         88,
+         60,
+         237
+        ],
+        [
+         100,
+         60,
+         269
+        ],
+        [
+         113,
+         60,
+         285
+        ],
+        [
+         120,
+         60,
+         312
+        ],
+        [
+         132,
+         60,
+         336
+        ],
+        [
+         144,
+         60,
+         360
+        ],
+        [
+         25,
+         72,
+         82
+        ],
+        [
+         38,
+         72,
+         111
+        ],
+        [
+         50,
+         72,
+         145
+        ],
+        [
+         63,
+         72,
+         178
+        ],
+        [
+         75,
+         72,
+         199
+        ],
+        [
+         85,
+         72,
+         230
+        ],
+        [
+         88,
+         72,
+         248
+        ],
+        [
+         100,
+         72,
+         269
+        ],
+        [
+         113,
+         72,
+         300
+        ],
+        [
+         120,
+         72,
+         316
+        ],
+        [
+         132,
+         72,
+         347
+        ],
+        [
+         144,
+         72,
+         377
+        ],
+        [
+         25,
+         84,
+         91
+        ],
+        [
+         38,
+         84,
+         112
+        ],
+        [
+         50,
+         84,
+         149
+        ],
+        [
+         63,
+         84,
+         177
+        ],
+        [
+         75,
+         84,
+         210
+        ],
+        [
+         85,
+         84,
+         234
+        ],
+        [
+         88,
+         84,
+         246
+        ],
+        [
+         100,
+         84,
+         283
+        ],
+        [
+         113,
+         84,
+         306
+        ],
+        [
+         120,
+         84,
+         327
+        ],
+        [
+         132,
+         84,
+         359
+        ],
+        [
+         144,
+         84,
+         392
+        ],
+        [
+         25,
+         96,
+         85
+        ],
+        [
+         38,
+         96,
+         106
+        ],
+        [
+         50,
+         96,
+         156
+        ],
+        [
+         63,
+         96,
+         185
+        ],
+        [
+         75,
+         96,
+         225
+        ],
+        [
+         85,
+         96,
+         245
+        ],
+        [
+         88,
+         96,
+         263
+        ],
+        [
+         100,
+         96,
+         284
+        ],
+        [
+         113,
+         96,
+         318
+        ],
+        [
+         120,
+         96,
+         339
+        ],
+        [
+         132,
+         96,
+         366
+        ],
+        [
+         144,
+         96,
+         397
+        ],
+        [
+         25,
+         104,
+         80
+        ],
+        [
+         38,
+         104,
+         120
+        ],
+        [
+         50,
+         104,
+         156
+        ],
+        [
+         63,
+         104,
+         193
+        ],
+        [
+         75,
+         104,
+         226
+        ],
+        [
+         85,
+         104,
+         246
+        ],
+        [
+         88,
+         104,
+         267
+        ],
+        [
+         100,
+         104,
+         308
+        ],
+        [
+         113,
+         104,
+         326
+        ],
+        [
+         120,
+         104,
+         345
+        ],
+        [
+         132,
+         104,
+         377
+        ],
+        [
+         144,
+         104,
+         406
+        ]
+       ]
+      },
+      "only": [
+       "baskerville",
+       "harmony",
+       "sheffield",
+       "homespun-ii",
+       "lake-forest",
+       "rapture",
+       "satin-stripe",
+       "linen-s",
+       "quantum-s"
+      ],
+      "min_w": 9,
+      "limit": {
+       "w": 144,
+       "h": 104
+      }
+     },
+     {
+      "v": "g98d",
+      "label": "G-98 Ultra-Vue aluminum headrail, up to 144\" wide and 104\" tall",
+      "name": "G-98 Ultra-Vue headrail",
+      "add": {
+       "rules": [
+        [
+         25,
+         48,
+         91
+        ],
+        [
+         38,
+         48,
+         113
+        ],
+        [
+         50,
+         48,
+         145
+        ],
+        [
+         63,
+         48,
+         174
+        ],
+        [
+         75,
+         48,
+         204
+        ],
+        [
+         85,
+         48,
+         230
+        ],
+        [
+         88,
+         48,
+         240
+        ],
+        [
+         100,
+         48,
+         268
+        ],
+        [
+         113,
+         48,
+         301
+        ],
+        [
+         120,
+         48,
+         308
+        ],
+        [
+         132,
+         48,
+         345
+        ],
+        [
+         144,
+         48,
+         368
+        ],
+        [
+         25,
+         60,
+         91
+        ],
+        [
+         38,
+         60,
+         118
+        ],
+        [
+         50,
+         60,
+         159
+        ],
+        [
+         63,
+         60,
+         188
+        ],
+        [
+         75,
+         60,
+         210
+        ],
+        [
+         85,
+         60,
+         234
+        ],
+        [
+         88,
+         60,
+         251
+        ],
+        [
+         100,
+         60,
+         278
+        ],
+        [
+         113,
+         60,
+         307
+        ],
+        [
+         120,
+         60,
+         322
+        ],
+        [
+         132,
+         60,
+         356
+        ],
+        [
+         144,
+         60,
+         378
+        ],
+        [
+         25,
+         72,
+         103
+        ],
+        [
+         38,
+         72,
+         120
+        ],
+        [
+         50,
+         72,
+         162
+        ],
+        [
+         63,
+         72,
+         196
+        ],
+        [
+         75,
+         72,
+         219
+        ],
+        [
+         85,
+         72,
+         243
+        ],
+        [
+         88,
+         72,
+         257
+        ],
+        [
+         100,
+         72,
+         293
+        ],
+        [
+         113,
+         72,
+         319
+        ],
+        [
+         120,
+         72,
+         332
+        ],
+        [
+         132,
+         72,
+         371
+        ],
+        [
+         144,
+         72,
+         398
+        ],
+        [
+         25,
+         84,
+         100
+        ],
+        [
+         38,
+         84,
+         132
+        ],
+        [
+         50,
+         84,
+         172
+        ],
+        [
+         63,
+         84,
+         200
+        ],
+        [
+         75,
+         84,
+         227
+        ],
+        [
+         85,
+         84,
+         243
+        ],
+        [
+         88,
+         84,
+         268
+        ],
+        [
+         100,
+         84,
+         297
+        ],
+        [
+         113,
+         84,
+         333
+        ],
+        [
+         120,
+         84,
+         348
+        ],
+        [
+         132,
+         84,
+         385
+        ],
+        [
+         144,
+         84,
+         414
+        ],
+        [
+         25,
+         96,
+         108
+        ],
+        [
+         38,
+         96,
+         133
+        ],
+        [
+         50,
+         96,
+         175
+        ],
+        [
+         63,
+         96,
+         206
+        ],
+        [
+         75,
+         96,
+         244
+        ],
+        [
+         85,
+         96,
+         263
+        ],
+        [
+         88,
+         96,
+         281
+        ],
+        [
+         100,
+         96,
+         314
+        ],
+        [
+         113,
+         96,
+         340
+        ],
+        [
+         120,
+         96,
+         356
+        ],
+        [
+         132,
+         96,
+         405
+        ],
+        [
+         144,
+         96,
+         427
+        ],
+        [
+         25,
+         104,
+         107
+        ],
+        [
+         38,
+         104,
+         143
+        ],
+        [
+         50,
+         104,
+         184
+        ],
+        [
+         63,
+         104,
+         209
+        ],
+        [
+         75,
+         104,
+         250
+        ],
+        [
+         85,
+         104,
+         273
+        ],
+        [
+         88,
+         104,
+         286
+        ],
+        [
+         100,
+         104,
+         327
+        ],
+        [
+         113,
+         104,
+         350
+        ],
+        [
+         120,
+         104,
+         377
+        ],
+        [
+         132,
+         104,
+         406
+        ],
+        [
+         144,
+         104,
+         440
+        ]
+       ]
+      },
+      "only": [
+       "devon",
+       "grasses",
+       "tahiti-weave",
+       "thatch",
+       "chenille",
+       "parallels",
+       "safari",
+       "homespun-ii-s"
+      ],
+      "min_w": 9,
+      "limit": {
+       "w": 144,
+       "h": 104
+      }
+     },
+     {
+      "v": "g98e",
+      "label": "G-98 Ultra-Vue aluminum headrail, up to 144\" wide and 104\" tall",
+      "name": "G-98 Ultra-Vue headrail",
+      "add": {
+       "rules": [
+        [
+         25,
+         48,
+         101
+        ],
+        [
+         38,
+         48,
+         130
+        ],
+        [
+         50,
+         48,
+         168
+        ],
+        [
+         63,
+         48,
+         200
+        ],
+        [
+         75,
+         48,
+         231
+        ],
+        [
+         85,
+         48,
+         261
+        ],
+        [
+         88,
+         48,
+         269
+        ],
+        [
+         100,
+         48,
+         299
+        ],
+        [
+         113,
+         48,
+         335
+        ],
+        [
+         120,
+         48,
+         350
+        ],
+        [
+         132,
+         48,
+         389
+        ],
+        [
+         144,
+         48,
+         415
+        ],
+        [
+         25,
+         60,
+         102
+        ],
+        [
+         38,
+         60,
+         133
+        ],
+        [
+         50,
+         60,
+         176
+        ],
+        [
+         63,
+         60,
+         209
+        ],
+        [
+         75,
+         60,
+         240
+        ],
+        [
+         85,
+         60,
+         265
+        ],
+        [
+         88,
+         60,
+         282
+        ],
+        [
+         100,
+         60,
+         316
+        ],
+        [
+         113,
+         60,
+         345
+        ],
+        [
+         120,
+         60,
+         360
+        ],
+        [
+         132,
+         60,
+         404
+        ],
+        [
+         144,
+         60,
+         431
+        ],
+        [
+         25,
+         72,
+         114
+        ],
+        [
+         38,
+         72,
+         137
+        ],
+        [
+         50,
+         72,
+         184
+        ],
+        [
+         63,
+         72,
+         223
+        ],
+        [
+         75,
+         72,
+         249
+        ],
+        [
+         85,
+         72,
+         274
+        ],
+        [
+         88,
+         72,
+         293
+        ],
+        [
+         100,
+         72,
+         331
+        ],
+        [
+         113,
+         72,
+         362
+        ],
+        [
+         120,
+         72,
+         378
+        ],
+        [
+         132,
+         72,
+         418
+        ],
+        [
+         144,
+         72,
+         451
+        ],
+        [
+         25,
+         84,
+         113
+        ],
+        [
+         38,
+         84,
+         154
+        ],
+        [
+         50,
+         84,
+         197
+        ],
+        [
+         63,
+         84,
+         230
+        ],
+        [
+         75,
+         84,
+         259
+        ],
+        [
+         85,
+         84,
+         276
+        ],
+        [
+         88,
+         84,
+         300
+        ],
+        [
+         100,
+         84,
+         340
+        ],
+        [
+         113,
+         84,
+         374
+        ],
+        [
+         120,
+         84,
+         391
+        ],
+        [
+         132,
+         84,
+         432
+        ],
+        [
+         144,
+         84,
+         466
+        ],
+        [
+         25,
+         96,
+         122
+        ],
+        [
+         38,
+         96,
+         157
+        ],
+        [
+         50,
+         96,
+         196
+        ],
+        [
+         63,
+         96,
+         228
+        ],
+        [
+         75,
+         96,
+         274
+        ],
+        [
+         85,
+         96,
+         298
+        ],
+        [
+         88,
+         96,
+         317
+        ],
+        [
+         100,
+         96,
+         354
+        ],
+        [
+         113,
+         96,
+         380
+        ],
+        [
+         120,
+         96,
+         406
+        ],
+        [
+         132,
+         96,
+         454
+        ],
+        [
+         144,
+         96,
+         483
+        ],
+        [
+         25,
+         104,
+         126
+        ],
+        [
+         38,
+         104,
+         161
+        ],
+        [
+         50,
+         104,
+         211
+        ],
+        [
+         63,
+         104,
+         234
+        ],
+        [
+         75,
+         104,
+         278
+        ],
+        [
+         85,
+         104,
+         306
+        ],
+        [
+         88,
+         104,
+         321
+        ],
+        [
+         100,
+         104,
+         368
+        ],
+        [
+         113,
+         104,
+         397
+        ],
+        [
+         120,
+         104,
+         420
+        ],
+        [
+         132,
+         104,
+         463
+        ],
+        [
+         144,
+         104,
+         498
+        ]
+       ]
+      },
+      "only": [
+       "allure",
+       "royale",
+       "tuvalu",
+       "urban-loft",
+       "acropolis",
+       "coronation",
+       "kensington",
+       "georgetown-s"
+      ],
+      "min_w": 9,
+      "limit": {
+       "w": 144,
+       "h": 104
+      }
+     },
+     {
+      "v": "g98f",
+      "label": "G-98 Ultra-Vue aluminum headrail, up to 144\" wide and 104\" tall",
+      "name": "G-98 Ultra-Vue headrail",
+      "add": {
+       "rules": [
+        [
+         25,
+         48,
+         111
+        ],
+        [
+         38,
+         48,
+         140
+        ],
+        [
+         50,
+         48,
+         183
+        ],
+        [
+         63,
+         48,
+         223
+        ],
+        [
+         75,
+         48,
+         253
+        ],
+        [
+         85,
+         48,
+         286
+        ],
+        [
+         88,
+         48,
+         295
+        ],
+        [
+         100,
+         48,
+         335
+        ],
+        [
+         113,
+         48,
+         371
+        ],
+        [
+         120,
+         48,
+         380
+        ],
+        [
+         132,
+         48,
+         433
+        ],
+        [
+         144,
+         48,
+         456
+        ],
+        [
+         25,
+         60,
+         117
+        ],
+        [
+         38,
+         60,
+         149
+        ],
+        [
+         50,
+         60,
+         195
+        ],
+        [
+         63,
+         60,
+         229
+        ],
+        [
+         75,
+         60,
+         268
+        ],
+        [
+         85,
+         60,
+         295
+        ],
+        [
+         88,
+         60,
+         309
+        ],
+        [
+         100,
+         60,
+         346
+        ],
+        [
+         113,
+         60,
+         381
+        ],
+        [
+         120,
+         60,
+         399
+        ],
+        [
+         132,
+         60,
+         440
+        ],
+        [
+         144,
+         60,
+         474
+        ],
+        [
+         25,
+         72,
+         120
+        ],
+        [
+         38,
+         72,
+         152
+        ],
+        [
+         50,
+         72,
+         197
+        ],
+        [
+         63,
+         72,
+         238
+        ],
+        [
+         75,
+         72,
+         274
+        ],
+        [
+         85,
+         72,
+         305
+        ],
+        [
+         88,
+         72,
+         315
+        ],
+        [
+         100,
+         72,
+         363
+        ],
+        [
+         113,
+         72,
+         395
+        ],
+        [
+         120,
+         72,
+         417
+        ],
+        [
+         132,
+         72,
+         466
+        ],
+        [
+         144,
+         72,
+         495
+        ],
+        [
+         25,
+         84,
+         129
+        ],
+        [
+         38,
+         84,
+         160
+        ],
+        [
+         50,
+         84,
+         208
+        ],
+        [
+         63,
+         84,
+         253
+        ],
+        [
+         75,
+         84,
+         281
+        ],
+        [
+         85,
+         84,
+         310
+        ],
+        [
+         88,
+         84,
+         328
+        ],
+        [
+         100,
+         84,
+         373
+        ],
+        [
+         113,
+         84,
+         407
+        ],
+        [
+         120,
+         84,
+         431
+        ],
+        [
+         132,
+         84,
+         482
+        ],
+        [
+         144,
+         84,
+         514
+        ],
+        [
+         25,
+         96,
+         138
+        ],
+        [
+         38,
+         96,
+         169
+        ],
+        [
+         50,
+         96,
+         216
+        ],
+        [
+         63,
+         96,
+         252
+        ],
+        [
+         75,
+         96,
+         294
+        ],
+        [
+         85,
+         96,
+         328
+        ],
+        [
+         88,
+         96,
+         348
+        ],
+        [
+         100,
+         96,
+         386
+        ],
+        [
+         113,
+         96,
+         425
+        ],
+        [
+         120,
+         96,
+         449
+        ],
+        [
+         132,
+         96,
+         494
+        ],
+        [
+         144,
+         96,
+         525
+        ],
+        [
+         25,
+         104,
+         140
+        ],
+        [
+         38,
+         104,
+         171
+        ],
+        [
+         50,
+         104,
+         227
+        ],
+        [
+         63,
+         104,
+         264
+        ],
+        [
+         75,
+         104,
+         304
+        ],
+        [
+         85,
+         104,
+         339
+        ],
+        [
+         88,
+         104,
+         358
+        ],
+        [
+         100,
+         104,
+         399
+        ],
+        [
+         113,
+         104,
+         438
+        ],
+        [
+         120,
+         104,
+         462
+        ],
+        [
+         132,
+         104,
+         506
+        ],
+        [
+         144,
+         104,
+         551
+        ]
+       ]
+      },
+      "only": [
+       "compass",
+       "crossweave",
+       "network",
+       "prescott"
+      ],
+      "min_w": 9,
+      "limit": {
+       "w": 144,
+       "h": 104
+      }
+     }
+    ]
+   },
+   {
+    "key": "val",
+    "label": "Valance",
+    "choices": [
+     {
+      "v": "n",
+      "label": "No valance",
+      "add": 0,
+      "quiet": true
+     },
+     {
+      "v": "sqa",
+      "label": "Square-corner valance, up to 184\" wide",
+      "name": "Square-corner valance",
+      "add": {
+       "rules": [
+        [
+         25,
+         999,
+         28
+        ],
+        [
+         38,
+         999,
+         40
+        ],
+        [
+         50,
+         999,
+         44
+        ],
+        [
+         63,
+         999,
+         53
+        ],
+        [
+         75,
+         999,
+         57
+        ],
+        [
+         85,
+         999,
+         61
+        ],
+        [
+         88,
+         999,
+         63
+        ],
+        [
+         100,
+         999,
+         70
+        ],
+        [
+         113,
+         999,
+         75
+        ],
+        [
+         120,
+         999,
+         81
+        ],
+        [
+         132,
+         999,
+         87
+        ],
+        [
+         144,
+         999,
+         92
+        ],
+        [
+         154,
+         999,
+         99
+        ],
+        [
+         164,
+         999,
+         104
+        ],
+        [
+         174,
+         999,
+         109
+        ],
+        [
+         184,
+         999,
+         115
+        ]
+       ]
+      },
+      "only": [
+       "crown",
+       "grotto"
+      ]
+     },
+     {
+      "v": "sqb",
+      "label": "Square-corner valance, up to 184\" wide",
+      "name": "Square-corner valance",
+      "add": {
+       "rules": [
+        [
+         25,
+         999,
+         30
+        ],
+        [
+         38,
+         999,
+         48
+        ],
+        [
+         50,
+         999,
+         52
+        ],
+        [
+         63,
+         999,
+         64
+        ],
+        [
+         75,
+         999,
+         70
+        ],
+        [
+         85,
+         999,
+         71
+        ],
+        [
+         88,
+         999,
+         74
+        ],
+        [
+         100,
+         999,
+         84
+        ],
+        [
+         113,
+         999,
+         92
+        ],
+        [
+         120,
+         999,
+         97
+        ],
+        [
+         132,
+         999,
+         108
+        ],
+        [
+         144,
+         999,
+         116
+        ],
+        [
+         154,
+         999,
+         123
+        ],
+        [
+         164,
+         999,
+         129
+        ],
+        [
+         174,
+         999,
+         134
+        ],
+        [
+         184,
+         999,
+         143
+        ]
+       ]
+      },
+      "only": [
+       "cachet",
+       "fiber",
+       "quantum",
+       "stowe",
+       "window-weaves",
+       "channel-panel"
+      ]
+     },
+     {
+      "v": "sqc",
+      "label": "Square-corner valance, up to 184\" wide",
+      "name": "Square-corner valance",
+      "add": {
+       "rules": [
+        [
+         25,
+         999,
+         34
+        ],
+        [
+         38,
+         999,
+         51
+        ],
+        [
+         50,
+         999,
+         56
+        ],
+        [
+         63,
+         999,
+         66
+        ],
+        [
+         75,
+         999,
+         73
+        ],
+        [
+         85,
+         999,
+         75
+        ],
+        [
+         88,
+         999,
+         79
+        ],
+        [
+         100,
+         999,
+         85
+        ],
+        [
+         113,
+         999,
+         95
+        ],
+        [
+         120,
+         999,
+         101
+        ],
+        [
+         132,
+         999,
+         110
+        ],
+        [
+         144,
+         999,
+         118
+        ],
+        [
+         154,
+         999,
+         126
+        ],
+        [
+         164,
+         999,
+         133
+        ],
+        [
+         174,
+         999,
+         143
+        ],
+        [
+         184,
+         999,
+         150
+        ]
+       ]
+      },
+      "only": [
+       "baskerville",
+       "harmony",
+       "sheffield",
+       "homespun-ii",
+       "lake-forest",
+       "rapture",
+       "satin-stripe",
+       "linen-s",
+       "quantum-s"
+      ]
+     },
+     {
+      "v": "sqd",
+      "label": "Square-corner valance, up to 184\" wide",
+      "name": "Square-corner valance",
+      "add": {
+       "rules": [
+        [
+         25,
+         999,
+         36
+        ],
+        [
+         38,
+         999,
+         54
+        ],
+        [
+         50,
+         999,
+         64
+        ],
+        [
+         63,
+         999,
+         73
+        ],
+        [
+         75,
+         999,
+         79
+        ],
+        [
+         85,
+         999,
+         83
+        ],
+        [
+         88,
+         999,
+         84
+        ],
+        [
+         100,
+         999,
+         97
+        ],
+        [
+         113,
+         999,
+         109
+        ],
+        [
+         120,
+         999,
+         112
+        ],
+        [
+         132,
+         999,
+         124
+        ],
+        [
+         144,
+         999,
+         133
+        ],
+        [
+         154,
+         999,
+         144
+        ],
+        [
+         164,
+         999,
+         152
+        ],
+        [
+         174,
+         999,
+         160
+        ],
+        [
+         184,
+         999,
+         172
+        ]
+       ]
+      },
+      "only": [
+       "devon",
+       "grasses",
+       "tahiti-weave",
+       "thatch",
+       "chenille",
+       "parallels",
+       "safari",
+       "homespun-ii-s"
+      ]
+     },
+     {
+      "v": "sqe",
+      "label": "Square-corner valance, up to 184\" wide",
+      "name": "Square-corner valance",
+      "add": {
+       "rules": [
+        [
+         25,
+         999,
+         39
+        ],
+        [
+         38,
+         999,
+         61
+        ],
+        [
+         50,
+         999,
+         71
+        ],
+        [
+         63,
+         999,
+         83
+        ],
+        [
+         75,
+         999,
+         86
+        ],
+        [
+         85,
+         999,
+         93
+        ],
+        [
+         88,
+         999,
+         100
+        ],
+        [
+         100,
+         999,
+         106
+        ],
+        [
+         113,
+         999,
+         121
+        ],
+        [
+         120,
+         999,
+         125
+        ],
+        [
+         132,
+         999,
+         140
+        ],
+        [
+         144,
+         999,
+         148
+        ],
+        [
+         154,
+         999,
+         158
+        ],
+        [
+         164,
+         999,
+         170
+        ],
+        [
+         174,
+         999,
+         178
+        ],
+        [
+         184,
+         999,
+         190
+        ]
+       ]
+      },
+      "only": [
+       "allure",
+       "royale",
+       "tuvalu",
+       "urban-loft",
+       "acropolis",
+       "coronation",
+       "kensington",
+       "georgetown-s"
+      ]
+     },
+     {
+      "v": "sqf",
+      "label": "Square-corner valance, up to 184\" wide",
+      "name": "Square-corner valance",
+      "add": {
+       "rules": [
+        [
+         25,
+         999,
+         51
+        ],
+        [
+         38,
+         999,
+         75
+        ],
+        [
+         50,
+         999,
+         88
+        ],
+        [
+         63,
+         999,
+         104
+        ],
+        [
+         75,
+         999,
+         106
+        ],
+        [
+         85,
+         999,
+         117
+        ],
+        [
+         88,
+         999,
+         121
+        ],
+        [
+         100,
+         999,
+         134
+        ],
+        [
+         113,
+         999,
+         149
+        ],
+        [
+         120,
+         999,
+         151
+        ],
+        [
+         132,
+         999,
+         174
+        ],
+        [
+         144,
+         999,
+         183
+        ],
+        [
+         154,
+         999,
+         194
+        ],
+        [
+         164,
+         999,
+         208
+        ],
+        [
+         174,
+         999,
+         219
+        ],
+        [
+         184,
+         999,
+         232
+        ]
+       ]
+      },
+      "only": [
+       "compass",
+       "crossweave",
+       "network",
+       "prescott"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "grids": {
+  "GVB-A": {
+   "w": [
+    25,
+    38,
+    50,
+    63,
+    75,
+    85,
+    88,
+    100,
+    113,
+    120,
+    132,
+    144,
+    154,
+    164,
+    174,
+    184,
+    192
+   ],
+   "h": [
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120,
+    126
+   ],
+   "p": [
+    [
+     203,
+     243,
+     285,
+     320,
+     359,
+     386,
+     393,
+     449,
+     482,
+     501,
+     555,
+     587,
+     626,
+     670,
+     705,
+     747,
+     787
+    ],
+    [
+     216,
+     268,
+     305,
+     340,
+     381,
+     413,
+     422,
+     479,
+     525,
+     535,
+     597,
+     632,
+     679,
+     721,
+     768,
+     815,
+     856
+    ],
+    [
+     234,
+     281,
+     331,
+     361,
+     407,
+     443,
+     449,
+     515,
+     556,
+     577,
+     639,
+     680,
+     723,
+     772,
+     821,
+     862,
+     911
+    ],
+    [
+     241,
+     294,
+     350,
+     384,
+     435,
+     466,
+     474,
+     544,
+     592,
+     613,
+     680,
+     721,
+     770,
+     821,
+     867,
+     917,
+     964
+    ],
+    [
+     251,
+     311,
+     364,
+     409,
+     459,
+     499,
+     508,
+     577,
+     623,
+     649,
+     713,
+     763,
+     818,
+     867,
+     919,
+     971,
+     1024
+    ],
+    [
+     268,
+     330,
+     386,
+     433,
+     482,
+     526,
+     533,
+     612,
+     656,
+     686,
+     760,
+     804,
+     857,
+     914,
+     970,
+     1025,
+     1076
+    ],
+    [
+     282,
+     348,
+     413,
+     459,
+     518,
+     560,
+     566,
+     649,
+     696,
+     722,
+     801,
+     850,
+     908,
+     969,
+     1026,
+     1086,
+     1145
+    ],
+    [
+     288,
+     364,
+     442,
+     489,
+     549,
+     598,
+     606,
+     687,
+     744,
+     772,
+     856,
+     910,
+     974,
+     1039,
+     1102,
+     1166,
+     1231
+    ]
+   ]
+  },
+  "GVB-B": {
+   "w": [
+    25,
+    38,
+    50,
+    63,
+    75,
+    85,
+    88,
+    100,
+    113,
+    120,
+    132,
+    144,
+    154,
+    164,
+    174,
+    184,
+    192
+   ],
+   "h": [
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120,
+    126
+   ],
+   "p": [
+    [
+     249,
+     303,
+     359,
+     404,
+     460,
+     500,
+     508,
+     580,
+     627,
+     649,
+     710,
+     760,
+     818,
+     867,
+     919,
+     974,
+     1026
+    ],
+    [
+     272,
+     330,
+     386,
+     426,
+     489,
+     528,
+     535,
+     615,
+     673,
+     695,
+     761,
+     815,
+     867,
+     923,
+     983,
+     1037,
+     1092
+    ],
+    [
+     285,
+     349,
+     413,
+     460,
+     517,
+     558,
+     571,
+     653,
+     707,
+     739,
+     817,
+     867,
+     926,
+     989,
+     1047,
+     1108,
+     1168
+    ],
+    [
+     297,
+     361,
+     442,
+     482,
+     545,
+     592,
+     605,
+     695,
+     747,
+     785,
+     862,
+     919,
+     987,
+     1047,
+     1110,
+     1175,
+     1236
+    ],
+    [
+     312,
+     384,
+     462,
+     515,
+     580,
+     628,
+     640,
+     731,
+     791,
+     826,
+     910,
+     974,
+     1039,
+     1102,
+     1170,
+     1234,
+     1299
+    ],
+    [
+     328,
+     402,
+     481,
+     538,
+     613,
+     664,
+     680,
+     770,
+     830,
+     875,
+     961,
+     1025,
+     1096,
+     1170,
+     1239,
+     1316,
+     1384
+    ],
+    [
+     343,
+     426,
+     517,
+     571,
+     652,
+     704,
+     713,
+     822,
+     880,
+     910,
+     1018,
+     1076,
+     1154,
+     1229,
+     1301,
+     1374,
+     1448
+    ],
+    [
+     353,
+     451,
+     547,
+     607,
+     686,
+     746,
+     755,
+     867,
+     931,
+     974,
+     1080,
+     1149,
+     1228,
+     1303,
+     1377,
+     1457,
+     1535
+    ]
+   ]
+  },
+  "GVB-C": {
+   "w": [
+    25,
+    38,
+    50,
+    63,
+    75,
+    85,
+    88,
+    100,
+    113,
+    120,
+    132,
+    144,
+    154,
+    164,
+    174,
+    184,
+    192
+   ],
+   "h": [
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120,
+    126
+   ],
+   "p": [
+    [
+     280,
+     341,
+     404,
+     447,
+     516,
+     558,
+     567,
+     647,
+     699,
+     731,
+     801,
+     856,
+     918,
+     980,
+     1037,
+     1097,
+     1157
+    ],
+    [
+     303,
+     363,
+     435,
+     482,
+     545,
+     592,
+     606,
+     686,
+     753,
+     775,
+     856,
+     917,
+     981,
+     1043,
+     1108,
+     1172,
+     1236
+    ],
+    [
+     315,
+     389,
+     460,
+     510,
+     579,
+     626,
+     640,
+     735,
+     794,
+     826,
+     917,
+     970,
+     1037,
+     1106,
+     1175,
+     1241,
+     1312
+    ],
+    [
+     330,
+     406,
+     491,
+     545,
+     612,
+     666,
+     679,
+     774,
+     838,
+     875,
+     965,
+     1027,
+     1101,
+     1175,
+     1246,
+     1319,
+     1390
+    ],
+    [
+     350,
+     431,
+     516,
+     575,
+     647,
+     699,
+     713,
+     822,
+     884,
+     925,
+     1023,
+     1089,
+     1164,
+     1239,
+     1317,
+     1392,
+     1466
+    ],
+    [
+     380,
+     446,
+     544,
+     606,
+     682,
+     744,
+     756,
+     861,
+     929,
+     974,
+     1075,
+     1148,
+     1230,
+     1309,
+     1385,
+     1466,
+     1546
+    ],
+    [
+     386,
+     478,
+     575,
+     640,
+     726,
+     787,
+     801,
+     919,
+     987,
+     1023,
+     1134,
+     1203,
+     1289,
+     1375,
+     1461,
+     1546,
+     1629
+    ],
+    [
+     394,
+     510,
+     609,
+     681,
+     770,
+     833,
+     851,
+     965,
+     1047,
+     1089,
+     1203,
+     1285,
+     1372,
+     1462,
+     1549,
+     1638,
+     1730
+    ]
+   ]
+  },
+  "GVB-D": {
+   "w": [
+    25,
+    38,
+    50,
+    63,
+    75,
+    85,
+    88,
+    100,
+    113,
+    120,
+    132,
+    144,
+    154,
+    164,
+    174,
+    184,
+    192
+   ],
+   "h": [
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120,
+    126
+   ],
+   "p": [
+    [
+     333,
+     411,
+     493,
+     558,
+     639,
+     692,
+     705,
+     807,
+     870,
+     910,
+     998,
+     1066,
+     1143,
+     1214,
+     1294,
+     1368,
+     1441
+    ],
+    [
+     358,
+     445,
+     527,
+     586,
+     673,
+     736,
+     753,
+     856,
+     926,
+     965,
+     1066,
+     1136,
+     1213,
+     1295,
+     1372,
+     1452,
+     1529
+    ],
+    [
+     377,
+     466,
+     560,
+     624,
+     705,
+     772,
+     792,
+     903,
+     983,
+     1021,
+     1134,
+     1206,
+     1290,
+     1374,
+     1460,
+     1542,
+     1624
+    ],
+    [
+     396,
+     482,
+     588,
+     664,
+     753,
+     820,
+     833,
+     958,
+     1034,
+     1075,
+     1191,
+     1272,
+     1366,
+     1453,
+     1542,
+     1630,
+     1720
+    ],
+    [
+     416,
+     513,
+     623,
+     698,
+     790,
+     858,
+     878,
+     1004,
+     1091,
+     1140,
+     1253,
+     1342,
+     1434,
+     1527,
+     1618,
+     1709,
+     1805
+    ],
+    [
+     432,
+     535,
+     652,
+     736,
+     830,
+     909,
+     925,
+     1055,
+     1142,
+     1191,
+     1324,
+     1408,
+     1508,
+     1606,
+     1700,
+     1802,
+     1898
+    ],
+    [
+     458,
+     567,
+     692,
+     776,
+     883,
+     964,
+     981,
+     1118,
+     1201,
+     1251,
+     1392,
+     1477,
+     1579,
+     1683,
+     1788,
+     1887,
+     1994
+    ],
+    [
+     467,
+     610,
+     743,
+     827,
+     937,
+     1024,
+     1040,
+     1184,
+     1285,
+     1338,
+     1490,
+     1582,
+     1695,
+     1805,
+     1915,
+     2025,
+     2136
+    ]
+   ]
+  },
+  "GVB-E": {
+   "w": [
+    25,
+    38,
+    50,
+    63,
+    75,
+    85,
+    88,
+    100,
+    113,
+    120,
+    132,
+    144,
+    154,
+    164,
+    174,
+    184,
+    192
+   ],
+   "h": [
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120,
+    126
+   ],
+   "p": [
+    [
+     369,
+     451,
+     541,
+     613,
+     699,
+     761,
+     775,
+     886,
+     959,
+     1000,
+     1097,
+     1171,
+     1255,
+     1338,
+     1418,
+     1502,
+     1583
+    ],
+    [
+     393,
+     491,
+     580,
+     643,
+     739,
+     810,
+     826,
+     939,
+     1020,
+     1062,
+     1171,
+     1248,
+     1337,
+     1422,
+     1509,
+     1595,
+     1680
+    ],
+    [
+     413,
+     513,
+     615,
+     685,
+     775,
+     849,
+     870,
+     991,
+     1075,
+     1120,
+     1246,
+     1326,
+     1416,
+     1511,
+     1600,
+     1695,
+     1785
+    ],
+    [
+     440,
+     531,
+     647,
+     726,
+     826,
+     901,
+     917,
+     1049,
+     1137,
+     1185,
+     1312,
+     1401,
+     1497,
+     1596,
+     1695,
+     1793,
+     1887
+    ],
+    [
+     459,
+     560,
+     684,
+     768,
+     868,
+     945,
+     964,
+     1103,
+     1200,
+     1253,
+     1375,
+     1475,
+     1577,
+     1676,
+     1780,
+     1879,
+     1985
+    ],
+    [
+     473,
+     589,
+     713,
+     810,
+     914,
+     999,
+     1018,
+     1162,
+     1254,
+     1312,
+     1455,
+     1547,
+     1658,
+     1764,
+     1872,
+     1980,
+     2087
+    ],
+    [
+     500,
+     624,
+     761,
+     853,
+     969,
+     1061,
+     1074,
+     1229,
+     1322,
+     1374,
+     1528,
+     1622,
+     1736,
+     1850,
+     1962,
+     2077,
+     2190
+    ],
+    [
+     515,
+     671,
+     818,
+     910,
+     1028,
+     1123,
+     1143,
+     1299,
+     1409,
+     1469,
+     1633,
+     1740,
+     1862,
+     1985,
+     2105,
+     2224,
+     2347
+    ]
+   ]
+  },
+  "GVB-F": {
+   "w": [
+    25,
+    38,
+    50,
+    63,
+    75,
+    85,
+    88,
+    100,
+    113,
+    120,
+    132,
+    144,
+    154,
+    164,
+    174,
+    184,
+    192
+   ],
+   "h": [
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120,
+    126
+   ],
+   "p": [
+    [
+     414,
+     516,
+     614,
+     692,
+     791,
+     858,
+     880,
+     999,
+     1086,
+     1133,
+     1241,
+     1329,
+     1422,
+     1517,
+     1613,
+     1705,
+     1802
+    ],
+    [
+     445,
+     549,
+     655,
+     726,
+     833,
+     911,
+     936,
+     1065,
+     1151,
+     1202,
+     1329,
+     1411,
+     1511,
+     1611,
+     1705,
+     1805,
+     1902
+    ],
+    [
+     472,
+     579,
+     696,
+     776,
+     880,
+     961,
+     988,
+     1121,
+     1221,
+     1269,
+     1406,
+     1502,
+     1600,
+     1705,
+     1811,
+     1914,
+     2017
+    ],
+    [
+     493,
+     605,
+     736,
+     822,
+     936,
+     1015,
+     1039,
+     1189,
+     1289,
+     1343,
+     1484,
+     1583,
+     1696,
+     1806,
+     1916,
+     2026,
+     2137
+    ],
+    [
+     518,
+     636,
+     774,
+     869,
+     987,
+     1067,
+     1093,
+     1249,
+     1354,
+     1414,
+     1562,
+     1671,
+     1785,
+     1901,
+     2017,
+     2134,
+     2247
+    ],
+    [
+     535,
+     670,
+     811,
+     911,
+     1037,
+     1132,
+     1149,
+     1317,
+     1416,
+     1484,
+     1647,
+     1752,
+     1873,
+     1994,
+     2110,
+     2233,
+     2354
+    ],
+    [
+     567,
+     706,
+     858,
+     965,
+     1096,
+     1201,
+     1217,
+     1392,
+     1497,
+     1559,
+     1730,
+     1840,
+     1966,
+     2094,
+     2224,
+     2354,
+     2487
+    ],
+    [
+     581,
+     760,
+     920,
+     1028,
+     1166,
+     1272,
+     1296,
+     1476,
+     1593,
+     1666,
+     1852,
+     1973,
+     2109,
+     2250,
+     2386,
+     2525,
+     2666
+    ]
+   ]
+  }
+ }
+}

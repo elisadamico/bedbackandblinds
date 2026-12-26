@@ -1,0 +1,895 @@
+{
+ "product": {
+  "slug": "graber-vinyl-blinds",
+  "name": "Vinyl Blinds",
+  "kind": "blind",
+  "image": "/assets/img/windows/graber-vinyl-blinds-1.jpg",
+  "images": [
+   "/assets/img/windows/graber-vinyl-blinds-1.jpg",
+   "/assets/img/windows/graber-vinyl-blinds-2.jpg",
+   "/assets/img/windows/graber-vinyl-blinds-3.jpg"
+  ],
+  "blurb": "Sturdy 2 inch vinyl slats that darken a room and wipe clean, a good value for kitchens, baths, and bedrooms. Made to your measurements, cordless with a wand tilt, and finished with a valance.",
+  "material_label": "Collection",
+  "min_w": 17.5,
+  "min_h": 24,
+  "max_w": 84,
+  "max_h": 78,
+  "depth": "at least ¾ inch to partly recess the headrail, or about 3⁵⁄₁₆ inches (4 inches with the double valance) for it to sit flush with the frame.",
+  "height_rule": "longest",
+  "materials": [
+   {
+    "id": "crown",
+    "label": "Crown",
+    "group": "Price group A",
+    "grid": "GVY-A",
+    "colors": [
+     "Alabaster",
+     "Candelabra",
+     "Carob",
+     "Ivory",
+     "Misty Gray",
+     "Satin White",
+     "Tan",
+     "White"
+    ],
+    "swatches": {
+     "Alabaster": "/assets/img/graber/vinyl/crown-alabaster.jpg",
+     "Candelabra": "/assets/img/graber/vinyl/crown-candelabra.jpg",
+     "Carob": "/assets/img/graber/vinyl/crown-carob.jpg",
+     "Ivory": "/assets/img/graber/vinyl/crown-ivory.jpg",
+     "Misty Gray": "/assets/img/graber/vinyl/crown-misty-gray.jpg",
+     "Tan": "/assets/img/graber/vinyl/crown-tan.jpg",
+     "White": "/assets/img/graber/vinyl/crown-white.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "cachet",
+    "label": "Cachet",
+    "group": "Price group B",
+    "grid": "GVY-B",
+    "colors": [
+     "Ivory",
+     "Satin White",
+     "Shimmer Sage",
+     "Silver Dollar",
+     "Tan",
+     "White"
+    ],
+    "swatches": {
+     "Ivory": "/assets/img/graber/vinyl/cachet-ivory.jpg",
+     "Satin White": "/assets/img/graber/vinyl/cachet-satin-white.jpg",
+     "Shimmer Sage": "/assets/img/graber/vinyl/cachet-shimmer-sage.jpg",
+     "Silver Dollar": "/assets/img/graber/vinyl/cachet-silver-dollar.jpg",
+     "Tan": "/assets/img/graber/vinyl/cachet-tan.jpg",
+     "White": "/assets/img/graber/vinyl/cachet-white.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "fiber",
+    "label": "Fiber",
+    "group": "Price group B",
+    "grid": "GVY-B",
+    "colors": [
+     "Buttercream",
+     "Cinnamon",
+     "Midnight",
+     "Pebble",
+     "Sandstone",
+     "Shale",
+     "White"
+    ],
+    "swatches": {
+     "Buttercream": "/assets/img/graber/vinyl/fiber-buttercream.jpg",
+     "Cinnamon": "/assets/img/graber/vinyl/fiber-cinnamon.jpg",
+     "Midnight": "/assets/img/graber/vinyl/fiber-midnight.jpg",
+     "Pebble": "/assets/img/graber/vinyl/fiber-pebble.jpg",
+     "Sandstone": "/assets/img/graber/vinyl/fiber-sandstone.jpg",
+     "Shale": "/assets/img/graber/vinyl/fiber-shale.jpg",
+     "White": "/assets/img/graber/vinyl/fiber-white.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "linen",
+    "label": "Linen",
+    "group": "Price group B",
+    "grid": "GVY-B",
+    "colors": [
+     "Café",
+     "Cream",
+     "Ebony",
+     "Granite",
+     "Lakebed",
+     "Lichen",
+     "Snow"
+    ],
+    "swatches": {},
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "quantum",
+    "label": "Quantum",
+    "group": "Price group B",
+    "grid": "GVY-B",
+    "colors": [
+     "Chevre",
+     "Cream",
+     "Model",
+     "Shipwreck"
+    ],
+    "swatches": {
+     "Chevre": "/assets/img/graber/vinyl/quantum-chevre.jpg",
+     "Cream": "/assets/img/graber/vinyl/quantum-cream.jpg",
+     "Model": "/assets/img/graber/vinyl/quantum-model.jpg",
+     "Shipwreck": "/assets/img/graber/vinyl/quantum-shipwreck.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "rapture",
+    "label": "Rapture",
+    "group": "Price group B",
+    "grid": "GVY-B",
+    "colors": [
+     "Bleach",
+     "Heather",
+     "Steel"
+    ],
+    "swatches": {
+     "Bleach": "/assets/img/graber/vinyl/rapture-bleach.jpg",
+     "Heather": "/assets/img/graber/vinyl/rapture-heather.jpg",
+     "Steel": "/assets/img/graber/vinyl/rapture-steel.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "coronation",
+    "label": "Coronation",
+    "group": "Price group C",
+    "grid": "GVY-C",
+    "colors": [
+     "Decree",
+     "Princess",
+     "Proclamation",
+     "Royal Coach",
+     "Sceptre"
+    ],
+    "swatches": {
+     "Decree": "/assets/img/graber/vinyl/coronation-decree.jpg",
+     "Princess": "/assets/img/graber/vinyl/coronation-princess.jpg",
+     "Proclamation": "/assets/img/graber/vinyl/coronation-proclamation.jpg",
+     "Royal Coach": "/assets/img/graber/vinyl/coronation-royal-coach.jpg",
+     "Sceptre": "/assets/img/graber/vinyl/coronation-sceptre.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "georgetown",
+    "label": "Georgetown",
+    "group": "Price group C",
+    "grid": "GVY-C",
+    "colors": [
+     "Capitol Hill",
+     "Flax",
+     "National Mall",
+     "Smithsonian",
+     "Tawny",
+     "White"
+    ],
+    "swatches": {},
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "homespunii",
+    "label": "Homespun II",
+    "group": "Price group C",
+    "grid": "GVY-C",
+    "colors": [
+     "Beach",
+     "Butterscotch",
+     "Chocolate",
+     "Ivory"
+    ],
+    "swatches": {
+     "Beach": "/assets/img/graber/vinyl/homespun-ii-beach.jpg",
+     "Butterscotch": "/assets/img/graber/vinyl/homespun-ii-butterscotch.jpg",
+     "Chocolate": "/assets/img/graber/vinyl/homespun-ii-chocolate.jpg",
+     "Ivory": "/assets/img/graber/vinyl/homespun-ii-ivory.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "kensington",
+    "label": "Kensington",
+    "group": "Price group C",
+    "grid": "GVY-C",
+    "colors": [
+     "Bellhop",
+     "Fresh Linens",
+     "Passport",
+     "Room Key",
+     "Titanium"
+    ],
+    "swatches": {
+     "Bellhop": "/assets/img/graber/vinyl/kensington-bellhop.jpg",
+     "Fresh Linens": "/assets/img/graber/vinyl/kensington-fresh-linens.jpg",
+     "Passport": "/assets/img/graber/vinyl/kensington-passport.jpg",
+     "Room Key": "/assets/img/graber/vinyl/kensington-room-key.jpg",
+     "Titanium": "/assets/img/graber/vinyl/kensington-titanium.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   },
+   {
+    "id": "safari",
+    "label": "Safari",
+    "group": "Price group C",
+    "grid": "GVY-C",
+    "colors": [
+     "Buffalo",
+     "Hearthstone",
+     "Moccasin",
+     "Quarry",
+     "Stormy Sage"
+    ],
+    "swatches": {
+     "Buffalo": "/assets/img/graber/vinyl/safari-buffalo.jpg",
+     "Hearthstone": "/assets/img/graber/vinyl/safari-hearthstone.jpg",
+     "Moccasin": "/assets/img/graber/vinyl/safari-moccasin.jpg",
+     "Stormy Sage": "/assets/img/graber/vinyl/safari-stormy-sage.jpg"
+    },
+    "min_w": 17.5,
+    "max_w": 84,
+    "min_h": 24,
+    "max_h": 78
+   }
+  ],
+  "options": [
+   {
+    "key": "valance",
+    "label": "Valance",
+    "choices": [
+     {
+      "v": "std",
+      "label": "2\" single-slat valance (included)",
+      "name": "Single-slat valance",
+      "add": 0
+     },
+     {
+      "v": "dbla",
+      "label": "3\" double valance",
+      "name": "Double valance",
+      "add": {
+       "rules": [
+        [
+         18,
+         78,
+         4
+        ],
+        [
+         24,
+         78,
+         4
+        ],
+        [
+         31,
+         78,
+         4
+        ],
+        [
+         36,
+         78,
+         4
+        ],
+        [
+         42,
+         78,
+         5
+        ],
+        [
+         48,
+         78,
+         5
+        ],
+        [
+         54,
+         78,
+         5
+        ],
+        [
+         60,
+         78,
+         7
+        ],
+        [
+         66,
+         78,
+         7
+        ],
+        [
+         72,
+         78,
+         7
+        ],
+        [
+         78,
+         78,
+         7
+        ],
+        [
+         84,
+         78,
+         7
+        ]
+       ]
+      },
+      "only": [
+       "crown"
+      ]
+     },
+     {
+      "v": "dblb",
+      "label": "3\" double valance",
+      "name": "Double valance",
+      "add": {
+       "rules": [
+        [
+         18,
+         78,
+         5
+        ],
+        [
+         24,
+         78,
+         5
+        ],
+        [
+         31,
+         78,
+         5
+        ],
+        [
+         36,
+         78,
+         5
+        ],
+        [
+         42,
+         78,
+         7
+        ],
+        [
+         48,
+         78,
+         7
+        ],
+        [
+         54,
+         78,
+         7
+        ],
+        [
+         60,
+         78,
+         10
+        ],
+        [
+         66,
+         78,
+         10
+        ],
+        [
+         72,
+         78,
+         12
+        ],
+        [
+         78,
+         78,
+         12
+        ],
+        [
+         84,
+         78,
+         16
+        ]
+       ]
+      },
+      "only": [
+       "cachet",
+       "fiber",
+       "linen",
+       "quantum",
+       "rapture"
+      ]
+     },
+     {
+      "v": "dblc",
+      "label": "3\" double valance",
+      "name": "Double valance",
+      "add": {
+       "rules": [
+        [
+         18,
+         78,
+         10
+        ],
+        [
+         24,
+         78,
+         10
+        ],
+        [
+         31,
+         78,
+         10
+        ],
+        [
+         36,
+         78,
+         10
+        ],
+        [
+         42,
+         78,
+         12
+        ],
+        [
+         48,
+         78,
+         12
+        ],
+        [
+         54,
+         78,
+         16
+        ],
+        [
+         60,
+         78,
+         21
+        ],
+        [
+         66,
+         78,
+         21
+        ],
+        [
+         72,
+         78,
+         21
+        ],
+        [
+         78,
+         78,
+         24
+        ],
+        [
+         84,
+         78,
+         24
+        ]
+       ]
+      },
+      "only": [
+       "coronation",
+       "georgetown",
+       "homespunii",
+       "kensington",
+       "safari"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "grids": {
+  "GVY-A": {
+   "w": [
+    18,
+    24,
+    31,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84
+   ],
+   "h": [
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78
+   ],
+   "p": [
+    [
+     233,
+     198,
+     246,
+     277,
+     329,
+     342,
+     362,
+     435,
+     469,
+     487,
+     518,
+     556
+    ],
+    [
+     245,
+     215,
+     274,
+     306,
+     349,
+     375,
+     404,
+     481,
+     514,
+     545,
+     573,
+     616
+    ],
+    [
+     264,
+     228,
+     285,
+     333,
+     381,
+     405,
+     435,
+     531,
+     556,
+     589,
+     622,
+     668
+    ],
+    [
+     286,
+     252,
+     308,
+     349,
+     410,
+     435,
+     469,
+     567,
+     603,
+     637,
+     665,
+     714
+    ],
+    [
+     304,
+     266,
+     336,
+     375,
+     435,
+     474,
+     507,
+     607,
+     648,
+     690,
+     723,
+     782
+    ],
+    [
+     321,
+     282,
+     354,
+     405,
+     469,
+     507,
+     538,
+     658,
+     690,
+     738,
+     771,
+     837
+    ],
+    [
+     335,
+     303,
+     381,
+     432,
+     507,
+     538,
+     579,
+     690,
+     738,
+     782,
+     822,
+     886
+    ]
+   ]
+  },
+  "GVY-B": {
+   "w": [
+    18,
+    24,
+    31,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84
+   ],
+   "h": [
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78
+   ],
+   "p": [
+    [
+     282,
+     241,
+     296,
+     332,
+     396,
+     415,
+     435,
+     523,
+     567,
+     590,
+     629,
+     675
+    ],
+    [
+     295,
+     257,
+     328,
+     372,
+     426,
+     452,
+     484,
+     578,
+     618,
+     657,
+     688,
+     739
+    ],
+    [
+     316,
+     278,
+     345,
+     400,
+     463,
+     485,
+     523,
+     638,
+     675,
+     713,
+     752,
+     809
+    ],
+    [
+     347,
+     298,
+     377,
+     426,
+     493,
+     523,
+     567,
+     682,
+     729,
+     771,
+     805,
+     869
+    ],
+    [
+     365,
+     320,
+     402,
+     452,
+     523,
+     571,
+     610,
+     732,
+     785,
+     836,
+     875,
+     942
+    ],
+    [
+     387,
+     338,
+     428,
+     485,
+     567,
+     610,
+     650,
+     791,
+     836,
+     892,
+     935,
+     1006
+    ],
+    [
+     401,
+     363,
+     463,
+     518,
+     610,
+     650,
+     702,
+     836,
+     892,
+     942,
+     996,
+     1069
+    ]
+   ]
+  },
+  "GVY-C": {
+   "w": [
+    18,
+    24,
+    31,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84
+   ],
+   "h": [
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78
+   ],
+   "p": [
+    [
+     328,
+     285,
+     352,
+     393,
+     464,
+     484,
+     510,
+     611,
+     662,
+     686,
+     733,
+     788
+    ],
+    [
+     347,
+     297,
+     387,
+     431,
+     495,
+     528,
+     565,
+     679,
+     724,
+     770,
+     809,
+     870
+    ],
+    [
+     372,
+     324,
+     400,
+     469,
+     542,
+     567,
+     611,
+     749,
+     788,
+     835,
+     876,
+     946
+    ],
+    [
+     402,
+     356,
+     436,
+     495,
+     576,
+     611,
+     662,
+     798,
+     852,
+     901,
+     940,
+     1012
+    ],
+    [
+     428,
+     374,
+     478,
+     528,
+     611,
+     671,
+     715,
+     858,
+     917,
+     977,
+     1026,
+     1104
+    ],
+    [
+     450,
+     396,
+     500,
+     567,
+     662,
+     715,
+     759,
+     927,
+     977,
+     1045,
+     1094,
+     1177
+    ],
+    [
+     475,
+     427,
+     542,
+     606,
+     715,
+     759,
+     818,
+     977,
+     1045,
+     1104,
+     1163,
+     1251
+    ]
+   ]
+  }
+ }
+}

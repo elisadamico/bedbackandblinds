@@ -1,0 +1,1836 @@
+{
+ "source": "Graber Designer US list prices, Layered Shades, effective November 2026",
+ "product": {
+  "slug": "graber-layered-shades",
+  "name": "Layered Shades",
+  "kind": "shade",
+  "image": "/assets/img/windows/graber-layered-shades-1.jpg",
+  "images": [
+   "/assets/img/windows/graber-layered-shades-1.jpg",
+   "/assets/img/windows/graber-layered-shades-2.jpg",
+   "/assets/img/windows/graber-layered-shades-3.jpg",
+   "/assets/img/windows/graber-layered-shades-4.jpg"
+  ],
+  "blurb": "Two layers of fabric with alternating sheer and solid stripes. Line the stripes up for a soft view outside, or offset them for privacy. Made to your measurements with a cordless lift and a fabric-wrapped cassette.",
+  "material_label": "Fabric",
+  "min_w": 12,
+  "min_h": 12,
+  "max_w": 102,
+  "max_h": 96,
+  "depth": "at least 1¾ inches to partly recess the cassette, or about 4¼ inches for it to sit flush with the frame (5½ inches for the largest Beachside and Coastal Ridge shades and most Papyrus shades, which come with the large cassette).",
+  "height_rule": "longest",
+  "materials": [
+   {
+    "id": "LPapyrus",
+    "label": "Papyrus",
+    "group": "Sheer",
+    "grid": "GLY-A",
+    "colors": [
+     "Charcoal",
+     "Gray Dusk",
+     "Natural White",
+     "Soft Ivory"
+    ],
+    "swatches": {
+     "Charcoal": "/assets/img/graber/layered/papyrus-charcoal.jpg",
+     "Gray Dusk": "/assets/img/graber/layered/papyrus-gray-dusk.jpg",
+     "Natural White": "/assets/img/graber/layered/papyrus-natural-white.jpg",
+     "Soft Ivory": "/assets/img/graber/layered/papyrus-soft-ivory.jpg"
+    },
+    "max_w": 102,
+    "max_h": 74
+   },
+   {
+    "id": "LGlorieta",
+    "label": "Glorieta",
+    "group": "Sheer",
+    "grid": "GLY-B",
+    "colors": [
+     "Cityscape",
+     "Icicle",
+     "Ivory"
+    ],
+    "swatches": {
+     "Cityscape": "/assets/img/graber/layered/glorieta-cityscape.jpg",
+     "Icicle": "/assets/img/graber/layered/glorieta-icicle.jpg",
+     "Ivory": "/assets/img/graber/layered/glorieta-ivory.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LGlorietaShee",
+    "label": "Glorieta Sheen",
+    "group": "Sheer",
+    "grid": "GLY-E",
+    "colors": [
+     "Glisten",
+     "Zinc"
+    ],
+    "swatches": {
+     "Glisten": "/assets/img/graber/layered/glorieta-sheen-glisten.jpg",
+     "Zinc": "/assets/img/graber/layered/glorieta-sheen-zinc.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LSpascape",
+    "label": "Spascape",
+    "group": "Sheer",
+    "grid": "GLY-E",
+    "colors": [
+     "Natural Linen",
+     "Rattan",
+     "Restful Rain"
+    ],
+    "swatches": {
+     "Natural Linen": "/assets/img/graber/layered/spascape-natural-linen.jpg",
+     "Rattan": "/assets/img/graber/layered/spascape-rattan.jpg",
+     "Restful Rain": "/assets/img/graber/layered/spascape-restful-rain.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LCrestones",
+    "label": "Crestones",
+    "group": "Light Filtering",
+    "grid": "GLY-A",
+    "colors": [
+     "Buff",
+     "Essential White",
+     "Lace"
+    ],
+    "swatches": {
+     "Buff": "/assets/img/graber/layered/crestones-buff.jpg",
+     "Essential White": "/assets/img/graber/layered/crestones-essential-white.jpg",
+     "Lace": "/assets/img/graber/layered/crestones-lace.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LCoastalRidge",
+    "label": "Coastal Ridge",
+    "group": "Light Filtering",
+    "grid": "GLY-B",
+    "colors": [
+     "Conch Shell",
+     "Hushed Indigo",
+     "Nightfall",
+     "Sand Dollar",
+     "Seagull"
+    ],
+    "swatches": {
+     "Conch Shell": "/assets/img/graber/layered/coastal-ridge-conch-shell.jpg",
+     "Hushed Indigo": "/assets/img/graber/layered/coastal-ridge-hushed-indigo.jpg",
+     "Nightfall": "/assets/img/graber/layered/coastal-ridge-nightfall.jpg",
+     "Sand Dollar": "/assets/img/graber/layered/coastal-ridge-sand-dollar.jpg",
+     "Seagull": "/assets/img/graber/layered/coastal-ridge-seagull.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LCottonwood",
+    "label": "Cottonwood",
+    "group": "Light Filtering",
+    "grid": "GLY-B",
+    "colors": [
+     "Arbor",
+     "Cattails",
+     "Lakeside",
+     "Marina"
+    ],
+    "swatches": {
+     "Arbor": "/assets/img/graber/layered/cottonwood-arbor.jpg",
+     "Cattails": "/assets/img/graber/layered/cottonwood-cattails.jpg",
+     "Lakeside": "/assets/img/graber/layered/cottonwood-lakeside.jpg",
+     "Marina": "/assets/img/graber/layered/cottonwood-marina.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LCulebra",
+    "label": "Culebra",
+    "group": "Light Filtering",
+    "grid": "GLY-B",
+    "colors": [
+     "Lotus",
+     "Proclamation"
+    ],
+    "swatches": {
+     "Lotus": "/assets/img/graber/layered/culebra-lotus.jpg",
+     "Proclamation": "/assets/img/graber/layered/culebra-proclamation.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LHerard",
+    "label": "Herard",
+    "group": "Light Filtering",
+    "grid": "GLY-B",
+    "colors": [
+     "Copper",
+     "Lace",
+     "Mercury",
+     "Silversmith"
+    ],
+    "swatches": {
+     "Mercury": "/assets/img/graber/layered/herard-mercury.jpg",
+     "Silversmith": "/assets/img/graber/layered/herard-silversmith.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LRiptide",
+    "label": "Riptide",
+    "group": "Light Filtering",
+    "grid": "GLY-B",
+    "colors": [
+     "Blue Topaz",
+     "Boardwalk",
+     "Dunes Grass",
+     "Sunset",
+     "Volcanic Ash"
+    ],
+    "swatches": {
+     "Blue Topaz": "/assets/img/graber/layered/riptide-blue-topaz.jpg",
+     "Boardwalk": "/assets/img/graber/layered/riptide-boardwalk.jpg",
+     "Dunes Grass": "/assets/img/graber/layered/riptide-dunes-grass.jpg",
+     "Sunset": "/assets/img/graber/layered/riptide-sunset.jpg",
+     "Volcanic Ash": "/assets/img/graber/layered/riptide-volcanic-ash.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LCordillera",
+    "label": "Cordillera",
+    "group": "Light Filtering",
+    "grid": "GLY-C",
+    "colors": [
+     "Flax",
+     "Lily White"
+    ],
+    "swatches": {
+     "Flax": "/assets/img/graber/layered/cordillera-flax.jpg",
+     "Lily White": "/assets/img/graber/layered/cordillera-lily-white.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LBernina",
+    "label": "Bernina",
+    "group": "Light Filtering",
+    "grid": "GLY-D",
+    "colors": [
+     "Birch Bark",
+     "Mussel Shell",
+     "Shale",
+     "Tuxedo"
+    ],
+    "swatches": {
+     "Birch Bark": "/assets/img/graber/layered/bernina-birch-bark.jpg",
+     "Mussel Shell": "/assets/img/graber/layered/bernina-mussel-shell.jpg",
+     "Shale": "/assets/img/graber/layered/bernina-shale.jpg",
+     "Tuxedo": "/assets/img/graber/layered/bernina-tuxedo.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LCoastalColle",
+    "label": "Coastal Collection",
+    "group": "Light Filtering",
+    "grid": "GLY-D",
+    "colors": [
+     "Crème",
+     "Lava Rock",
+     "Washed Sandstone"
+    ],
+    "swatches": {
+     "Crème": "/assets/img/graber/layered/coastal-collection-creme.jpg",
+     "Lava Rock": "/assets/img/graber/layered/coastal-collection-lava-rock.jpg",
+     "Washed Sandstone": "/assets/img/graber/layered/coastal-collection-washed-sandstone.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LSeascape",
+    "label": "Seascape",
+    "group": "Light Filtering",
+    "grid": "GLY-D",
+    "colors": [
+     "Cypress",
+     "Deep Sea",
+     "Driftwood"
+    ],
+    "swatches": {
+     "Cypress": "/assets/img/graber/layered/seascape-cypress.jpg",
+     "Deep Sea": "/assets/img/graber/layered/seascape-deep-sea.jpg",
+     "Driftwood": "/assets/img/graber/layered/seascape-driftwood.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LVanoise",
+    "label": "Vanoise",
+    "group": "Light Filtering",
+    "grid": "GLY-D",
+    "colors": [
+     "Arctic Fox",
+     "Kodiak",
+     "Polar",
+     "Tusk"
+    ],
+    "swatches": {
+     "Arctic Fox": "/assets/img/graber/layered/vanoise-arctic-fox.jpg",
+     "Kodiak": "/assets/img/graber/layered/vanoise-kodiak.jpg",
+     "Polar": "/assets/img/graber/layered/vanoise-polar.jpg",
+     "Tusk": "/assets/img/graber/layered/vanoise-tusk.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LAtlanticWave",
+    "label": "Atlantic Waves",
+    "group": "Light Filtering",
+    "grid": "GLY-E",
+    "colors": [
+     "Aqua",
+     "Monsoon",
+     "Ocean Stone",
+     "Sandstone",
+     "Sunrise",
+     "Washed Blues"
+    ],
+    "swatches": {
+     "Aqua": "/assets/img/graber/layered/atlantic-waves-aqua.jpg",
+     "Monsoon": "/assets/img/graber/layered/atlantic-waves-monsoon.jpg",
+     "Ocean Stone": "/assets/img/graber/layered/atlantic-waves-ocean-stone.jpg",
+     "Sandstone": "/assets/img/graber/layered/atlantic-waves-sandstone.jpg",
+     "Sunrise": "/assets/img/graber/layered/atlantic-waves-sunrise.jpg",
+     "Washed Blues": "/assets/img/graber/layered/atlantic-waves-washed-blues.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LSeasideResor",
+    "label": "Seaside Resort",
+    "group": "Light Filtering",
+    "grid": "GLY-E",
+    "colors": [
+     "Manta Ray",
+     "Saltstone",
+     "Treasure Island"
+    ],
+    "swatches": {
+     "Manta Ray": "/assets/img/graber/layered/seaside-resort-manta-ray.jpg",
+     "Saltstone": "/assets/img/graber/layered/seaside-resort-saltstone.jpg",
+     "Treasure Island": "/assets/img/graber/layered/seaside-resort-treasure-island.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LBeachside",
+    "label": "Beachside",
+    "group": "Light Filtering",
+    "grid": "GLY-F",
+    "colors": [
+     "Cliffside",
+     "Cove Gray",
+     "Sea Salt"
+    ],
+    "swatches": {},
+    "max_w": 90,
+    "max_h": 96
+   },
+   {
+    "id": "LOceanfront",
+    "label": "Oceanfront",
+    "group": "Light Filtering",
+    "grid": "GLY-F",
+    "colors": [
+     "Pink Sand",
+     "Sea Grass",
+     "Sea Stone",
+     "Tidal Wave"
+    ],
+    "swatches": {
+     "Pink Sand": "/assets/img/graber/layered/oceanfront-pink-sand.jpg",
+     "Sea Grass": "/assets/img/graber/layered/oceanfront-sea-grass.jpg",
+     "Sea Stone": "/assets/img/graber/layered/oceanfront-sea-stone.jpg",
+     "Tidal Wave": "/assets/img/graber/layered/oceanfront-tidal-wave.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LPalmetto",
+    "label": "Palmetto",
+    "group": "Light Filtering",
+    "grid": "GLY-F",
+    "colors": [
+     "Seaspray"
+    ],
+    "swatches": {
+     "Seaspray": "/assets/img/graber/layered/palmetto-seaspray.jpg"
+    },
+    "max_w": 102,
+    "max_h": 96
+   },
+   {
+    "id": "LLinenDream",
+    "label": "Linen Dream",
+    "group": "Room Darkening",
+    "grid": "GLY-D",
+    "colors": [
+     "Clamshell",
+     "Modern Khaki",
+     "Oat Field",
+     "Sifted Sand",
+     "Soft Coal"
+    ],
+    "swatches": {
+     "Clamshell": "/assets/img/graber/layered/linen-dream-clamshell.jpg",
+     "Modern Khaki": "/assets/img/graber/layered/linen-dream-modern-khaki.jpg",
+     "Oat Field": "/assets/img/graber/layered/linen-dream-oat-field.jpg",
+     "Sifted Sand": "/assets/img/graber/layered/linen-dream-sifted-sand.jpg",
+     "Soft Coal": "/assets/img/graber/layered/linen-dream-soft-coal.jpg"
+    },
+    "max_w": 102,
+    "max_h": 69
+   }
+  ],
+  "options": [
+   {
+    "key": "lift",
+    "label": "Lift",
+    "choices": [
+     {
+      "v": "cl",
+      "label": "UltraLite cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true,
+      "caps": [
+       [
+        24,
+        66
+       ],
+       [
+        30,
+        78
+       ],
+       [
+        36,
+        90
+       ],
+       [
+        102,
+        96
+       ]
+      ],
+      "only": [
+       "LCrestones",
+       "LCulebra",
+       "LCottonwood",
+       "LGlorieta",
+       "LRiptide",
+       "LBernina",
+       "LCoastalColle",
+       "LSeascape",
+       "LAtlanticWave",
+       "LGlorietaShee",
+       "LSeasideResor",
+       "LSpascape",
+       "LPalmetto"
+      ]
+     },
+     {
+      "v": "cl1",
+      "label": "UltraLite cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true,
+      "caps": [
+       [
+        24,
+        66
+       ],
+       [
+        102,
+        74
+       ]
+      ],
+      "only": [
+       "LPapyrus"
+      ]
+     },
+     {
+      "v": "cl2",
+      "label": "UltraLite cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true,
+      "caps": [
+       [
+        24,
+        66
+       ],
+       [
+        30,
+        78
+       ],
+       [
+        36,
+        90
+       ],
+       [
+        84,
+        96
+       ],
+       [
+        90,
+        90
+       ],
+       [
+        96,
+        78
+       ],
+       [
+        102,
+        72
+       ]
+      ],
+      "only": [
+       "LCoastalRidge",
+       "LOceanfront"
+      ]
+     },
+     {
+      "v": "cl3",
+      "label": "UltraLite cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true,
+      "caps": [
+       [
+        24,
+        66
+       ],
+       [
+        30,
+        78
+       ],
+       [
+        36,
+        90
+       ],
+       [
+        60,
+        96
+       ],
+       [
+        66,
+        90
+       ],
+       [
+        78,
+        78
+       ],
+       [
+        102,
+        72
+       ]
+      ],
+      "only": [
+       "LHerard"
+      ]
+     },
+     {
+      "v": "cl4",
+      "label": "UltraLite cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true,
+      "caps": [
+       [
+        24,
+        66
+       ],
+       [
+        30,
+        78
+       ],
+       [
+        36,
+        90
+       ],
+       [
+        72,
+        96
+       ],
+       [
+        96,
+        84
+       ],
+       [
+        102,
+        72
+       ]
+      ],
+      "only": [
+       "LCordillera"
+      ]
+     },
+     {
+      "v": "cl5",
+      "label": "UltraLite cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true,
+      "caps": [
+       [
+        102,
+        69
+       ]
+      ],
+      "only": [
+       "LLinenDream"
+      ]
+     },
+     {
+      "v": "cl6",
+      "label": "UltraLite cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true,
+      "caps": [
+       [
+        24,
+        66
+       ],
+       [
+        30,
+        78
+       ],
+       [
+        36,
+        90
+       ],
+       [
+        66,
+        96
+       ],
+       [
+        90,
+        84
+       ],
+       [
+        96,
+        78
+       ],
+       [
+        102,
+        72
+       ]
+      ],
+      "only": [
+       "LVanoise"
+      ]
+     },
+     {
+      "v": "cl7",
+      "label": "UltraLite cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true,
+      "caps": [
+       [
+        78,
+        96
+       ],
+       [
+        84,
+        72
+       ],
+       [
+        90,
+        42
+       ]
+      ],
+      "only": [
+       "LBeachside"
+      ]
+     }
+    ]
+   },
+   {
+    "key": "cassette",
+    "label": "Cassette",
+    "choices": [
+     {
+      "v": "round",
+      "label": "Round cassette (included)",
+      "add": 0,
+      "quiet": true
+     },
+     {
+      "v": "square",
+      "label": "Square cassette",
+      "name": "square cassette",
+      "add": 0
+     }
+    ]
+   },
+   {
+    "key": "hem",
+    "label": "Bottom bar color",
+    "choices": [
+     {
+      "v": "match",
+      "label": "Matched to the fabric (included)",
+      "add": 0,
+      "quiet": true
+     },
+     {
+      "v": "blacksatin",
+      "label": "Black Satin",
+      "name": "Black Satin bottom bar",
+      "add": 0
+     },
+     {
+      "v": "classicgray",
+      "label": "Classic Gray",
+      "name": "Classic Gray bottom bar",
+      "add": 0
+     },
+     {
+      "v": "coffee",
+      "label": "Coffee",
+      "name": "Coffee bottom bar",
+      "add": 0
+     },
+     {
+      "v": "cream",
+      "label": "Cream",
+      "name": "Cream bottom bar",
+      "add": 0
+     },
+     {
+      "v": "sand",
+      "label": "Sand",
+      "name": "Sand bottom bar",
+      "add": 0
+     },
+     {
+      "v": "whitesatin",
+      "label": "White Satin",
+      "name": "White Satin bottom bar",
+      "add": 0
+     }
+    ]
+   }
+  ]
+ },
+ "grids": {
+  "GLY-A": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96
+   ],
+   "p": [
+    [
+     467,
+     506,
+     544,
+     582,
+     620,
+     658,
+     698,
+     736,
+     774,
+     812,
+     851,
+     927,
+     966
+    ],
+    [
+     493,
+     537,
+     582,
+     627,
+     671,
+     717,
+     761,
+     806,
+     851,
+     895,
+     940,
+     1030,
+     1075
+    ],
+    [
+     518,
+     569,
+     620,
+     671,
+     723,
+     774,
+     825,
+     876,
+     927,
+     979,
+     1030,
+     1132,
+     1183
+    ],
+    [
+     544,
+     601,
+     658,
+     717,
+     774,
+     832,
+     889,
+     946,
+     1005,
+     1062,
+     1119,
+     1234,
+     1292
+    ],
+    [
+     569,
+     633,
+     698,
+     761,
+     825,
+     889,
+     953,
+     1017,
+     1081,
+     1145,
+     1209,
+     1337,
+     1401
+    ],
+    [
+     595,
+     665,
+     736,
+     806,
+     876,
+     946,
+     1017,
+     1087,
+     1158,
+     1228,
+     1299,
+     1439,
+     1509
+    ],
+    [
+     620,
+     698,
+     774,
+     851,
+     927,
+     1005,
+     1081,
+     1158,
+     1234,
+     1312,
+     1388,
+     1542,
+     1618
+    ],
+    [
+     646,
+     730,
+     812,
+     895,
+     979,
+     1062,
+     1145,
+     1228,
+     1312,
+     1394,
+     1477,
+     1644,
+     1727
+    ],
+    [
+     671,
+     761,
+     851,
+     940,
+     1030,
+     1119,
+     1209,
+     1299,
+     1388,
+     1477,
+     1568,
+     1746,
+     1836
+    ],
+    [
+     723,
+     825,
+     927,
+     1030,
+     1132,
+     1234,
+     1337,
+     1439,
+     1542,
+     1644,
+     1746,
+     1951,
+     2053
+    ]
+   ]
+  },
+  "GLY-B": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96
+   ],
+   "p": [
+    [
+     516,
+     567,
+     618,
+     669,
+     720,
+     771,
+     821,
+     872,
+     923,
+     974,
+     1025,
+     1126,
+     1177
+    ],
+    [
+     550,
+     610,
+     669,
+     729,
+     787,
+     846,
+     906,
+     965,
+     1025,
+     1083,
+     1143,
+     1262,
+     1321
+    ],
+    [
+     584,
+     652,
+     720,
+     787,
+     855,
+     923,
+     991,
+     1058,
+     1126,
+     1194,
+     1262,
+     1397,
+     1465
+    ],
+    [
+     618,
+     695,
+     771,
+     846,
+     923,
+     999,
+     1075,
+     1151,
+     1228,
+     1304,
+     1380,
+     1532,
+     1608
+    ],
+    [
+     652,
+     737,
+     821,
+     906,
+     991,
+     1075,
+     1160,
+     1245,
+     1329,
+     1414,
+     1498,
+     1667,
+     1752
+    ],
+    [
+     686,
+     780,
+     872,
+     965,
+     1058,
+     1151,
+     1245,
+     1337,
+     1431,
+     1524,
+     1616,
+     1803,
+     1896
+    ],
+    [
+     720,
+     821,
+     923,
+     1025,
+     1126,
+     1228,
+     1329,
+     1431,
+     1532,
+     1633,
+     1735,
+     1938,
+     2040
+    ],
+    [
+     754,
+     863,
+     974,
+     1083,
+     1194,
+     1304,
+     1414,
+     1524,
+     1633,
+     1744,
+     1854,
+     2074,
+     2183
+    ],
+    [
+     787,
+     906,
+     1025,
+     1143,
+     1262,
+     1380,
+     1498,
+     1616,
+     1735,
+     1854,
+     1972,
+     2209,
+     2328
+    ],
+    [
+     855,
+     991,
+     1126,
+     1262,
+     1397,
+     1532,
+     1667,
+     1803,
+     1938,
+     2074,
+     2209,
+     2480,
+     2616
+    ]
+   ]
+  },
+  "GLY-C": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96
+   ],
+   "p": [
+    [
+     542,
+     598,
+     655,
+     713,
+     769,
+     826,
+     884,
+     940,
+     997,
+     1055,
+     1111,
+     1226,
+     1282
+    ],
+    [
+     580,
+     646,
+     713,
+     778,
+     845,
+     912,
+     978,
+     1045,
+     1111,
+     1178,
+     1245,
+     1377,
+     1443
+    ],
+    [
+     617,
+     693,
+     769,
+     845,
+     922,
+     997,
+     1074,
+     1149,
+     1226,
+     1301,
+     1377,
+     1529,
+     1605
+    ],
+    [
+     655,
+     741,
+     826,
+     912,
+     997,
+     1083,
+     1168,
+     1253,
+     1339,
+     1424,
+     1510,
+     1681,
+     1766
+    ],
+    [
+     693,
+     788,
+     884,
+     978,
+     1074,
+     1168,
+     1263,
+     1358,
+     1453,
+     1548,
+     1643,
+     1833,
+     1928
+    ],
+    [
+     732,
+     836,
+     940,
+     1045,
+     1149,
+     1253,
+     1358,
+     1462,
+     1568,
+     1672,
+     1776,
+     1985,
+     2089
+    ],
+    [
+     769,
+     884,
+     997,
+     1111,
+     1226,
+     1339,
+     1453,
+     1568,
+     1681,
+     1795,
+     1908,
+     2137,
+     2250
+    ],
+    [
+     807,
+     930,
+     1055,
+     1178,
+     1301,
+     1424,
+     1548,
+     1672,
+     1795,
+     1918,
+     2042,
+     2289,
+     2412
+    ],
+    [
+     845,
+     978,
+     1111,
+     1245,
+     1377,
+     1510,
+     1643,
+     1776,
+     1908,
+     2042,
+     2175,
+     2440,
+     2573
+    ],
+    [
+     922,
+     1074,
+     1226,
+     1377,
+     1529,
+     1681,
+     1833,
+     1985,
+     2137,
+     2289,
+     2440,
+     2744,
+     2896
+    ]
+   ]
+  },
+  "GLY-D": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96
+   ],
+   "p": [
+    [
+     575,
+     640,
+     705,
+     771,
+     837,
+     902,
+     967,
+     1032,
+     1098,
+     1163,
+     1229,
+     1359,
+     1424
+    ],
+    [
+     618,
+     695,
+     771,
+     847,
+     924,
+     999,
+     1076,
+     1152,
+     1229,
+     1305,
+     1381,
+     1534,
+     1610
+    ],
+    [
+     662,
+     749,
+     837,
+     924,
+     1011,
+     1098,
+     1185,
+     1272,
+     1359,
+     1446,
+     1534,
+     1708,
+     1795
+    ],
+    [
+     705,
+     804,
+     902,
+     999,
+     1098,
+     1196,
+     1294,
+     1392,
+     1490,
+     1588,
+     1686,
+     1882,
+     1981
+    ],
+    [
+     749,
+     858,
+     967,
+     1076,
+     1185,
+     1294,
+     1403,
+     1511,
+     1621,
+     1730,
+     1838,
+     2056,
+     2165
+    ],
+    [
+     793,
+     912,
+     1032,
+     1152,
+     1272,
+     1392,
+     1511,
+     1631,
+     1751,
+     1871,
+     1991,
+     2230,
+     2350
+    ],
+    [
+     837,
+     967,
+     1098,
+     1229,
+     1359,
+     1490,
+     1621,
+     1751,
+     1882,
+     2012,
+     2143,
+     2405,
+     2536
+    ],
+    [
+     880,
+     1022,
+     1163,
+     1305,
+     1446,
+     1588,
+     1730,
+     1871,
+     2012,
+     2155,
+     2296,
+     2580,
+     2721
+    ],
+    [
+     924,
+     1076,
+     1229,
+     1381,
+     1534,
+     1686,
+     1838,
+     1991,
+     2143,
+     2296,
+     2449,
+     2754,
+     2906
+    ],
+    [
+     1011,
+     1185,
+     1359,
+     1534,
+     1708,
+     1882,
+     2056,
+     2230,
+     2405,
+     2580,
+     2754,
+     3102,
+     3276
+    ]
+   ]
+  },
+  "GLY-E": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96
+   ],
+   "p": [
+    [
+     609,
+     682,
+     756,
+     829,
+     904,
+     977,
+     1051,
+     1125,
+     1198,
+     1272,
+     1346,
+     1493,
+     1568
+    ],
+    [
+     657,
+     743,
+     829,
+     915,
+     1001,
+     1087,
+     1174,
+     1260,
+     1346,
+     1432,
+     1518,
+     1690,
+     1776
+    ],
+    [
+     707,
+     805,
+     904,
+     1001,
+     1100,
+     1198,
+     1297,
+     1395,
+     1493,
+     1592,
+     1690,
+     1886,
+     1985
+    ],
+    [
+     756,
+     867,
+     977,
+     1087,
+     1198,
+     1309,
+     1420,
+     1530,
+     1641,
+     1751,
+     1862,
+     2084,
+     2194
+    ],
+    [
+     805,
+     928,
+     1051,
+     1174,
+     1297,
+     1420,
+     1542,
+     1665,
+     1788,
+     1912,
+     2034,
+     2280,
+     2402
+    ],
+    [
+     854,
+     990,
+     1125,
+     1260,
+     1395,
+     1530,
+     1665,
+     1800,
+     1936,
+     2071,
+     2206,
+     2477,
+     2611
+    ],
+    [
+     904,
+     1051,
+     1198,
+     1346,
+     1493,
+     1641,
+     1788,
+     1936,
+     2084,
+     2230,
+     2378,
+     2673,
+     2821
+    ],
+    [
+     953,
+     1112,
+     1272,
+     1432,
+     1592,
+     1751,
+     1912,
+     2071,
+     2230,
+     2391,
+     2550,
+     2870,
+     3030
+    ],
+    [
+     1001,
+     1174,
+     1346,
+     1518,
+     1690,
+     1862,
+     2034,
+     2206,
+     2378,
+     2550,
+     2722,
+     3066,
+     3238
+    ],
+    [
+     1100,
+     1297,
+     1493,
+     1690,
+     1886,
+     2084,
+     2280,
+     2477,
+     2673,
+     2870,
+     3066,
+     3460,
+     3656
+    ]
+   ]
+  },
+  "GLY-F": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96
+   ],
+   "p": [
+    [
+     670,
+     759,
+     849,
+     938,
+     1027,
+     1116,
+     1205,
+     1295,
+     1384,
+     1473,
+     1562,
+     1740,
+     1829
+    ],
+    [
+     730,
+     834,
+     938,
+     1042,
+     1146,
+     1250,
+     1354,
+     1458,
+     1562,
+     1665,
+     1769,
+     1977,
+     2082
+    ],
+    [
+     789,
+     908,
+     1027,
+     1146,
+     1265,
+     1384,
+     1503,
+     1621,
+     1740,
+     1859,
+     1977,
+     2215,
+     2334
+    ],
+    [
+     849,
+     982,
+     1116,
+     1250,
+     1384,
+     1518,
+     1650,
+     1784,
+     1918,
+     2052,
+     2186,
+     2453,
+     2587
+    ],
+    [
+     908,
+     1057,
+     1205,
+     1354,
+     1503,
+     1650,
+     1799,
+     1948,
+     2096,
+     2245,
+     2394,
+     2691,
+     2840
+    ],
+    [
+     967,
+     1131,
+     1295,
+     1458,
+     1621,
+     1784,
+     1948,
+     2111,
+     2275,
+     2438,
+     2602,
+     2929,
+     3093
+    ],
+    [
+     1027,
+     1205,
+     1384,
+     1562,
+     1740,
+     1918,
+     2096,
+     2275,
+     2453,
+     2632,
+     2810,
+     3167,
+     3345
+    ],
+    [
+     1086,
+     1280,
+     1473,
+     1665,
+     1859,
+     2052,
+     2245,
+     2438,
+     2632,
+     2825,
+     3018,
+     3404,
+     3597
+    ],
+    [
+     1146,
+     1354,
+     1562,
+     1769,
+     1977,
+     2186,
+     2394,
+     2602,
+     2810,
+     3018,
+     3226,
+     3642,
+     3850
+    ],
+    [
+     1265,
+     1503,
+     1740,
+     1977,
+     2215,
+     2453,
+     2691,
+     2929,
+     3167,
+     3404,
+     3642,
+     4117,
+     4355
+    ]
+   ]
+  }
+ }
+}
