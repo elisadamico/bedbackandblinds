@@ -57,12 +57,12 @@
       "url": "/window-treatments/",
       "children": [
         {
-          "label": "All Window Treatments",
-          "url": "/window-treatments/"
+          "label": "Order Custom Blinds Online",
+          "url": "/order-blinds-online/"
         },
         {
-          "label": "Order Blinds Online",
-          "url": "/alta-window-fashions/#order-online"
+          "label": "All Window Treatments",
+          "url": "/window-treatments/"
         },
         {
           "label": "Motorization",

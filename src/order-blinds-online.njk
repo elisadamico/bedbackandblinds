@@ -1,0 +1,57 @@
+---
+layout: base.njk
+title: Order Custom Blinds and Shades Online
+permalink: /order-blinds-online/
+description: Order made-to-measure Alta and Graber blinds and shades online from Bed Back & Blinds in Dubuque, Iowa. Enter your sizes for an instant price.
+categories:
+  - id: wood
+    name: Wood and Faux Wood Blinds
+    blurb: Classic slatted blinds in real wood, faux wood, and composite. Faux wood holds up well in kitchens and bathrooms.
+    slugs: [alta-wood-blinds, alta-faux-wood-blinds, graber-wood-blinds, graber-faux-wood-blinds, graber-composite-blinds]
+  - id: aluminum
+    name: Aluminum and Vinyl Blinds
+    blurb: Slim, light, and budget friendly.
+    slugs: [alta-aluminum-blinds, graber-aluminum-blinds, graber-vinyl-blinds]
+  - id: vertical
+    name: Vertical Blinds and Sliding Panels
+    blurb: For patio doors and wide windows.
+    slugs: [alta-vertical-blinds, graber-vertical-blinds, graber-sliding-panels]
+  - id: cellular
+    name: Cellular and Pleated Shades
+    blurb: Honeycomb shades trap air for insulation, in light filtering and blackout fabrics.
+    slugs: [alta-honeycomb-shades, graber-cellular-shades, graber-pleated-shades]
+  - id: roller
+    name: Roller and Solar Shades
+    blurb: Clean and simple. Solar shades cut glare and keep your view.
+    slugs: [alta-roller-shades, graber-roller-shades, graber-solar-shades]
+  - id: layered
+    name: Layered and Banded Shades
+    blurb: Alternating sheer and solid stripes that slide past each other to adjust the light.
+    slugs: [alta-banded-shades, graber-layered-shades]
+  - id: natural
+    name: Natural Woven Shades
+    blurb: Bamboo, grasses, and reeds for warm texture.
+    slugs: [alta-natural-woven-shades, graber-natural-shades]
+  - id: roman
+    name: Roman and Soft Fabric Shades
+    blurb: Soft fabric folds for a tailored look.
+    slugs: [alta-softstyle-shades, graber-classic-roman-shades, graber-tailored-roman-shades]
+  - id: sheer
+    name: Sheer Shades
+    blurb: Soft fabric vanes between sheer layers that tilt to filter light.
+    slugs: [alta-sheer-shadings, graber-sheer-shades]
+---
+<section class="section">
+<div class="container">
+<div class="section-head"><h1>Order Custom Blinds and Shades Online</h1>
+<p>Alta and Graber blinds and shades, made to your measurements. Pick a style, enter your sizes, and see your price right away. Each order page has a step-by-step measuring guide. Online orders are final sale.</p>
+<p><a href="{{ site.consultation_form }}">Prefer we measure and install? Book a free in-home consultation.</a></p></div>
+<nav class="chip-list" aria-label="Categories">{% for c in categories %}<a class="chip" href="#{{ c.id }}">{{ c.name }}</a>{% endfor %}</nav>
+</div>
+</section>
+{% for c in categories %}
+<section class="section{% if loop.index is odd %} section-soft{% endif %}" id="{{ c.id }}"><div class="container">
+<div class="section-head"><h2>{{ c.name }}</h2><p>{{ c.blurb }}</p></div>
+<div class="product-grid">{% for slug in c.slugs %}{% if slug.startsWith("alta-") %}{% set brand = alta %}{% set cfg = shop.alta %}{% else %}{% set brand = graber %}{% set cfg = shop.graber %}{% endif %}{% if cfg.online %}{% for ap in brand.products %}{% if ap.slug == slug %}<article class="product-card"><a class="product-thumb" href="{{ cfg.base }}{{ ap.slug }}/"><img src="{{ ap.image }}" alt="{{ cfg.brand or 'Alta' }} {{ ap.name }}" loading="lazy"></a><div class="product-body"><p class="product-brand">{{ cfg.brand or "Alta" }} · Made to measure</p><h3><a href="{{ cfg.base }}{{ ap.slug }}/">{{ ap.name }}</a></h3><p class="product-price"><span class="from">From</span> {{ ap | altaFrom(brand, cfg) | money }}</p><div class="card-cart"><a class="btn" href="{{ cfg.base }}{{ ap.slug }}/">Price my windows</a></div></div></article>{% endif %}{% endfor %}{% endif %}{% endfor %}</div>
+</div></section>
+{% endfor %}

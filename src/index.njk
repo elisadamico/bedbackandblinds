@@ -5,7 +5,7 @@ featured: [sealy-golden-elegance-featherton-hybrid, tempur-adapt-medium, tempur-
 {% include "promo-banner.njk" %}
 {% if shop.alta.online and shop.checkout_url %}
 <section class="promo-banner" aria-label="Blinds and shades online"><div class="container">
-  <a class="promo-inner" href="/alta-window-fashions/#order-online">
+  <a class="promo-inner" href="/order-blinds-online/">
     <img src="/assets/img/windows/alta-honeycomb-shades-1.jpg" alt="" width="160" height="107">
     <span class="promo-text"><b>New: order custom blinds and shades online</b>
       <span>Enter your window size and see your price. Measure with our step-by-step guide.</span></span>
@@ -93,7 +93,7 @@ featured: [sealy-golden-elegance-featherton-hybrid, tempur-adapt-medium, tempur-
     <div class="product-grid">
       {% for slug in ["alta-honeycomb-shades", "alta-faux-wood-blinds", "alta-roller-shades", "alta-natural-woven-shades"] %}{% for ap in alta.products %}{% if ap.slug == slug %}<article class="product-card"><a class="product-thumb" href="{{ shop.alta.base }}{{ ap.slug }}/"><img src="{{ ap.image }}" alt="Alta {{ ap.name }}" loading="lazy"></a><div class="product-body"><p class="product-brand">Alta · Made to measure</p><h3><a href="{{ shop.alta.base }}{{ ap.slug }}/">{{ ap.name }}</a></h3><p class="product-price"><span class="from">From</span> {{ ap | altaFrom(alta, shop.alta) | money }}</p><div class="card-cart"><a class="btn" href="{{ shop.alta.base }}{{ ap.slug }}/">Price my windows</a></div></div></article>{% endif %}{% endfor %}{% endfor %}
     </div>
-    <p class="center" style="margin-top:2rem"><a class="btn" href="/alta-window-fashions/#order-online">See all {{ alta.products.length }} types</a></p>
+    <p class="center" style="margin-top:2rem"><a class="btn" href="/order-blinds-online/">See all {{ alta.products.length + graber.products.length }} types</a></p>
   </div>
 </section>
 {% endif %}

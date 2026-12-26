@@ -5,9 +5,9 @@ description: Custom blinds, shades, draperies, and shutters for homes and busine
 ---
 {% if shop.alta.online and shop.checkout_url %}
 <section class="promo-banner" aria-label="Order Alta blinds and shades online"><div class="container">
-  <a class="promo-inner" href="/alta-window-fashions/#order-online">
+  <a class="promo-inner" href="/order-blinds-online/">
     <img src="/assets/img/windows/alta-honeycomb-shades-1.jpg" alt="" width="160" height="107">
-    <span class="promo-text"><b>New: order custom Alta blinds and shades online</b>
+    <span class="promo-text"><b>New: order custom blinds and shades online</b>
       <span>Enter your window size, pick a style and color, and see your price right away. Measure with our step-by-step guide, since online orders are final sale.</span></span>
     <span class="btn">Price my windows</span>
   </a>
@@ -30,7 +30,7 @@ With our motorization options, we offer state of the art technology such as sola
 From our experienced decorator to our professional installation service, we are sure that you will be pleased with our services. Schedule a complimentary consultation with an experienced decorator below or call {{ site.consult_contact }} at <a href="tel:+15632131141">{{ site.consult_phone }}</a> for more information.
 
 <p class="btn-row"><a class="btn" href="{{ site.consultation_form }}">Schedule a Complimentary Consultation</a></p>
-{% if shop.alta.online and shop.checkout_url %}<p class="note-box">Know your window sizes? <a href="/alta-window-fashions/#order-online">Order custom Alta blinds and shades online</a>.</p>{% endif %}
+{% if shop.alta.online and shop.checkout_url %}<p class="note-box">Know your window sizes? <a href="/order-blinds-online/">Order custom Alta and Graber blinds and shades online</a>.</p>{% endif %}
 
 </div>
 <div>
