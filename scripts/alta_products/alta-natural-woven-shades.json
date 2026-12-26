@@ -25,7 +25,8 @@
      "Black",
      "Sable",
      "Tranquil"
-    ]
+    ],
+    "max_sqft": 43
    },
    {
     "id": "BAR",
@@ -37,7 +38,8 @@
      "Caramel",
      "Sepia",
      "White"
-    ]
+    ],
+    "max_sqft": 54
    },
    {
     "id": "KAN",
@@ -47,7 +49,8 @@
     "colors": [
      "Eggshell",
      "Greywood"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "NPT",
@@ -58,7 +61,8 @@
      "Black",
      "Sand",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "BER",
@@ -69,7 +73,8 @@
      "Caramel",
      "Ivory",
      "Quarry"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "BIM",
@@ -79,7 +84,8 @@
     "colors": [
      "Walnut",
      "White"
-    ]
+    ],
+    "max_sqft": 58
    },
    {
     "id": "LCC",
@@ -90,7 +96,8 @@
      "Sienna",
      "Stone",
      "Willow"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "LCC-2204",
@@ -99,7 +106,8 @@
     "grid": "ANW-C-43",
     "colors": [
      "Coal"
-    ]
+    ],
+    "max_sqft": 43
    },
    {
     "id": "NAG",
@@ -109,7 +117,8 @@
     "colors": [
      "Harvest",
      "Natural"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "VRA",
@@ -118,7 +127,8 @@
     "grid": "ANW-C-37",
     "colors": [
      "Earth"
-    ]
+    ],
+    "max_sqft": 37
    },
    {
     "id": "BAN",
@@ -128,7 +138,8 @@
     "colors": [
      "Cool Gray",
      "Ivory"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "BOR",
@@ -138,7 +149,8 @@
     "colors": [
      "Caramel",
      "Ivory"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "KYO",
@@ -148,7 +160,8 @@
     "colors": [
      "Sand",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "MTO",
@@ -160,7 +173,8 @@
      "Pebble",
      "Sage",
      "Sandstone"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "NAV",
@@ -172,7 +186,8 @@
      "Shadow",
      "White",
      "Willow"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "POR",
@@ -181,7 +196,8 @@
     "grid": "ANW-D-72",
     "colors": [
      "Portsmouth Cove"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "SER",
@@ -190,10 +206,11 @@
     "grid": "ANW-D-72",
     "colors": [
      "Light Gray",
-     "Ombré Gray",
+     "Ombr\u00e9 Gray",
      "Sunrise",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "SUM",
@@ -205,7 +222,8 @@
      "Surprise",
      "Twilight",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "CBR",
@@ -218,7 +236,8 @@
      "Pebble",
      "Sepia",
      "Willow"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "MAN",
@@ -228,7 +247,8 @@
     "colors": [
      "Crystal",
      "Sand"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "TAN",
@@ -239,7 +259,8 @@
      "Smoke",
      "Stone",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "ABE",
@@ -250,7 +271,8 @@
      "Marble",
      "Sandstone",
      "White Sage"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "BLZ",
@@ -263,7 +285,8 @@
      "Mocha",
      "Stone",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "CNO",
@@ -272,7 +295,8 @@
     "grid": "ANW-F-72",
     "colors": [
      "Cream"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "CRE",
@@ -284,7 +308,8 @@
      "Pebble",
      "Sand",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "MALI",
@@ -296,7 +321,8 @@
      "Oyster",
      "River Rock",
      "Tan"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "NAS",
@@ -307,7 +333,8 @@
      "Shale",
      "Thatch",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "RIO",
@@ -318,7 +345,8 @@
      "Gray",
      "Sand",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "TAH",
@@ -329,7 +357,8 @@
      "Natural",
      "Pebble",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "TOR",
@@ -340,7 +369,8 @@
      "Clay",
      "Natural",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "KOM",
@@ -351,7 +381,8 @@
      "Natural",
      "Onyx",
      "Silverstone"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "MAR",
@@ -361,7 +392,8 @@
     "colors": [
      "Shadow",
      "White"
-    ]
+    ],
+    "max_sqft": 72
    },
    {
     "id": "RIV",
@@ -372,7 +404,8 @@
      "Mushroom",
      "Platinum",
      "Shadow"
-    ]
+    ],
+    "max_sqft": 72
    }
   ],
   "options": [

@@ -30,6 +30,7 @@
     if (!(w8 % 1 === 0 && h8 % 1 === 0) || (mount !== "inside" && mount !== "outside")) return null;
     if (w8 < p.min_w * 8 || h8 < p.min_h * 8) return null;
     var g = alta.grids[m.grid], W = w8 / 8, H = h8 / 8, wi = -1, hi = -1, i;
+    if (m.max_sqft && W * H > m.max_sqft * 144) return null;   // largest shade Alta makes in this weave (square feet)
     for (i = 0; i < g.w.length; i++) if (g.w[i] >= W) { wi = i; break; }
     for (i = 0; i < g.h.length; i++) if (g.h[i] >= H) { hi = i; break; }
     if (wi < 0 || hi < 0 || g.p[hi][wi] == null) return null;   // larger than Alta makes it

@@ -15,8 +15,8 @@ Size limits the price engine can't check on its own are built into each fabric's
   so seamable fabrics get the 108/120 columns at +15% and the rest stop at 96".
 - Each color has a largest area (spec guide, continuous loop, no liner), and any single shade over
   72 sq ft has to be split into a 2-on-1 headrail, which we don't sell online. A cell is left out
-  (null) when even the smallest size it covers is over that area. Sizes near the line still need
-  a check when we call to confirm measurements.
+  (null) when even the smallest size it covers is over that area. Sizes near the line are caught
+  by max_sqft, which alta-price.js checks exactly.
 """
 import json, os, re, subprocess, sys
 import pdfplumber
@@ -155,7 +155,7 @@ for (fc, coll), ccs in sorted(by_coll.items(), key=lambda x: x[0][1]):
         part.sort(key=cname)
         mid, label = (fc, coll) if n == 0 else (f"{fc}-{part[0]}", f"{coll} {cname(part[0])}")
         materials.append({"id": mid, "label": label, "group": f"Price group {pg}", "grid": gcode,
-                          "colors": [cname(cc) for cc in part]})
+                          "colors": [cname(cc) for cc in part], "max_sqft": limit})
 materials.sort(key=lambda m: (m["group"], m["label"]))
 
 liner_rules = lambda prices: [[w, 144, v] for w, v in zip(lw, prices)]
