@@ -2015,6 +2015,7 @@
   collection: "Mattresses"
   type: mattress
   boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
+  ship_free: true   # Malouf drop-ships it free to the lower 48 (turned on 2026-12-26; Malouf bills freight at actual cost)
   feel: "Medium Firm"
   price: 1299.99
   price_label: "Queen mattress"
@@ -2036,6 +2037,7 @@
   collection: "Mattresses"
   type: mattress
   boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
+  ship_free: true   # Malouf drop-ships it free to the lower 48 (turned on 2026-12-26; Malouf bills freight at actual cost)
   feel: "Medium"
   price: 1579.99
   price_label: "Queen mattress"
@@ -2058,6 +2060,7 @@
   collection: "Mattresses"
   type: mattress
   boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
+  ship_free: true   # Malouf drop-ships it free to the lower 48 (turned on 2026-12-26; Malouf bills freight at actual cost)
   feel: "Medium"
   price: 1699.99
   price_label: "Queen mattress"
@@ -2080,6 +2083,7 @@
   collection: "Mattresses"
   type: mattress
   boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
+  ship_free: true   # Malouf drop-ships it free to the lower 48 (turned on 2026-12-26; Malouf bills freight at actual cost)
   feel: "Medium Plush"
   price: 1929.99
   price_label: "Queen mattress"
@@ -2102,6 +2106,7 @@
   collection: "Mattresses"
   type: mattress
   boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
+  ship_free: true   # Malouf drop-ships it free to the lower 48 (turned on 2026-12-26; Malouf bills freight at actual cost)
   feel: "Firm"
   price: 2189.99
   price_label: "Queen mattress"
@@ -2124,6 +2129,7 @@
   collection: "Mattresses"
   type: mattress
   boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
+  ship_free: true   # Malouf drop-ships it free to the lower 48 (turned on 2026-12-26; Malouf bills freight at actual cost)
   feel: "Medium Plush"
   price: 2629.99
   price_label: "Queen mattress"
@@ -2146,6 +2152,7 @@
   collection: "Mattresses"
   type: mattress
   boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
+  ship_free: true   # Malouf drop-ships it free to the lower 48 (turned on 2026-12-26; Malouf bills freight at actual cost)
   feel: "Ultra Plush"
   price: 2899.99
   price_label: "Queen mattress"
@@ -2168,6 +2175,7 @@
   collection: "Mattresses"
   type: mattress
   boxed: true   # Malouf mattresses come compressed in a box (Bed in a Box)
+  ship_free: true   # Malouf drop-ships it free to the lower 48 (turned on 2026-12-26; Malouf bills freight at actual cost)
   feel: "Medium"
   price: 2719.99
   price_label: "Queen mattress"
