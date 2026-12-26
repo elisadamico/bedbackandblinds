@@ -74,6 +74,8 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     metadata: { method, zip: method === "delivery" ? zip : "", agreed_to_policy: `${SITE}/order-policy/ (${today})` },
   };
 
+  if (method === "delivery" && blinds > 0 && items.every(({ id }) => String(id).startsWith("a:")))
+    throw new Error("Blinds and shades can be picked up or shipped from Alta. Local delivery is for furniture and mattresses.");
   if (method === "delivery") {
     const miles = catalog.zips[zip];
     const zone = miles != null && catalog.delivery.find((d) => miles <= d.max_miles);

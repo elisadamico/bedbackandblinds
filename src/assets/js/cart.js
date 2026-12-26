@@ -112,7 +112,7 @@
   var error = page.querySelector("[data-pay-error]");
   var catalog, orderTotal = 0;
 
-  var shipOption = page.querySelector("[data-ship-option]");
+  var shipOption = page.querySelector("[data-ship-option]"), deliveryOption = page.querySelector("[data-delivery-option]");
   function method() { var r = page.querySelector("[name=method]:checked"); return r ? r.value : "pickup"; }
   // UPS shipping goes to the lower 48 states only (no Alaska, Hawaii, territories, or military ZIPs).
   function lower48(zip) {
@@ -169,6 +169,11 @@
     // Alta shipping: ship_first for the first blind, then ship_each for each one after.
     var altaShip = catalog.alta && blinds ? catalog.alta.ship_first + (blinds - 1) * catalog.alta.ship_each : 0;
     shipOption.hidden = !canShip;
+    // An order of only blinds is picked up or shipped from Alta. Local delivery is for furniture and
+    // mattresses, and blinds ride along with those at no extra charge.
+    var onlyBlinds = cart.length > 0 && blinds > 0 && cart.every(function (i) { return itemOf(i.id).alta; });
+    deliveryOption.hidden = onlyBlinds;
+    if (onlyBlinds && method() === "delivery") page.querySelector("[name=method][value=pickup]").checked = true;
     // Assembly is offered for furniture, mattresses, bases, and frames (not bedding that ships by UPS, or blinds).
     var canAssemble = cart.some(function (i) { var it = itemOf(i.id); return i.id.slice(0, 2) === "f:" || (i.id.slice(0, 2) === "p:" && it.ship !== "parcel"); });
     assemblyRow.hidden = !canAssemble;
