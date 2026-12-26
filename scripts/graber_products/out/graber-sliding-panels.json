@@ -8,11 +8,11 @@
    "/assets/img/windows/graber-sliding-panels-1.jpg",
    "/assets/img/windows/graber-sliding-panels-2.jpg"
   ],
-  "blurb": "Flat fabric or woven panels that glide on a slim track, for sliding doors, wide windows, and room dividers. Choose from roller, solar, and Roman fabrics or natural weaves. A clear wand slides the panels open to one side or from the center. Panels wider than 192 inches come with the headrail in sections that join at installation.",
+  "blurb": "Flat fabric or woven panels that glide on a slim track, for sliding doors, wide windows, and room dividers. Choose from roller, solar, and Roman fabrics or natural weaves. A clear wand slides the panels open to one side or from the center.",
   "material_label": "Fabric or weave",
   "min_w": 18,
   "min_h": 20,
-  "max_w": 332,
+  "max_w": 192,
   "max_h": 108,
   "depth": "at least 1 inch for a 2- or 3-track headrail, or 1¾ inches for 4 or 5 tracks. For the headrail to sit flush with the frame: 1 11/16 inches (2 tracks), 2⅛ inches (3 tracks), 2¾ inches (4 tracks), or 3½ inches (5 tracks).",
   "height_rule": "shortest",
@@ -43,7 +43,7 @@
      "Smokey": "/assets/img/graber/sliding-panels/essential-smokey.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -73,7 +73,7 @@
      "Once": "/assets/img/graber/sliding-panels/standard-weave-3-once.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -103,7 +103,7 @@
      "Once": "/assets/img/graber/sliding-panels/standard-weave-5-once.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -138,7 +138,7 @@
      "Macedonia": "/assets/img/graber/sliding-panels/vanguard-3-macedonia.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -173,7 +173,7 @@
      "Macedonia": "/assets/img/graber/sliding-panels/vanguard-5-macedonia.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -193,7 +193,7 @@
      "Coast": "/assets/img/graber/sliding-panels/grasses-coast.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -219,7 +219,7 @@
      "Tassel": "/assets/img/graber/sliding-panels/harmony-tassel.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -249,7 +249,7 @@
      "Turmoil": "/assets/img/graber/sliding-panels/maritime-lf-turmoil.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -277,7 +277,7 @@
      "Tuscon": "/assets/img/graber/sliding-panels/sheffield-tuscon.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -316,7 +316,7 @@
      "Stately": "/assets/img/graber/sliding-panels/plexus-3-stately.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -355,7 +355,7 @@
      "Stately": "/assets/img/graber/sliding-panels/plexus-5-stately.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -385,7 +385,7 @@
      "Once": "/assets/img/graber/sliding-panels/standard-weave-1-once.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -415,7 +415,7 @@
      "Once": "/assets/img/graber/sliding-panels/standard-weave-10-once.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -450,7 +450,7 @@
      "Macedonia": "/assets/img/graber/sliding-panels/vanguard-1-macedonia.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -468,7 +468,7 @@
      "Pristine": "/assets/img/graber/sliding-panels/cristale-pristine.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -494,7 +494,7 @@
      "Tidal Wave": "/assets/img/graber/sliding-panels/tenor-tidal-wave.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -516,7 +516,7 @@
      "Pristine": "/assets/img/graber/sliding-panels/aberdeen-lf-pristine.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -538,7 +538,7 @@
      "Monarch": "/assets/img/graber/sliding-panels/arboretum-lf-monarch.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -562,7 +562,7 @@
      "Shadow Mist": "/assets/img/graber/sliding-panels/canyon-ridge-lf-shadow-mist.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -582,7 +582,7 @@
      "Vapor": "/assets/img/graber/sliding-panels/sahara-ridge-vapor.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -602,7 +602,7 @@
      "Pale Rhino": "/assets/img/graber/sliding-panels/terrain-pale-rhino.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -618,7 +618,7 @@
     ],
     "swatches": {},
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -640,7 +640,7 @@
      "Skyline": "/assets/img/graber/sliding-panels/chronicles-skyline.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -664,7 +664,7 @@
      "Tonal Taupe": "/assets/img/graber/sliding-panels/ellington-1-tonal-taupe.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -688,7 +688,7 @@
      "Tonal Taupe": "/assets/img/graber/sliding-panels/ellington-3-tonal-taupe.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -712,7 +712,7 @@
      "Tonal Taupe": "/assets/img/graber/sliding-panels/ellington-5-tonal-taupe.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -736,7 +736,7 @@
      "Rust": "/assets/img/graber/sliding-panels/monticello-rust.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -758,7 +758,7 @@
      "Steel Harbor": "/assets/img/graber/sliding-panels/scenic-view-steel-harbor.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -782,7 +782,7 @@
      "Greige": "/assets/img/graber/sliding-panels/crossweave-greige.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -806,7 +806,7 @@
      "Stone": "/assets/img/graber/sliding-panels/desert-stone.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -824,7 +824,7 @@
      "White": "/assets/img/graber/sliding-panels/versailles-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -846,7 +846,7 @@
      "Monarch": "/assets/img/graber/sliding-panels/arboretum-bo-monarch.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -870,7 +870,7 @@
      "Shadow Mist": "/assets/img/graber/sliding-panels/canyon-ridge-bo-shadow-mist.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -892,7 +892,7 @@
      "Evocative White": "/assets/img/graber/sliding-panels/delphine-lf-evocative-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -920,7 +920,7 @@
      "Open Seas": "/assets/img/graber/sliding-panels/mayfair-open-seas.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -944,7 +944,7 @@
      "Magnetic": "/assets/img/graber/sliding-panels/regent-magnetic.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -968,7 +968,7 @@
      "Westminster": "/assets/img/graber/sliding-panels/whitehall-westminster.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -993,7 +993,7 @@
      "Midas": "/assets/img/graber/sliding-panels/bradley-midas.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1015,7 +1015,7 @@
      "Couture": "/assets/img/graber/sliding-panels/complex-couture.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1037,7 +1037,7 @@
      "Genesis": "/assets/img/graber/sliding-panels/exposition-genesis.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1061,7 +1061,7 @@
      "Mystery": "/assets/img/graber/sliding-panels/guildhall-mystery.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1087,7 +1087,7 @@
      "Panoramic": "/assets/img/graber/sliding-panels/merit-panoramic.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1108,7 +1108,7 @@
      "Spice": "/assets/img/graber/sliding-panels/nantucket-spice.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1147,7 +1147,7 @@
      "Stately": "/assets/img/graber/sliding-panels/plexus-1-stately.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1171,7 +1171,7 @@
      "Gray Alloy": "/assets/img/graber/sliding-panels/quintessence-gray-alloy.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1197,7 +1197,7 @@
      "Rivermist": "/assets/img/graber/sliding-panels/unison-rivermist.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1213,7 +1213,7 @@
     ],
     "swatches": {},
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1228,7 +1228,7 @@
     ],
     "swatches": {},
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1256,7 +1256,7 @@
      "White": "/assets/img/graber/sliding-panels/suburban-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1280,7 +1280,7 @@
      "Seaside": "/assets/img/graber/sliding-panels/barathea-seaside.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1302,7 +1302,7 @@
      "Elusive Ecru": "/assets/img/graber/sliding-panels/bravado-lf-elusive-ecru.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1324,7 +1324,7 @@
      "Shell": "/assets/img/graber/sliding-panels/cloud-frost-shell.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1348,7 +1348,7 @@
      "Sea Salt": "/assets/img/graber/sliding-panels/conservancy-bo-sea-salt.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1372,7 +1372,7 @@
      "Sea Salt": "/assets/img/graber/sliding-panels/conservancy-lf-sea-salt.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1394,7 +1394,7 @@
      "Spice Cake": "/assets/img/graber/sliding-panels/debonair-spice-cake.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1416,7 +1416,7 @@
      "Evocative White": "/assets/img/graber/sliding-panels/delphine-bo-evocative-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1440,7 +1440,7 @@
      "Stallion": "/assets/img/graber/sliding-panels/flock-lf-stallion.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1462,7 +1462,7 @@
      "Navy Mosaic": "/assets/img/graber/sliding-panels/inkblot-navy-mosaic.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1486,7 +1486,7 @@
      "Timeless White": "/assets/img/graber/sliding-panels/masonry-timeless-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1512,7 +1512,7 @@
      "Savvy Gray": "/assets/img/graber/sliding-panels/manifest-lf-savvy-gray.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1542,7 +1542,7 @@
      "Turmoil": "/assets/img/graber/sliding-panels/maritime-bo-turmoil.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1564,7 +1564,7 @@
      "Pale Adobe": "/assets/img/graber/sliding-panels/paving-stone-pale-adobe.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1590,7 +1590,7 @@
      "Wolen Mittens": "/assets/img/graber/sliding-panels/providence-bo-wolen-mittens.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1616,7 +1616,7 @@
      "Wolen Mittens": "/assets/img/graber/sliding-panels/providence-lf-wolen-mittens.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1642,7 +1642,7 @@
      "Wild Rabbit": "/assets/img/graber/sliding-panels/riverbend-wild-rabbit.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1664,7 +1664,7 @@
      "Sun-Kissed Olive": "/assets/img/graber/sliding-panels/spring-bloom-sun-kissed-olive.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1688,7 +1688,7 @@
      "Woven Canvas": "/assets/img/graber/sliding-panels/tattered-husk-lf-woven-canvas.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1704,7 +1704,7 @@
     ],
     "swatches": {},
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1730,7 +1730,7 @@
      "Meringue": "/assets/img/graber/sliding-panels/vancouver-meringue.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1756,7 +1756,7 @@
      "Shoreline Sand": "/assets/img/graber/sliding-panels/enviroinfusion-shoreline-sand.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1784,7 +1784,7 @@
      "Frosty White": "/assets/img/graber/sliding-panels/harmonics-frosty-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1808,7 +1808,7 @@
      "Misty Marsh": "/assets/img/graber/sliding-panels/porter-misty-marsh.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1830,7 +1830,7 @@
      "Pristine": "/assets/img/graber/sliding-panels/aberdeen-bo-pristine.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1856,7 +1856,7 @@
      "White Whimsy": "/assets/img/graber/sliding-panels/destin-bo-white-whimsy.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1876,7 +1876,7 @@
      "Poised Pewter": "/assets/img/graber/sliding-panels/emerson-poised-pewter.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1900,7 +1900,7 @@
      "Stallion": "/assets/img/graber/sliding-panels/flock-bo-stallion.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1926,7 +1926,7 @@
      "Savvy Gray": "/assets/img/graber/sliding-panels/manifest-bo-savvy-gray.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1950,7 +1950,7 @@
      "Woven Canvas": "/assets/img/graber/sliding-panels/tattered-husk-bo-woven-canvas.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -1976,7 +1976,7 @@
      "Sugar Quartz": "/assets/img/graber/sliding-panels/whittaker-bo-sugar-quartz.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2000,7 +2000,7 @@
      "Taupe Secret": "/assets/img/graber/sliding-panels/earth-synergy-taupe-secret.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2020,7 +2020,7 @@
      "Mint Condition": "/assets/img/graber/sliding-panels/ecoencore-mint-condition.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2045,7 +2045,7 @@
      "Succulent": "/assets/img/graber/sliding-panels/livewell-succulent.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2067,7 +2067,7 @@
      "Riverbed Brown": "/assets/img/graber/sliding-panels/pannier-riverbed-brown.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2087,7 +2087,7 @@
      "Gray Perfection": "/assets/img/graber/sliding-panels/planetsafe-gray-perfection.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2115,7 +2115,7 @@
      "Dove": "/assets/img/graber/sliding-panels/revelry-dove.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2133,7 +2133,7 @@
      "Rustic Weave": "/assets/img/graber/sliding-panels/bellamy-rustic-weave.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2153,7 +2153,7 @@
      "Natural": "/assets/img/graber/sliding-panels/lipo-natural.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2169,7 +2169,7 @@
      "Haze": "/assets/img/graber/sliding-panels/serenity-haze.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2191,7 +2191,7 @@
      "Jet Black": "/assets/img/graber/sliding-panels/kelton-jet-black.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2209,7 +2209,7 @@
      "Weathered Beige": "/assets/img/graber/sliding-panels/brooklyn-weathered-beige.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2229,7 +2229,7 @@
      "Sweet Cream": "/assets/img/graber/sliding-panels/denver-sweet-cream.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2245,7 +2245,7 @@
      "Umber": "/assets/img/graber/sliding-panels/inan-umber.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2265,7 +2265,7 @@
      "Fossil Gray": "/assets/img/graber/sliding-panels/reminisce-fossil-gray.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2281,7 +2281,7 @@
      "Taupe": "/assets/img/graber/sliding-panels/toushan-ii-taupe.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2303,7 +2303,7 @@
      "Belgium": "/assets/img/graber/sliding-panels/moniz-belgium.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2321,7 +2321,7 @@
      "Fawn": "/assets/img/graber/sliding-panels/sarto-fawn.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2343,7 +2343,7 @@
      "Faded Star White": "/assets/img/graber/sliding-panels/stateside-faded-star-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2363,7 +2363,7 @@
      "Tidepool": "/assets/img/graber/sliding-panels/beachfront-tidepool.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2383,7 +2383,7 @@
      "Saddlery": "/assets/img/graber/sliding-panels/boardwalk-saddlery.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2405,7 +2405,7 @@
      "Fairweather Blue": "/assets/img/graber/sliding-panels/cameron-fairweather-blue.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2423,7 +2423,7 @@
      "Silver Mist": "/assets/img/graber/sliding-panels/hadley-silver-mist.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2443,7 +2443,7 @@
      "Stardust": "/assets/img/graber/sliding-panels/merino-stardust.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2463,7 +2463,7 @@
      "Terrain": "/assets/img/graber/sliding-panels/saterra-terrain.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2483,7 +2483,7 @@
      "Vanilla Cream": "/assets/img/graber/sliding-panels/selene-vanilla-cream.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2501,7 +2501,7 @@
      "Camel": "/assets/img/graber/sliding-panels/terrestrial-camel.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2521,7 +2521,7 @@
      "Warm Wicker": "/assets/img/graber/sliding-panels/verity-warm-wicker.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2543,7 +2543,7 @@
      "Light Fossil Gray": "/assets/img/graber/sliding-panels/wild-haven-light-fossil-gray.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2561,7 +2561,7 @@
      "Stardust": "/assets/img/graber/sliding-panels/zishan-stardust.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2583,7 +2583,7 @@
      "Ebony": "/assets/img/graber/sliding-panels/oxford-ebony.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2601,7 +2601,7 @@
      "Otter": "/assets/img/graber/sliding-panels/paralian-otter.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2619,7 +2619,7 @@
      "Sunbleached Sand": "/assets/img/graber/sliding-panels/purcell-sunbleached-sand.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2637,7 +2637,7 @@
      "Toasted Tan": "/assets/img/graber/sliding-panels/rowen-toasted-tan.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2659,7 +2659,7 @@
      "Faded Star White": "/assets/img/graber/sliding-panels/seasons-faded-star-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2675,7 +2675,7 @@
      "Warm Wicker": "/assets/img/graber/sliding-panels/tatum-warm-wicker.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2695,7 +2695,7 @@
      "Marshmallow": "/assets/img/graber/sliding-panels/ventura-marshmallow.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2711,7 +2711,7 @@
      "Sand Dune": "/assets/img/graber/sliding-panels/bayport-sand-dune.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2727,7 +2727,7 @@
      "Sand Wood": "/assets/img/graber/sliding-panels/berwick-sand-wood.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2743,7 +2743,7 @@
      "Natural Sparkle": "/assets/img/graber/sliding-panels/cherish-natural-sparkle.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2765,7 +2765,7 @@
      "Dusky Lilac": "/assets/img/graber/sliding-panels/interlude-dusky-lilac.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    },
@@ -2781,7 +2781,7 @@
      "Natural White": "/assets/img/graber/sliding-panels/olympia-natural-white.jpg"
     },
     "min_w": 18,
-    "max_w": 332,
+    "max_w": 192,
     "min_h": 20,
     "max_h": 108
    }
@@ -2879,21 +2879,21 @@
      },
      {
       "v": "s6",
-      "label": "Split (opens from the center), 6 panels, 36\" to 272 3/8\" wide",
+      "label": "Split (opens from the center), 6 panels, 36\" to 192\" wide",
       "name": "Split stack, 6 panels on 4 tracks",
       "add": 0,
       "limit": {
-       "w": 272.375
+       "w": 192
       },
       "min_w": 36
      },
      {
       "v": "s8",
-      "label": "Split (opens from the center), 8 panels, 36\" to 332\" wide",
+      "label": "Split (opens from the center), 8 panels, 36\" to 192\" wide",
       "name": "Split stack, 8 panels on 5 tracks",
       "add": 0,
       "limit": {
-       "w": 332
+       "w": 192
       },
       "min_w": 36
      }

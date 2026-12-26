@@ -26526,11 +26526,11 @@
     "/assets/img/windows/graber-sliding-panels-1.jpg",
     "/assets/img/windows/graber-sliding-panels-2.jpg"
    ],
-   "blurb": "Flat fabric or woven panels that glide on a slim track, for sliding doors, wide windows, and room dividers. Choose from roller, solar, and Roman fabrics or natural weaves. A clear wand slides the panels open to one side or from the center. Panels wider than 192 inches come with the headrail in sections that join at installation.",
+   "blurb": "Flat fabric or woven panels that glide on a slim track, for sliding doors, wide windows, and room dividers. Choose from roller, solar, and Roman fabrics or natural weaves. A clear wand slides the panels open to one side or from the center.",
    "material_label": "Fabric or weave",
    "min_w": 18,
    "min_h": 20,
-   "max_w": 332,
+   "max_w": 192,
    "max_h": 108,
    "depth": "at least 1 inch for a 2- or 3-track headrail, or 1¾ inches for 4 or 5 tracks. For the headrail to sit flush with the frame: 1 11/16 inches (2 tracks), 2⅛ inches (3 tracks), 2¾ inches (4 tracks), or 3½ inches (5 tracks).",
    "height_rule": "shortest",
@@ -26561,7 +26561,7 @@
       "Smokey": "/assets/img/graber/sliding-panels/essential-smokey.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26591,7 +26591,7 @@
       "Once": "/assets/img/graber/sliding-panels/standard-weave-3-once.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26621,7 +26621,7 @@
       "Once": "/assets/img/graber/sliding-panels/standard-weave-5-once.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26656,7 +26656,7 @@
       "Macedonia": "/assets/img/graber/sliding-panels/vanguard-3-macedonia.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26691,7 +26691,7 @@
       "Macedonia": "/assets/img/graber/sliding-panels/vanguard-5-macedonia.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26711,7 +26711,7 @@
       "Coast": "/assets/img/graber/sliding-panels/grasses-coast.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26737,7 +26737,7 @@
       "Tassel": "/assets/img/graber/sliding-panels/harmony-tassel.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26767,7 +26767,7 @@
       "Turmoil": "/assets/img/graber/sliding-panels/maritime-lf-turmoil.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26795,7 +26795,7 @@
       "Tuscon": "/assets/img/graber/sliding-panels/sheffield-tuscon.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26834,7 +26834,7 @@
       "Stately": "/assets/img/graber/sliding-panels/plexus-3-stately.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26873,7 +26873,7 @@
       "Stately": "/assets/img/graber/sliding-panels/plexus-5-stately.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26903,7 +26903,7 @@
       "Once": "/assets/img/graber/sliding-panels/standard-weave-1-once.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26933,7 +26933,7 @@
       "Once": "/assets/img/graber/sliding-panels/standard-weave-10-once.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26968,7 +26968,7 @@
       "Macedonia": "/assets/img/graber/sliding-panels/vanguard-1-macedonia.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -26986,7 +26986,7 @@
       "Pristine": "/assets/img/graber/sliding-panels/cristale-pristine.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27012,7 +27012,7 @@
       "Tidal Wave": "/assets/img/graber/sliding-panels/tenor-tidal-wave.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27034,7 +27034,7 @@
       "Pristine": "/assets/img/graber/sliding-panels/aberdeen-lf-pristine.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27056,7 +27056,7 @@
       "Monarch": "/assets/img/graber/sliding-panels/arboretum-lf-monarch.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27080,7 +27080,7 @@
       "Shadow Mist": "/assets/img/graber/sliding-panels/canyon-ridge-lf-shadow-mist.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27100,7 +27100,7 @@
       "Vapor": "/assets/img/graber/sliding-panels/sahara-ridge-vapor.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27120,7 +27120,7 @@
       "Pale Rhino": "/assets/img/graber/sliding-panels/terrain-pale-rhino.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27136,7 +27136,7 @@
      ],
      "swatches": {},
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27158,7 +27158,7 @@
       "Skyline": "/assets/img/graber/sliding-panels/chronicles-skyline.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27182,7 +27182,7 @@
       "Tonal Taupe": "/assets/img/graber/sliding-panels/ellington-1-tonal-taupe.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27206,7 +27206,7 @@
       "Tonal Taupe": "/assets/img/graber/sliding-panels/ellington-3-tonal-taupe.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27230,7 +27230,7 @@
       "Tonal Taupe": "/assets/img/graber/sliding-panels/ellington-5-tonal-taupe.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27254,7 +27254,7 @@
       "Rust": "/assets/img/graber/sliding-panels/monticello-rust.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27276,7 +27276,7 @@
       "Steel Harbor": "/assets/img/graber/sliding-panels/scenic-view-steel-harbor.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27300,7 +27300,7 @@
       "Greige": "/assets/img/graber/sliding-panels/crossweave-greige.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27324,7 +27324,7 @@
       "Stone": "/assets/img/graber/sliding-panels/desert-stone.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27342,7 +27342,7 @@
       "White": "/assets/img/graber/sliding-panels/versailles-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27364,7 +27364,7 @@
       "Monarch": "/assets/img/graber/sliding-panels/arboretum-bo-monarch.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27388,7 +27388,7 @@
       "Shadow Mist": "/assets/img/graber/sliding-panels/canyon-ridge-bo-shadow-mist.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27410,7 +27410,7 @@
       "Evocative White": "/assets/img/graber/sliding-panels/delphine-lf-evocative-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27438,7 +27438,7 @@
       "Open Seas": "/assets/img/graber/sliding-panels/mayfair-open-seas.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27462,7 +27462,7 @@
       "Magnetic": "/assets/img/graber/sliding-panels/regent-magnetic.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27486,7 +27486,7 @@
       "Westminster": "/assets/img/graber/sliding-panels/whitehall-westminster.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27511,7 +27511,7 @@
       "Midas": "/assets/img/graber/sliding-panels/bradley-midas.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27533,7 +27533,7 @@
       "Couture": "/assets/img/graber/sliding-panels/complex-couture.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27555,7 +27555,7 @@
       "Genesis": "/assets/img/graber/sliding-panels/exposition-genesis.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27579,7 +27579,7 @@
       "Mystery": "/assets/img/graber/sliding-panels/guildhall-mystery.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27605,7 +27605,7 @@
       "Panoramic": "/assets/img/graber/sliding-panels/merit-panoramic.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27626,7 +27626,7 @@
       "Spice": "/assets/img/graber/sliding-panels/nantucket-spice.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27665,7 +27665,7 @@
       "Stately": "/assets/img/graber/sliding-panels/plexus-1-stately.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27689,7 +27689,7 @@
       "Gray Alloy": "/assets/img/graber/sliding-panels/quintessence-gray-alloy.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27715,7 +27715,7 @@
       "Rivermist": "/assets/img/graber/sliding-panels/unison-rivermist.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27731,7 +27731,7 @@
      ],
      "swatches": {},
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27746,7 +27746,7 @@
      ],
      "swatches": {},
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27774,7 +27774,7 @@
       "White": "/assets/img/graber/sliding-panels/suburban-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27798,7 +27798,7 @@
       "Seaside": "/assets/img/graber/sliding-panels/barathea-seaside.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27820,7 +27820,7 @@
       "Elusive Ecru": "/assets/img/graber/sliding-panels/bravado-lf-elusive-ecru.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27842,7 +27842,7 @@
       "Shell": "/assets/img/graber/sliding-panels/cloud-frost-shell.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27866,7 +27866,7 @@
       "Sea Salt": "/assets/img/graber/sliding-panels/conservancy-bo-sea-salt.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27890,7 +27890,7 @@
       "Sea Salt": "/assets/img/graber/sliding-panels/conservancy-lf-sea-salt.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27912,7 +27912,7 @@
       "Spice Cake": "/assets/img/graber/sliding-panels/debonair-spice-cake.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27934,7 +27934,7 @@
       "Evocative White": "/assets/img/graber/sliding-panels/delphine-bo-evocative-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27958,7 +27958,7 @@
       "Stallion": "/assets/img/graber/sliding-panels/flock-lf-stallion.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -27980,7 +27980,7 @@
       "Navy Mosaic": "/assets/img/graber/sliding-panels/inkblot-navy-mosaic.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28004,7 +28004,7 @@
       "Timeless White": "/assets/img/graber/sliding-panels/masonry-timeless-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28030,7 +28030,7 @@
       "Savvy Gray": "/assets/img/graber/sliding-panels/manifest-lf-savvy-gray.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28060,7 +28060,7 @@
       "Turmoil": "/assets/img/graber/sliding-panels/maritime-bo-turmoil.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28082,7 +28082,7 @@
       "Pale Adobe": "/assets/img/graber/sliding-panels/paving-stone-pale-adobe.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28108,7 +28108,7 @@
       "Wolen Mittens": "/assets/img/graber/sliding-panels/providence-bo-wolen-mittens.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28134,7 +28134,7 @@
       "Wolen Mittens": "/assets/img/graber/sliding-panels/providence-lf-wolen-mittens.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28160,7 +28160,7 @@
       "Wild Rabbit": "/assets/img/graber/sliding-panels/riverbend-wild-rabbit.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28182,7 +28182,7 @@
       "Sun-Kissed Olive": "/assets/img/graber/sliding-panels/spring-bloom-sun-kissed-olive.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28206,7 +28206,7 @@
       "Woven Canvas": "/assets/img/graber/sliding-panels/tattered-husk-lf-woven-canvas.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28222,7 +28222,7 @@
      ],
      "swatches": {},
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28248,7 +28248,7 @@
       "Meringue": "/assets/img/graber/sliding-panels/vancouver-meringue.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28274,7 +28274,7 @@
       "Shoreline Sand": "/assets/img/graber/sliding-panels/enviroinfusion-shoreline-sand.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28302,7 +28302,7 @@
       "Frosty White": "/assets/img/graber/sliding-panels/harmonics-frosty-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28326,7 +28326,7 @@
       "Misty Marsh": "/assets/img/graber/sliding-panels/porter-misty-marsh.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28348,7 +28348,7 @@
       "Pristine": "/assets/img/graber/sliding-panels/aberdeen-bo-pristine.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28374,7 +28374,7 @@
       "White Whimsy": "/assets/img/graber/sliding-panels/destin-bo-white-whimsy.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28394,7 +28394,7 @@
       "Poised Pewter": "/assets/img/graber/sliding-panels/emerson-poised-pewter.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28418,7 +28418,7 @@
       "Stallion": "/assets/img/graber/sliding-panels/flock-bo-stallion.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28444,7 +28444,7 @@
       "Savvy Gray": "/assets/img/graber/sliding-panels/manifest-bo-savvy-gray.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28468,7 +28468,7 @@
       "Woven Canvas": "/assets/img/graber/sliding-panels/tattered-husk-bo-woven-canvas.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28494,7 +28494,7 @@
       "Sugar Quartz": "/assets/img/graber/sliding-panels/whittaker-bo-sugar-quartz.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28518,7 +28518,7 @@
       "Taupe Secret": "/assets/img/graber/sliding-panels/earth-synergy-taupe-secret.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28538,7 +28538,7 @@
       "Mint Condition": "/assets/img/graber/sliding-panels/ecoencore-mint-condition.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28563,7 +28563,7 @@
       "Succulent": "/assets/img/graber/sliding-panels/livewell-succulent.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28585,7 +28585,7 @@
       "Riverbed Brown": "/assets/img/graber/sliding-panels/pannier-riverbed-brown.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28605,7 +28605,7 @@
       "Gray Perfection": "/assets/img/graber/sliding-panels/planetsafe-gray-perfection.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28633,7 +28633,7 @@
       "Dove": "/assets/img/graber/sliding-panels/revelry-dove.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28651,7 +28651,7 @@
       "Rustic Weave": "/assets/img/graber/sliding-panels/bellamy-rustic-weave.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28671,7 +28671,7 @@
       "Natural": "/assets/img/graber/sliding-panels/lipo-natural.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28687,7 +28687,7 @@
       "Haze": "/assets/img/graber/sliding-panels/serenity-haze.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28709,7 +28709,7 @@
       "Jet Black": "/assets/img/graber/sliding-panels/kelton-jet-black.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28727,7 +28727,7 @@
       "Weathered Beige": "/assets/img/graber/sliding-panels/brooklyn-weathered-beige.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28747,7 +28747,7 @@
       "Sweet Cream": "/assets/img/graber/sliding-panels/denver-sweet-cream.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28763,7 +28763,7 @@
       "Umber": "/assets/img/graber/sliding-panels/inan-umber.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28783,7 +28783,7 @@
       "Fossil Gray": "/assets/img/graber/sliding-panels/reminisce-fossil-gray.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28799,7 +28799,7 @@
       "Taupe": "/assets/img/graber/sliding-panels/toushan-ii-taupe.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28821,7 +28821,7 @@
       "Belgium": "/assets/img/graber/sliding-panels/moniz-belgium.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28839,7 +28839,7 @@
       "Fawn": "/assets/img/graber/sliding-panels/sarto-fawn.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28861,7 +28861,7 @@
       "Faded Star White": "/assets/img/graber/sliding-panels/stateside-faded-star-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28881,7 +28881,7 @@
       "Tidepool": "/assets/img/graber/sliding-panels/beachfront-tidepool.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28901,7 +28901,7 @@
       "Saddlery": "/assets/img/graber/sliding-panels/boardwalk-saddlery.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28923,7 +28923,7 @@
       "Fairweather Blue": "/assets/img/graber/sliding-panels/cameron-fairweather-blue.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28941,7 +28941,7 @@
       "Silver Mist": "/assets/img/graber/sliding-panels/hadley-silver-mist.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28961,7 +28961,7 @@
       "Stardust": "/assets/img/graber/sliding-panels/merino-stardust.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -28981,7 +28981,7 @@
       "Terrain": "/assets/img/graber/sliding-panels/saterra-terrain.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29001,7 +29001,7 @@
       "Vanilla Cream": "/assets/img/graber/sliding-panels/selene-vanilla-cream.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29019,7 +29019,7 @@
       "Camel": "/assets/img/graber/sliding-panels/terrestrial-camel.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29039,7 +29039,7 @@
       "Warm Wicker": "/assets/img/graber/sliding-panels/verity-warm-wicker.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29061,7 +29061,7 @@
       "Light Fossil Gray": "/assets/img/graber/sliding-panels/wild-haven-light-fossil-gray.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29079,7 +29079,7 @@
       "Stardust": "/assets/img/graber/sliding-panels/zishan-stardust.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29101,7 +29101,7 @@
       "Ebony": "/assets/img/graber/sliding-panels/oxford-ebony.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29119,7 +29119,7 @@
       "Otter": "/assets/img/graber/sliding-panels/paralian-otter.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29137,7 +29137,7 @@
       "Sunbleached Sand": "/assets/img/graber/sliding-panels/purcell-sunbleached-sand.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29155,7 +29155,7 @@
       "Toasted Tan": "/assets/img/graber/sliding-panels/rowen-toasted-tan.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29177,7 +29177,7 @@
       "Faded Star White": "/assets/img/graber/sliding-panels/seasons-faded-star-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29193,7 +29193,7 @@
       "Warm Wicker": "/assets/img/graber/sliding-panels/tatum-warm-wicker.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29213,7 +29213,7 @@
       "Marshmallow": "/assets/img/graber/sliding-panels/ventura-marshmallow.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29229,7 +29229,7 @@
       "Sand Dune": "/assets/img/graber/sliding-panels/bayport-sand-dune.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29245,7 +29245,7 @@
       "Sand Wood": "/assets/img/graber/sliding-panels/berwick-sand-wood.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29261,7 +29261,7 @@
       "Natural Sparkle": "/assets/img/graber/sliding-panels/cherish-natural-sparkle.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29283,7 +29283,7 @@
       "Dusky Lilac": "/assets/img/graber/sliding-panels/interlude-dusky-lilac.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     },
@@ -29299,7 +29299,7 @@
       "Natural White": "/assets/img/graber/sliding-panels/olympia-natural-white.jpg"
      },
      "min_w": 18,
-     "max_w": 332,
+     "max_w": 192,
      "min_h": 20,
      "max_h": 108
     }
@@ -29397,21 +29397,21 @@
       },
       {
        "v": "s6",
-       "label": "Split (opens from the center), 6 panels, 36\" to 272 3/8\" wide",
+       "label": "Split (opens from the center), 6 panels, 36\" to 192\" wide",
        "name": "Split stack, 6 panels on 4 tracks",
        "add": 0,
        "limit": {
-        "w": 272.375
+        "w": 192
        },
        "min_w": 36
       },
       {
        "v": "s8",
-       "label": "Split (opens from the center), 8 panels, 36\" to 332\" wide",
+       "label": "Split (opens from the center), 8 panels, 36\" to 192\" wide",
        "name": "Split stack, 8 panels on 5 tracks",
        "add": 0,
        "limit": {
-        "w": 332
+        "w": 192
        },
        "min_w": 36
       }
@@ -30052,6 +30052,1522 @@
         "interlude",
         "olympia"
        ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "graber-pleated-shades",
+   "name": "Pleated Shades",
+   "kind": "shade",
+   "image": "/assets/img/windows/graber-pleated-shades-1.jpg",
+   "images": [
+    "/assets/img/windows/graber-pleated-shades-1.jpg",
+    "/assets/img/windows/graber-pleated-shades-2.jpg",
+    "/assets/img/windows/graber-pleated-shades-3.jpg",
+    "/assets/img/windows/graber-pleated-shades-4.jpg"
+   ],
+   "blurb": "Crisp, even pleats in prints, textures, and solid colors. Made to your measurements with a cordless lift. Choose 1-inch or 2-inch pleats, and add a privacy liner for more privacy. EvenPleat styles have a back support that keeps the pleats evenly spaced.",
+   "material_label": "Fabric",
+   "min_w": 12,
+   "min_h": 9,
+   "max_w": 94,
+   "max_h": 86,
+   "depth": "at least ⅝ inch to partly recess the headrail, or about 2⅜ inches (2⅝ inches for 2-inch pleats) for it to sit flush with the frame.",
+   "height_rule": "longest",
+   "materials": [
+    {
+     "id": "PFSheerLinen",
+     "label": "Sheer Linen, 1\" FashionPleat",
+     "group": "Sheer",
+     "grid": "GPL-A",
+     "colors": [
+      "Abstract Gray",
+      "Alabaster",
+      "Surreal Stone",
+      "White"
+     ],
+     "swatches": {
+      "Abstract Gray": "/assets/img/graber/pleated/sheer-linen-abstract-gray.jpg",
+      "Alabaster": "/assets/img/graber/pleated/sheer-linen-alabaster.jpg",
+      "Surreal Stone": "/assets/img/graber/pleated/sheer-linen-surreal-stone.jpg",
+      "White": "/assets/img/graber/pleated/sheer-linen-white.jpg"
+     },
+     "min_w": 12,
+     "max_w": 72,
+     "min_h": 9,
+     "max_h": 86
+    },
+    {
+     "id": "PESheerLinen",
+     "label": "Sheer Linen, 1\" EvenPleat",
+     "group": "Sheer",
+     "grid": "GPL-C",
+     "colors": [
+      "Abstract Gray",
+      "Alabaster",
+      "Surreal Stone",
+      "White"
+     ],
+     "swatches": {
+      "Abstract Gray": "/assets/img/graber/pleated/sheer-linen-abstract-gray.jpg",
+      "Alabaster": "/assets/img/graber/pleated/sheer-linen-alabaster.jpg",
+      "Surreal Stone": "/assets/img/graber/pleated/sheer-linen-surreal-stone.jpg",
+      "White": "/assets/img/graber/pleated/sheer-linen-white.jpg"
+     },
+     "min_w": 12,
+     "max_w": 72,
+     "min_h": 9,
+     "max_h": 86
+    },
+    {
+     "id": "PESerendipit",
+     "label": "Serendipity, 1\" EvenPleat",
+     "group": "Sheer",
+     "grid": "GPL-D",
+     "colors": [
+      "Clouded Ash",
+      "Heavenly",
+      "Muted Tan"
+     ],
+     "swatches": {
+      "Clouded Ash": "/assets/img/graber/pleated/serendipity-clouded-ash.jpg",
+      "Heavenly": "/assets/img/graber/pleated/serendipity-heavenly.jpg",
+      "Muted Tan": "/assets/img/graber/pleated/serendipity-muted-tan.jpg"
+     },
+     "min_w": 12,
+     "max_w": 92,
+     "min_h": 9,
+     "max_h": 86,
+     "max_sqft": 48.6112
+    },
+    {
+     "id": "P2Serendipit",
+     "label": "Serendipity, 2\" EvenPleat",
+     "group": "Sheer",
+     "grid": "GPL-H",
+     "colors": [
+      "Clouded Ash",
+      "Heavenly",
+      "Muted Tan"
+     ],
+     "swatches": {
+      "Clouded Ash": "/assets/img/graber/pleated/serendipity-clouded-ash.jpg",
+      "Heavenly": "/assets/img/graber/pleated/serendipity-heavenly.jpg",
+      "Muted Tan": "/assets/img/graber/pleated/serendipity-muted-tan.jpg"
+     },
+     "min_w": 12,
+     "max_w": 92,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 41.6667
+    },
+    {
+     "id": "P2SheerLinen",
+     "label": "Sheer Linen, 2\" EvenPleat",
+     "group": "Sheer",
+     "grid": "GPL-H",
+     "colors": [
+      "Abstract Gray",
+      "Alabaster",
+      "Surreal Stone",
+      "White"
+     ],
+     "swatches": {
+      "Abstract Gray": "/assets/img/graber/pleated/sheer-linen-abstract-gray.jpg",
+      "Alabaster": "/assets/img/graber/pleated/sheer-linen-alabaster.jpg",
+      "Surreal Stone": "/assets/img/graber/pleated/sheer-linen-surreal-stone.jpg",
+      "White": "/assets/img/graber/pleated/sheer-linen-white.jpg"
+     },
+     "min_w": 12,
+     "max_w": 72,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 51.3889
+    },
+    {
+     "id": "PFAllure",
+     "label": "Allure, 1\" FashionPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-A",
+     "colors": [
+      "Bone",
+      "Savvy Gray",
+      "Shimmery Tan",
+      "Silver Lining",
+      "White"
+     ],
+     "swatches": {
+      "Bone": "/assets/img/graber/pleated/allure-bone.jpg",
+      "Savvy Gray": "/assets/img/graber/pleated/allure-savvy-gray.jpg",
+      "Shimmery Tan": "/assets/img/graber/pleated/allure-shimmery-tan.jpg",
+      "Silver Lining": "/assets/img/graber/pleated/allure-silver-lining.jpg",
+      "White": "/assets/img/graber/pleated/allure-white.jpg"
+     },
+     "min_w": 12,
+     "max_w": 72,
+     "min_h": 9,
+     "max_h": 86
+    },
+    {
+     "id": "PFDesert",
+     "label": "Desert, 1\" FashionPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-B",
+     "colors": [
+      "Abalone",
+      "Chelsea",
+      "Crystal",
+      "Natural",
+      "Strata"
+     ],
+     "swatches": {
+      "Abalone": "/assets/img/graber/pleated/desert-abalone.jpg",
+      "Chelsea": "/assets/img/graber/pleated/desert-chelsea.jpg",
+      "Crystal": "/assets/img/graber/pleated/desert-crystal.jpg",
+      "Natural": "/assets/img/graber/pleated/desert-natural.jpg",
+      "Strata": "/assets/img/graber/pleated/desert-strata.jpg"
+     },
+     "min_w": 12,
+     "max_w": 84,
+     "min_h": 9,
+     "max_h": 86,
+     "max_sqft": 44.4445
+    },
+    {
+     "id": "PEAllure",
+     "label": "Allure, 1\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-C",
+     "colors": [
+      "Bone",
+      "Savvy Gray",
+      "Shimmery Tan",
+      "Silver Lining",
+      "White"
+     ],
+     "swatches": {
+      "Bone": "/assets/img/graber/pleated/allure-bone.jpg",
+      "Savvy Gray": "/assets/img/graber/pleated/allure-savvy-gray.jpg",
+      "Shimmery Tan": "/assets/img/graber/pleated/allure-shimmery-tan.jpg",
+      "Silver Lining": "/assets/img/graber/pleated/allure-silver-lining.jpg",
+      "White": "/assets/img/graber/pleated/allure-white.jpg"
+     },
+     "min_w": 12,
+     "max_w": 72,
+     "min_h": 9,
+     "max_h": 86
+    },
+    {
+     "id": "PEDesert",
+     "label": "Desert, 1\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-D",
+     "colors": [
+      "Abalone",
+      "Chelsea",
+      "Crystal",
+      "Natural",
+      "Strata"
+     ],
+     "swatches": {
+      "Abalone": "/assets/img/graber/pleated/desert-abalone.jpg",
+      "Chelsea": "/assets/img/graber/pleated/desert-chelsea.jpg",
+      "Crystal": "/assets/img/graber/pleated/desert-crystal.jpg",
+      "Natural": "/assets/img/graber/pleated/desert-natural.jpg",
+      "Strata": "/assets/img/graber/pleated/desert-strata.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 9,
+     "max_h": 86,
+     "max_sqft": 44.4445
+    },
+    {
+     "id": "PEDebonair",
+     "label": "Debonair, 1\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-E",
+     "colors": [
+      "Charcoal Realm",
+      "Haberdasher Gray",
+      "Natural White",
+      "Unexpected Taupe"
+     ],
+     "swatches": {
+      "Charcoal Realm": "/assets/img/graber/pleated/debonair-charcoal-realm.jpg",
+      "Haberdasher Gray": "/assets/img/graber/pleated/debonair-haberdasher-gray.jpg",
+      "Natural White": "/assets/img/graber/pleated/debonair-natural-white.jpg",
+      "Unexpected Taupe": "/assets/img/graber/pleated/debonair-unexpected-taupe.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 9,
+     "max_h": 86,
+     "max_sqft": 37.5
+    },
+    {
+     "id": "PESaharaRidg",
+     "label": "Sahara Ridge, 1\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-E",
+     "colors": [
+      "Alabaster",
+      "Birch Grove",
+      "Vapor"
+     ],
+     "swatches": {
+      "Alabaster": "/assets/img/graber/pleated/sahara-ridge-alabaster.jpg",
+      "Birch Grove": "/assets/img/graber/pleated/sahara-ridge-birch-grove.jpg",
+      "Vapor": "/assets/img/graber/pleated/sahara-ridge-vapor.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 9,
+     "max_h": 86,
+     "max_sqft": 44.4445
+    },
+    {
+     "id": "PETerrain",
+     "label": "Terrain, 1\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-E",
+     "colors": [
+      "Gray Frost",
+      "Pale Adobe",
+      "Pale Rhino"
+     ],
+     "swatches": {
+      "Gray Frost": "/assets/img/graber/pleated/terrain-gray-frost.jpg",
+      "Pale Adobe": "/assets/img/graber/pleated/terrain-pale-adobe.jpg",
+      "Pale Rhino": "/assets/img/graber/pleated/terrain-pale-rhino.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 9,
+     "max_h": 86,
+     "max_sqft": 44.4445
+    },
+    {
+     "id": "PEAberdeen",
+     "label": "Aberdeen, 1\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-F",
+     "colors": [
+      "Dulcet Graphite",
+      "Effervescence",
+      "Ingenue Pearl",
+      "Pristine"
+     ],
+     "swatches": {
+      "Dulcet Graphite": "/assets/img/graber/pleated/aberdeen-dulcet-graphite.jpg",
+      "Effervescence": "/assets/img/graber/pleated/aberdeen-effervescence.jpg",
+      "Ingenue Pearl": "/assets/img/graber/pleated/aberdeen-ingenue-pearl.jpg",
+      "Pristine": "/assets/img/graber/pleated/aberdeen-pristine.jpg"
+     },
+     "min_w": 12,
+     "max_w": 92,
+     "min_h": 9,
+     "max_h": 86,
+     "max_sqft": 44.4445
+    },
+    {
+     "id": "PEInkblot",
+     "label": "Inkblot, 1\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-F",
+     "colors": [
+      "Coastal Gray",
+      "Crystal",
+      "Haven",
+      "Navy Mosaic"
+     ],
+     "swatches": {
+      "Coastal Gray": "/assets/img/graber/pleated/inkblot-coastal-gray.jpg",
+      "Crystal": "/assets/img/graber/pleated/inkblot-crystal.jpg",
+      "Haven": "/assets/img/graber/pleated/inkblot-haven.jpg",
+      "Navy Mosaic": "/assets/img/graber/pleated/inkblot-navy-mosaic.jpg"
+     },
+     "min_w": 12,
+     "max_w": 92,
+     "min_h": 9,
+     "max_h": 86
+    },
+    {
+     "id": "PESpringBloo",
+     "label": "Spring Bloom, 1\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-F",
+     "colors": [
+      "Botanical Garden",
+      "Cherry Blossom",
+      "Cultivated Kalamata",
+      "Sun-Kissed Olive"
+     ],
+     "swatches": {
+      "Botanical Garden": "/assets/img/graber/pleated/spring-bloom-botanical-garden.jpg",
+      "Cherry Blossom": "/assets/img/graber/pleated/spring-bloom-cherry-blossom.jpg",
+      "Cultivated Kalamata": "/assets/img/graber/pleated/spring-bloom-cultivated-kalamata.jpg",
+      "Sun-Kissed Olive": "/assets/img/graber/pleated/spring-bloom-sun-kissed-olive.jpg"
+     },
+     "min_w": 12,
+     "max_w": 92,
+     "min_h": 9,
+     "max_h": 86
+    },
+    {
+     "id": "P2CloudMetal",
+     "label": "Cloud Metal, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-G",
+     "colors": [
+      "Candied Pecan",
+      "Milky Way",
+      "Pale Sage",
+      "Rosy Gray",
+      "Sediment",
+      "Shadowed"
+     ],
+     "swatches": {
+      "Candied Pecan": "/assets/img/graber/pleated/cloud-metal-candied-pecan.jpg",
+      "Milky Way": "/assets/img/graber/pleated/cloud-metal-milky-way.jpg",
+      "Pale Sage": "/assets/img/graber/pleated/cloud-metal-pale-sage.jpg",
+      "Rosy Gray": "/assets/img/graber/pleated/cloud-metal-rosy-gray.jpg",
+      "Sediment": "/assets/img/graber/pleated/cloud-metal-sediment.jpg",
+      "Shadowed": "/assets/img/graber/pleated/cloud-metal-shadowed.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 33.3334
+    },
+    {
+     "id": "P2Debonair",
+     "label": "Debonair, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-G",
+     "colors": [
+      "Charcoal Realm",
+      "Haberdasher Gray",
+      "Natural White",
+      "Unexpected Taupe"
+     ],
+     "swatches": {
+      "Charcoal Realm": "/assets/img/graber/pleated/debonair-charcoal-realm.jpg",
+      "Haberdasher Gray": "/assets/img/graber/pleated/debonair-haberdasher-gray.jpg",
+      "Natural White": "/assets/img/graber/pleated/debonair-natural-white.jpg",
+      "Unexpected Taupe": "/assets/img/graber/pleated/debonair-unexpected-taupe.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 33.3334
+    },
+    {
+     "id": "P2Desert",
+     "label": "Desert, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-G",
+     "colors": [
+      "Abalone",
+      "Chelsea",
+      "Crystal",
+      "Natural",
+      "Strata"
+     ],
+     "swatches": {
+      "Abalone": "/assets/img/graber/pleated/desert-abalone.jpg",
+      "Chelsea": "/assets/img/graber/pleated/desert-chelsea.jpg",
+      "Crystal": "/assets/img/graber/pleated/desert-crystal.jpg",
+      "Natural": "/assets/img/graber/pleated/desert-natural.jpg",
+      "Strata": "/assets/img/graber/pleated/desert-strata.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 41.6667
+    },
+    {
+     "id": "P2Grasscloth",
+     "label": "Grasscloth, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-G",
+     "colors": [
+      "Boardwalk",
+      "Crystal",
+      "Fence Post",
+      "Natural",
+      "Saddle",
+      "Safari"
+     ],
+     "swatches": {
+      "Boardwalk": "/assets/img/graber/pleated/grasscloth-boardwalk.jpg",
+      "Crystal": "/assets/img/graber/pleated/grasscloth-crystal.jpg",
+      "Fence Post": "/assets/img/graber/pleated/grasscloth-fence-post.jpg",
+      "Natural": "/assets/img/graber/pleated/grasscloth-natural.jpg",
+      "Saddle": "/assets/img/graber/pleated/grasscloth-saddle.jpg",
+      "Safari": "/assets/img/graber/pleated/grasscloth-safari.jpg"
+     },
+     "min_w": 12,
+     "max_w": 72,
+     "min_h": 12,
+     "max_h": 86
+    },
+    {
+     "id": "P2Marina",
+     "label": "Marina, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-G",
+     "colors": [
+      "Birchbark",
+      "Crystal",
+      "Penguin",
+      "Slate Rain",
+      "Vault"
+     ],
+     "swatches": {
+      "Birchbark": "/assets/img/graber/pleated/marina-birchbark.jpg",
+      "Crystal": "/assets/img/graber/pleated/marina-crystal.jpg",
+      "Penguin": "/assets/img/graber/pleated/marina-penguin.jpg",
+      "Slate Rain": "/assets/img/graber/pleated/marina-slate-rain.jpg",
+      "Vault": "/assets/img/graber/pleated/marina-vault.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 33.3334
+    },
+    {
+     "id": "P2Prescott",
+     "label": "Prescott, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-G",
+     "colors": [
+      "Cocoa Nib",
+      "Gray Frost",
+      "Pale Rhino",
+      "Sculpted Stone"
+     ],
+     "swatches": {
+      "Cocoa Nib": "/assets/img/graber/pleated/prescott-cocoa-nib.jpg",
+      "Gray Frost": "/assets/img/graber/pleated/prescott-gray-frost.jpg",
+      "Pale Rhino": "/assets/img/graber/pleated/prescott-pale-rhino.jpg",
+      "Sculpted Stone": "/assets/img/graber/pleated/prescott-sculpted-stone.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 27.7778
+    },
+    {
+     "id": "P2SaharaRidg",
+     "label": "Sahara Ridge, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-G",
+     "colors": [
+      "Alabaster",
+      "Birch Grove",
+      "Vapor"
+     ],
+     "swatches": {
+      "Alabaster": "/assets/img/graber/pleated/sahara-ridge-alabaster.jpg",
+      "Birch Grove": "/assets/img/graber/pleated/sahara-ridge-birch-grove.jpg",
+      "Vapor": "/assets/img/graber/pleated/sahara-ridge-vapor.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 33.3334
+    },
+    {
+     "id": "P2Terrain",
+     "label": "Terrain, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-G",
+     "colors": [
+      "Gray Frost",
+      "Pale Adobe",
+      "Pale Rhino"
+     ],
+     "swatches": {
+      "Gray Frost": "/assets/img/graber/pleated/terrain-gray-frost.jpg",
+      "Pale Adobe": "/assets/img/graber/pleated/terrain-pale-adobe.jpg",
+      "Pale Rhino": "/assets/img/graber/pleated/terrain-pale-rhino.jpg"
+     },
+     "min_w": 12,
+     "max_w": 94,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 33.3334
+    },
+    {
+     "id": "P2CanyonRidg",
+     "label": "Canyon Ridge, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-H",
+     "colors": [
+      "Arborio Rice",
+      "Bona Fide Taupe",
+      "Evening Storm",
+      "Fading Nimbus",
+      "Shadow Mist"
+     ],
+     "swatches": {
+      "Arborio Rice": "/assets/img/graber/pleated/canyon-ridge-arborio-rice.jpg",
+      "Bona Fide Taupe": "/assets/img/graber/pleated/canyon-ridge-bona-fide-taupe.jpg",
+      "Evening Storm": "/assets/img/graber/pleated/canyon-ridge-evening-storm.jpg",
+      "Fading Nimbus": "/assets/img/graber/pleated/canyon-ridge-fading-nimbus.jpg",
+      "Shadow Mist": "/assets/img/graber/pleated/canyon-ridge-shadow-mist.jpg"
+     },
+     "min_w": 12,
+     "max_w": 92,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 41.6667
+    },
+    {
+     "id": "P2Aberdeen",
+     "label": "Aberdeen, 2\" EvenPleat",
+     "group": "Light Filtering",
+     "grid": "GPL-I",
+     "colors": [
+      "Dulcet Graphite",
+      "Effervescence",
+      "Ingenue Pearl",
+      "Pristine"
+     ],
+     "swatches": {
+      "Dulcet Graphite": "/assets/img/graber/pleated/aberdeen-dulcet-graphite.jpg",
+      "Effervescence": "/assets/img/graber/pleated/aberdeen-effervescence.jpg",
+      "Ingenue Pearl": "/assets/img/graber/pleated/aberdeen-ingenue-pearl.jpg",
+      "Pristine": "/assets/img/graber/pleated/aberdeen-pristine.jpg"
+     },
+     "min_w": 12,
+     "max_w": 92,
+     "min_h": 12,
+     "max_h": 86,
+     "max_sqft": 33.3334
+    }
+   ],
+   "options": [
+    {
+     "key": "lift",
+     "label": "Lift",
+     "choices": [
+      {
+       "v": "cl",
+       "label": "Cordless lift (included)",
+       "name": "cordless lift",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "td",
+       "label": "Cordless top-down/bottom-up",
+       "name": "top-down/bottom-up",
+       "add": 110,
+       "min_w": 15,
+       "limit": {
+        "w": 84
+       }
+      }
+     ]
+    },
+    {
+     "key": "liner",
+     "label": "Liner",
+     "choices": [
+      {
+       "v": "n",
+       "label": "No liner (included)",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "p",
+       "label": "Privacy liner",
+       "name": "privacy liner",
+       "add": {
+        "rules": [
+         [
+          24,
+          86,
+          34
+         ],
+         [
+          30,
+          86,
+          36
+         ],
+         [
+          36,
+          86,
+          42
+         ],
+         [
+          42,
+          86,
+          48
+         ],
+         [
+          48,
+          86,
+          53
+         ],
+         [
+          54,
+          86,
+          56
+         ],
+         [
+          60,
+          86,
+          62
+         ],
+         [
+          66,
+          86,
+          75
+         ],
+         [
+          72,
+          86,
+          87
+         ],
+         [
+          84,
+          86,
+          96
+         ],
+         [
+          96,
+          86,
+          106
+         ]
+        ]
+       },
+       "only": [
+        "PFAllure",
+        "PFDesert",
+        "PEAllure",
+        "PEDesert",
+        "PEDebonair",
+        "PESaharaRidg",
+        "PETerrain",
+        "PEAberdeen",
+        "PEInkblot",
+        "PESpringBloo",
+        "P2CloudMetal",
+        "P2Debonair",
+        "P2Desert",
+        "P2Grasscloth",
+        "P2Marina",
+        "P2Prescott",
+        "P2SaharaRidg",
+        "P2Terrain",
+        "P2CanyonRidg",
+        "P2Aberdeen"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "graber-sheer-shades",
+   "name": "Sheer Shades",
+   "kind": "shade",
+   "image": "/assets/img/windows/graber-sheer-shades-1.jpg",
+   "images": [
+    "/assets/img/windows/graber-sheer-shades-1.jpg",
+    "/assets/img/windows/graber-sheer-shades-2.jpg",
+    "/assets/img/windows/graber-sheer-shades-3.jpg",
+    "/assets/img/windows/graber-sheer-shades-4.jpg"
+   ],
+   "blurb": "Soft fabric vanes float between two sheer layers. Tilt the vanes open for a soft view outside, or close them for privacy. Made to your measurements with a cordless lift and a fabric-wrapped cassette.",
+   "material_label": "Fabric",
+   "min_w": 12,
+   "min_h": 12,
+   "max_w": 102,
+   "max_h": 110,
+   "depth": "at least 1¾ inches to partly recess the cassette, or about 4¼ inches for it to sit flush with the frame (5½ inches for some of the tallest shades, which come with the large cassette).",
+   "height_rule": "longest",
+   "materials": [
+    {
+     "id": "SAlpine2",
+     "label": "Alpine 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-A",
+     "colors": [
+      "Milky Way",
+      "Quartz"
+     ],
+     "swatches": {
+      "Milky Way": "/assets/img/graber/sheer/alpine-milky-way.jpg",
+      "Quartz": "/assets/img/graber/sheer/alpine-quartz.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SMarisco2",
+     "label": "Marisco 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-A",
+     "colors": [
+      "Bechamel",
+      "Stationery"
+     ],
+     "swatches": {
+      "Bechamel": "/assets/img/graber/sheer/marisco-bechamel.jpg",
+      "Stationery": "/assets/img/graber/sheer/marisco-stationery.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SMarisco234",
+     "label": "Marisco 2¾\"",
+     "group": "Light Filtering",
+     "grid": "GSH-A",
+     "colors": [
+      "Bechamel",
+      "Stationery"
+     ],
+     "swatches": {
+      "Bechamel": "/assets/img/graber/sheer/marisco-bechamel.jpg",
+      "Stationery": "/assets/img/graber/sheer/marisco-stationery.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SGlessner2",
+     "label": "Glessner 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Cavalry",
+      "Downtown",
+      "Glacial",
+      "Limestone",
+      "Portico",
+      "Rodeo Drive",
+      "Sandstone",
+      "Stationery",
+      "Vellum"
+     ],
+     "swatches": {
+      "Cavalry": "/assets/img/graber/sheer/glessner-cavalry.jpg",
+      "Downtown": "/assets/img/graber/sheer/glessner-downtown.jpg",
+      "Glacial": "/assets/img/graber/sheer/glessner-glacial.jpg",
+      "Limestone": "/assets/img/graber/sheer/glessner-limestone.jpg",
+      "Portico": "/assets/img/graber/sheer/glessner-portico.jpg",
+      "Rodeo Drive": "/assets/img/graber/sheer/glessner-rodeo-drive.jpg",
+      "Sandstone": "/assets/img/graber/sheer/glessner-sandstone.jpg",
+      "Stationery": "/assets/img/graber/sheer/glessner-stationery.jpg",
+      "Vellum": "/assets/img/graber/sheer/glessner-vellum.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SGlessner3",
+     "label": "Glessner 3\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Cavalry",
+      "Downtown",
+      "Glacial",
+      "Limestone",
+      "Portico",
+      "Rodeo Drive",
+      "Sandstone",
+      "Stationery",
+      "Vellum"
+     ],
+     "swatches": {
+      "Cavalry": "/assets/img/graber/sheer/glessner-cavalry.jpg",
+      "Downtown": "/assets/img/graber/sheer/glessner-downtown.jpg",
+      "Glacial": "/assets/img/graber/sheer/glessner-glacial.jpg",
+      "Limestone": "/assets/img/graber/sheer/glessner-limestone.jpg",
+      "Portico": "/assets/img/graber/sheer/glessner-portico.jpg",
+      "Rodeo Drive": "/assets/img/graber/sheer/glessner-rodeo-drive.jpg",
+      "Sandstone": "/assets/img/graber/sheer/glessner-sandstone.jpg",
+      "Stationery": "/assets/img/graber/sheer/glessner-stationery.jpg",
+      "Vellum": "/assets/img/graber/sheer/glessner-vellum.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SLustrous1",
+     "label": "Lustrous 1\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Candlelight",
+      "Mercury"
+     ],
+     "swatches": {
+      "Candlelight": "/assets/img/graber/sheer/lustrous-candlelight.jpg",
+      "Mercury": "/assets/img/graber/sheer/lustrous-mercury.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SLustrous2",
+     "label": "Lustrous 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Silversmith"
+     ],
+     "swatches": {
+      "Silversmith": "/assets/img/graber/sheer/lustrous-silversmith.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SModernGrid1",
+     "label": "Modern Grid 1\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Chalk",
+      "Dapper Gray",
+      "Executive Gray",
+      "Lilac",
+      "Ocean Breeze"
+     ],
+     "swatches": {
+      "Chalk": "/assets/img/graber/sheer/modern-grid-chalk.jpg",
+      "Dapper Gray": "/assets/img/graber/sheer/modern-grid-dapper-gray.jpg",
+      "Executive Gray": "/assets/img/graber/sheer/modern-grid-executive-gray.jpg",
+      "Lilac": "/assets/img/graber/sheer/modern-grid-lilac.jpg",
+      "Ocean Breeze": "/assets/img/graber/sheer/modern-grid-ocean-breeze.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SRoslin1",
+     "label": "Roslin 1\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Downtown",
+      "Stationery"
+     ],
+     "swatches": {
+      "Downtown": "/assets/img/graber/sheer/roslin-downtown.jpg",
+      "Stationery": "/assets/img/graber/sheer/roslin-stationery.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SSurfside2",
+     "label": "Surfside 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Driftwood",
+      "Moonbeam",
+      "Mussel",
+      "Soft Seashell",
+      "White Sand"
+     ],
+     "swatches": {
+      "Driftwood": "/assets/img/graber/sheer/surfside-driftwood.jpg",
+      "Moonbeam": "/assets/img/graber/sheer/surfside-moonbeam.jpg",
+      "Mussel": "/assets/img/graber/sheer/surfside-mussel.jpg",
+      "Soft Seashell": "/assets/img/graber/sheer/surfside-soft-seashell.jpg",
+      "White Sand": "/assets/img/graber/sheer/surfside-white-sand.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SSurfside3",
+     "label": "Surfside 3\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Evening View"
+     ],
+     "swatches": {
+      "Evening View": "/assets/img/graber/sheer/surfside-evening-view.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SWinchester1",
+     "label": "Winchester 1\"",
+     "group": "Light Filtering",
+     "grid": "GSH-B",
+     "colors": [
+      "Bechamel",
+      "Stationery"
+     ],
+     "swatches": {
+      "Bechamel": "/assets/img/graber/sheer/winchester-bechamel.jpg",
+      "Stationery": "/assets/img/graber/sheer/winchester-stationery.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SCoastalWaves2",
+     "label": "Coastal Waves 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-C",
+     "colors": [
+      "Gentle Gray",
+      "Montauk Slate",
+      "Sea Salt"
+     ],
+     "swatches": {
+      "Gentle Gray": "/assets/img/graber/sheer/coastal-waves-gentle-gray.jpg",
+      "Montauk Slate": "/assets/img/graber/sheer/coastal-waves-montauk-slate.jpg",
+      "Sea Salt": "/assets/img/graber/sheer/coastal-waves-sea-salt.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SGlessnerWoven2",
+     "label": "Glessner Woven 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-C",
+     "colors": [
+      "Bamboo",
+      "Champagne",
+      "Everglades",
+      "Silver Mine"
+     ],
+     "swatches": {
+      "Bamboo": "/assets/img/graber/sheer/glessner-woven-bamboo.jpg",
+      "Champagne": "/assets/img/graber/sheer/glessner-woven-champagne.jpg",
+      "Everglades": "/assets/img/graber/sheer/glessner-woven-everglades.jpg",
+      "Silver Mine": "/assets/img/graber/sheer/glessner-woven-silver-mine.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SGlessnerWoven3",
+     "label": "Glessner Woven 3\"",
+     "group": "Light Filtering",
+     "grid": "GSH-C",
+     "colors": [
+      "Bamboo",
+      "Champagne",
+      "Everglades",
+      "Silver Mine"
+     ],
+     "swatches": {
+      "Bamboo": "/assets/img/graber/sheer/glessner-woven-bamboo.jpg",
+      "Champagne": "/assets/img/graber/sheer/glessner-woven-champagne.jpg",
+      "Everglades": "/assets/img/graber/sheer/glessner-woven-everglades.jpg",
+      "Silver Mine": "/assets/img/graber/sheer/glessner-woven-silver-mine.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SWinchesterWoven1",
+     "label": "Winchester Woven 1\"",
+     "group": "Light Filtering",
+     "grid": "GSH-C",
+     "colors": [
+      "Champagne",
+      "Silver Mine"
+     ],
+     "swatches": {
+      "Champagne": "/assets/img/graber/sheer/winchester-woven-champagne.jpg",
+      "Silver Mine": "/assets/img/graber/sheer/winchester-woven-silver-mine.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SGlessnerSheen2",
+     "label": "Glessner Sheen 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-D",
+     "colors": [
+      "Bubbly",
+      "Gala",
+      "Limousine",
+      "Soiree"
+     ],
+     "swatches": {
+      "Bubbly": "/assets/img/graber/sheer/glessner-sheen-bubbly.jpg",
+      "Gala": "/assets/img/graber/sheer/glessner-sheen-gala.jpg",
+      "Limousine": "/assets/img/graber/sheer/glessner-sheen-limousine.jpg",
+      "Soiree": "/assets/img/graber/sheer/glessner-sheen-soiree.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SGlessnerSheen3",
+     "label": "Glessner Sheen 3\"",
+     "group": "Light Filtering",
+     "grid": "GSH-D",
+     "colors": [
+      "Bubbly",
+      "Gala",
+      "Limousine",
+      "Soiree"
+     ],
+     "swatches": {
+      "Bubbly": "/assets/img/graber/sheer/glessner-sheen-bubbly.jpg",
+      "Gala": "/assets/img/graber/sheer/glessner-sheen-gala.jpg",
+      "Limousine": "/assets/img/graber/sheer/glessner-sheen-limousine.jpg",
+      "Soiree": "/assets/img/graber/sheer/glessner-sheen-soiree.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SWinchesterSheen1",
+     "label": "Winchester Sheen 1\"",
+     "group": "Light Filtering",
+     "grid": "GSH-D",
+     "colors": [
+      "Limousine",
+      "Soiree",
+      "Sunset Strip"
+     ],
+     "swatches": {
+      "Limousine": "/assets/img/graber/sheer/winchester-sheen-limousine.jpg",
+      "Soiree": "/assets/img/graber/sheer/winchester-sheen-soiree.jpg",
+      "Sunset Strip": "/assets/img/graber/sheer/winchester-sheen-sunset-strip.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SDecoDiamond2",
+     "label": "Deco Diamond 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-E",
+     "colors": [
+      "Champagne",
+      "Elegant Gray",
+      "Frost",
+      "Icelandic",
+      "Mink",
+      "Shale",
+      "Sultry White"
+     ],
+     "swatches": {
+      "Champagne": "/assets/img/graber/sheer/deco-diamond-champagne.jpg",
+      "Elegant Gray": "/assets/img/graber/sheer/deco-diamond-elegant-gray.jpg",
+      "Frost": "/assets/img/graber/sheer/deco-diamond-frost.jpg",
+      "Icelandic": "/assets/img/graber/sheer/deco-diamond-icelandic.jpg",
+      "Mink": "/assets/img/graber/sheer/deco-diamond-mink.jpg",
+      "Shale": "/assets/img/graber/sheer/deco-diamond-shale.jpg",
+      "Sultry White": "/assets/img/graber/sheer/deco-diamond-sultry-white.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SDecoDiamond3",
+     "label": "Deco Diamond 3\"",
+     "group": "Light Filtering",
+     "grid": "GSH-E",
+     "colors": [
+      "Evening Lustre"
+     ],
+     "swatches": {
+      "Evening Lustre": "/assets/img/graber/sheer/deco-diamond-evening-lustre.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SStarlight2",
+     "label": "Starlight 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-E",
+     "colors": [
+      "Lunar Light",
+      "Milky Way",
+      "Moonlit",
+      "Sable",
+      "Stardust"
+     ],
+     "swatches": {
+      "Lunar Light": "/assets/img/graber/sheer/starlight-lunar-light.jpg",
+      "Milky Way": "/assets/img/graber/sheer/starlight-milky-way.jpg",
+      "Moonlit": "/assets/img/graber/sheer/starlight-moonlit.jpg",
+      "Sable": "/assets/img/graber/sheer/starlight-sable.jpg",
+      "Stardust": "/assets/img/graber/sheer/starlight-stardust.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SStarlight3",
+     "label": "Starlight 3\"",
+     "group": "Light Filtering",
+     "grid": "GSH-E",
+     "colors": [
+      "Evening Light"
+     ],
+     "swatches": {
+      "Evening Light": "/assets/img/graber/sheer/starlight-evening-light.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SSunReflections2",
+     "label": "Sun Reflections 2\"",
+     "group": "Light Filtering",
+     "grid": "GSH-E",
+     "colors": [
+      "Dawn",
+      "Glisten",
+      "Utopia"
+     ],
+     "swatches": {
+      "Dawn": "/assets/img/graber/sheer/sun-reflections-dawn.jpg",
+      "Glisten": "/assets/img/graber/sheer/sun-reflections-glisten.jpg",
+      "Utopia": "/assets/img/graber/sheer/sun-reflections-utopia.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SEveningStar2",
+     "label": "Evening Star 2\"",
+     "group": "Room Darkening",
+     "grid": "GSH-A",
+     "colors": [
+      "Moonlight",
+      "Twilight"
+     ],
+     "swatches": {
+      "Moonlight": "/assets/img/graber/sheer/evening-star-moonlight.jpg",
+      "Twilight": "/assets/img/graber/sheer/evening-star-twilight.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    },
+    {
+     "id": "SSanSimeon3",
+     "label": "San Simeon 3\"",
+     "group": "Room Darkening",
+     "grid": "GSH-C",
+     "colors": [
+      "Adirondack",
+      "Everglades",
+      "Sandstone",
+      "Silver Mine",
+      "Stationery",
+      "Vellum"
+     ],
+     "swatches": {
+      "Adirondack": "/assets/img/graber/sheer/san-simeon-adirondack.jpg",
+      "Everglades": "/assets/img/graber/sheer/san-simeon-everglades.jpg",
+      "Sandstone": "/assets/img/graber/sheer/san-simeon-sandstone.jpg",
+      "Silver Mine": "/assets/img/graber/sheer/san-simeon-silver-mine.jpg",
+      "Stationery": "/assets/img/graber/sheer/san-simeon-stationery.jpg",
+      "Vellum": "/assets/img/graber/sheer/san-simeon-vellum.jpg"
+     },
+     "min_w": 12,
+     "max_w": 102,
+     "min_h": 12,
+     "max_h": 110
+    }
+   ],
+   "options": [
+    {
+     "key": "lift",
+     "label": "Lift",
+     "choices": [
+      {
+       "v": "cl",
+       "label": "Cordless lift (included)",
+       "name": "cordless lift",
+       "add": 0,
+       "quiet": true,
+       "caps": [
+        [
+         72,
+         110
+        ],
+        [
+         78,
+         102
+        ],
+        [
+         84,
+         66
+        ],
+        [
+         90,
+         60
+        ],
+        [
+         96,
+         54
+        ],
+        [
+         102,
+         48
+        ]
+       ],
+       "only": [
+        "SAlpine2",
+        "SRoslin1"
+       ]
+      },
+      {
+       "v": "cl1",
+       "label": "Cordless lift (included)",
+       "name": "cordless lift",
+       "add": 0,
+       "quiet": true,
+       "caps": [
+        [
+         84,
+         110
+        ],
+        [
+         90,
+         60
+        ],
+        [
+         96,
+         54
+        ],
+        [
+         102,
+         48
+        ]
+       ],
+       "only": [
+        "SEveningStar2",
+        "SGlessner3",
+        "SSurfside3",
+        "SSanSimeon3",
+        "SDecoDiamond3",
+        "SStarlight3"
+       ]
+      },
+      {
+       "v": "cl2",
+       "label": "Cordless lift (included)",
+       "name": "cordless lift",
+       "add": 0,
+       "quiet": true,
+       "caps": [
+        [
+         96,
+         110
+        ],
+        [
+         102,
+         96
+        ]
+       ],
+       "only": [
+        "SMarisco2",
+        "SMarisco234"
+       ]
+      },
+      {
+       "v": "cl3",
+       "label": "Cordless lift (included)",
+       "name": "cordless lift",
+       "add": 0,
+       "quiet": true,
+       "caps": [
+        [
+         102,
+         110
+        ]
+       ],
+       "only": [
+        "SGlessner2",
+        "SLustrous1",
+        "SLustrous2",
+        "SSurfside2",
+        "SWinchester1",
+        "SCoastalWaves2",
+        "SGlessnerWoven2",
+        "SGlessnerWoven3",
+        "SWinchesterWoven1",
+        "SGlessnerSheen2",
+        "SGlessnerSheen3",
+        "SWinchesterSheen1",
+        "SDecoDiamond2",
+        "SStarlight2",
+        "SSunReflections2"
+       ]
+      },
+      {
+       "v": "cl4",
+       "label": "Cordless lift (included)",
+       "name": "cordless lift",
+       "add": 0,
+       "quiet": true,
+       "caps": [
+        [
+         72,
+         110
+        ],
+        [
+         78,
+         102
+        ],
+        [
+         84,
+         60
+        ],
+        [
+         90,
+         60
+        ],
+        [
+         96,
+         54
+        ],
+        [
+         102,
+         48
+        ]
+       ],
+       "only": [
+        "SModernGrid1"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "cassette",
+     "label": "Cassette",
+     "choices": [
+      {
+       "v": "round",
+       "label": "Round cassette (included)",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "square",
+       "label": "Square cassette",
+       "name": "square cassette",
+       "add": 0
+      }
+     ]
+    },
+    {
+     "key": "rail",
+     "label": "Bottom rail color",
+     "choices": [
+      {
+       "v": "match",
+       "label": "Matched to the fabric (included)",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "classicgray",
+       "label": "Classic Gray",
+       "name": "Classic Gray bottom rail",
+       "add": 0
+      },
+      {
+       "v": "coffee",
+       "label": "Coffee",
+       "name": "Coffee bottom rail",
+       "add": 0
+      },
+      {
+       "v": "cream",
+       "label": "Cream",
+       "name": "Cream bottom rail",
+       "add": 0
+      },
+      {
+       "v": "sand",
+       "label": "Sand",
+       "name": "Sand bottom rail",
+       "add": 0
+      },
+      {
+       "v": "whitesatin",
+       "label": "White Satin",
+       "name": "White Satin bottom rail",
+       "add": 0
       }
      ]
     }
@@ -45148,6 +46664,2422 @@
      13878,
      14350,
      14830
+    ]
+   ]
+  },
+  "GPL-A": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     323,
+     347,
+     372,
+     411,
+     424,
+     451,
+     476,
+     500,
+     525,
+     569,
+     707
+    ],
+    [
+     341,
+     363,
+     393,
+     422,
+     452,
+     479,
+     506,
+     534,
+     559,
+     611,
+     763
+    ],
+    [
+     355,
+     384,
+     416,
+     436,
+     472,
+     504,
+     538,
+     562,
+     589,
+     649,
+     808
+    ],
+    [
+     363,
+     393,
+     425,
+     458,
+     490,
+     525,
+     558,
+     592,
+     623,
+     688,
+     841
+    ],
+    [
+     371,
+     414,
+     452,
+     481,
+     528,
+     558,
+     589,
+     621,
+     656,
+     733,
+     918
+    ],
+    [
+     387,
+     424,
+     467,
+     503,
+     546,
+     583,
+     619,
+     658,
+     699,
+     768,
+     958
+    ],
+    [
+     393,
+     433,
+     481,
+     518,
+     567,
+     610,
+     647,
+     689,
+     733,
+     804,
+     991
+    ],
+    [
+     411,
+     455,
+     503,
+     539,
+     581,
+     626,
+     672,
+     717,
+     763,
+     852,
+     1028
+    ],
+    [
+     419,
+     467,
+     515,
+     559,
+     607,
+     653,
+     704,
+     752,
+     799,
+     889,
+     1075
+    ],
+    [
+     425,
+     476,
+     528,
+     579,
+     619,
+     672,
+     721,
+     770,
+     820,
+     917,
+     1102
+    ]
+   ]
+  },
+  "GPL-B": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     341,
+     367,
+     403,
+     430,
+     453,
+     481,
+     512,
+     539,
+     562,
+     615,
+     763
+    ],
+    [
+     360,
+     384,
+     416,
+     452,
+     481,
+     511,
+     541,
+     571,
+     602,
+     653,
+     827
+    ],
+    [
+     370,
+     409,
+     449,
+     470,
+     504,
+     543,
+     580,
+     610,
+     636,
+     699,
+     875
+    ],
+    [
+     384,
+     416,
+     455,
+     489,
+     525,
+     561,
+     601,
+     637,
+     673,
+     741,
+     907
+    ],
+    [
+     401,
+     433,
+     481,
+     517,
+     569,
+     601,
+     632,
+     671,
+     707,
+     791,
+     1000
+    ],
+    [
+     413,
+     453,
+     502,
+     535,
+     589,
+     627,
+     668,
+     708,
+     752,
+     835,
+     1035
+    ],
+    [
+     416,
+     466,
+     517,
+     558,
+     607,
+     651,
+     698,
+     744,
+     791,
+     871,
+     1079
+    ],
+    [
+     431,
+     484,
+     535,
+     580,
+     623,
+     674,
+     722,
+     778,
+     827,
+     920,
+     1115
+    ],
+    [
+     450,
+     502,
+     553,
+     602,
+     649,
+     704,
+     757,
+     809,
+     860,
+     962,
+     1165
+    ],
+    [
+     455,
+     512,
+     564,
+     619,
+     669,
+     727,
+     784,
+     836,
+     893,
+     996,
+     1195
+    ]
+   ]
+  },
+  "GPL-C": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     372,
+     404,
+     433,
+     473,
+     495,
+     526,
+     558,
+     590,
+     619,
+     676,
+     851
+    ],
+    [
+     392,
+     421,
+     451,
+     493,
+     529,
+     560,
+     593,
+     630,
+     665,
+     724,
+     913
+    ],
+    [
+     406,
+     444,
+     486,
+     512,
+     554,
+     595,
+     639,
+     669,
+     699,
+     776,
+     967
+    ],
+    [
+     421,
+     451,
+     495,
+     534,
+     576,
+     619,
+     661,
+     701,
+     742,
+     820,
+     1013
+    ],
+    [
+     433,
+     481,
+     529,
+     564,
+     628,
+     661,
+     698,
+     741,
+     785,
+     873,
+     1113
+    ],
+    [
+     446,
+     495,
+     548,
+     592,
+     646,
+     691,
+     733,
+     785,
+     834,
+     927,
+     1161
+    ],
+    [
+     451,
+     507,
+     564,
+     613,
+     670,
+     720,
+     769,
+     820,
+     873,
+     964,
+     1198
+    ],
+    [
+     476,
+     531,
+     592,
+     640,
+     692,
+     747,
+     799,
+     858,
+     913,
+     1021,
+     1241
+    ],
+    [
+     487,
+     548,
+     604,
+     665,
+     720,
+     783,
+     840,
+     902,
+     959,
+     1070,
+     1301
+    ],
+    [
+     500,
+     558,
+     627,
+     683,
+     736,
+     805,
+     867,
+     930,
+     988,
+     1109,
+     1334
+    ]
+   ]
+  },
+  "GPL-D": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     380,
+     416,
+     455,
+     490,
+     515,
+     551,
+     582,
+     617,
+     650,
+     704,
+     895
+    ],
+    [
+     406,
+     433,
+     472,
+     514,
+     554,
+     587,
+     621,
+     658,
+     695,
+     757,
+     963
+    ],
+    [
+     424,
+     462,
+     509,
+     533,
+     577,
+     622,
+     669,
+     702,
+     733,
+     809,
+     1023
+    ],
+    [
+     433,
+     472,
+     515,
+     560,
+     599,
+     650,
+     695,
+     738,
+     784,
+     861,
+     1061
+    ],
+    [
+     452,
+     501,
+     554,
+     593,
+     654,
+     696,
+     733,
+     780,
+     822,
+     914,
+     1171
+    ],
+    [
+     465,
+     515,
+     571,
+     620,
+     678,
+     723,
+     769,
+     821,
+     873,
+     971,
+     1219
+    ],
+    [
+     472,
+     530,
+     593,
+     643,
+     701,
+     755,
+     807,
+     863,
+     914,
+     1016,
+     1264
+    ],
+    [
+     494,
+     555,
+     620,
+     670,
+     723,
+     785,
+     843,
+     903,
+     964,
+     1079,
+     1313
+    ],
+    [
+     511,
+     571,
+     633,
+     695,
+     755,
+     819,
+     887,
+     946,
+     1009,
+     1124,
+     1367
+    ],
+    [
+     518,
+     582,
+     653,
+     717,
+     770,
+     840,
+     907,
+     973,
+     1039,
+     1165,
+     1409
+    ]
+   ]
+  },
+  "GPL-E": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     398,
+     439,
+     478,
+     516,
+     541,
+     580,
+     614,
+     649,
+     684,
+     744,
+     947
+    ],
+    [
+     426,
+     451,
+     495,
+     539,
+     581,
+     617,
+     653,
+     696,
+     733,
+     800,
+     1022
+    ],
+    [
+     443,
+     483,
+     534,
+     563,
+     610,
+     655,
+     706,
+     742,
+     776,
+     856,
+     1082
+    ],
+    [
+     451,
+     495,
+     541,
+     587,
+     632,
+     684,
+     733,
+     782,
+     828,
+     913,
+     1127
+    ],
+    [
+     475,
+     526,
+     581,
+     627,
+     689,
+     734,
+     776,
+     824,
+     871,
+     971,
+     1246
+    ],
+    [
+     487,
+     541,
+     602,
+     652,
+     714,
+     766,
+     812,
+     869,
+     924,
+     1030,
+     1294
+    ],
+    [
+     495,
+     559,
+     627,
+     679,
+     741,
+     798,
+     854,
+     914,
+     971,
+     1077,
+     1342
+    ],
+    [
+     519,
+     583,
+     652,
+     707,
+     766,
+     829,
+     895,
+     956,
+     1023,
+     1142,
+     1392
+    ],
+    [
+     536,
+     602,
+     669,
+     733,
+     798,
+     867,
+     940,
+     1004,
+     1072,
+     1195,
+     1455
+    ],
+    [
+     544,
+     614,
+     688,
+     758,
+     816,
+     887,
+     961,
+     1033,
+     1103,
+     1239,
+     1496
+    ]
+   ]
+  },
+  "GPL-F": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     453,
+     500,
+     547,
+     594,
+     626,
+     673,
+     713,
+     755,
+     798,
+     871,
+     1113
+    ],
+    [
+     482,
+     519,
+     569,
+     622,
+     674,
+     718,
+     761,
+     811,
+     856,
+     936,
+     1203
+    ],
+    [
+     506,
+     555,
+     615,
+     649,
+     706,
+     763,
+     825,
+     868,
+     907,
+     1003,
+     1279
+    ],
+    [
+     519,
+     569,
+     626,
+     685,
+     734,
+     798,
+     856,
+     913,
+     972,
+     1073,
+     1331
+    ],
+    [
+     546,
+     606,
+     674,
+     725,
+     802,
+     859,
+     907,
+     966,
+     1025,
+     1142,
+     1474
+    ],
+    [
+     560,
+     626,
+     699,
+     760,
+     836,
+     895,
+     953,
+     1023,
+     1091,
+     1213,
+     1531
+    ],
+    [
+     569,
+     646,
+     725,
+     792,
+     866,
+     934,
+     999,
+     1074,
+     1142,
+     1272,
+     1592
+    ],
+    [
+     597,
+     678,
+     760,
+     827,
+     895,
+     973,
+     1049,
+     1129,
+     1206,
+     1352,
+     1655
+    ],
+    [
+     619,
+     699,
+     778,
+     856,
+     934,
+     1021,
+     1101,
+     1182,
+     1266,
+     1416,
+     1728
+    ],
+    [
+     628,
+     713,
+     801,
+     887,
+     954,
+     1043,
+     1133,
+     1216,
+     1304,
+     1467,
+     1780
+    ]
+   ]
+  },
+  "GPL-G": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     464,
+     515,
+     556,
+     604,
+     646,
+     690,
+     735,
+     777,
+     818,
+     1074,
+     1145
+    ],
+    [
+     495,
+     528,
+     586,
+     645,
+     690,
+     736,
+     781,
+     826,
+     877,
+     1143,
+     1245
+    ],
+    [
+     516,
+     567,
+     632,
+     669,
+     723,
+     782,
+     841,
+     890,
+     935,
+     1211,
+     1313
+    ],
+    [
+     528,
+     586,
+     647,
+     695,
+     753,
+     813,
+     876,
+     932,
+     990,
+     1255,
+     1366
+    ],
+    [
+     554,
+     617,
+     690,
+     749,
+     900,
+     956,
+     1011,
+     1062,
+     1127,
+     1351,
+     1665
+    ],
+    [
+     581,
+     646,
+     716,
+     775,
+     930,
+     991,
+     1050,
+     1125,
+     1197,
+     1416,
+     1727
+    ],
+    [
+     586,
+     667,
+     749,
+     809,
+     952,
+     1024,
+     1094,
+     1172,
+     1248,
+     1477,
+     1762
+    ],
+    [
+     609,
+     690,
+     775,
+     842,
+     994,
+     1076,
+     1157,
+     1238,
+     1317,
+     1552,
+     1861
+    ],
+    [
+     635,
+     716,
+     804,
+     877,
+     1025,
+     1112,
+     1201,
+     1285,
+     1367,
+     1618,
+     1914
+    ],
+    [
+     652,
+     735,
+     821,
+     913,
+     1052,
+     1144,
+     1234,
+     1321,
+     1409,
+     1681,
+     1966
+    ]
+   ]
+  },
+  "GPL-H": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     499,
+     554,
+     601,
+     655,
+     699,
+     747,
+     797,
+     843,
+     890,
+     1170,
+     1253
+    ],
+    [
+     530,
+     570,
+     634,
+     698,
+     747,
+     798,
+     850,
+     901,
+     954,
+     1248,
+     1364
+    ],
+    [
+     555,
+     613,
+     682,
+     727,
+     785,
+     852,
+     914,
+     966,
+     1021,
+     1320,
+     1437
+    ],
+    [
+     570,
+     634,
+     700,
+     756,
+     818,
+     884,
+     952,
+     1016,
+     1080,
+     1373,
+     1498
+    ],
+    [
+     599,
+     668,
+     747,
+     812,
+     983,
+     1042,
+     1100,
+     1161,
+     1233,
+     1478,
+     1826
+    ],
+    [
+     626,
+     699,
+     776,
+     841,
+     1015,
+     1081,
+     1148,
+     1229,
+     1309,
+     1551,
+     1896
+    ],
+    [
+     634,
+     724,
+     812,
+     878,
+     1038,
+     1117,
+     1195,
+     1281,
+     1366,
+     1621,
+     1934
+    ],
+    [
+     658,
+     747,
+     841,
+     915,
+     1083,
+     1174,
+     1266,
+     1354,
+     1440,
+     1702,
+     2041
+    ],
+    [
+     688,
+     776,
+     873,
+     954,
+     1120,
+     1216,
+     1313,
+     1407,
+     1500,
+     1775,
+     2102
+    ],
+    [
+     703,
+     797,
+     897,
+     995,
+     1150,
+     1250,
+     1349,
+     1445,
+     1546,
+     1844,
+     2158
+    ]
+   ]
+  },
+  "GPL-I": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     535,
+     599,
+     648,
+     707,
+     755,
+     806,
+     862,
+     917,
+     964,
+     1273,
+     1364
+    ],
+    [
+     569,
+     613,
+     684,
+     754,
+     806,
+     866,
+     921,
+     977,
+     1037,
+     1359,
+     1487
+    ],
+    [
+     600,
+     660,
+     739,
+     786,
+     849,
+     922,
+     992,
+     1050,
+     1109,
+     1441,
+     1564
+    ],
+    [
+     613,
+     684,
+     756,
+     817,
+     886,
+     959,
+     1032,
+     1104,
+     1176,
+     1496,
+     1633
+    ],
+    [
+     646,
+     718,
+     806,
+     877,
+     1066,
+     1130,
+     1197,
+     1263,
+     1342,
+     1615,
+     1997
+    ],
+    [
+     674,
+     755,
+     839,
+     914,
+     1103,
+     1177,
+     1249,
+     1340,
+     1425,
+     1690,
+     2072
+    ],
+    [
+     684,
+     782,
+     877,
+     954,
+     1128,
+     1216,
+     1302,
+     1395,
+     1488,
+     1769,
+     2113
+    ],
+    [
+     710,
+     806,
+     914,
+     993,
+     1179,
+     1278,
+     1377,
+     1477,
+     1570,
+     1862,
+     2231
+    ],
+    [
+     743,
+     839,
+     947,
+     1037,
+     1219,
+     1324,
+     1432,
+     1534,
+     1634,
+     1936,
+     2299
+    ],
+    [
+     758,
+     862,
+     971,
+     1081,
+     1251,
+     1360,
+     1470,
+     1578,
+     1686,
+     2014,
+     2359
+    ]
+   ]
+  },
+  "GSH-A": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    110
+   ],
+   "p": [
+    [
+     813,
+     950,
+     1018,
+     1120,
+     1222,
+     1324,
+     1426,
+     1528,
+     1630,
+     1732,
+     1835,
+     2039,
+     2141
+    ],
+    [
+     849,
+     995,
+     1069,
+     1180,
+     1290,
+     1401,
+     1511,
+     1622,
+     1733,
+     1844,
+     1954,
+     2175,
+     2285
+    ],
+    [
+     883,
+     1041,
+     1120,
+     1239,
+     1358,
+     1477,
+     1596,
+     1716,
+     1835,
+     1954,
+     2073,
+     2311,
+     2430
+    ],
+    [
+     917,
+     1086,
+     1171,
+     1299,
+     1426,
+     1554,
+     1682,
+     1810,
+     1937,
+     2065,
+     2192,
+     2448,
+     2575
+    ],
+    [
+     950,
+     1132,
+     1222,
+     1358,
+     1494,
+     1631,
+     1767,
+     1903,
+     2039,
+     2175,
+     2312,
+     2584,
+     2720
+    ],
+    [
+     984,
+     1177,
+     1273,
+     1418,
+     1563,
+     1708,
+     1852,
+     1997,
+     2141,
+     2286,
+     2431,
+     2720,
+     2864
+    ],
+    [
+     1018,
+     1222,
+     1324,
+     1478,
+     1631,
+     1784,
+     1937,
+     2090,
+     2244,
+     2397,
+     2550,
+     2857,
+     3010
+    ],
+    [
+     1052,
+     1268,
+     1375,
+     1538,
+     1699,
+     1861,
+     2022,
+     2185,
+     2346,
+     2507,
+     2669,
+     2993,
+     3154
+    ],
+    [
+     1086,
+     1314,
+     1427,
+     1597,
+     1767,
+     1937,
+     2108,
+     2278,
+     2448,
+     2618,
+     2789,
+     3129,
+     3299
+    ],
+    [
+     1154,
+     1404,
+     1529,
+     1716,
+     1903,
+     2091,
+     2278,
+     2465,
+     2653,
+     2840,
+     3027,
+     3402,
+     3589
+    ],
+    [
+     1234,
+     1510,
+     1648,
+     1855,
+     2062,
+     2269,
+     2477,
+     2684,
+     2891,
+     3098,
+     3305,
+     3719,
+     3926
+    ]
+   ]
+  },
+  "GSH-B": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    110
+   ],
+   "p": [
+    [
+     868,
+     1022,
+     1098,
+     1214,
+     1330,
+     1445,
+     1560,
+     1676,
+     1792,
+     1907,
+     2022,
+     2254,
+     2369
+    ],
+    [
+     910,
+     1079,
+     1163,
+     1289,
+     1416,
+     1542,
+     1668,
+     1795,
+     1920,
+     2046,
+     2173,
+     2426,
+     2552
+    ],
+    [
+     954,
+     1136,
+     1228,
+     1365,
+     1502,
+     1639,
+     1776,
+     1913,
+     2050,
+     2187,
+     2324,
+     2598,
+     2735
+    ],
+    [
+     996,
+     1194,
+     1292,
+     1440,
+     1588,
+     1735,
+     1883,
+     2031,
+     2178,
+     2327,
+     2474,
+     2770,
+     2917
+    ],
+    [
+     1040,
+     1251,
+     1356,
+     1515,
+     1674,
+     1832,
+     1990,
+     2149,
+     2308,
+     2466,
+     2624,
+     2942,
+     3100
+    ],
+    [
+     1082,
+     1308,
+     1421,
+     1591,
+     1760,
+     1929,
+     2099,
+     2267,
+     2436,
+     2606,
+     2775,
+     3114,
+     3283
+    ],
+    [
+     1126,
+     1366,
+     1486,
+     1665,
+     1846,
+     2025,
+     2206,
+     2385,
+     2566,
+     2745,
+     2926,
+     3286,
+     3465
+    ],
+    [
+     1168,
+     1423,
+     1551,
+     1741,
+     1932,
+     2123,
+     2313,
+     2504,
+     2694,
+     2885,
+     3077,
+     3458,
+     3649
+    ],
+    [
+     1212,
+     1480,
+     1614,
+     1816,
+     2018,
+     2220,
+     2420,
+     2622,
+     2824,
+     3026,
+     3226,
+     3630,
+     3832
+    ],
+    [
+     1298,
+     1595,
+     1744,
+     1967,
+     2190,
+     2413,
+     2636,
+     2859,
+     3082,
+     3305,
+     3528,
+     3974,
+     4197
+    ],
+    [
+     1398,
+     1729,
+     1895,
+     2142,
+     2391,
+     2639,
+     2887,
+     3135,
+     3382,
+     3631,
+     3879,
+     4375,
+     4623
+    ]
+   ]
+  },
+  "GSH-C": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    110
+   ],
+   "p": [
+    [
+     915,
+     1085,
+     1171,
+     1299,
+     1426,
+     1554,
+     1681,
+     1809,
+     1936,
+     2063,
+     2191,
+     2446,
+     2574
+    ],
+    [
+     966,
+     1154,
+     1248,
+     1388,
+     1528,
+     1668,
+     1809,
+     1949,
+     2089,
+     2229,
+     2369,
+     2651,
+     2791
+    ],
+    [
+     1017,
+     1222,
+     1324,
+     1477,
+     1630,
+     1783,
+     1936,
+     2089,
+     2242,
+     2396,
+     2549,
+     2855,
+     3008
+    ],
+    [
+     1069,
+     1290,
+     1401,
+     1566,
+     1732,
+     1898,
+     2063,
+     2230,
+     2396,
+     2562,
+     2727,
+     3059,
+     3224
+    ],
+    [
+     1120,
+     1358,
+     1477,
+     1656,
+     1834,
+     2012,
+     2192,
+     2370,
+     2549,
+     2727,
+     2906,
+     3262,
+     3442
+    ],
+    [
+     1171,
+     1426,
+     1554,
+     1745,
+     1936,
+     2128,
+     2319,
+     2511,
+     2702,
+     2893,
+     3084,
+     3467,
+     3659
+    ],
+    [
+     1222,
+     1494,
+     1630,
+     1834,
+     2038,
+     2243,
+     2447,
+     2651,
+     2855,
+     3059,
+     3264,
+     3671,
+     3875
+    ],
+    [
+     1273,
+     1562,
+     1707,
+     1923,
+     2141,
+     2358,
+     2574,
+     2791,
+     3008,
+     3225,
+     3442,
+     3875,
+     4092
+    ],
+    [
+     1324,
+     1630,
+     1783,
+     2012,
+     2243,
+     2472,
+     2702,
+     2931,
+     3162,
+     3391,
+     3620,
+     4079,
+     4310
+    ],
+    [
+     1426,
+     1766,
+     1936,
+     2192,
+     2447,
+     2702,
+     2957,
+     3213,
+     3467,
+     3722,
+     3977,
+     4488,
+     4743
+    ],
+    [
+     1545,
+     1925,
+     2116,
+     2400,
+     2685,
+     2970,
+     3255,
+     3540,
+     3824,
+     4110,
+     4395,
+     4964,
+     5249
+    ]
+   ]
+  },
+  "GSH-D": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    110
+   ],
+   "p": [
+    [
+     977,
+     1167,
+     1263,
+     1405,
+     1547,
+     1691,
+     1833,
+     1976,
+     2119,
+     2262,
+     2404,
+     2690,
+     2832
+    ],
+    [
+     1038,
+     1249,
+     1354,
+     1512,
+     1671,
+     1829,
+     1986,
+     2144,
+     2302,
+     2461,
+     2619,
+     2934,
+     3093
+    ],
+    [
+     1099,
+     1331,
+     1445,
+     1620,
+     1793,
+     1966,
+     2139,
+     2313,
+     2486,
+     2659,
+     2832,
+     3180,
+     3353
+    ],
+    [
+     1161,
+     1411,
+     1538,
+     1727,
+     1915,
+     2104,
+     2292,
+     2481,
+     2670,
+     2858,
+     3047,
+     3424,
+     3613
+    ],
+    [
+     1221,
+     1493,
+     1629,
+     1833,
+     2037,
+     2241,
+     2446,
+     2650,
+     2854,
+     3058,
+     3261,
+     3669,
+     3873
+    ],
+    [
+     1283,
+     1575,
+     1722,
+     1940,
+     2160,
+     2379,
+     2599,
+     2817,
+     3036,
+     3256,
+     3475,
+     3913,
+     4133
+    ],
+    [
+     1343,
+     1657,
+     1813,
+     2048,
+     2282,
+     2517,
+     2752,
+     2985,
+     3220,
+     3455,
+     3689,
+     4159,
+     4393
+    ],
+    [
+     1405,
+     1738,
+     1905,
+     2155,
+     2404,
+     2654,
+     2905,
+     3154,
+     3404,
+     3653,
+     3904,
+     4403,
+     4654
+    ],
+    [
+     1467,
+     1820,
+     1997,
+     2262,
+     2527,
+     2792,
+     3058,
+     3322,
+     3587,
+     3853,
+     4117,
+     4648,
+     4913
+    ],
+    [
+     1589,
+     1983,
+     2180,
+     2476,
+     2772,
+     3067,
+     3363,
+     3659,
+     3955,
+     4250,
+     4546,
+     5138,
+     5433
+    ],
+    [
+     1731,
+     2174,
+     2395,
+     2726,
+     3058,
+     3389,
+     3720,
+     4052,
+     4383,
+     4714,
+     5046,
+     5709,
+     6041
+    ]
+   ]
+  },
+  "GSH-E": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    102
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    110
+   ],
+   "p": [
+    [
+     1022,
+     1228,
+     1330,
+     1484,
+     1638,
+     1792,
+     1946,
+     2100,
+     2254,
+     2408,
+     2563,
+     2871,
+     3025
+    ],
+    [
+     1091,
+     1319,
+     1433,
+     1604,
+     1776,
+     1947,
+     2118,
+     2289,
+     2461,
+     2632,
+     2803,
+     3145,
+     3317
+    ],
+    [
+     1160,
+     1410,
+     1536,
+     1725,
+     1913,
+     2101,
+     2290,
+     2478,
+     2667,
+     2855,
+     3043,
+     3420,
+     3609
+    ],
+    [
+     1228,
+     1502,
+     1639,
+     1845,
+     2050,
+     2256,
+     2462,
+     2667,
+     2873,
+     3078,
+     3284,
+     3695,
+     3900
+    ],
+    [
+     1297,
+     1594,
+     1742,
+     1965,
+     2188,
+     2411,
+     2633,
+     2856,
+     3079,
+     3301,
+     3524,
+     3970,
+     4192
+    ],
+    [
+     1366,
+     1685,
+     1845,
+     2085,
+     2325,
+     2565,
+     2805,
+     3045,
+     3285,
+     3525,
+     3765,
+     4244,
+     4484
+    ],
+    [
+     1434,
+     1777,
+     1948,
+     2206,
+     2463,
+     2720,
+     2977,
+     3234,
+     3491,
+     3748,
+     4005,
+     4519,
+     4776
+    ],
+    [
+     1503,
+     1868,
+     2051,
+     2326,
+     2600,
+     2874,
+     3148,
+     3423,
+     3697,
+     3971,
+     4245,
+     4794,
+     5068
+    ],
+    [
+     1572,
+     1960,
+     2155,
+     2446,
+     2737,
+     3029,
+     3320,
+     3612,
+     3903,
+     4194,
+     4486,
+     5069,
+     5360
+    ],
+    [
+     1709,
+     2143,
+     2361,
+     2686,
+     3012,
+     3338,
+     3664,
+     3989,
+     4315,
+     4641,
+     4967,
+     5618,
+     5944
+    ],
+    [
+     1869,
+     2357,
+     2601,
+     2967,
+     3333,
+     3699,
+     4064,
+     4431,
+     4796,
+     5162,
+     5528,
+     6259,
+     6626
     ]
    ]
   }

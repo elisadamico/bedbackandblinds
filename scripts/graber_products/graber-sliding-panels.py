@@ -26,7 +26,7 @@ txt = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, te
 GROUPS = "ABCDEFGHIJKLM"
 W = [48, 60, 72, 78, 84, 96, 108, 120, 132, 144, 156, 168, 180, 192, 202, 212, 222, 232, 242, 252, 262, 272, 282, 292, 302, 312, 322, 332]
 H = [36, 48, 60, 72, 84, 96, 108]
-MAX_W, MAX_H, MIN_W, MIN_H = 332, 108, 18, 20
+MAX_W, MAX_H, MIN_W, MIN_H = 192, 108, 18, 20  # online cap 192" (16 ft); Graber makes to 332"
 
 # Price grids: from the first "PRICE GROUPS & OPTIONS PRICING" page to the replacement panel pages.
 start = txt.index("PRICE GROUPS & OPTIONS PRICING")
@@ -120,7 +120,7 @@ def cfg(v, side, panels, tracks, lo, hi):
     return c
 single = [(2, 18, 92), (3, 18, 136), (4, 20, 180), (5, 24, 192)]
 stack_choices = [cfg(f"{s}{n}", s, n, n, lo, hi) for s in "lr" for n, lo, hi in single]
-stack_choices += [cfg("s4", "s", 4, 2, 36, 118), cfg("s6", "s", 6, 4, 36, 272.375), cfg("s8", "s", 8, 5, 36, 332)]
+stack_choices += [cfg("s4", "s", 4, 2, 36, 118), cfg("s6", "s", 6, 4, 36, 192), cfg("s8", "s", 8, 5, 36, 192)]
 
 # Edge banding: required on natural weaves, no charge; not made for fabrics.
 b0 = txt.index("1\" Edge Banding")
@@ -144,7 +144,7 @@ for n, f in enumerate(photos, 1):
 product = {
     "slug": "graber-sliding-panels", "name": "Sliding Panels", "kind": "shade",
     "image": kept[0], "images": kept,
-    "blurb": "Flat fabric or woven panels that glide on a slim track, for sliding doors, wide windows, and room dividers. Choose from roller, solar, and Roman fabrics or natural weaves. A clear wand slides the panels open to one side or from the center. Panels wider than 192 inches come with the headrail in sections that join at installation.",
+    "blurb": "Flat fabric or woven panels that glide on a slim track, for sliding doors, wide windows, and room dividers. Choose from roller, solar, and Roman fabrics or natural weaves. A clear wand slides the panels open to one side or from the center.",
     "material_label": "Fabric or weave",
     "min_w": MIN_W, "min_h": MIN_H, "max_w": MAX_W, "max_h": MAX_H,
     "depth": "at least 1 inch for a 2- or 3-track headrail, or 1¾ inches for 4 or 5 tracks. For the headrail to sit flush with the frame: 1 11/16 inches (2 tracks), 2⅛ inches (3 tracks), 2¾ inches (4 tracks), or 3½ inches (5 tracks).",

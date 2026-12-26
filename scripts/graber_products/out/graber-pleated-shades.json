@@ -1,0 +1,2159 @@
+{
+ "source": "Graber Designer US list prices, Pleated Shades, effective November 2026",
+ "product": {
+  "slug": "graber-pleated-shades",
+  "name": "Pleated Shades",
+  "kind": "shade",
+  "image": "/assets/img/windows/graber-pleated-shades-1.jpg",
+  "images": [
+   "/assets/img/windows/graber-pleated-shades-1.jpg",
+   "/assets/img/windows/graber-pleated-shades-2.jpg",
+   "/assets/img/windows/graber-pleated-shades-3.jpg",
+   "/assets/img/windows/graber-pleated-shades-4.jpg"
+  ],
+  "blurb": "Crisp, even pleats in prints, textures, and solid colors. Made to your measurements with a cordless lift. Choose 1-inch or 2-inch pleats, and add a privacy liner for more privacy. EvenPleat styles have a back support that keeps the pleats evenly spaced.",
+  "material_label": "Fabric",
+  "min_w": 12,
+  "min_h": 9,
+  "max_w": 94,
+  "max_h": 86,
+  "depth": "at least ⅝ inch to partly recess the headrail, or about 2⅜ inches (2⅝ inches for 2-inch pleats) for it to sit flush with the frame.",
+  "height_rule": "longest",
+  "materials": [
+   {
+    "id": "PFSheerLinen",
+    "label": "Sheer Linen, 1\" FashionPleat",
+    "group": "Sheer",
+    "grid": "GPL-A",
+    "colors": [
+     "Abstract Gray",
+     "Alabaster",
+     "Surreal Stone",
+     "White"
+    ],
+    "swatches": {
+     "Abstract Gray": "/assets/img/graber/pleated/sheer-linen-abstract-gray.jpg",
+     "Alabaster": "/assets/img/graber/pleated/sheer-linen-alabaster.jpg",
+     "Surreal Stone": "/assets/img/graber/pleated/sheer-linen-surreal-stone.jpg",
+     "White": "/assets/img/graber/pleated/sheer-linen-white.jpg"
+    },
+    "min_w": 12,
+    "max_w": 72,
+    "min_h": 9,
+    "max_h": 86
+   },
+   {
+    "id": "PESheerLinen",
+    "label": "Sheer Linen, 1\" EvenPleat",
+    "group": "Sheer",
+    "grid": "GPL-C",
+    "colors": [
+     "Abstract Gray",
+     "Alabaster",
+     "Surreal Stone",
+     "White"
+    ],
+    "swatches": {
+     "Abstract Gray": "/assets/img/graber/pleated/sheer-linen-abstract-gray.jpg",
+     "Alabaster": "/assets/img/graber/pleated/sheer-linen-alabaster.jpg",
+     "Surreal Stone": "/assets/img/graber/pleated/sheer-linen-surreal-stone.jpg",
+     "White": "/assets/img/graber/pleated/sheer-linen-white.jpg"
+    },
+    "min_w": 12,
+    "max_w": 72,
+    "min_h": 9,
+    "max_h": 86
+   },
+   {
+    "id": "PESerendipit",
+    "label": "Serendipity, 1\" EvenPleat",
+    "group": "Sheer",
+    "grid": "GPL-D",
+    "colors": [
+     "Clouded Ash",
+     "Heavenly",
+     "Muted Tan"
+    ],
+    "swatches": {
+     "Clouded Ash": "/assets/img/graber/pleated/serendipity-clouded-ash.jpg",
+     "Heavenly": "/assets/img/graber/pleated/serendipity-heavenly.jpg",
+     "Muted Tan": "/assets/img/graber/pleated/serendipity-muted-tan.jpg"
+    },
+    "min_w": 12,
+    "max_w": 92,
+    "min_h": 9,
+    "max_h": 86,
+    "max_sqft": 48.6112
+   },
+   {
+    "id": "P2Serendipit",
+    "label": "Serendipity, 2\" EvenPleat",
+    "group": "Sheer",
+    "grid": "GPL-H",
+    "colors": [
+     "Clouded Ash",
+     "Heavenly",
+     "Muted Tan"
+    ],
+    "swatches": {
+     "Clouded Ash": "/assets/img/graber/pleated/serendipity-clouded-ash.jpg",
+     "Heavenly": "/assets/img/graber/pleated/serendipity-heavenly.jpg",
+     "Muted Tan": "/assets/img/graber/pleated/serendipity-muted-tan.jpg"
+    },
+    "min_w": 12,
+    "max_w": 92,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 41.6667
+   },
+   {
+    "id": "P2SheerLinen",
+    "label": "Sheer Linen, 2\" EvenPleat",
+    "group": "Sheer",
+    "grid": "GPL-H",
+    "colors": [
+     "Abstract Gray",
+     "Alabaster",
+     "Surreal Stone",
+     "White"
+    ],
+    "swatches": {
+     "Abstract Gray": "/assets/img/graber/pleated/sheer-linen-abstract-gray.jpg",
+     "Alabaster": "/assets/img/graber/pleated/sheer-linen-alabaster.jpg",
+     "Surreal Stone": "/assets/img/graber/pleated/sheer-linen-surreal-stone.jpg",
+     "White": "/assets/img/graber/pleated/sheer-linen-white.jpg"
+    },
+    "min_w": 12,
+    "max_w": 72,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 51.3889
+   },
+   {
+    "id": "PFAllure",
+    "label": "Allure, 1\" FashionPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-A",
+    "colors": [
+     "Bone",
+     "Savvy Gray",
+     "Shimmery Tan",
+     "Silver Lining",
+     "White"
+    ],
+    "swatches": {
+     "Bone": "/assets/img/graber/pleated/allure-bone.jpg",
+     "Savvy Gray": "/assets/img/graber/pleated/allure-savvy-gray.jpg",
+     "Shimmery Tan": "/assets/img/graber/pleated/allure-shimmery-tan.jpg",
+     "Silver Lining": "/assets/img/graber/pleated/allure-silver-lining.jpg",
+     "White": "/assets/img/graber/pleated/allure-white.jpg"
+    },
+    "min_w": 12,
+    "max_w": 72,
+    "min_h": 9,
+    "max_h": 86
+   },
+   {
+    "id": "PFDesert",
+    "label": "Desert, 1\" FashionPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-B",
+    "colors": [
+     "Abalone",
+     "Chelsea",
+     "Crystal",
+     "Natural",
+     "Strata"
+    ],
+    "swatches": {
+     "Abalone": "/assets/img/graber/pleated/desert-abalone.jpg",
+     "Chelsea": "/assets/img/graber/pleated/desert-chelsea.jpg",
+     "Crystal": "/assets/img/graber/pleated/desert-crystal.jpg",
+     "Natural": "/assets/img/graber/pleated/desert-natural.jpg",
+     "Strata": "/assets/img/graber/pleated/desert-strata.jpg"
+    },
+    "min_w": 12,
+    "max_w": 84,
+    "min_h": 9,
+    "max_h": 86,
+    "max_sqft": 44.4445
+   },
+   {
+    "id": "PEAllure",
+    "label": "Allure, 1\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-C",
+    "colors": [
+     "Bone",
+     "Savvy Gray",
+     "Shimmery Tan",
+     "Silver Lining",
+     "White"
+    ],
+    "swatches": {
+     "Bone": "/assets/img/graber/pleated/allure-bone.jpg",
+     "Savvy Gray": "/assets/img/graber/pleated/allure-savvy-gray.jpg",
+     "Shimmery Tan": "/assets/img/graber/pleated/allure-shimmery-tan.jpg",
+     "Silver Lining": "/assets/img/graber/pleated/allure-silver-lining.jpg",
+     "White": "/assets/img/graber/pleated/allure-white.jpg"
+    },
+    "min_w": 12,
+    "max_w": 72,
+    "min_h": 9,
+    "max_h": 86
+   },
+   {
+    "id": "PEDesert",
+    "label": "Desert, 1\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-D",
+    "colors": [
+     "Abalone",
+     "Chelsea",
+     "Crystal",
+     "Natural",
+     "Strata"
+    ],
+    "swatches": {
+     "Abalone": "/assets/img/graber/pleated/desert-abalone.jpg",
+     "Chelsea": "/assets/img/graber/pleated/desert-chelsea.jpg",
+     "Crystal": "/assets/img/graber/pleated/desert-crystal.jpg",
+     "Natural": "/assets/img/graber/pleated/desert-natural.jpg",
+     "Strata": "/assets/img/graber/pleated/desert-strata.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 9,
+    "max_h": 86,
+    "max_sqft": 44.4445
+   },
+   {
+    "id": "PEDebonair",
+    "label": "Debonair, 1\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-E",
+    "colors": [
+     "Charcoal Realm",
+     "Haberdasher Gray",
+     "Natural White",
+     "Unexpected Taupe"
+    ],
+    "swatches": {
+     "Charcoal Realm": "/assets/img/graber/pleated/debonair-charcoal-realm.jpg",
+     "Haberdasher Gray": "/assets/img/graber/pleated/debonair-haberdasher-gray.jpg",
+     "Natural White": "/assets/img/graber/pleated/debonair-natural-white.jpg",
+     "Unexpected Taupe": "/assets/img/graber/pleated/debonair-unexpected-taupe.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 9,
+    "max_h": 86,
+    "max_sqft": 37.5
+   },
+   {
+    "id": "PESaharaRidg",
+    "label": "Sahara Ridge, 1\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-E",
+    "colors": [
+     "Alabaster",
+     "Birch Grove",
+     "Vapor"
+    ],
+    "swatches": {
+     "Alabaster": "/assets/img/graber/pleated/sahara-ridge-alabaster.jpg",
+     "Birch Grove": "/assets/img/graber/pleated/sahara-ridge-birch-grove.jpg",
+     "Vapor": "/assets/img/graber/pleated/sahara-ridge-vapor.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 9,
+    "max_h": 86,
+    "max_sqft": 44.4445
+   },
+   {
+    "id": "PETerrain",
+    "label": "Terrain, 1\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-E",
+    "colors": [
+     "Gray Frost",
+     "Pale Adobe",
+     "Pale Rhino"
+    ],
+    "swatches": {
+     "Gray Frost": "/assets/img/graber/pleated/terrain-gray-frost.jpg",
+     "Pale Adobe": "/assets/img/graber/pleated/terrain-pale-adobe.jpg",
+     "Pale Rhino": "/assets/img/graber/pleated/terrain-pale-rhino.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 9,
+    "max_h": 86,
+    "max_sqft": 44.4445
+   },
+   {
+    "id": "PEAberdeen",
+    "label": "Aberdeen, 1\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-F",
+    "colors": [
+     "Dulcet Graphite",
+     "Effervescence",
+     "Ingenue Pearl",
+     "Pristine"
+    ],
+    "swatches": {
+     "Dulcet Graphite": "/assets/img/graber/pleated/aberdeen-dulcet-graphite.jpg",
+     "Effervescence": "/assets/img/graber/pleated/aberdeen-effervescence.jpg",
+     "Ingenue Pearl": "/assets/img/graber/pleated/aberdeen-ingenue-pearl.jpg",
+     "Pristine": "/assets/img/graber/pleated/aberdeen-pristine.jpg"
+    },
+    "min_w": 12,
+    "max_w": 92,
+    "min_h": 9,
+    "max_h": 86,
+    "max_sqft": 44.4445
+   },
+   {
+    "id": "PEInkblot",
+    "label": "Inkblot, 1\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-F",
+    "colors": [
+     "Coastal Gray",
+     "Crystal",
+     "Haven",
+     "Navy Mosaic"
+    ],
+    "swatches": {
+     "Coastal Gray": "/assets/img/graber/pleated/inkblot-coastal-gray.jpg",
+     "Crystal": "/assets/img/graber/pleated/inkblot-crystal.jpg",
+     "Haven": "/assets/img/graber/pleated/inkblot-haven.jpg",
+     "Navy Mosaic": "/assets/img/graber/pleated/inkblot-navy-mosaic.jpg"
+    },
+    "min_w": 12,
+    "max_w": 92,
+    "min_h": 9,
+    "max_h": 86
+   },
+   {
+    "id": "PESpringBloo",
+    "label": "Spring Bloom, 1\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-F",
+    "colors": [
+     "Botanical Garden",
+     "Cherry Blossom",
+     "Cultivated Kalamata",
+     "Sun-Kissed Olive"
+    ],
+    "swatches": {
+     "Botanical Garden": "/assets/img/graber/pleated/spring-bloom-botanical-garden.jpg",
+     "Cherry Blossom": "/assets/img/graber/pleated/spring-bloom-cherry-blossom.jpg",
+     "Cultivated Kalamata": "/assets/img/graber/pleated/spring-bloom-cultivated-kalamata.jpg",
+     "Sun-Kissed Olive": "/assets/img/graber/pleated/spring-bloom-sun-kissed-olive.jpg"
+    },
+    "min_w": 12,
+    "max_w": 92,
+    "min_h": 9,
+    "max_h": 86
+   },
+   {
+    "id": "P2CloudMetal",
+    "label": "Cloud Metal, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-G",
+    "colors": [
+     "Candied Pecan",
+     "Milky Way",
+     "Pale Sage",
+     "Rosy Gray",
+     "Sediment",
+     "Shadowed"
+    ],
+    "swatches": {
+     "Candied Pecan": "/assets/img/graber/pleated/cloud-metal-candied-pecan.jpg",
+     "Milky Way": "/assets/img/graber/pleated/cloud-metal-milky-way.jpg",
+     "Pale Sage": "/assets/img/graber/pleated/cloud-metal-pale-sage.jpg",
+     "Rosy Gray": "/assets/img/graber/pleated/cloud-metal-rosy-gray.jpg",
+     "Sediment": "/assets/img/graber/pleated/cloud-metal-sediment.jpg",
+     "Shadowed": "/assets/img/graber/pleated/cloud-metal-shadowed.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 33.3334
+   },
+   {
+    "id": "P2Debonair",
+    "label": "Debonair, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-G",
+    "colors": [
+     "Charcoal Realm",
+     "Haberdasher Gray",
+     "Natural White",
+     "Unexpected Taupe"
+    ],
+    "swatches": {
+     "Charcoal Realm": "/assets/img/graber/pleated/debonair-charcoal-realm.jpg",
+     "Haberdasher Gray": "/assets/img/graber/pleated/debonair-haberdasher-gray.jpg",
+     "Natural White": "/assets/img/graber/pleated/debonair-natural-white.jpg",
+     "Unexpected Taupe": "/assets/img/graber/pleated/debonair-unexpected-taupe.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 33.3334
+   },
+   {
+    "id": "P2Desert",
+    "label": "Desert, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-G",
+    "colors": [
+     "Abalone",
+     "Chelsea",
+     "Crystal",
+     "Natural",
+     "Strata"
+    ],
+    "swatches": {
+     "Abalone": "/assets/img/graber/pleated/desert-abalone.jpg",
+     "Chelsea": "/assets/img/graber/pleated/desert-chelsea.jpg",
+     "Crystal": "/assets/img/graber/pleated/desert-crystal.jpg",
+     "Natural": "/assets/img/graber/pleated/desert-natural.jpg",
+     "Strata": "/assets/img/graber/pleated/desert-strata.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 41.6667
+   },
+   {
+    "id": "P2Grasscloth",
+    "label": "Grasscloth, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-G",
+    "colors": [
+     "Boardwalk",
+     "Crystal",
+     "Fence Post",
+     "Natural",
+     "Saddle",
+     "Safari"
+    ],
+    "swatches": {
+     "Boardwalk": "/assets/img/graber/pleated/grasscloth-boardwalk.jpg",
+     "Crystal": "/assets/img/graber/pleated/grasscloth-crystal.jpg",
+     "Fence Post": "/assets/img/graber/pleated/grasscloth-fence-post.jpg",
+     "Natural": "/assets/img/graber/pleated/grasscloth-natural.jpg",
+     "Saddle": "/assets/img/graber/pleated/grasscloth-saddle.jpg",
+     "Safari": "/assets/img/graber/pleated/grasscloth-safari.jpg"
+    },
+    "min_w": 12,
+    "max_w": 72,
+    "min_h": 12,
+    "max_h": 86
+   },
+   {
+    "id": "P2Marina",
+    "label": "Marina, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-G",
+    "colors": [
+     "Birchbark",
+     "Crystal",
+     "Penguin",
+     "Slate Rain",
+     "Vault"
+    ],
+    "swatches": {
+     "Birchbark": "/assets/img/graber/pleated/marina-birchbark.jpg",
+     "Crystal": "/assets/img/graber/pleated/marina-crystal.jpg",
+     "Penguin": "/assets/img/graber/pleated/marina-penguin.jpg",
+     "Slate Rain": "/assets/img/graber/pleated/marina-slate-rain.jpg",
+     "Vault": "/assets/img/graber/pleated/marina-vault.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 33.3334
+   },
+   {
+    "id": "P2Prescott",
+    "label": "Prescott, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-G",
+    "colors": [
+     "Cocoa Nib",
+     "Gray Frost",
+     "Pale Rhino",
+     "Sculpted Stone"
+    ],
+    "swatches": {
+     "Cocoa Nib": "/assets/img/graber/pleated/prescott-cocoa-nib.jpg",
+     "Gray Frost": "/assets/img/graber/pleated/prescott-gray-frost.jpg",
+     "Pale Rhino": "/assets/img/graber/pleated/prescott-pale-rhino.jpg",
+     "Sculpted Stone": "/assets/img/graber/pleated/prescott-sculpted-stone.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 27.7778
+   },
+   {
+    "id": "P2SaharaRidg",
+    "label": "Sahara Ridge, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-G",
+    "colors": [
+     "Alabaster",
+     "Birch Grove",
+     "Vapor"
+    ],
+    "swatches": {
+     "Alabaster": "/assets/img/graber/pleated/sahara-ridge-alabaster.jpg",
+     "Birch Grove": "/assets/img/graber/pleated/sahara-ridge-birch-grove.jpg",
+     "Vapor": "/assets/img/graber/pleated/sahara-ridge-vapor.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 33.3334
+   },
+   {
+    "id": "P2Terrain",
+    "label": "Terrain, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-G",
+    "colors": [
+     "Gray Frost",
+     "Pale Adobe",
+     "Pale Rhino"
+    ],
+    "swatches": {
+     "Gray Frost": "/assets/img/graber/pleated/terrain-gray-frost.jpg",
+     "Pale Adobe": "/assets/img/graber/pleated/terrain-pale-adobe.jpg",
+     "Pale Rhino": "/assets/img/graber/pleated/terrain-pale-rhino.jpg"
+    },
+    "min_w": 12,
+    "max_w": 94,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 33.3334
+   },
+   {
+    "id": "P2CanyonRidg",
+    "label": "Canyon Ridge, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-H",
+    "colors": [
+     "Arborio Rice",
+     "Bona Fide Taupe",
+     "Evening Storm",
+     "Fading Nimbus",
+     "Shadow Mist"
+    ],
+    "swatches": {
+     "Arborio Rice": "/assets/img/graber/pleated/canyon-ridge-arborio-rice.jpg",
+     "Bona Fide Taupe": "/assets/img/graber/pleated/canyon-ridge-bona-fide-taupe.jpg",
+     "Evening Storm": "/assets/img/graber/pleated/canyon-ridge-evening-storm.jpg",
+     "Fading Nimbus": "/assets/img/graber/pleated/canyon-ridge-fading-nimbus.jpg",
+     "Shadow Mist": "/assets/img/graber/pleated/canyon-ridge-shadow-mist.jpg"
+    },
+    "min_w": 12,
+    "max_w": 92,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 41.6667
+   },
+   {
+    "id": "P2Aberdeen",
+    "label": "Aberdeen, 2\" EvenPleat",
+    "group": "Light Filtering",
+    "grid": "GPL-I",
+    "colors": [
+     "Dulcet Graphite",
+     "Effervescence",
+     "Ingenue Pearl",
+     "Pristine"
+    ],
+    "swatches": {
+     "Dulcet Graphite": "/assets/img/graber/pleated/aberdeen-dulcet-graphite.jpg",
+     "Effervescence": "/assets/img/graber/pleated/aberdeen-effervescence.jpg",
+     "Ingenue Pearl": "/assets/img/graber/pleated/aberdeen-ingenue-pearl.jpg",
+     "Pristine": "/assets/img/graber/pleated/aberdeen-pristine.jpg"
+    },
+    "min_w": 12,
+    "max_w": 92,
+    "min_h": 12,
+    "max_h": 86,
+    "max_sqft": 33.3334
+   }
+  ],
+  "options": [
+   {
+    "key": "lift",
+    "label": "Lift",
+    "choices": [
+     {
+      "v": "cl",
+      "label": "Cordless lift (included)",
+      "name": "cordless lift",
+      "add": 0,
+      "quiet": true
+     },
+     {
+      "v": "td",
+      "label": "Cordless top-down/bottom-up",
+      "name": "top-down/bottom-up",
+      "add": 110,
+      "min_w": 15,
+      "limit": {
+       "w": 84
+      }
+     }
+    ]
+   },
+   {
+    "key": "liner",
+    "label": "Liner",
+    "choices": [
+     {
+      "v": "n",
+      "label": "No liner (included)",
+      "add": 0,
+      "quiet": true
+     },
+     {
+      "v": "p",
+      "label": "Privacy liner",
+      "name": "privacy liner",
+      "add": {
+       "rules": [
+        [
+         24,
+         86,
+         34
+        ],
+        [
+         30,
+         86,
+         36
+        ],
+        [
+         36,
+         86,
+         42
+        ],
+        [
+         42,
+         86,
+         48
+        ],
+        [
+         48,
+         86,
+         53
+        ],
+        [
+         54,
+         86,
+         56
+        ],
+        [
+         60,
+         86,
+         62
+        ],
+        [
+         66,
+         86,
+         75
+        ],
+        [
+         72,
+         86,
+         87
+        ],
+        [
+         84,
+         86,
+         96
+        ],
+        [
+         96,
+         86,
+         106
+        ]
+       ]
+      },
+      "only": [
+       "PFAllure",
+       "PFDesert",
+       "PEAllure",
+       "PEDesert",
+       "PEDebonair",
+       "PESaharaRidg",
+       "PETerrain",
+       "PEAberdeen",
+       "PEInkblot",
+       "PESpringBloo",
+       "P2CloudMetal",
+       "P2Debonair",
+       "P2Desert",
+       "P2Grasscloth",
+       "P2Marina",
+       "P2Prescott",
+       "P2SaharaRidg",
+       "P2Terrain",
+       "P2CanyonRidg",
+       "P2Aberdeen"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "grids": {
+  "GPL-A": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     323,
+     347,
+     372,
+     411,
+     424,
+     451,
+     476,
+     500,
+     525,
+     569,
+     707
+    ],
+    [
+     341,
+     363,
+     393,
+     422,
+     452,
+     479,
+     506,
+     534,
+     559,
+     611,
+     763
+    ],
+    [
+     355,
+     384,
+     416,
+     436,
+     472,
+     504,
+     538,
+     562,
+     589,
+     649,
+     808
+    ],
+    [
+     363,
+     393,
+     425,
+     458,
+     490,
+     525,
+     558,
+     592,
+     623,
+     688,
+     841
+    ],
+    [
+     371,
+     414,
+     452,
+     481,
+     528,
+     558,
+     589,
+     621,
+     656,
+     733,
+     918
+    ],
+    [
+     387,
+     424,
+     467,
+     503,
+     546,
+     583,
+     619,
+     658,
+     699,
+     768,
+     958
+    ],
+    [
+     393,
+     433,
+     481,
+     518,
+     567,
+     610,
+     647,
+     689,
+     733,
+     804,
+     991
+    ],
+    [
+     411,
+     455,
+     503,
+     539,
+     581,
+     626,
+     672,
+     717,
+     763,
+     852,
+     1028
+    ],
+    [
+     419,
+     467,
+     515,
+     559,
+     607,
+     653,
+     704,
+     752,
+     799,
+     889,
+     1075
+    ],
+    [
+     425,
+     476,
+     528,
+     579,
+     619,
+     672,
+     721,
+     770,
+     820,
+     917,
+     1102
+    ]
+   ]
+  },
+  "GPL-B": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     341,
+     367,
+     403,
+     430,
+     453,
+     481,
+     512,
+     539,
+     562,
+     615,
+     763
+    ],
+    [
+     360,
+     384,
+     416,
+     452,
+     481,
+     511,
+     541,
+     571,
+     602,
+     653,
+     827
+    ],
+    [
+     370,
+     409,
+     449,
+     470,
+     504,
+     543,
+     580,
+     610,
+     636,
+     699,
+     875
+    ],
+    [
+     384,
+     416,
+     455,
+     489,
+     525,
+     561,
+     601,
+     637,
+     673,
+     741,
+     907
+    ],
+    [
+     401,
+     433,
+     481,
+     517,
+     569,
+     601,
+     632,
+     671,
+     707,
+     791,
+     1000
+    ],
+    [
+     413,
+     453,
+     502,
+     535,
+     589,
+     627,
+     668,
+     708,
+     752,
+     835,
+     1035
+    ],
+    [
+     416,
+     466,
+     517,
+     558,
+     607,
+     651,
+     698,
+     744,
+     791,
+     871,
+     1079
+    ],
+    [
+     431,
+     484,
+     535,
+     580,
+     623,
+     674,
+     722,
+     778,
+     827,
+     920,
+     1115
+    ],
+    [
+     450,
+     502,
+     553,
+     602,
+     649,
+     704,
+     757,
+     809,
+     860,
+     962,
+     1165
+    ],
+    [
+     455,
+     512,
+     564,
+     619,
+     669,
+     727,
+     784,
+     836,
+     893,
+     996,
+     1195
+    ]
+   ]
+  },
+  "GPL-C": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     372,
+     404,
+     433,
+     473,
+     495,
+     526,
+     558,
+     590,
+     619,
+     676,
+     851
+    ],
+    [
+     392,
+     421,
+     451,
+     493,
+     529,
+     560,
+     593,
+     630,
+     665,
+     724,
+     913
+    ],
+    [
+     406,
+     444,
+     486,
+     512,
+     554,
+     595,
+     639,
+     669,
+     699,
+     776,
+     967
+    ],
+    [
+     421,
+     451,
+     495,
+     534,
+     576,
+     619,
+     661,
+     701,
+     742,
+     820,
+     1013
+    ],
+    [
+     433,
+     481,
+     529,
+     564,
+     628,
+     661,
+     698,
+     741,
+     785,
+     873,
+     1113
+    ],
+    [
+     446,
+     495,
+     548,
+     592,
+     646,
+     691,
+     733,
+     785,
+     834,
+     927,
+     1161
+    ],
+    [
+     451,
+     507,
+     564,
+     613,
+     670,
+     720,
+     769,
+     820,
+     873,
+     964,
+     1198
+    ],
+    [
+     476,
+     531,
+     592,
+     640,
+     692,
+     747,
+     799,
+     858,
+     913,
+     1021,
+     1241
+    ],
+    [
+     487,
+     548,
+     604,
+     665,
+     720,
+     783,
+     840,
+     902,
+     959,
+     1070,
+     1301
+    ],
+    [
+     500,
+     558,
+     627,
+     683,
+     736,
+     805,
+     867,
+     930,
+     988,
+     1109,
+     1334
+    ]
+   ]
+  },
+  "GPL-D": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     380,
+     416,
+     455,
+     490,
+     515,
+     551,
+     582,
+     617,
+     650,
+     704,
+     895
+    ],
+    [
+     406,
+     433,
+     472,
+     514,
+     554,
+     587,
+     621,
+     658,
+     695,
+     757,
+     963
+    ],
+    [
+     424,
+     462,
+     509,
+     533,
+     577,
+     622,
+     669,
+     702,
+     733,
+     809,
+     1023
+    ],
+    [
+     433,
+     472,
+     515,
+     560,
+     599,
+     650,
+     695,
+     738,
+     784,
+     861,
+     1061
+    ],
+    [
+     452,
+     501,
+     554,
+     593,
+     654,
+     696,
+     733,
+     780,
+     822,
+     914,
+     1171
+    ],
+    [
+     465,
+     515,
+     571,
+     620,
+     678,
+     723,
+     769,
+     821,
+     873,
+     971,
+     1219
+    ],
+    [
+     472,
+     530,
+     593,
+     643,
+     701,
+     755,
+     807,
+     863,
+     914,
+     1016,
+     1264
+    ],
+    [
+     494,
+     555,
+     620,
+     670,
+     723,
+     785,
+     843,
+     903,
+     964,
+     1079,
+     1313
+    ],
+    [
+     511,
+     571,
+     633,
+     695,
+     755,
+     819,
+     887,
+     946,
+     1009,
+     1124,
+     1367
+    ],
+    [
+     518,
+     582,
+     653,
+     717,
+     770,
+     840,
+     907,
+     973,
+     1039,
+     1165,
+     1409
+    ]
+   ]
+  },
+  "GPL-E": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     398,
+     439,
+     478,
+     516,
+     541,
+     580,
+     614,
+     649,
+     684,
+     744,
+     947
+    ],
+    [
+     426,
+     451,
+     495,
+     539,
+     581,
+     617,
+     653,
+     696,
+     733,
+     800,
+     1022
+    ],
+    [
+     443,
+     483,
+     534,
+     563,
+     610,
+     655,
+     706,
+     742,
+     776,
+     856,
+     1082
+    ],
+    [
+     451,
+     495,
+     541,
+     587,
+     632,
+     684,
+     733,
+     782,
+     828,
+     913,
+     1127
+    ],
+    [
+     475,
+     526,
+     581,
+     627,
+     689,
+     734,
+     776,
+     824,
+     871,
+     971,
+     1246
+    ],
+    [
+     487,
+     541,
+     602,
+     652,
+     714,
+     766,
+     812,
+     869,
+     924,
+     1030,
+     1294
+    ],
+    [
+     495,
+     559,
+     627,
+     679,
+     741,
+     798,
+     854,
+     914,
+     971,
+     1077,
+     1342
+    ],
+    [
+     519,
+     583,
+     652,
+     707,
+     766,
+     829,
+     895,
+     956,
+     1023,
+     1142,
+     1392
+    ],
+    [
+     536,
+     602,
+     669,
+     733,
+     798,
+     867,
+     940,
+     1004,
+     1072,
+     1195,
+     1455
+    ],
+    [
+     544,
+     614,
+     688,
+     758,
+     816,
+     887,
+     961,
+     1033,
+     1103,
+     1239,
+     1496
+    ]
+   ]
+  },
+  "GPL-F": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     453,
+     500,
+     547,
+     594,
+     626,
+     673,
+     713,
+     755,
+     798,
+     871,
+     1113
+    ],
+    [
+     482,
+     519,
+     569,
+     622,
+     674,
+     718,
+     761,
+     811,
+     856,
+     936,
+     1203
+    ],
+    [
+     506,
+     555,
+     615,
+     649,
+     706,
+     763,
+     825,
+     868,
+     907,
+     1003,
+     1279
+    ],
+    [
+     519,
+     569,
+     626,
+     685,
+     734,
+     798,
+     856,
+     913,
+     972,
+     1073,
+     1331
+    ],
+    [
+     546,
+     606,
+     674,
+     725,
+     802,
+     859,
+     907,
+     966,
+     1025,
+     1142,
+     1474
+    ],
+    [
+     560,
+     626,
+     699,
+     760,
+     836,
+     895,
+     953,
+     1023,
+     1091,
+     1213,
+     1531
+    ],
+    [
+     569,
+     646,
+     725,
+     792,
+     866,
+     934,
+     999,
+     1074,
+     1142,
+     1272,
+     1592
+    ],
+    [
+     597,
+     678,
+     760,
+     827,
+     895,
+     973,
+     1049,
+     1129,
+     1206,
+     1352,
+     1655
+    ],
+    [
+     619,
+     699,
+     778,
+     856,
+     934,
+     1021,
+     1101,
+     1182,
+     1266,
+     1416,
+     1728
+    ],
+    [
+     628,
+     713,
+     801,
+     887,
+     954,
+     1043,
+     1133,
+     1216,
+     1304,
+     1467,
+     1780
+    ]
+   ]
+  },
+  "GPL-G": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     464,
+     515,
+     556,
+     604,
+     646,
+     690,
+     735,
+     777,
+     818,
+     1074,
+     1145
+    ],
+    [
+     495,
+     528,
+     586,
+     645,
+     690,
+     736,
+     781,
+     826,
+     877,
+     1143,
+     1245
+    ],
+    [
+     516,
+     567,
+     632,
+     669,
+     723,
+     782,
+     841,
+     890,
+     935,
+     1211,
+     1313
+    ],
+    [
+     528,
+     586,
+     647,
+     695,
+     753,
+     813,
+     876,
+     932,
+     990,
+     1255,
+     1366
+    ],
+    [
+     554,
+     617,
+     690,
+     749,
+     900,
+     956,
+     1011,
+     1062,
+     1127,
+     1351,
+     1665
+    ],
+    [
+     581,
+     646,
+     716,
+     775,
+     930,
+     991,
+     1050,
+     1125,
+     1197,
+     1416,
+     1727
+    ],
+    [
+     586,
+     667,
+     749,
+     809,
+     952,
+     1024,
+     1094,
+     1172,
+     1248,
+     1477,
+     1762
+    ],
+    [
+     609,
+     690,
+     775,
+     842,
+     994,
+     1076,
+     1157,
+     1238,
+     1317,
+     1552,
+     1861
+    ],
+    [
+     635,
+     716,
+     804,
+     877,
+     1025,
+     1112,
+     1201,
+     1285,
+     1367,
+     1618,
+     1914
+    ],
+    [
+     652,
+     735,
+     821,
+     913,
+     1052,
+     1144,
+     1234,
+     1321,
+     1409,
+     1681,
+     1966
+    ]
+   ]
+  },
+  "GPL-H": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     499,
+     554,
+     601,
+     655,
+     699,
+     747,
+     797,
+     843,
+     890,
+     1170,
+     1253
+    ],
+    [
+     530,
+     570,
+     634,
+     698,
+     747,
+     798,
+     850,
+     901,
+     954,
+     1248,
+     1364
+    ],
+    [
+     555,
+     613,
+     682,
+     727,
+     785,
+     852,
+     914,
+     966,
+     1021,
+     1320,
+     1437
+    ],
+    [
+     570,
+     634,
+     700,
+     756,
+     818,
+     884,
+     952,
+     1016,
+     1080,
+     1373,
+     1498
+    ],
+    [
+     599,
+     668,
+     747,
+     812,
+     983,
+     1042,
+     1100,
+     1161,
+     1233,
+     1478,
+     1826
+    ],
+    [
+     626,
+     699,
+     776,
+     841,
+     1015,
+     1081,
+     1148,
+     1229,
+     1309,
+     1551,
+     1896
+    ],
+    [
+     634,
+     724,
+     812,
+     878,
+     1038,
+     1117,
+     1195,
+     1281,
+     1366,
+     1621,
+     1934
+    ],
+    [
+     658,
+     747,
+     841,
+     915,
+     1083,
+     1174,
+     1266,
+     1354,
+     1440,
+     1702,
+     2041
+    ],
+    [
+     688,
+     776,
+     873,
+     954,
+     1120,
+     1216,
+     1313,
+     1407,
+     1500,
+     1775,
+     2102
+    ],
+    [
+     703,
+     797,
+     897,
+     995,
+     1150,
+     1250,
+     1349,
+     1445,
+     1546,
+     1844,
+     2158
+    ]
+   ]
+  },
+  "GPL-I": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    84,
+    96
+   ],
+   "h": [
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "p": [
+    [
+     535,
+     599,
+     648,
+     707,
+     755,
+     806,
+     862,
+     917,
+     964,
+     1273,
+     1364
+    ],
+    [
+     569,
+     613,
+     684,
+     754,
+     806,
+     866,
+     921,
+     977,
+     1037,
+     1359,
+     1487
+    ],
+    [
+     600,
+     660,
+     739,
+     786,
+     849,
+     922,
+     992,
+     1050,
+     1109,
+     1441,
+     1564
+    ],
+    [
+     613,
+     684,
+     756,
+     817,
+     886,
+     959,
+     1032,
+     1104,
+     1176,
+     1496,
+     1633
+    ],
+    [
+     646,
+     718,
+     806,
+     877,
+     1066,
+     1130,
+     1197,
+     1263,
+     1342,
+     1615,
+     1997
+    ],
+    [
+     674,
+     755,
+     839,
+     914,
+     1103,
+     1177,
+     1249,
+     1340,
+     1425,
+     1690,
+     2072
+    ],
+    [
+     684,
+     782,
+     877,
+     954,
+     1128,
+     1216,
+     1302,
+     1395,
+     1488,
+     1769,
+     2113
+    ],
+    [
+     710,
+     806,
+     914,
+     993,
+     1179,
+     1278,
+     1377,
+     1477,
+     1570,
+     1862,
+     2231
+    ],
+    [
+     743,
+     839,
+     947,
+     1037,
+     1219,
+     1324,
+     1432,
+     1534,
+     1634,
+     1936,
+     2299
+    ],
+    [
+     758,
+     862,
+     971,
+     1081,
+     1251,
+     1360,
+     1470,
+     1578,
+     1686,
+     2014,
+     2359
+    ]
+   ]
+  }
+ }
+}
