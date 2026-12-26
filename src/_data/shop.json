@@ -26,7 +26,7 @@
   "coaster_online": true,
   "alta": {
     "online": true,
-    "discount": 0.25,
+    "discount": 0.358333,
     "ship_each": 15,
     "base": "/window-treatments/alta/",
     "note": "Made-to-measure Alta blinds and shades (src/_data/alta.json, built by scripts/import-alta.py). Sold at discount off Alta's suggested retail. Customers measure and install them themselves (no installation is sold online). Shipping: ship_each per blind. With local delivery, blinds are dropped off with the regular delivery fee. Online Alta orders are final sale. The cart asks the customer to confirm they followed the measuring guide. Order pages and Add to cart appear only while online is true."
