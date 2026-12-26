@@ -162,7 +162,7 @@ export default function (eleventyConfig) {
   // Google Merchant Center product feed (/google-feed.xml): everything in the cart catalog that
   // ships (Tempur-Pedic and Malouf). Links carry ?v=<cart id> so the page opens on that size and
   // shows the same price as the feed. Pickup-only items and made-to-measure Alta blinds are left out.
-  eleventyConfig.addFilter("googleFeed", (cat, products, site, shop) => {
+  eleventyConfig.addFilter("googleFeed", (cat, products, site, shop, alta, graber) => {
     const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     const plain = (t) => String(t).replace(/[®™]/g, "").replace(/\s+/g, " ").trim();
     const money = (n) => n.toFixed(2) + " USD";
@@ -196,38 +196,43 @@ export default function (eleventyConfig) {
 <g:shipping><g:country>US</g:country><g:price>${money(shipFee)}</g:price></g:shipping>
 </item>`);
     }
-    // Alta: one example blind per type, at a common size, in a white or neutral color. The link
+    // Alta and Graber: one example blind per type, at a common size, in a white or neutral color. The link
     // opens the order page filled in with it, so the page shows the same price.
-    const altaCat = cat.alta;
-    for (const ap of altaCat ? altaCat.products : []) {
-      const vert = ap.slug === "alta-vertical-blinds";
-      const [W, H] = vert ? [72, 84] : [36, 60];
-      // The lowest-priced collection that comes in a light neutral color.
-      let found = null;
-      for (const m of ap.materials) {
-        const c = m.colors.find((x) => /white|snow|alabaster|ivory|cream|linen|natural|sand|wheat|beige/i.test(x));
-        if (!c) continue;
-        const id = ["a:" + ap.slug, m.id, c, W * 8, H * 8, "inside", ...ap.options.map((o) => o.choices[0].v), ""].join("|");
-        const item = globalThis.altaItem(altaCat, id);
-        if (item && (!found || item.price < found.item.price)) found = { id, item, m, c };
-      }
-      if (!found) continue;
-      const { id, item, m, c } = found;
-      const title = `Alta ${ap.name}, ${m.label}, ${c}, ${W}" x ${H}"`;
-      out.push(`<item>
+    const blurbs = Object.fromEntries([...((alta && alta.products) || []), ...((graber && graber.products) || [])].map((p) => [p.slug, p.blurb || ""]));
+    for (const [mtm, pre, brandName] of [[cat.alta, "a:", "Alta Window Fashions"], [cat.graber, "g:", "Graber"]]) {
+      for (const ap of mtm ? mtm.products : []) {
+        const wide = /vertical-blinds|sliding-panels/.test(ap.slug);
+        const [W, H] = wide ? [72, 84] : [36, 60];
+        // The lowest-priced collection that comes in a light neutral color, with each option's first choice that fits.
+        let found = null;
+        for (const m of ap.materials) {
+          const c = m.colors.find((x) => /white|snow|alabaster|ivory|cream|linen|natural|sand|wheat|beige/i.test(x));
+          if (!c) continue;
+          const opts = ap.options.map((o) => (o.choices.find((ch) => (!ch.only || ch.only.includes(m.id)) && (!ch.min_w || W >= ch.min_w) &&
+            (!ch.caps || ch.caps.some((r) => W <= r[0] && H <= r[1])) && (!ch.limit || !((ch.limit.w && W > ch.limit.w) || (ch.limit.h && H > ch.limit.h)))) || o.choices[0]).v);
+          const id = [pre + ap.slug, m.id, c, W * 8, H * 8, "inside", ...opts, ""].join("|");
+          const item = globalThis.altaItem(mtm, id);
+          if (item && (!found || item.price < found.item.price)) found = { id, item, m, c };
+        }
+        if (!found) continue;
+        const { id, item, m, c } = found;
+        const short = brandName.split(" ")[0];
+        const title = `${short} ${ap.name}, ${m.label}, ${c}, ${W}" x ${H}"`;
+        out.push(`<item>
 <g:id>${esc(ap.slug)}</g:id>
 <g:title>${esc(plain(title).slice(0, 150))}</g:title>
-<g:description>${esc(plain(`${ap.blurb} Made to measure: the price shown is for a ${W}" x ${H}" inside-mount ${ap.kind} in ${m.label}, ${c}. Enter your own size on our site to see your price. Online orders are final sale.`).slice(0, 4900))}</g:description>
-<g:link>${esc(site.url + altaCat.base + ap.slug + "/?v=" + encodeURIComponent(id))}</g:link>
+<g:description>${esc(plain(`${blurbs[ap.slug]} Made to measure: the price shown is for a ${W}" x ${H}" inside-mount ${ap.kind} in ${m.label}, ${c}. Enter your own size on our site to see your price. Online orders are final sale.`).slice(0, 4900))}</g:description>
+<g:link>${esc(site.url + mtm.base + ap.slug + "/?v=" + encodeURIComponent(id))}</g:link>
 <g:image_link>${esc(site.url + ap.image)}</g:image_link>
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>${money(item.price)}</g:price>
-<g:brand>Alta Window Fashions</g:brand>
+<g:brand>${brandName}</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Window Treatments &gt; Window Blinds &amp; Shades</g:google_product_category>
-<g:shipping><g:country>US</g:country><g:price>${money(altaCat.ship_first)}</g:price></g:shipping>
+<g:shipping><g:country>US</g:country><g:price>${money(mtm.ship_first)}</g:price></g:shipping>
 </item>`);
+      }
     }
     return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel>
