@@ -81,7 +81,7 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     params.metadata.miles = String(miles);
     params.shipping_address_collection = { allowed_countries: ["US"] };
     params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: zone.label, fixed_amount: { amount: cents(zone.fee), currency: "usd" } } }];
-    params.custom_text = { shipping_address: { message: `Delivery is priced for ZIP code ${zip}. Please enter an address in that ZIP code. We'll call to schedule delivery and set up${blinds ? ", and to confirm your blind measurements before we order them" : ""}.` } };
+    params.custom_text = { shipping_address: { message: `Delivery is priced for ZIP code ${zip}. Please enter an address in that ZIP code. We'll call to schedule delivery and set up.${blinds ? " Blinds and shades are made to the sizes you entered and are final sale." : ""}` } };
   } else if (method === "ship") {
     // UPS shipping, lower 48 states only, straight from the manufacturer. The store places the
     // order on the Tempur Sealy or Malouf portal with the shipping address from the Stripe order.
@@ -97,7 +97,7 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: catalog.ship_label, fixed_amount: { amount: shipFee, currency: "usd" } } }];
     params.custom_text = { shipping_address: { message: `Tax was worked out for ZIP code ${zip}, so please ship to an address in that ZIP code. Your order ships straight from the manufacturer. We'll send tracking or delivery details once it ships.` } };
   } else if (method === "pickup") {
-    params.custom_text = { submit: { message: `${catalog.pickup_label}. We'll call when your order is ready.${blinds ? " We'll also call first to confirm your blind measurements before we order them." : ""}` } };
+    params.custom_text = { submit: { message: `${catalog.pickup_label}. We'll call when your order is ready.${blinds ? " Blinds and shades are made to the sizes you entered and are final sale." : ""}` } };
   } else {
     throw new Error("Choose pickup or delivery.");
   }

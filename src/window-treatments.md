@@ -8,7 +8,7 @@ description: Custom blinds, shades, draperies, and shutters for homes and busine
   <a class="promo-inner" href="/alta-window-fashions/#order-online">
     <img src="/assets/img/windows/alta-honeycomb-shades-1.jpg" alt="" width="160" height="107">
     <span class="promo-text"><b>New: order custom Alta blinds and shades online</b>
-      <span>Enter your window size, pick a style and color, and see your price right away. We call to confirm your measurements before anything is made.</span></span>
+      <span>Enter your window size, pick a style and color, and see your price right away. Measure with our step-by-step guide, since online orders are final sale.</span></span>
     <span class="btn">Price my windows</span>
   </a>
 </div></section>

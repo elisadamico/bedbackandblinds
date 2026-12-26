@@ -201,10 +201,13 @@
         if (r[0] === "Total") row.className = "total";
         totals.appendChild(row);
       });
-    payBtn.disabled = !cart.length || !ok || !agree.checked;
+    blindsRow.hidden = !blinds;
+    payBtn.disabled = !cart.length || !ok || !agree.checked || (blinds > 0 && !blindsAgree.checked);
   }
 
   var agree = page.querySelector("[data-agree]");
+  var blindsAgree = page.querySelector("[data-blinds-agree]"), blindsRow = page.querySelector("[data-blinds-agree-row]");
+  blindsAgree.addEventListener("change", render);
   var assemblyRow = page.querySelector("[data-assembly-row]"), assembly = page.querySelector("[data-assembly]");
   agree.addEventListener("change", render);
   page.querySelectorAll("[name=method]").forEach(function (r) { r.addEventListener("change", render); });

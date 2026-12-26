@@ -73,10 +73,9 @@
           <button class="btn" type="button" data-alta-add>Add to cart</button>
           <p class="cart-added" data-alta-added hidden>Added. <a href="/cart/">View cart</a>, or change the size and add another window.</p>
           <ul class="perks">
-            <li>We call to confirm your measurements before we order. Nothing is made until you confirm.</li>
+            <li><strong>Final sale.</strong> Your {{ ap.kind }}s are made to the exact sizes you enter, so follow our <a href="#measure">measuring guide</a>. Custom orders can't be cancelled, returned, or exchanged.</li>
             <li>Pick it up at our store, or have Alta ship it to you for {{ shop.alta.ship_each | money }} per {{ ap.kind }}</li>
             <li>Easy to put up yourself. Brackets, screws, and Alta's instructions are in the box.</li>
-            <li>Made to order by Alta. Custom sizes can't be returned once they're made.</li>
           </ul>
         </div>
         <div class="btn-row">
@@ -91,7 +90,7 @@
 <section class="section section-soft" id="measure">
   <div class="container narrow prose measure-guide">
     <h2>How to measure for {{ ap.name | lower }}</h2>
-    <p>Your {{ ap.kind }}s are made to the exact sizes you enter, so take a few minutes to measure carefully. We call to go over your measurements before we order, and you're welcome to call us first with any questions at <a href="{{ site.phone_href }}">{{ site.phone }}</a>.</p>
+    <p>Your {{ ap.kind }}s are made to the exact sizes you enter, so take a few minutes to measure carefully and follow each step below. Online orders are final sale. You're welcome to call us first with any questions at <a href="{{ site.phone_href }}">{{ site.phone }}</a>.</p>
 
     <h3>Before you start</h3>
     <ul>
