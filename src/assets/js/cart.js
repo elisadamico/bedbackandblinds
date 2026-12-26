@@ -173,6 +173,11 @@
     // mattress in the order, the blinds come along with that pickup or delivery at no extra charge.
     var onlyBlinds = cart.length > 0 && blinds > 0 && cart.every(function (i) { return itemOf(i.id).alta; });
     deliveryOption.hidden = pickupOption.hidden = onlyBlinds;
+    // Shipping and delivery notes: only the ones that apply to what is in the cart.
+    var has = { alta: blinds > 0, parcel: parcel > 0,
+      tempur: cart.some(function (i) { var it = itemOf(i.id); return it.ship === true && it.name.indexOf("Tempur") === 0; }),
+      "malouf-mattress": cart.some(function (i) { var it = itemOf(i.id); return it.ship === true && it.name.indexOf("Malouf") === 0; }) };
+    page.querySelectorAll("[data-note]").forEach(function (el) { el.hidden = !has[el.getAttribute("data-note")]; });
     if (onlyBlinds) page.querySelector("[name=method][value=ship]").checked = true;
     // Assembly is offered for furniture, mattresses, bases, and frames (not bedding that ships by UPS, or blinds).
     var canAssemble = cart.some(function (i) { var it = itemOf(i.id); return i.id.slice(0, 2) === "f:" || (i.id.slice(0, 2) === "p:" && it.ship !== "parcel"); });
