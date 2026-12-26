@@ -63,7 +63,7 @@
           {% for o in ap.options %}<label{% if o.needs %} data-alta-needs="{{ o.needs }}" hidden{% endif %}>{{ o.label }}
             <select data-alta-opt data-key="{{ o.key }}">{% for c in o.choices %}<option value="{{ c.v }}">{{ c.label }}{% if c.add > 0 %} (+{{ (c.add * (1 - shop.alta.discount)) | money }}){% elif c.add.motor %} (+{{ (c.add.motor[0][2] * (1 - shop.alta.discount)) | money }} and up, by size){% endif %}</option>{% endfor %}</select>
           </label>{% if o.key == "motor" %}
-          <p class="price-note" data-alta-motor-note hidden>A quiet motor with a built-in rechargeable battery, so there's no wiring. Run it with the remote, and recharge it now and then with the plug-in charger. If you already have a remote or charger from another Alta shade, you can skip them.</p>{% endif %}{% endfor %}
+          <p class="price-note" data-alta-motor-note hidden>A quiet motor with a built-in rechargeable battery, so there is no wiring. Run it with the remote, and recharge it now and then with the plug-in charger. If you already have a remote or charger from another Alta shade, you can skip them.</p>{% endif %}{% endfor %}
 
           <label>Room <span class="price-note">(optional, so you know which is which)</span>
             <input type="text" maxlength="30" data-alta-room placeholder="For example, Kitchen left">
@@ -73,7 +73,7 @@
           <button class="btn" type="button" data-alta-add>Add to cart</button>
           <p class="cart-added" data-alta-added hidden>Added. <a href="/cart/">View cart</a>, or change the size and add another window.</p>
           <ul class="perks">
-            <li><strong>Final sale.</strong> Your {{ ap.kind }}s are made to the size you enter, so please follow our <a href="#measure">measuring guide</a>.</li>
+            <li><strong>Final sale.</strong> Your {{ ap.kind }}s are made to the size you enter, so please follow our <a href="#measure">measuring guide</a>. Custom orders cannot be canceled, returned, or exchanged.</li>
             <li>Pick it up at our store, or have Alta ship it to you for {{ shop.alta.ship_each | money }} per {{ ap.kind }}</li>
             <li>Easy to put up yourself. Brackets, screws, and Alta's instructions are in the box.</li>
           </ul>
@@ -97,19 +97,19 @@
       <li>Measure to the nearest ⅛ inch, and measure the width first, then the height.</li>
       <li>Measure every window, even ones that look the same. Windows that look alike are often a little different.</li>
       <li>Write down each window's measurements with a room name, like "Kitchen left", and enter that name when you order.</li>
-      <li>Don't subtract anything for a good fit. Enter the measurements exactly, and Alta makes the small adjustments for the mount you choose.</li>
+      <li>Do not subtract anything for a good fit. Enter the measurements exactly, and Alta makes the small adjustments for the mount you choose.</li>
     </ul>
 
     <h3>Inside or outside mount?</h3>
     <p><b>Inside mount</b> puts the {{ ap.kind }} inside the window frame, for a clean, built-in look. The frame needs to be deep enough: {{ ap.depth }}</p>
-    <p><b>Outside mount</b> hangs the {{ ap.kind }} on the wall or trim above the window and covers the whole opening. It's the better choice when the frame is too shallow, the window isn't square, or you want to block more light around the edges.</p>
+    <p><b>Outside mount</b> hangs the {{ ap.kind }} on the wall or trim above the window and covers the whole opening. It is the better choice when the frame is too shallow, the window is not square, or you want to block more light around the edges.</p>
 
     <h3>Inside mount</h3>
     <ol>
       <li><b>Check the depth</b> of the frame, from the front edge to the glass or to anything in the way, like a crank handle or lock. See the depth needed above.</li>
       <li><b>Width.</b> Measure inside the frame from side to side at the top, the middle, and the bottom. Enter the <b>narrowest</b> of the three. If it falls between eighths, round <b>down</b>.</li>
       <li><b>Height.</b> Measure from the inside top of the frame down to the sill at the left, the center, and the right. Enter the <b>{{ ap.height_rule }}</b> of the three.{% if ap.height_rule == "shortest" %} Vertical blinds hang straight down, so the shortest height keeps the vanes from dragging.{% endif %}</li>
-      <li><b>Check it's square.</b> Measure both diagonals, corner to corner. If they differ by more than about ¼ inch, an outside mount may fit better.</li>
+      <li><b>Check that it is square.</b> Measure both diagonals, corner to corner. If they differ by more than about ¼ inch, an outside mount may fit better.</li>
     </ol>
 
     <h3>Outside mount</h3>
@@ -120,7 +120,7 @@
     </ol>
 
     <h3>Putting it up</h3>
-    <p>Each {{ ap.kind }} comes with its mounting brackets, screws, and Alta's step-by-step instructions. You'll need a drill, a screwdriver, a pencil, and a level.</p>
+    <p>Each {{ ap.kind }} comes with its mounting brackets, screws, and Alta's step-by-step instructions. You will need a drill, a screwdriver, a pencil, and a level.</p>
   </div>
 </section>
 <script type="application/json" id="alta-data">{{ ap | altaPageData(alta, shop) | dump | safe }}</script>

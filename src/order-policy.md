@@ -12,9 +12,9 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 <h2>Cancelling an order</h2>
 <ul>
 <li><strong>Within 24 hours, before we place it with the manufacturer:</strong> full refund.</li>
-<li><strong>After we have ordered it from the manufacturer:</strong> we can only cancel if the manufacturer accepts it back. If they do, a 25% restocking fee applies. If they do not, the order cannot be cancelled.</li>
-<li><strong>Once your order has shipped, been delivered, or been picked up:</strong> it cannot be cancelled. See returns below.</li>
-<li><strong>Custom window treatments</strong> are made to fit your windows and cannot be cancelled or returned once ordered.</li>
+<li><strong>After we have ordered it from the manufacturer:</strong> we can only cancel if the manufacturer accepts it back. If they do, a 25% restocking fee applies. If they do not, the order cannot be canceled.</li>
+<li><strong>Once your order has shipped, been delivered, or been picked up:</strong> it cannot be canceled. See returns below.</li>
+<li><strong>Custom window treatments</strong> are made to fit your windows and cannot be canceled or returned once ordered.</li>
 </ul>
 
 <h2>Returns</h2>
@@ -55,7 +55,7 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 {% if shop.alta.online %}<h2>Made-to-measure blinds and shades</h2>
 <ul>
 <li><strong>Measurements:</strong> you enter your own measurements when you order. Blinds and shades are made to the exact sizes you enter, so please follow the measuring guide on each order page. If you would rather we measure, book a free in-home consultation near Dubuque.</li>
-<li><strong>Final sale:</strong> blinds and shades ordered online are custom made and are final sale. Once you pay, we place the order with Alta, and it cannot be cancelled, returned, or exchanged.</li>
+<li><strong>Final sale:</strong> blinds and shades ordered online are custom made and are final sale. Once you pay, we place the order with Alta, and it cannot be canceled, returned, or exchanged.</li>
 <li><strong>Fit:</strong> if a blind or shade does not fit because of the measurements you entered, a remake is at your cost. If it does not fit because of a manufacturing error, or a measurement we took during an in-home consultation, we will have it remade at no charge.</li>
 <li><strong>Colors:</strong> colors on screen can look different from the real fabric. Samples are in our Dubuque showroom.</li>
 <li><strong>Getting it:</strong> pick it up at our store free, or have Alta ship it to you anywhere in the lower 48 states for {{ shop.alta.ship_each | money }} per blind. If you choose local delivery for your order, the blinds are dropped off with it.</li>
@@ -66,7 +66,7 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 {% endif %}<h2>Store pickup</h2>
 <ul>
 <li>We will call you when your order is ready. Please bring your order confirmation and a vehicle that fits your items.</li>
-<li>Orders not picked up within 30 days of our call may be cancelled, with a 25% restocking fee taken from the refund.</li>
+<li>Orders not picked up within 30 days of our call may be canceled, with a 25% restocking fee taken from the refund.</li>
 </ul>
 
 <h2>Prices and availability</h2>

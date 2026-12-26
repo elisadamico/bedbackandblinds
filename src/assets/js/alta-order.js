@@ -80,7 +80,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (needs) { price.innerHTML = "<span>For this size, choose " + needs.replace(/ \(included\)/, "") + ".</span>"; listEl.hidden = true; return; }
     if (tooBigForMotor) { price.innerHTML = '<span>Motorized shades go up to 120" wide and 108" tall. For larger windows, book an in-home consultation.</span>'; listEl.hidden = true; return; }
     if (item) { price.textContent = money(item.price); listEl.textContent = money(item.list); listEl.hidden = false; }
-    else { price.innerHTML = "<span>" + (w.value && h.value ? "We don't make that size. Check your measurements." : "Enter your size to see the price") + "</span>"; listEl.hidden = true; }
+    else { price.innerHTML = "<span>" + (w.value && h.value ? "We cannot make that size. Check your measurements." : "Enter your size to see the price") + "</span>"; listEl.hidden = true; }
   }
   // Remote and charger show only with a motor; choosing a motor suggests a white remote and the 10 ft charger.
   var motor = q('[data-key="motor"]');
@@ -130,7 +130,7 @@ document.addEventListener("DOMContentLoaded", function () {
     else if (!m.colors.length && !window.altaClean(colorFree.value, 40)) problem = "Please enter a color from Alta's sample book.";
     else if (!w.value || !h.value) problem = "Please enter the width and height.";
     var key = id(), item = !problem && window.altaItem(alta, key);
-    if (!problem && !item) problem = "We can't make that size in this " + (p.material_label || "fabric").toLowerCase() + ". Check the measurements and this fabric's size limits.";
+    if (!problem && !item) problem = "We cannot make that size in this " + (p.material_label || "fabric").toLowerCase() + ". Check the measurements and this fabric's size limits.";
     if (problem) { err.textContent = problem; err.hidden = false; return; }
     var cart; try { cart = JSON.parse(localStorage.getItem("bbb-cart")) || []; } catch (e) { cart = []; }
     var line = cart.filter(function (i) { return i.id === key; })[0];
