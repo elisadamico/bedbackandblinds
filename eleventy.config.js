@@ -151,7 +151,7 @@ export default function (eleventyConfig) {
     const { note, checkout_url, coaster_online, alta: altaShop, ...settings } = shop;
     // Made-to-measure Alta blinds are priced from Alta's grids (see assets/js/alta-price.js), not listed one by one.
     const altaCat = altaShop && altaShop.online && alta && { products: alta.products.map((p) => ({ ...p, images: undefined, blurb: undefined, depth: undefined, color_note: undefined, materials: p.materials.map(({ swatches, ...m }) => m) })), grids: alta.grids, valance: alta.valance,
-      discount: altaShop.discount, ship_each: altaShop.ship_each, base: altaShop.base };
+      discount: altaShop.discount, ship_first: altaShop.ship_first, ship_each: altaShop.ship_each, base: altaShop.base };
     return { ...settings, zips, items, ...(altaCat && { alta: altaCat }) };
   });
 
@@ -222,7 +222,7 @@ export default function (eleventyConfig) {
 <g:brand>Alta Window Fashions</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Window Treatments &gt; Window Blinds &amp; Shades</g:google_product_category>
-<g:shipping><g:country>US</g:country><g:price>${money(altaCat.ship_each)}</g:price></g:shipping>
+<g:shipping><g:country>US</g:country><g:price>${money(altaCat.ship_first)}</g:price></g:shipping>
 </item>`);
     }
     return `<?xml version="1.0" encoding="UTF-8"?>

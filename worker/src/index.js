@@ -87,7 +87,7 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     // order on the Tempur Sealy or Malouf portal with the shipping address from the Stripe order.
     // Bed in a Box ships free; Malouf bedding ships free once it reaches parcel.free_over.
     if (!allShip) throw new Error("Something in your cart cannot ship. Choose pickup or delivery.");
-    const shipFee = (parcel > 0 && parcel < cents(catalog.parcel.free_over) ? cents(catalog.parcel.fee) : 0) + blinds * cents(alta.ship_each || 0);
+    const shipFee = (parcel > 0 && parcel < cents(catalog.parcel.free_over) ? cents(catalog.parcel.fee) : 0) + (blinds ? cents(alta.ship_first || alta.ship_each || 0) + (blinds - 1) * cents(alta.ship_each || 0) : 0);
     const p = prefix;
     if (!/^\d{5}$/.test(zip) || (p >= 6 && p <= 9) || (p >= 90 && p <= 98) || p === 340 || (p >= 962 && p <= 969) || p >= 995) {
       throw new Error("We only ship to the lower 48 states.");

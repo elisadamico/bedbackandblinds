@@ -166,7 +166,8 @@
     var shipFee = parcel > 0 && Math.round(parcel * 100) < Math.round(catalog.parcel.free_over * 100) ? catalog.parcel.fee : 0;
     var canShip = cart.length > 0 && cart.every(function (i) { var it = itemOf(i.id); return it.ship || it.alta; });
     // Alta blinds ship from Alta for a flat charge per blind.
-    var altaShip = catalog.alta ? blinds * catalog.alta.ship_each : 0;
+    // Alta shipping: ship_first for the first blind, then ship_each for each one after.
+    var altaShip = catalog.alta && blinds ? catalog.alta.ship_first + (blinds - 1) * catalog.alta.ship_each : 0;
     shipOption.hidden = !canShip;
     // Assembly is offered for furniture, mattresses, bases, and frames (not bedding that ships by UPS, or blinds).
     var canAssemble = cart.some(function (i) { var it = itemOf(i.id); return i.id.slice(0, 2) === "f:" || (i.id.slice(0, 2) === "p:" && it.ship !== "parcel"); });
