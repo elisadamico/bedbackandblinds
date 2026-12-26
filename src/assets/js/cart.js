@@ -196,20 +196,22 @@
       ok = lower48(zip);
       zipNote.textContent = ok ? (altaShip && !shipFee ? "Shipping is " + money(altaShip) + "." : shipFee ? "Shipping is " + money(shipFee) + ". Add " + money((Math.round(catalog.parcel.free_over * 100) - Math.round(parcel * 100)) / 100) + " more " + catalog.parcel.label + " for free shipping." + (altaShip ? " Alta shipping is " + money(altaShip) + "." : "") : "Ships free.") : "Sorry, we only ship to the lower 48 states.";
     }
-    var taxed = m !== "ship" || iowa(zip);
-    var tax = taxed ? Math.round(subtotal * catalog.tax_rate * 100) / 100 : 0;
+    // Pickup is taxed at the store's rate. Delivered and shipped orders are taxed by Stripe Tax at checkout,
+    // from the full address (none outside Iowa), so the cart can only say it will be added.
+    var tax = m === "pickup" ? Math.round(subtotal * catalog.tax_rate * 100) / 100 : 0;
+    var taxRow = m === "pickup" ? [catalog.tax_label, money(tax)] : m === "ship" && zip.length === 5 && !iowa(zip) ? ["Sales tax", "None outside Iowa"] : ["Sales tax", "Added at checkout"];
     var fee = m === "delivery" && d ? d.fee : m === "ship" ? shipFee + altaShip : 0;
     var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? [blinds ? "Shipping and handling" : "Shipping", shipFee + altaShip ? money(shipFee + altaShip) : "Free"] : ["Delivery", d ? money(d.fee) : "Enter your ZIP code"];
     var rows = [["Subtotal", money(subtotal)], feeRow];
     totals.innerHTML = "";
     orderTotal = Math.round((subtotal + fee + tax) * 100) / 100;
-    rows.concat([[catalog.tax_label, m === "ship" && zip.length < 5 ? "Enter your ZIP code" : taxed ? money(tax) : "None outside Iowa"], ["Total", money(subtotal + fee + tax)]])
+    rows.concat([taxRow, [m === "pickup" || taxRow[1] !== "Added at checkout" ? "Total" : "Total before tax", money(subtotal + fee + tax)]])
       .forEach(function (r) {
         var row = document.createElement("div");
         row.innerHTML = "<span></span><span></span>";
         row.firstChild.textContent = r[0];
         row.lastChild.textContent = r[1];
-        if (r[0] === "Total") row.className = "total";
+        if (r[0].indexOf("Total") === 0) row.className = "total";
         totals.appendChild(row);
       });
     blindsRow.hidden = !blinds;

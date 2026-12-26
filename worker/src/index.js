@@ -1,11 +1,15 @@
 // Checkout for bedbackandblinds.com. The cart page posts { items, method, zip } here,
 // and this creates a Stripe Checkout session and returns its URL.
-// Prices, delivery fees, and the tax rate all come from the live site's
+// Prices, delivery fees, and the pickup tax rate all come from the live site's
 // /cart-catalog.json, so nothing the browser sends can change what is charged.
 // Made-to-measure Alta blinds are priced by the site's own alta-price.js (bundled in by wrangler).
 import "../../src/assets/js/alta-price.js";
 
 const SITE = "https://www.bedbackandblinds.com";
+// Stripe tax codes: general goods (furniture, mattresses, bedding, blinds), and nontaxable
+// (shipping, handling, delivery, and the pickup tax line itself).
+const GOODS = "txcd_99999999";
+const NONTAXABLE = "txcd_00000000";
 const ORIGINS = [SITE, "https://bedbackandblinds.com", "http://localhost:8080"];
 
 export default {
@@ -52,14 +56,16 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     subtotal += each * quantity;
     if (item.ship === "parcel") parcel += each * quantity;
     if (item.alta) blinds += quantity;
-    return { price_data: { currency: "usd", unit_amount: each, product_data: { name: item.name.slice(0, 250), images: [SITE + item.image] } }, quantity };
+    return { price_data: { currency: "usd", unit_amount: each, product_data: { name: item.name.slice(0, 250), images: [SITE + item.image], tax_code: GOODS } , tax_behavior: "exclusive" }, quantity };
   });
 
-  // Sales tax on the items (not on the delivery fee), as its own line. Orders shipped
-  // by UPS outside Iowa aren't taxed.
+  // Sales tax is on the items only, never on shipping, handling, or delivery.
+  // Pickup: the store's own rate (catalog.tax_rate), as its own line.
+  // Delivery and shipping: Stripe Tax works out the rate from the delivery address
+  // (Iowa only, since that is the only state the store is registered in).
   const prefix = Number(String(zip || "").slice(0, 3));
-  if (method !== "ship" || (prefix >= 500 && prefix <= 528)) {
-    lines.push({ price_data: { currency: "usd", unit_amount: Math.round(subtotal * catalog.tax_rate), product_data: { name: catalog.tax_label } }, quantity: 1 });
+  if (method === "pickup") {
+    lines.push({ price_data: { currency: "usd", unit_amount: Math.round(subtotal * catalog.tax_rate), product_data: { name: catalog.tax_label, tax_code: NONTAXABLE }, tax_behavior: "exclusive" }, quantity: 1 });
   }
 
   // Alta blinds ship from Alta for a flat charge per blind (customers install them themselves).
@@ -82,7 +88,8 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     if (!zone) throw new Error("We only deliver within 45 miles of our Dubuque store.");
     params.metadata.miles = String(miles);
     params.shipping_address_collection = { allowed_countries: ["US"] };
-    params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: zone.label, fixed_amount: { amount: cents(zone.fee), currency: "usd" } } }];
+    params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: zone.label, fixed_amount: { amount: cents(zone.fee), currency: "usd" }, tax_behavior: "exclusive", tax_code: NONTAXABLE } }];
+    params.automatic_tax = { enabled: true };
     params.custom_text = { shipping_address: { message: `Delivery is priced for ZIP code ${zip}. Please enter an address in that ZIP code. We will call to schedule delivery and set up.${blinds ? " Blinds and shades are made to the sizes you entered and are final sale." : ""}` } };
   } else if (method === "ship") {
     // UPS shipping, lower 48 states only, straight from the manufacturer. The store places the
@@ -96,8 +103,9 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     }
     params.metadata.zip = zip;
     params.shipping_address_collection = { allowed_countries: ["US"] };
-    params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: blinds ? "Shipping and handling" : catalog.ship_label, fixed_amount: { amount: shipFee, currency: "usd" } } }];
-    params.custom_text = { shipping_address: { message: `Tax was worked out for ZIP code ${zip}, so please ship to an address in that ZIP code. Your order ships straight from the manufacturer. We will send tracking or delivery details once it ships.` } };
+    params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: blinds ? "Shipping and handling" : catalog.ship_label, fixed_amount: { amount: shipFee, currency: "usd" }, tax_behavior: "exclusive", tax_code: NONTAXABLE } }];
+    params.automatic_tax = { enabled: true };
+    params.custom_text = { shipping_address: { message: `Sales tax is worked out from this address (Iowa addresses only). Your order ships straight from the manufacturer. We will send tracking or delivery details once it ships.` } };
   } else if (method === "pickup") {
     params.custom_text = { submit: { message: `${catalog.pickup_label}. We will call when your order is ready.${blinds ? " Blinds and shades are made to the sizes you entered and are final sale." : ""}` } };
   } else {
