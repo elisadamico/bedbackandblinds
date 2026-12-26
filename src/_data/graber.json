@@ -19222,6 +19222,7300 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "graber-roller-shades",
+   "name": "Roller Shades",
+   "kind": "shade",
+   "image": "/assets/img/windows/graber-roller-shades-1.jpg",
+   "images": [
+    "/assets/img/windows/graber-roller-shades-1.jpg",
+    "/assets/img/windows/graber-roller-shades-2.jpg",
+    "/assets/img/windows/graber-roller-shades-3.jpg",
+    "/assets/img/windows/graber-roller-shades-4.jpg"
+   ],
+   "blurb": "Clean, simple roller shades in sheer, light-filtering, and blackout fabrics. Made to your measurements, with a cordless lift or a beaded chain loop, and an optional metal fascia to hide the roll.",
+   "material_label": "Fabric",
+   "min_w": 12,
+   "min_h": 13,
+   "max_w": 120,
+   "max_h": 120,
+   "depth": "at least ¾ inch if the brackets go on the sides of the frame. With the brackets on top of the frame, allow about 3 inches for the cordless lift, 4⅛ inches for the chain loop, or 3¾ inches with a fascia.",
+   "height_rule": "longest",
+   "materials": [
+    {
+     "id": "aberdeen-lf",
+     "label": "Aberdeen light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Dulcet Graphite",
+      "Effervescence",
+      "Ingenue Pearl",
+      "Pristine"
+     ],
+     "swatches": {
+      "Dulcet Graphite": "/assets/img/graber/roller/aberdeen-light-filtering-dulcet-graphite.jpg",
+      "Effervescence": "/assets/img/graber/roller/aberdeen-light-filtering-effervescence.jpg",
+      "Ingenue Pearl": "/assets/img/graber/roller/aberdeen-light-filtering-ingenue-pearl.jpg",
+      "Pristine": "/assets/img/graber/roller/aberdeen-light-filtering-pristine.jpg"
+     },
+     "min_w": 13,
+     "max_w": 92,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "arboretum-lf",
+     "label": "Arboretum light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Distinguished",
+      "Serene",
+      "Sirius",
+      "Monarch"
+     ],
+     "swatches": {
+      "Distinguished": "/assets/img/graber/roller/arboretum-light-filtering-distinguished.jpg",
+      "Serene": "/assets/img/graber/roller/arboretum-light-filtering-serene.jpg",
+      "Sirius": "/assets/img/graber/roller/arboretum-light-filtering-sirius.jpg",
+      "Monarch": "/assets/img/graber/roller/arboretum-light-filtering-monarch.jpg"
+     },
+     "min_w": 13,
+     "max_w": 91.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "barathea-lf",
+     "label": "Barathea light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Astral Fog",
+      "Barnwood Beige",
+      "Seaside"
+     ],
+     "swatches": {
+      "Astral Fog": "/assets/img/graber/roller/barathea-light-filtering-astral-fog.jpg",
+      "Barnwood Beige": "/assets/img/graber/roller/barathea-light-filtering-barnwood-beige.jpg",
+      "Seaside": "/assets/img/graber/roller/barathea-light-filtering-seaside.jpg"
+     },
+     "min_w": 12,
+     "max_w": 107,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "bravado-lf",
+     "label": "Bravado light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Canterbury Night",
+      "Magnolia",
+      "Tumbled Stone",
+      "Elusive Ecru"
+     ],
+     "swatches": {
+      "Canterbury Night": "/assets/img/graber/roller/bravado-light-filtering-canterbury-night.jpg",
+      "Magnolia": "/assets/img/graber/roller/bravado-light-filtering-magnolia.jpg",
+      "Tumbled Stone": "/assets/img/graber/roller/bravado-light-filtering-tumbled-stone.jpg",
+      "Elusive Ecru": "/assets/img/graber/roller/bravado-light-filtering-elusive-ecru.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108.25,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "canyon-ridge-lf",
+     "label": "Canyon Ridge light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Arborio Rice",
+      "BonaFide Taupe",
+      "Evening Storm",
+      "Fading Nimbus",
+      "Shadow Mist"
+     ],
+     "swatches": {
+      "Arborio Rice": "/assets/img/graber/roller/canyon-ridge-light-filtering-arborio-rice.jpg",
+      "BonaFide Taupe": "/assets/img/graber/roller/canyon-ridge-light-filtering-bonafide-taupe.jpg",
+      "Evening Storm": "/assets/img/graber/roller/canyon-ridge-light-filtering-evening-storm.jpg",
+      "Fading Nimbus": "/assets/img/graber/roller/canyon-ridge-light-filtering-fading-nimbus.jpg",
+      "Shadow Mist": "/assets/img/graber/roller/canyon-ridge-light-filtering-shadow-mist.jpg"
+     },
+     "min_w": 13,
+     "max_w": 92,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "cloud-frost",
+     "label": "Cloud Frost",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Creamy Mocha",
+      "Fading Nimbus",
+      "Shell"
+     ],
+     "swatches": {
+      "Creamy Mocha": "/assets/img/graber/roller/cloud-frost-creamy-mocha.jpg",
+      "Fading Nimbus": "/assets/img/graber/roller/cloud-frost-fading-nimbus.jpg",
+      "Shell": "/assets/img/graber/roller/cloud-frost-shell.jpg"
+     },
+     "min_w": 13,
+     "max_w": 119,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "cloud-frost-ss",
+     "label": "Cloud Frost (Sea Stone)",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Sea Stone"
+     ],
+     "swatches": {
+      "Sea Stone": "/assets/img/graber/roller/cloud-frost-sea-stone.jpg"
+     },
+     "min_w": 13,
+     "max_w": 119,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "conservancy-lf",
+     "label": "Conservancy light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RF",
+     "colors": [
+      "Black Peony",
+      "Golden Morel",
+      "Silver Maple",
+      "Edelweiss",
+      "Sea Salt"
+     ],
+     "swatches": {
+      "Black Peony": "/assets/img/graber/roller/conservancy-light-filtering-black-peony.jpg",
+      "Golden Morel": "/assets/img/graber/roller/conservancy-light-filtering-golden-morel.jpg",
+      "Silver Maple": "/assets/img/graber/roller/conservancy-light-filtering-silver-maple.jpg",
+      "Edelweiss": "/assets/img/graber/roller/conservancy-light-filtering-edelweiss.jpg",
+      "Sea Salt": "/assets/img/graber/roller/conservancy-light-filtering-sea-salt.jpg"
+     },
+     "min_w": 13,
+     "max_w": 115,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "debonair",
+     "label": "Debonair",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Cracked Dirt",
+      "River Bottom",
+      "Spice Cake"
+     ],
+     "swatches": {
+      "Cracked Dirt": "/assets/img/graber/roller/debonair-cracked-dirt.jpg",
+      "River Bottom": "/assets/img/graber/roller/debonair-river-bottom.jpg",
+      "Spice Cake": "/assets/img/graber/roller/debonair-spice-cake.jpg"
+     },
+     "min_w": 12,
+     "max_w": 106,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "debonair-nw",
+     "label": "Debonair (Natural White)",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Natural White"
+     ],
+     "swatches": {
+      "Natural White": "/assets/img/graber/roller/debonair-natural-white.jpg"
+     },
+     "min_w": 13,
+     "max_w": 106,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "delphine-lf",
+     "label": "Delphine light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RD",
+     "colors": [
+      "Dark Earth",
+      "Island Paradise",
+      "Mythical Gray",
+      "Evocative White"
+     ],
+     "swatches": {
+      "Dark Earth": "/assets/img/graber/roller/delphine-light-filtering-dark-earth.jpg",
+      "Island Paradise": "/assets/img/graber/roller/delphine-light-filtering-island-paradise.jpg",
+      "Mythical Gray": "/assets/img/graber/roller/delphine-light-filtering-mythical-gray.jpg",
+      "Evocative White": "/assets/img/graber/roller/delphine-light-filtering-evocative-white.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "emporium",
+     "label": "Emporium",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Bookplate White",
+      "Sepia Snapshot",
+      "Sheet Music",
+      "Silver Dollar",
+      "Stepping Stone",
+      "Vintage Letterpress"
+     ],
+     "swatches": {
+      "Bookplate White": "/assets/img/graber/roller/emporium-bookplate-white.jpg",
+      "Sepia Snapshot": "/assets/img/graber/roller/emporium-sepia-snapshot.jpg",
+      "Sheet Music": "/assets/img/graber/roller/emporium-sheet-music.jpg",
+      "Silver Dollar": "/assets/img/graber/roller/emporium-silver-dollar.jpg",
+      "Stepping Stone": "/assets/img/graber/roller/emporium-stepping-stone.jpg",
+      "Vintage Letterpress": "/assets/img/graber/roller/emporium-vintage-letterpress.jpg"
+     },
+     "min_w": 13,
+     "max_w": 95.125,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "flock-lf",
+     "label": "Flock light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Brushwood",
+      "Evening Moonstone",
+      "Skyscraper",
+      "Soft Beige",
+      "Stallion"
+     ],
+     "swatches": {
+      "Brushwood": "/assets/img/graber/roller/flock-light-filtering-brushwood.jpg",
+      "Evening Moonstone": "/assets/img/graber/roller/flock-light-filtering-evening-moonstone.jpg",
+      "Skyscraper": "/assets/img/graber/roller/flock-light-filtering-skyscraper.jpg",
+      "Soft Beige": "/assets/img/graber/roller/flock-light-filtering-soft-beige.jpg",
+      "Stallion": "/assets/img/graber/roller/flock-light-filtering-stallion.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "fresco-lf",
+     "label": "Fresco light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RD",
+     "colors": [
+      "Coffee Shell",
+      "Creamy Mocha",
+      "Smoked Ember",
+      "Spicy Roux",
+      "Vanilla Bean",
+      "White"
+     ],
+     "swatches": {
+      "Coffee Shell": "/assets/img/graber/roller/fresco-light-filtering-coffee-shell.jpg",
+      "Creamy Mocha": "/assets/img/graber/roller/fresco-light-filtering-creamy-mocha.jpg",
+      "Smoked Ember": "/assets/img/graber/roller/fresco-light-filtering-smoked-ember.jpg",
+      "Spicy Roux": "/assets/img/graber/roller/fresco-light-filtering-spicy-roux.jpg",
+      "Vanilla Bean": "/assets/img/graber/roller/fresco-light-filtering-vanilla-bean.jpg",
+      "White": "/assets/img/graber/roller/fresco-light-filtering-white.jpg"
+     },
+     "min_w": 13,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "harmony",
+     "label": "Harmony",
+     "group": "Light Filtering",
+     "grid": "GRS-RD",
+     "colors": [
+      "Cityscape",
+      "Marina",
+      "Shiplap",
+      "Harvest",
+      "Pebble",
+      "Tassel"
+     ],
+     "swatches": {
+      "Cityscape": "/assets/img/graber/roller/harmony-cityscape.jpg",
+      "Marina": "/assets/img/graber/roller/harmony-marina.jpg",
+      "Shiplap": "/assets/img/graber/roller/harmony-shiplap.jpg",
+      "Harvest": "/assets/img/graber/roller/harmony-harvest.jpg",
+      "Pebble": "/assets/img/graber/roller/harmony-pebble.jpg",
+      "Tassel": "/assets/img/graber/roller/harmony-tassel.jpg"
+     },
+     "min_w": 13,
+     "max_w": 119.125,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "inkblot",
+     "label": "Inkblot",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Coastal Gray",
+      "Crystal",
+      "Haven",
+      "Navy Mosaic"
+     ],
+     "swatches": {
+      "Coastal Gray": "/assets/img/graber/roller/inkblot-coastal-gray.jpg",
+      "Crystal": "/assets/img/graber/roller/inkblot-crystal.jpg",
+      "Haven": "/assets/img/graber/roller/inkblot-haven.jpg",
+      "Navy Mosaic": "/assets/img/graber/roller/inkblot-navy-mosaic.jpg"
+     },
+     "min_w": 13,
+     "max_w": 119,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "manifest-lf",
+     "label": "Manifest light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RF",
+     "colors": [
+      "Ciabatta",
+      "Flint Rock",
+      "Lifting Fog",
+      "Cream Filled",
+      "Freshwater Pearl",
+      "Savvy Gray"
+     ],
+     "swatches": {
+      "Ciabatta": "/assets/img/graber/roller/manifest-light-filtering-ciabatta.jpg",
+      "Flint Rock": "/assets/img/graber/roller/manifest-light-filtering-flint-rock.jpg",
+      "Lifting Fog": "/assets/img/graber/roller/manifest-light-filtering-lifting-fog.jpg",
+      "Cream Filled": "/assets/img/graber/roller/manifest-light-filtering-cream-filled.jpg",
+      "Freshwater Pearl": "/assets/img/graber/roller/manifest-light-filtering-freshwater-pearl.jpg",
+      "Savvy Gray": "/assets/img/graber/roller/manifest-light-filtering-savvy-gray.jpg"
+     },
+     "min_w": 13,
+     "max_w": 92,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "maritime-lf",
+     "label": "Maritime light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Alabaster",
+      "Barnwood Beige",
+      "Halogen",
+      "Inkwell",
+      "Patchwork Denim",
+      "Turmoil"
+     ],
+     "swatches": {
+      "Alabaster": "/assets/img/graber/roller/maritime-light-filtering-alabaster.jpg",
+      "Barnwood Beige": "/assets/img/graber/roller/maritime-light-filtering-barnwood-beige.jpg",
+      "Halogen": "/assets/img/graber/roller/maritime-light-filtering-halogen.jpg",
+      "Inkwell": "/assets/img/graber/roller/maritime-light-filtering-inkwell.jpg",
+      "Patchwork Denim": "/assets/img/graber/roller/maritime-light-filtering-patchwork-denim.jpg",
+      "Turmoil": "/assets/img/graber/roller/maritime-light-filtering-turmoil.jpg"
+     },
+     "min_w": 13,
+     "max_w": 114.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "maritime-lf-ap",
+     "label": "Maritime light filtering (Aubergine, Pistachio Frost)",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Aubergine",
+      "Pistachio Frost"
+     ],
+     "swatches": {
+      "Aubergine": "/assets/img/graber/roller/maritime-light-filtering-aubergine.jpg",
+      "Pistachio Frost": "/assets/img/graber/roller/maritime-light-filtering-pistachio-frost.jpg"
+     },
+     "min_w": 13,
+     "max_w": 75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "masonry",
+     "label": "Masonry",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Granite Green",
+      "Inkwell",
+      "Patchwork Denim",
+      "Rock Wall",
+      "Timeless White"
+     ],
+     "swatches": {
+      "Granite Green": "/assets/img/graber/roller/masonry-granite-green.jpg",
+      "Inkwell": "/assets/img/graber/roller/masonry-inkwell.jpg",
+      "Patchwork Denim": "/assets/img/graber/roller/masonry-patchwork-denim.jpg",
+      "Rock Wall": "/assets/img/graber/roller/masonry-rock-wall.jpg",
+      "Timeless White": "/assets/img/graber/roller/masonry-timeless-white.jpg"
+     },
+     "min_w": 12,
+     "max_w": 107,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "providence-lf",
+     "label": "Providence light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RF",
+     "colors": [
+      "Dewdrop",
+      "Stacked Stone",
+      "Varsity Blue",
+      "Golden Leaf",
+      "Vanilla Bean",
+      "Woolen Mittens"
+     ],
+     "swatches": {
+      "Dewdrop": "/assets/img/graber/roller/providence-light-filtering-dewdrop.jpg",
+      "Stacked Stone": "/assets/img/graber/roller/providence-light-filtering-stacked-stone.jpg",
+      "Varsity Blue": "/assets/img/graber/roller/providence-light-filtering-varsity-blue.jpg",
+      "Golden Leaf": "/assets/img/graber/roller/providence-light-filtering-golden-leaf.jpg",
+      "Vanilla Bean": "/assets/img/graber/roller/providence-light-filtering-vanilla-bean.jpg",
+      "Woolen Mittens": "/assets/img/graber/roller/providence-light-filtering-woolen-mittens.jpg"
+     },
+     "min_w": 13,
+     "max_w": 115,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "riverbend",
+     "label": "Riverbend",
+     "group": "Light Filtering",
+     "grid": "GRS-RD",
+     "colors": [
+      "Planetary Blue",
+      "Sediment",
+      "Twill",
+      "Wild Rabbit"
+     ],
+     "swatches": {
+      "Planetary Blue": "/assets/img/graber/roller/riverbend-planetary-blue.jpg",
+      "Sediment": "/assets/img/graber/roller/riverbend-sediment.jpg",
+      "Twill": "/assets/img/graber/roller/riverbend-twill.jpg",
+      "Wild Rabbit": "/assets/img/graber/roller/riverbend-wild-rabbit.jpg"
+     },
+     "min_w": 12,
+     "max_w": 70,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "riverbend-kn",
+     "label": "Riverbend (Khaki, Natural)",
+     "group": "Light Filtering",
+     "grid": "GRS-RD",
+     "colors": [
+      "Khaki",
+      "Natural"
+     ],
+     "swatches": {
+      "Khaki": "/assets/img/graber/roller/riverbend-khaki.jpg",
+      "Natural": "/assets/img/graber/roller/riverbend-natural.jpg"
+     },
+     "min_w": 13,
+     "max_w": 71.5,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "sahara-ridge",
+     "label": "Sahara Ridge",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Alabaster",
+      "Birch Grove",
+      "Vapor"
+     ],
+     "swatches": {
+      "Alabaster": "/assets/img/graber/roller/sahara-ridge-alabaster.jpg",
+      "Birch Grove": "/assets/img/graber/roller/sahara-ridge-birch-grove.jpg",
+      "Vapor": "/assets/img/graber/roller/sahara-ridge-vapor.jpg"
+     },
+     "min_w": 13,
+     "max_w": 106,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "sheffield",
+     "label": "Sheffield",
+     "group": "Light Filtering",
+     "grid": "GRS-RD",
+     "colors": [
+      "Chelsea",
+      "Manor",
+      "Weathered",
+      "Eclipse",
+      "Meadow",
+      "Windsor",
+      "Henley",
+      "Tuscon"
+     ],
+     "swatches": {
+      "Chelsea": "/assets/img/graber/roller/sheffield-chelsea.jpg",
+      "Manor": "/assets/img/graber/roller/sheffield-manor.jpg",
+      "Weathered": "/assets/img/graber/roller/sheffield-weathered.jpg",
+      "Eclipse": "/assets/img/graber/roller/sheffield-eclipse.jpg",
+      "Meadow": "/assets/img/graber/roller/sheffield-meadow.jpg",
+      "Tuscon": "/assets/img/graber/roller/sheffield-tuscon.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "spring-bloom",
+     "label": "Spring Bloom",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Botanical Garden",
+      "Cherry Blossom",
+      "Cultivated Kalamata",
+      "Sun-Kissed Olive"
+     ],
+     "swatches": {
+      "Botanical Garden": "/assets/img/graber/roller/spring-bloom-botanical-garden.jpg",
+      "Cherry Blossom": "/assets/img/graber/roller/spring-bloom-cherry-blossom.jpg",
+      "Cultivated Kalamata": "/assets/img/graber/roller/spring-bloom-cultivated-kalamata.jpg",
+      "Sun-Kissed Olive": "/assets/img/graber/roller/spring-bloom-sun-kissed-olive.jpg"
+     },
+     "min_w": 13,
+     "max_w": 92,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "tattered-husk-lf",
+     "label": "Tattered Husk light filtering",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Crystal",
+      "Feather White",
+      "Pale Adobe",
+      "Polished Ore",
+      "Woven Canvas"
+     ],
+     "swatches": {
+      "Crystal": "/assets/img/graber/roller/tattered-husk-light-filtering-crystal.jpg",
+      "Feather White": "/assets/img/graber/roller/tattered-husk-light-filtering-feather-white.jpg",
+      "Pale Adobe": "/assets/img/graber/roller/tattered-husk-light-filtering-pale-adobe.jpg",
+      "Polished Ore": "/assets/img/graber/roller/tattered-husk-light-filtering-polished-ore.jpg",
+      "Woven Canvas": "/assets/img/graber/roller/tattered-husk-light-filtering-woven-canvas.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "terrain",
+     "label": "Terrain",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Gray Frost",
+      "Pale Adobe",
+      "Pale Rhino"
+     ],
+     "swatches": {
+      "Gray Frost": "/assets/img/graber/roller/terrain-gray-frost.jpg",
+      "Pale Adobe": "/assets/img/graber/roller/terrain-pale-adobe.jpg",
+      "Pale Rhino": "/assets/img/graber/roller/terrain-pale-rhino.jpg"
+     },
+     "min_w": 13,
+     "max_w": 106,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "vancouver",
+     "label": "Vancouver",
+     "group": "Light Filtering",
+     "grid": "GRS-RG",
+     "colors": [
+      "Capri",
+      "Heavenly",
+      "Master Mariner",
+      "Good Graycious",
+      "Light Fog",
+      "Meringue"
+     ],
+     "swatches": {
+      "Capri": "/assets/img/graber/roller/vancouver-capri.jpg",
+      "Heavenly": "/assets/img/graber/roller/vancouver-heavenly.jpg",
+      "Master Mariner": "/assets/img/graber/roller/vancouver-master-mariner.jpg",
+      "Good Graycious": "/assets/img/graber/roller/vancouver-good-graycious.jpg",
+      "Light Fog": "/assets/img/graber/roller/vancouver-light-fog.jpg",
+      "Meringue": "/assets/img/graber/roller/vancouver-meringue.jpg"
+     },
+     "min_w": 13,
+     "max_w": 110.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "wayfinder",
+     "label": "Wayfinder",
+     "group": "Light Filtering",
+     "grid": "GRS-RE",
+     "colors": [
+      "Elusive Ecru",
+      "Rose Moon",
+      "Pond Sand",
+      "Volcanic Ash"
+     ],
+     "swatches": {
+      "Elusive Ecru": "/assets/img/graber/roller/wayfinder-elusive-ecru.jpg",
+      "Rose Moon": "/assets/img/graber/roller/wayfinder-rose-moon.jpg",
+      "Pond Sand": "/assets/img/graber/roller/wayfinder-pond-sand.jpg",
+      "Volcanic Ash": "/assets/img/graber/roller/wayfinder-volcanic-ash.jpg"
+     },
+     "min_w": 13,
+     "max_w": 106,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "whitcomb",
+     "label": "Whitcomb",
+     "group": "Light Filtering",
+     "grid": "GRS-RC",
+     "colors": [
+      "Briarwood",
+      "Sea Stone",
+      "Tasteful White",
+      "Warm Chocolate"
+     ],
+     "swatches": {
+      "Briarwood": "/assets/img/graber/roller/whitcomb-briarwood.jpg",
+      "Sea Stone": "/assets/img/graber/roller/whitcomb-sea-stone.jpg",
+      "Tasteful White": "/assets/img/graber/roller/whitcomb-tasteful-white.jpg",
+      "Warm Chocolate": "/assets/img/graber/roller/whitcomb-warm-chocolate.jpg"
+     },
+     "min_w": 12,
+     "max_w": 106,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "aberdeen-bo",
+     "label": "Aberdeen blackout",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Dulcet Graphite",
+      "Effervescence",
+      "Ingenue Pearl",
+      "Pristine"
+     ],
+     "swatches": {
+      "Dulcet Graphite": "/assets/img/graber/roller/aberdeen-blackout-dulcet-graphite.jpg",
+      "Effervescence": "/assets/img/graber/roller/aberdeen-blackout-effervescence.jpg",
+      "Ingenue Pearl": "/assets/img/graber/roller/aberdeen-blackout-ingenue-pearl.jpg",
+      "Pristine": "/assets/img/graber/roller/aberdeen-blackout-pristine.jpg"
+     },
+     "min_w": 13,
+     "max_w": 92,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "arboretum-bo",
+     "label": "Arboretum blackout",
+     "group": "Blackout",
+     "grid": "GRS-RE",
+     "colors": [
+      "Distinguished",
+      "Serene",
+      "Sirius",
+      "Monarch"
+     ],
+     "swatches": {
+      "Distinguished": "/assets/img/graber/roller/arboretum-blackout-distinguished.jpg",
+      "Serene": "/assets/img/graber/roller/arboretum-blackout-serene.jpg",
+      "Sirius": "/assets/img/graber/roller/arboretum-blackout-sirius.jpg",
+      "Monarch": "/assets/img/graber/roller/arboretum-blackout-monarch.jpg"
+     },
+     "min_w": 13,
+     "max_w": 91.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "barathea-bo",
+     "label": "Barathea blackout",
+     "group": "Blackout",
+     "grid": "GRS-RE",
+     "colors": [
+      "Perfect Black",
+      "Riverbed Brown"
+     ],
+     "swatches": {
+      "Perfect Black": "/assets/img/graber/roller/barathea-blackout-perfect-black.jpg",
+      "Riverbed Brown": "/assets/img/graber/roller/barathea-blackout-riverbed-brown.jpg"
+     },
+     "min_w": 12,
+     "max_w": 107,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "bravado-bo",
+     "label": "Bravado blackout",
+     "group": "Blackout",
+     "grid": "GRS-RC",
+     "colors": [
+      "Canterbury Night",
+      "Magnolia",
+      "Tumbled Stone",
+      "Elusive Ecru"
+     ],
+     "swatches": {
+      "Canterbury Night": "/assets/img/graber/roller/bravado-blackout-canterbury-night.jpg",
+      "Magnolia": "/assets/img/graber/roller/bravado-blackout-magnolia.jpg",
+      "Tumbled Stone": "/assets/img/graber/roller/bravado-blackout-tumbled-stone.jpg",
+      "Elusive Ecru": "/assets/img/graber/roller/bravado-blackout-elusive-ecru.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108.25,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "canyon-ridge-bo",
+     "label": "Canyon Ridge blackout",
+     "group": "Blackout",
+     "grid": "GRS-RD",
+     "colors": [
+      "Arborio Rice",
+      "BonaFide Taupe",
+      "Evening Storm",
+      "Fading Nimbus",
+      "Shadow Mist"
+     ],
+     "swatches": {
+      "Arborio Rice": "/assets/img/graber/roller/canyon-ridge-blackout-arborio-rice.jpg",
+      "BonaFide Taupe": "/assets/img/graber/roller/canyon-ridge-blackout-bonafide-taupe.jpg",
+      "Evening Storm": "/assets/img/graber/roller/canyon-ridge-blackout-evening-storm.jpg",
+      "Fading Nimbus": "/assets/img/graber/roller/canyon-ridge-blackout-fading-nimbus.jpg",
+      "Shadow Mist": "/assets/img/graber/roller/canyon-ridge-blackout-shadow-mist.jpg"
+     },
+     "min_w": 13,
+     "max_w": 92,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "conservancy-bo",
+     "label": "Conservancy blackout",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Black Peony",
+      "Golden Morel",
+      "Silver Maple",
+      "Edelweiss",
+      "Sea Salt"
+     ],
+     "swatches": {
+      "Black Peony": "/assets/img/graber/roller/conservancy-blackout-black-peony.jpg",
+      "Golden Morel": "/assets/img/graber/roller/conservancy-blackout-golden-morel.jpg",
+      "Silver Maple": "/assets/img/graber/roller/conservancy-blackout-silver-maple.jpg",
+      "Edelweiss": "/assets/img/graber/roller/conservancy-blackout-edelweiss.jpg",
+      "Sea Salt": "/assets/img/graber/roller/conservancy-blackout-sea-salt.jpg"
+     },
+     "min_w": 13,
+     "max_w": 110,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "consummate-silk",
+     "label": "Consummate Silk",
+     "group": "Blackout",
+     "grid": "GRS-RH",
+     "colors": [
+      "Opalescence",
+      "Pale Gold",
+      "Posh Platinum"
+     ],
+     "swatches": {
+      "Opalescence": "/assets/img/graber/roller/consummate-silk-opalescence.jpg",
+      "Pale Gold": "/assets/img/graber/roller/consummate-silk-pale-gold.jpg",
+      "Posh Platinum": "/assets/img/graber/roller/consummate-silk-posh-platinum.jpg"
+     },
+     "min_w": 13,
+     "max_w": 77.25,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "delphine-bo",
+     "label": "Delphine blackout",
+     "group": "Blackout",
+     "grid": "GRS-RE",
+     "colors": [
+      "Dark Earth",
+      "Island Paradise",
+      "Mythical Gray",
+      "Evocative White"
+     ],
+     "swatches": {
+      "Dark Earth": "/assets/img/graber/roller/delphine-blackout-dark-earth.jpg",
+      "Island Paradise": "/assets/img/graber/roller/delphine-blackout-island-paradise.jpg",
+      "Mythical Gray": "/assets/img/graber/roller/delphine-blackout-mythical-gray.jpg",
+      "Evocative White": "/assets/img/graber/roller/delphine-blackout-evocative-white.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "destin-bo",
+     "label": "Destin blackout",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Deep Graphite",
+      "Morning Frost",
+      "Silver Lining",
+      "Glacial Gray",
+      "Natural Sherpa",
+      "White Whimsy"
+     ],
+     "swatches": {
+      "Deep Graphite": "/assets/img/graber/roller/destin-blackout-deep-graphite.jpg",
+      "Morning Frost": "/assets/img/graber/roller/destin-blackout-morning-frost.jpg",
+      "Silver Lining": "/assets/img/graber/roller/destin-blackout-silver-lining.jpg",
+      "Glacial Gray": "/assets/img/graber/roller/destin-blackout-glacial-gray.jpg",
+      "Natural Sherpa": "/assets/img/graber/roller/destin-blackout-natural-sherpa.jpg",
+      "White Whimsy": "/assets/img/graber/roller/destin-blackout-white-whimsy.jpg"
+     },
+     "min_w": 13,
+     "max_w": 113,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "emerson",
+     "label": "Emerson",
+     "group": "Blackout",
+     "grid": "GRS-RH",
+     "colors": [
+      "Freezing Point",
+      "Khaki Stripe",
+      "Poised Pewter"
+     ],
+     "swatches": {
+      "Freezing Point": "/assets/img/graber/roller/emerson-freezing-point.jpg",
+      "Khaki Stripe": "/assets/img/graber/roller/emerson-khaki-stripe.jpg",
+      "Poised Pewter": "/assets/img/graber/roller/emerson-poised-pewter.jpg"
+     },
+     "min_w": 13,
+     "max_w": 117.25,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "essential",
+     "label": "Essential",
+     "group": "Blackout",
+     "grid": "GRS-RA",
+     "colors": [
+      "Beige",
+      "Classic White",
+      "Stone",
+      "Black",
+      "Ivory",
+      "Taupe",
+      "Canyon",
+      "Smokey"
+     ],
+     "swatches": {
+      "Beige": "/assets/img/graber/roller/essential-beige.jpg",
+      "Classic White": "/assets/img/graber/roller/essential-classic-white.jpg",
+      "Stone": "/assets/img/graber/roller/essential-stone.jpg",
+      "Black": "/assets/img/graber/roller/essential-black.jpg",
+      "Ivory": "/assets/img/graber/roller/essential-ivory.jpg",
+      "Taupe": "/assets/img/graber/roller/essential-taupe.jpg",
+      "Canyon": "/assets/img/graber/roller/essential-canyon.jpg",
+      "Smokey": "/assets/img/graber/roller/essential-smokey.jpg"
+     },
+     "min_w": 13,
+     "max_w": 69.875,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "flock-bo",
+     "label": "Flock blackout",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Brushwood",
+      "Evening Moonstone",
+      "Skyscraper",
+      "Soft Beige",
+      "Stallion"
+     ],
+     "swatches": {
+      "Brushwood": "/assets/img/graber/roller/flock-blackout-brushwood.jpg",
+      "Evening Moonstone": "/assets/img/graber/roller/flock-blackout-evening-moonstone.jpg",
+      "Skyscraper": "/assets/img/graber/roller/flock-blackout-skyscraper.jpg",
+      "Soft Beige": "/assets/img/graber/roller/flock-blackout-soft-beige.jpg",
+      "Stallion": "/assets/img/graber/roller/flock-blackout-stallion.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "fresco-bo",
+     "label": "Fresco blackout",
+     "group": "Blackout",
+     "grid": "GRS-RE",
+     "colors": [
+      "Coffee Shell",
+      "Creamy Mocha",
+      "Smoked Ember",
+      "Spicy Roux",
+      "Vanilla Bean",
+      "White"
+     ],
+     "swatches": {
+      "Coffee Shell": "/assets/img/graber/roller/fresco-blackout-coffee-shell.jpg",
+      "Creamy Mocha": "/assets/img/graber/roller/fresco-blackout-creamy-mocha.jpg",
+      "Smoked Ember": "/assets/img/graber/roller/fresco-blackout-smoked-ember.jpg",
+      "Spicy Roux": "/assets/img/graber/roller/fresco-blackout-spicy-roux.jpg",
+      "Vanilla Bean": "/assets/img/graber/roller/fresco-blackout-vanilla-bean.jpg",
+      "White": "/assets/img/graber/roller/fresco-blackout-white.jpg"
+     },
+     "min_w": 12,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "manifest-bo",
+     "label": "Manifest blackout",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Ciabatta",
+      "Flint Rock",
+      "Lifting Fog",
+      "Cream Filled",
+      "Freshwater Pearl",
+      "Savvy Gray"
+     ],
+     "swatches": {
+      "Ciabatta": "/assets/img/graber/roller/manifest-blackout-ciabatta.jpg",
+      "Flint Rock": "/assets/img/graber/roller/manifest-blackout-flint-rock.jpg",
+      "Lifting Fog": "/assets/img/graber/roller/manifest-blackout-lifting-fog.jpg",
+      "Cream Filled": "/assets/img/graber/roller/manifest-blackout-cream-filled.jpg",
+      "Freshwater Pearl": "/assets/img/graber/roller/manifest-blackout-freshwater-pearl.jpg",
+      "Savvy Gray": "/assets/img/graber/roller/manifest-blackout-savvy-gray.jpg"
+     },
+     "min_w": 13,
+     "max_w": 92,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "maritime-bo",
+     "label": "Maritime blackout",
+     "group": "Blackout",
+     "grid": "GRS-RE",
+     "colors": [
+      "Alabaster",
+      "Barnwood Beige",
+      "Halogen",
+      "Inkwell",
+      "Patchwork Denim",
+      "Turmoil"
+     ],
+     "swatches": {
+      "Alabaster": "/assets/img/graber/roller/maritime-blackout-alabaster.jpg",
+      "Barnwood Beige": "/assets/img/graber/roller/maritime-blackout-barnwood-beige.jpg",
+      "Halogen": "/assets/img/graber/roller/maritime-blackout-halogen.jpg",
+      "Inkwell": "/assets/img/graber/roller/maritime-blackout-inkwell.jpg",
+      "Patchwork Denim": "/assets/img/graber/roller/maritime-blackout-patchwork-denim.jpg",
+      "Turmoil": "/assets/img/graber/roller/maritime-blackout-turmoil.jpg"
+     },
+     "min_w": 12,
+     "max_w": 114.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "maritime-bo-ap",
+     "label": "Maritime blackout (Aubergine, Pistachio Frost)",
+     "group": "Blackout",
+     "grid": "GRS-RE",
+     "colors": [
+      "Aubergine",
+      "Pistachio Frost"
+     ],
+     "swatches": {
+      "Aubergine": "/assets/img/graber/roller/maritime-blackout-aubergine.jpg",
+      "Pistachio Frost": "/assets/img/graber/roller/maritime-blackout-pistachio-frost.jpg"
+     },
+     "min_w": 12,
+     "max_w": 75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "paving-stone",
+     "label": "Paving Stone",
+     "group": "Blackout",
+     "grid": "GRS-RE",
+     "colors": [
+      "Almond Butter",
+      "Bechamel",
+      "Eventide",
+      "Pale Adobe"
+     ],
+     "swatches": {
+      "Almond Butter": "/assets/img/graber/roller/paving-stone-almond-butter.jpg",
+      "Bechamel": "/assets/img/graber/roller/paving-stone-bechamel.jpg",
+      "Eventide": "/assets/img/graber/roller/paving-stone-eventide.jpg",
+      "Pale Adobe": "/assets/img/graber/roller/paving-stone-pale-adobe.jpg"
+     },
+     "min_w": 13,
+     "max_w": 115,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "providence-bo",
+     "label": "Providence blackout",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Dewdrop",
+      "Stacked Stone",
+      "Varsity Blue",
+      "Golden Leaf",
+      "Vanilla Bean",
+      "Woolen Mittens"
+     ],
+     "swatches": {
+      "Dewdrop": "/assets/img/graber/roller/providence-blackout-dewdrop.jpg",
+      "Stacked Stone": "/assets/img/graber/roller/providence-blackout-stacked-stone.jpg",
+      "Varsity Blue": "/assets/img/graber/roller/providence-blackout-varsity-blue.jpg",
+      "Golden Leaf": "/assets/img/graber/roller/providence-blackout-golden-leaf.jpg",
+      "Vanilla Bean": "/assets/img/graber/roller/providence-blackout-vanilla-bean.jpg",
+      "Woolen Mittens": "/assets/img/graber/roller/providence-blackout-woolen-mittens.jpg"
+     },
+     "min_w": 13,
+     "max_w": 109,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "tattered-husk-bo",
+     "label": "Tattered Husk blackout",
+     "group": "Blackout",
+     "grid": "GRS-RF",
+     "colors": [
+      "Crystal",
+      "Feather White",
+      "Pale Adobe",
+      "Polished Ore",
+      "Woven Canvas"
+     ],
+     "swatches": {
+      "Crystal": "/assets/img/graber/roller/tattered-husk-blackout-crystal.jpg",
+      "Feather White": "/assets/img/graber/roller/tattered-husk-blackout-feather-white.jpg",
+      "Pale Adobe": "/assets/img/graber/roller/tattered-husk-blackout-pale-adobe.jpg",
+      "Polished Ore": "/assets/img/graber/roller/tattered-husk-blackout-polished-ore.jpg",
+      "Woven Canvas": "/assets/img/graber/roller/tattered-husk-blackout-woven-canvas.jpg"
+     },
+     "min_w": 13,
+     "max_w": 109,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "thesis",
+     "label": "Thesis",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Bluebook White",
+      "Dusky Titanium",
+      "Oxford Blue",
+      "Macho Macchiato"
+     ],
+     "swatches": {
+      "Bluebook White": "/assets/img/graber/roller/thesis-bluebook-white.jpg",
+      "Dusky Titanium": "/assets/img/graber/roller/thesis-dusky-titanium.jpg",
+      "Oxford Blue": "/assets/img/graber/roller/thesis-oxford-blue.jpg",
+      "Macho Macchiato": "/assets/img/graber/roller/thesis-macho-macchiato.jpg"
+     },
+     "min_w": 13,
+     "max_w": 69.5,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "thesis-bcp",
+     "label": "Thesis (Birch Bark, Chocolate Java, Perfect Beige)",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Birch Bark",
+      "Chocolate Java",
+      "Perfect Beige"
+     ],
+     "swatches": {
+      "Birch Bark": "/assets/img/graber/roller/thesis-birch-bark.jpg",
+      "Chocolate Java": "/assets/img/graber/roller/thesis-chocolate-java.jpg",
+      "Perfect Beige": "/assets/img/graber/roller/thesis-perfect-beige.jpg"
+     },
+     "min_w": 12,
+     "max_w": 69.5,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "velleity",
+     "label": "Velleity",
+     "group": "Blackout",
+     "grid": "GRS-RG",
+     "colors": [
+      "Backwater Willow",
+      "Butter Toffee",
+      "Crystal",
+      "Fading Nimbus",
+      "Greige",
+      "Soft Coral"
+     ],
+     "swatches": {
+      "Backwater Willow": "/assets/img/graber/roller/velleity-backwater-willow.jpg",
+      "Butter Toffee": "/assets/img/graber/roller/velleity-butter-toffee.jpg",
+      "Crystal": "/assets/img/graber/roller/velleity-crystal.jpg",
+      "Fading Nimbus": "/assets/img/graber/roller/velleity-fading-nimbus.jpg",
+      "Greige": "/assets/img/graber/roller/velleity-greige.jpg",
+      "Soft Coral": "/assets/img/graber/roller/velleity-soft-coral.jpg"
+     },
+     "min_w": 12,
+     "max_w": 110.25,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "whitehall",
+     "label": "Whitehall",
+     "group": "Blackout",
+     "grid": "GRS-RE",
+     "colors": [
+      "Nectar",
+      "Veranda",
+      "Wolverine",
+      "Seattle Mist",
+      "Westminster"
+     ],
+     "swatches": {
+      "Nectar": "/assets/img/graber/roller/whitehall-nectar.jpg",
+      "Veranda": "/assets/img/graber/roller/whitehall-veranda.jpg",
+      "Wolverine": "/assets/img/graber/roller/whitehall-wolverine.jpg",
+      "Seattle Mist": "/assets/img/graber/roller/whitehall-seattle-mist.jpg",
+      "Westminster": "/assets/img/graber/roller/whitehall-westminster.jpg"
+     },
+     "min_w": 13,
+     "max_w": 117.25,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "whittaker-bo",
+     "label": "Whittaker blackout",
+     "group": "Blackout",
+     "grid": "GRS-RH",
+     "colors": [
+      "Gray Frost",
+      "Night Life",
+      "Scone",
+      "Inspired Ivory",
+      "Orion",
+      "Sugar Quartz"
+     ],
+     "swatches": {
+      "Gray Frost": "/assets/img/graber/roller/whittaker-blackout-gray-frost.jpg",
+      "Night Life": "/assets/img/graber/roller/whittaker-blackout-night-life.jpg",
+      "Scone": "/assets/img/graber/roller/whittaker-blackout-scone.jpg",
+      "Inspired Ivory": "/assets/img/graber/roller/whittaker-blackout-inspired-ivory.jpg",
+      "Orion": "/assets/img/graber/roller/whittaker-blackout-orion.jpg",
+      "Sugar Quartz": "/assets/img/graber/roller/whittaker-blackout-sugar-quartz.jpg"
+     },
+     "min_w": 13,
+     "max_w": 113,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "mayfair",
+     "label": "Mayfair",
+     "group": "Sheer",
+     "grid": "GRS-RE",
+     "colors": [
+      "Giza Cotton",
+      "Risotto",
+      "Tickled Ivory",
+      "Mystic Meadow",
+      "Silversmith",
+      "Varsity Gray",
+      "Open Seas"
+     ],
+     "swatches": {
+      "Giza Cotton": "/assets/img/graber/roller/mayfair-giza-cotton.jpg",
+      "Risotto": "/assets/img/graber/roller/mayfair-risotto.jpg",
+      "Tickled Ivory": "/assets/img/graber/roller/mayfair-tickled-ivory.jpg",
+      "Mystic Meadow": "/assets/img/graber/roller/mayfair-mystic-meadow.jpg",
+      "Silversmith": "/assets/img/graber/roller/mayfair-silversmith.jpg",
+      "Varsity Gray": "/assets/img/graber/roller/mayfair-varsity-gray.jpg",
+      "Open Seas": "/assets/img/graber/roller/mayfair-open-seas.jpg"
+     },
+     "min_w": 13,
+     "max_w": 107,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "regent",
+     "label": "Regent",
+     "group": "Sheer",
+     "grid": "GRS-RD",
+     "colors": [
+      "First Frost",
+      "Lulling Storm",
+      "Smoky Taupe",
+      "Fossil",
+      "Magnetic"
+     ],
+     "swatches": {
+      "First Frost": "/assets/img/graber/roller/regent-first-frost.jpg",
+      "Lulling Storm": "/assets/img/graber/roller/regent-lulling-storm.jpg",
+      "Smoky Taupe": "/assets/img/graber/roller/regent-smoky-taupe.jpg",
+      "Fossil": "/assets/img/graber/roller/regent-fossil.jpg",
+      "Magnetic": "/assets/img/graber/roller/regent-magnetic.jpg"
+     },
+     "min_w": 13,
+     "max_w": 114.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "tuvalu",
+     "label": "Tuvalu",
+     "group": "Sheer",
+     "grid": "GRS-RF",
+     "colors": [
+      "Dusky Botanical",
+      "Silver Tree",
+      "Wisteria White"
+     ],
+     "swatches": {},
+     "min_w": 13,
+     "max_w": 106,
+     "min_h": 13,
+     "max_h": 120
+    }
+   ],
+   "options": [
+    {
+     "key": "lift",
+     "label": "Lift",
+     "choices": [
+      {
+       "v": "c1",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         80
+        ],
+        [
+         83.875,
+         144
+        ],
+        [
+         92.375,
+         77
+        ]
+       ],
+       "only": [
+        "aberdeen-lf"
+       ]
+      },
+      {
+       "v": "c2",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         20.875,
+         53
+        ],
+        [
+         29.875,
+         143
+        ],
+        [
+         37.875,
+         111
+        ],
+        [
+         65.875,
+         134
+        ],
+        [
+         79.875,
+         110
+        ],
+        [
+         91.75,
+         123
+        ]
+       ],
+       "only": [
+        "arboretum-lf"
+       ]
+      },
+      {
+       "v": "c3",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         56
+        ],
+        [
+         29.875,
+         144
+        ],
+        [
+         32.875,
+         129
+        ],
+        [
+         50.875,
+         143
+        ],
+        [
+         58.875,
+         121
+        ],
+        [
+         67.875,
+         128
+        ],
+        [
+         81.875,
+         111
+        ],
+        [
+         95.875,
+         125
+        ],
+        [
+         108.25,
+         114
+        ]
+       ],
+       "only": [
+        "bravado-lf"
+       ]
+      },
+      {
+       "v": "c4",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         88
+        ],
+        [
+         91.875,
+         144
+        ]
+       ],
+       "only": [
+        "canyon-ridge-lf"
+       ]
+      },
+      {
+       "v": "c5",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         15.875,
+         32
+        ],
+        [
+         101.875,
+         144
+        ],
+        [
+         115.875,
+         76
+        ],
+        [
+         119,
+         53
+        ]
+       ],
+       "only": [
+        "cloud-frost"
+       ]
+      },
+      {
+       "v": "c6",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         15.875,
+         72
+        ],
+        [
+         65.875,
+         144
+        ],
+        [
+         99.875,
+         130
+        ],
+        [
+         111.875,
+         108
+        ],
+        [
+         119,
+         58
+        ]
+       ],
+       "only": [
+        "cloud-frost-ss"
+       ]
+      },
+      {
+       "v": "c7",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         56
+        ],
+        [
+         31.875,
+         142
+        ],
+        [
+         37.875,
+         118
+        ],
+        [
+         63.875,
+         119
+        ],
+        [
+         89.875,
+         109
+        ],
+        [
+         99,
+         100
+        ]
+       ],
+       "only": [
+        "conservancy-lf"
+       ]
+      },
+      {
+       "v": "c8",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         17.875,
+         68
+        ],
+        [
+         67.875,
+         144
+        ],
+        [
+         73.875,
+         132
+        ],
+        [
+         99.875,
+         144
+        ],
+        [
+         105,
+         104
+        ]
+       ],
+       "only": [
+        "debonair"
+       ]
+      },
+      {
+       "v": "c9",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         52
+        ],
+        [
+         27.875,
+         136
+        ],
+        [
+         32.875,
+         119
+        ],
+        [
+         46.875,
+         144
+        ],
+        [
+         62.875,
+         126
+        ],
+        [
+         74.875,
+         110
+        ],
+        [
+         90.875,
+         129
+        ],
+        [
+         99.875,
+         121
+        ],
+        [
+         106,
+         114
+        ]
+       ],
+       "only": [
+        "debonair-nw"
+       ]
+      },
+      {
+       "v": "c10",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         20.875,
+         58
+        ],
+        [
+         32.875,
+         144
+        ],
+        [
+         37.875,
+         122
+        ],
+        [
+         55.875,
+         143
+        ],
+        [
+         62.875,
+         125
+        ],
+        [
+         71.875,
+         134
+        ],
+        [
+         76.875,
+         124
+        ],
+        [
+         89.875,
+         110
+        ],
+        [
+         108.25,
+         125
+        ]
+       ],
+       "only": [
+        "delphine-lf"
+       ]
+      },
+      {
+       "v": "c11",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         18.875,
+         42
+        ],
+        [
+         25.875,
+         108
+        ],
+        [
+         29.875,
+         99
+        ],
+        [
+         39.875,
+         127
+        ],
+        [
+         54.875,
+         106
+        ],
+        [
+         65.875,
+         134
+        ],
+        [
+         78.875,
+         119
+        ],
+        [
+         90.875,
+         103
+        ],
+        [
+         95.5,
+         119
+        ]
+       ],
+       "only": [
+        "emporium"
+       ]
+      },
+      {
+       "v": "c12",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         13.875,
+         68
+        ],
+        [
+         43.875,
+         138
+        ],
+        [
+         61.875,
+         128
+        ],
+        [
+         81.875,
+         100
+        ],
+        [
+         103.875,
+         76
+        ],
+        [
+         108,
+         56
+        ]
+       ],
+       "only": [
+        "flock-lf"
+       ]
+      },
+      {
+       "v": "c13",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         76
+        ],
+        [
+         81.875,
+         144
+        ],
+        [
+         95.875,
+         128
+        ],
+        [
+         115,
+         100
+        ]
+       ],
+       "only": [
+        "fresco-lf"
+       ]
+      },
+      {
+       "v": "c14",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         20.875,
+         55
+        ],
+        [
+         31.875,
+         142
+        ],
+        [
+         38.875,
+         113
+        ],
+        [
+         64.875,
+         136
+        ],
+        [
+         85.875,
+         106
+        ],
+        [
+         116.875,
+         119
+        ],
+        [
+         119.25,
+         72
+        ]
+       ],
+       "only": [
+        "harmony"
+       ]
+      },
+      {
+       "v": "c15",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         72
+        ],
+        [
+         77.875,
+         144
+        ],
+        [
+         113.875,
+         140
+        ],
+        [
+         118,
+         104
+        ]
+       ],
+       "only": [
+        "inkblot"
+       ]
+      },
+      {
+       "v": "c16",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 15,
+       "caps": [
+        [
+         20.875,
+         69
+        ],
+        [
+         22.875,
+         96
+        ],
+        [
+         42.875,
+         144
+        ],
+        [
+         43.875,
+         141
+        ],
+        [
+         88.875,
+         144
+        ],
+        [
+         91.75,
+         131
+        ]
+       ],
+       "only": [
+        "manifest-lf"
+       ]
+      },
+      {
+       "v": "c17",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         72
+        ],
+        [
+         113.875,
+         144
+        ]
+       ],
+       "only": [
+        "maritime-lf"
+       ]
+      },
+      {
+       "v": "c18",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         72
+        ],
+        [
+         74.875,
+         144
+        ]
+       ],
+       "only": [
+        "maritime-lf-ap"
+       ]
+      },
+      {
+       "v": "c19",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         15.875,
+         44
+        ],
+        [
+         23.875,
+         116
+        ],
+        [
+         57.875,
+         128
+        ],
+        [
+         87.875,
+         100
+        ],
+        [
+         97.875,
+         84
+        ],
+        [
+         106,
+         72
+        ]
+       ],
+       "only": [
+        "masonry"
+       ]
+      },
+      {
+       "v": "c20",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         46
+        ],
+        [
+         22.875,
+         115
+        ],
+        [
+         28.875,
+         132
+        ],
+        [
+         33.875,
+         109
+        ],
+        [
+         48.875,
+         132
+        ],
+        [
+         52.875,
+         120
+        ],
+        [
+         61.875,
+         101
+        ],
+        [
+         75.875,
+         106
+        ],
+        [
+         83.875,
+         94
+        ],
+        [
+         108.875,
+         32
+        ]
+       ],
+       "only": [
+        "providence-lf"
+       ]
+      },
+      {
+       "v": "c21",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         17.875,
+         32
+        ],
+        [
+         69,
+         144
+        ]
+       ],
+       "only": [
+        "riverbend"
+       ]
+      },
+      {
+       "v": "c22",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         20.875,
+         43
+        ],
+        [
+         32.875,
+         104
+        ],
+        [
+         61.875,
+         112
+        ],
+        [
+         71.5,
+         99
+        ]
+       ],
+       "only": [
+        "riverbend-kn"
+       ]
+      },
+      {
+       "v": "c23",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         15.875,
+         68
+        ],
+        [
+         63.875,
+         144
+        ],
+        [
+         91.875,
+         128
+        ],
+        [
+         103.875,
+         100
+        ],
+        [
+         106,
+         80
+        ]
+       ],
+       "only": [
+        "sahara-ridge"
+       ]
+      },
+      {
+       "v": "c24",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         54
+        ],
+        [
+         30.875,
+         137
+        ],
+        [
+         37.875,
+         114
+        ],
+        [
+         59.875,
+         124
+        ],
+        [
+         83.875,
+         111
+        ],
+        [
+         107.5,
+         114
+        ]
+       ],
+       "only": [
+        "sheffield"
+       ]
+      },
+      {
+       "v": "c25",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         80
+        ],
+        [
+         87.875,
+         144
+        ]
+       ],
+       "only": [
+        "spring-bloom"
+       ]
+      },
+      {
+       "v": "c26",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         15.875,
+         40
+        ],
+        [
+         75.875,
+         144
+        ],
+        [
+         91.875,
+         128
+        ],
+        [
+         107.875,
+         112
+        ]
+       ],
+       "only": [
+        "tattered-husk-lf"
+       ]
+      },
+      {
+       "v": "c27",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         15.875,
+         72
+        ],
+        [
+         67.875,
+         144
+        ],
+        [
+         97.875,
+         140
+        ],
+        [
+         106,
+         108
+        ]
+       ],
+       "only": [
+        "terrain"
+       ]
+      },
+      {
+       "v": "c28",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         22.875,
+         50
+        ],
+        [
+         33.875,
+         121
+        ],
+        [
+         64.875,
+         130
+        ],
+        [
+         94.875,
+         108
+        ],
+        [
+         113.875,
+         106
+        ]
+       ],
+       "only": [
+        "vancouver"
+       ]
+      },
+      {
+       "v": "c29",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         19.875,
+         76
+        ],
+        [
+         105,
+         144
+        ]
+       ],
+       "only": [
+        "wayfinder"
+       ]
+      },
+      {
+       "v": "c30",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         17.875,
+         24
+        ],
+        [
+         101.875,
+         144
+        ],
+        [
+         105,
+         104
+        ]
+       ],
+       "only": [
+        "whitcomb"
+       ]
+      },
+      {
+       "v": "c31",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         15.875,
+         52
+        ],
+        [
+         25.875,
+         128
+        ],
+        [
+         75.875,
+         140
+        ],
+        [
+         91,
+         113
+        ]
+       ],
+       "only": [
+        "aberdeen-bo",
+        "canyon-ridge-bo"
+       ]
+      },
+      {
+       "v": "c32",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         37
+        ],
+        [
+         28.875,
+         88
+        ],
+        [
+         45.875,
+         99
+        ],
+        [
+         63.875,
+         110
+        ],
+        [
+         79.875,
+         106
+        ],
+        [
+         91.75,
+         117
+        ]
+       ],
+       "only": [
+        "arboretum-bo"
+       ]
+      },
+      {
+       "v": "c33",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         15.875,
+         40
+        ],
+        [
+         23.875,
+         112
+        ],
+        [
+         59.875,
+         124
+        ],
+        [
+         89.875,
+         96
+        ],
+        [
+         105,
+         80
+        ]
+       ],
+       "only": [
+        "barathea-bo",
+        "barathea-lf"
+       ]
+      },
+      {
+       "v": "c34",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         20.875,
+         35
+        ],
+        [
+         36.875,
+         82
+        ],
+        [
+         63.875,
+         94
+        ],
+        [
+         84.875,
+         101
+        ],
+        [
+         106.875,
+         82
+        ],
+        [
+         108.25,
+         56
+        ]
+       ],
+       "only": [
+        "bravado-bo"
+       ]
+      },
+      {
+       "v": "c35",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         25.875,
+         33
+        ],
+        [
+         45.875,
+         92
+        ],
+        [
+         67.875,
+         102
+        ],
+        [
+         91.875,
+         80
+        ],
+        [
+         101,
+         40
+        ]
+       ],
+       "only": [
+        "conservancy-bo"
+       ]
+      },
+      {
+       "v": "c36",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         18.875,
+         35
+        ],
+        [
+         23.875,
+         101
+        ],
+        [
+         27.875,
+         85
+        ],
+        [
+         34.875,
+         120
+        ],
+        [
+         50.875,
+         98
+        ],
+        [
+         61.875,
+         128
+        ],
+        [
+         68.875,
+         115
+        ],
+        [
+         75.875,
+         104
+        ],
+        [
+         78.75,
+         124
+        ]
+       ],
+       "only": [
+        "consummate-silk"
+       ]
+      },
+      {
+       "v": "c37",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         35
+        ],
+        [
+         22.875,
+         98
+        ],
+        [
+         26.875,
+         81
+        ],
+        [
+         34.875,
+         114
+        ],
+        [
+         42.875,
+         92
+        ],
+        [
+         47.875,
+         107
+        ],
+        [
+         60.875,
+         121
+        ],
+        [
+         70.875,
+         104
+        ],
+        [
+         83.875,
+         111
+        ],
+        [
+         108.25,
+         86
+        ]
+       ],
+       "only": [
+        "delphine-bo"
+       ]
+      },
+      {
+       "v": "c38",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         35
+        ],
+        [
+         22.875,
+         98
+        ],
+        [
+         26.875,
+         81
+        ],
+        [
+         34.875,
+         114
+        ],
+        [
+         42.875,
+         92
+        ],
+        [
+         47.875,
+         107
+        ],
+        [
+         60.875,
+         121
+        ],
+        [
+         70.875,
+         104
+        ],
+        [
+         83.875,
+         111
+        ],
+        [
+         108.875,
+         74
+        ],
+        [
+         112.875,
+         68
+        ]
+       ],
+       "only": [
+        "destin-bo"
+       ]
+      },
+      {
+       "v": "c39",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         35
+        ],
+        [
+         20.875,
+         108
+        ],
+        [
+         26.875,
+         81
+        ],
+        [
+         36.875,
+         107
+        ],
+        [
+         47.875,
+         94
+        ],
+        [
+         57.875,
+         124
+        ],
+        [
+         71.875,
+         101
+        ],
+        [
+         79.875,
+         117
+        ],
+        [
+         84.875,
+         107
+        ],
+        [
+         96.875,
+         89
+        ],
+        [
+         108.875,
+         76
+        ],
+        [
+         112.875,
+         76
+        ],
+        [
+         117.25,
+         58
+        ]
+       ],
+       "only": [
+        "emerson"
+       ]
+      },
+      {
+       "v": "c40",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         18.875,
+         31
+        ],
+        [
+         27.875,
+         73
+        ],
+        [
+         36.875,
+         91
+        ],
+        [
+         45.875,
+         75
+        ],
+        [
+         60.875,
+         98
+        ],
+        [
+         67.875,
+         97
+        ],
+        [
+         69.875,
+         85
+        ]
+       ],
+       "only": [
+        "essential"
+       ]
+      },
+      {
+       "v": "c41",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         13.875,
+         48
+        ],
+        [
+         19.875,
+         108
+        ],
+        [
+         49.875,
+         128
+        ],
+        [
+         77.875,
+         92
+        ],
+        [
+         99.875,
+         70
+        ],
+        [
+         108,
+         59
+        ]
+       ],
+       "only": [
+        "flock-bo"
+       ]
+      },
+      {
+       "v": "c42",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         17.875,
+         44
+        ],
+        [
+         73.875,
+         132
+        ],
+        [
+         85.875,
+         112
+        ],
+        [
+         103.875,
+         116
+        ],
+        [
+         113.875,
+         84
+        ],
+        [
+         115,
+         40
+        ]
+       ],
+       "only": [
+        "fresco-bo"
+       ]
+      },
+      {
+       "v": "c43",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         18.875,
+         39
+        ],
+        [
+         30.875,
+         95
+        ],
+        [
+         58.875,
+         104
+        ],
+        [
+         81.875,
+         116
+        ],
+        [
+         91.75,
+         104
+        ]
+       ],
+       "only": [
+        "manifest-bo"
+       ]
+      },
+      {
+       "v": "c44",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         17.875,
+         52
+        ],
+        [
+         81.875,
+         144
+        ],
+        [
+         95.875,
+         120
+        ],
+        [
+         105.875,
+         136
+        ],
+        [
+         111.875,
+         104
+        ],
+        [
+         113.875,
+         80
+        ]
+       ],
+       "only": [
+        "maritime-bo"
+       ]
+      },
+      {
+       "v": "c45",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         17.875,
+         52
+        ],
+        [
+         74.875,
+         144
+        ]
+       ],
+       "only": [
+        "maritime-bo-ap"
+       ]
+      },
+      {
+       "v": "c46",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         13.875,
+         44
+        ],
+        [
+         23.875,
+         100
+        ],
+        [
+         85.875,
+         108
+        ],
+        [
+         103.875,
+         76
+        ],
+        [
+         109.875,
+         68
+        ]
+       ],
+       "only": [
+        "paving-stone"
+       ]
+      },
+      {
+       "v": "c47",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         25.875,
+         32
+        ],
+        [
+         44.875,
+         88
+        ],
+        [
+         65.875,
+         98
+        ],
+        [
+         81.875,
+         99
+        ],
+        [
+         103.875,
+         28
+        ]
+       ],
+       "only": [
+        "providence-bo"
+       ]
+      },
+      {
+       "v": "c48",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         13.875,
+         48
+        ],
+        [
+         87.875,
+         112
+        ],
+        [
+         109,
+         74
+        ]
+       ],
+       "only": [
+        "tattered-husk-bo"
+       ]
+      },
+      {
+       "v": "c49",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         18.875,
+         51
+        ],
+        [
+         26.875,
+         136
+        ],
+        [
+         36.875,
+         121
+        ],
+        [
+         63.875,
+         122
+        ],
+        [
+         69.5,
+         121
+        ]
+       ],
+       "only": [
+        "thesis"
+       ]
+      },
+      {
+       "v": "c50",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         15.875,
+         52
+        ],
+        [
+         25.875,
+         120
+        ],
+        [
+         69,
+         136
+        ]
+       ],
+       "only": [
+        "thesis-bcp"
+       ]
+      },
+      {
+       "v": "c51",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         15.875,
+         48
+        ],
+        [
+         25.875,
+         120
+        ],
+        [
+         67.875,
+         132
+        ],
+        [
+         93.875,
+         112
+        ],
+        [
+         107.875,
+         100
+        ],
+        [
+         114,
+         56
+        ]
+       ],
+       "only": [
+        "velleity"
+       ]
+      },
+      {
+       "v": "c52",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         18.875,
+         42
+        ],
+        [
+         29.875,
+         98
+        ],
+        [
+         42.875,
+         117
+        ],
+        [
+         68.875,
+         106
+        ],
+        [
+         90.875,
+         104
+        ],
+        [
+         110.875,
+         99
+        ],
+        [
+         117.25,
+         49
+        ]
+       ],
+       "only": [
+        "whitehall"
+       ]
+      },
+      {
+       "v": "c53",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         34
+        ],
+        [
+         26.875,
+         79
+        ],
+        [
+         46.875,
+         93
+        ],
+        [
+         87.875,
+         100
+        ],
+        [
+         103.875,
+         83
+        ],
+        [
+         112.875,
+         53
+        ]
+       ],
+       "only": [
+        "whittaker-bo"
+       ]
+      },
+      {
+       "v": "c54",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 15,
+       "caps": [
+        [
+         16.875,
+         105
+        ],
+        [
+         20.875,
+         78
+        ],
+        [
+         22.875,
+         110
+        ],
+        [
+         81.875,
+         144
+        ],
+        [
+         88.875,
+         130
+        ],
+        [
+         95.875,
+         119
+        ],
+        [
+         101.875,
+         140
+        ],
+        [
+         107,
+         130
+        ]
+       ],
+       "only": [
+        "mayfair"
+       ]
+      },
+      {
+       "v": "c55",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         20.875,
+         64
+        ],
+        [
+         40.875,
+         133
+        ],
+        [
+         66.875,
+         139
+        ],
+        [
+         92.875,
+         119
+        ],
+        [
+         114.875,
+         99
+        ]
+       ],
+       "only": [
+        "regent"
+       ]
+      },
+      {
+       "v": "c56",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         20.875,
+         62
+        ],
+        [
+         34.875,
+         144
+        ],
+        [
+         39.875,
+         123
+        ],
+        [
+         58.875,
+         144
+        ],
+        [
+         66.875,
+         127
+        ],
+        [
+         75.875,
+         135
+        ],
+        [
+         82.875,
+         122
+        ],
+        [
+         96.875,
+         107
+        ],
+        [
+         106,
+         123
+        ]
+       ],
+       "only": [
+        "tuvalu"
+       ]
+      },
+      {
+       "v": "lr1",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 70,
+        "h": 144
+       },
+       "only": [
+        "essential",
+        "riverbend",
+        "riverbend-kn",
+        "thesis",
+        "thesis-bcp"
+       ]
+      },
+      {
+       "v": "ll1",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 70,
+        "h": 144
+       },
+       "only": [
+        "essential",
+        "riverbend",
+        "riverbend-kn",
+        "thesis",
+        "thesis-bcp"
+       ]
+      },
+      {
+       "v": "lr2",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 75,
+        "h": 144
+       },
+       "only": [
+        "maritime-bo-ap",
+        "maritime-lf-ap"
+       ]
+      },
+      {
+       "v": "ll2",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 75,
+        "h": 144
+       },
+       "only": [
+        "maritime-bo-ap",
+        "maritime-lf-ap"
+       ]
+      },
+      {
+       "v": "lr3",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 79,
+        "h": 144
+       },
+       "only": [
+        "consummate-silk"
+       ]
+      },
+      {
+       "v": "ll3",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 79,
+        "h": 144
+       },
+       "only": [
+        "consummate-silk"
+       ]
+      },
+      {
+       "v": "lr4",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 92,
+        "h": 144
+       },
+       "only": [
+        "aberdeen-bo",
+        "aberdeen-lf",
+        "arboretum-bo",
+        "arboretum-lf",
+        "canyon-ridge-bo",
+        "canyon-ridge-lf",
+        "manifest-bo",
+        "manifest-lf",
+        "spring-bloom"
+       ]
+      },
+      {
+       "v": "ll4",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 92,
+        "h": 144
+       },
+       "only": [
+        "aberdeen-bo",
+        "aberdeen-lf",
+        "arboretum-bo",
+        "arboretum-lf",
+        "canyon-ridge-bo",
+        "canyon-ridge-lf",
+        "manifest-bo",
+        "manifest-lf",
+        "spring-bloom"
+       ]
+      },
+      {
+       "v": "lr5",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 96,
+        "h": 144
+       },
+       "only": [
+        "emporium"
+       ]
+      },
+      {
+       "v": "ll5",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 96,
+        "h": 144
+       },
+       "only": [
+        "emporium"
+       ]
+      },
+      {
+       "v": "lr6",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 106,
+        "h": 131
+       },
+       "only": [
+        "flock-bo"
+       ]
+      },
+      {
+       "v": "ll6",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 106,
+        "h": 131
+       },
+       "only": [
+        "flock-bo"
+       ]
+      },
+      {
+       "v": "lr7",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 106,
+        "h": 144
+       },
+       "only": [
+        "debonair",
+        "debonair-nw",
+        "sahara-ridge",
+        "terrain",
+        "tuvalu",
+        "wayfinder",
+        "whitcomb"
+       ]
+      },
+      {
+       "v": "ll7",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 106,
+        "h": 144
+       },
+       "only": [
+        "debonair",
+        "debonair-nw",
+        "sahara-ridge",
+        "terrain",
+        "tuvalu",
+        "wayfinder",
+        "whitcomb"
+       ]
+      },
+      {
+       "v": "lr8",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 107,
+        "h": 143
+       },
+       "only": [
+        "barathea-bo",
+        "barathea-lf"
+       ]
+      },
+      {
+       "v": "ll8",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 107,
+        "h": 143
+       },
+       "only": [
+        "barathea-bo",
+        "barathea-lf"
+       ]
+      },
+      {
+       "v": "lr9",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 107,
+        "h": 144
+       },
+       "only": [
+        "masonry",
+        "mayfair"
+       ]
+      },
+      {
+       "v": "ll9",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 107,
+        "h": 144
+       },
+       "only": [
+        "masonry",
+        "mayfair"
+       ]
+      },
+      {
+       "v": "lr10",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 108,
+        "h": 129
+       },
+       "only": [
+        "flock-lf"
+       ]
+      },
+      {
+       "v": "ll10",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 108,
+        "h": 129
+       },
+       "only": [
+        "flock-lf"
+       ]
+      },
+      {
+       "v": "lr11",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 108,
+        "h": 144
+       },
+       "only": [
+        "bravado-bo",
+        "delphine-lf",
+        "sheffield",
+        "tattered-husk-lf"
+       ]
+      },
+      {
+       "v": "ll11",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 108,
+        "h": 144
+       },
+       "only": [
+        "bravado-bo",
+        "delphine-lf",
+        "sheffield",
+        "tattered-husk-lf"
+       ]
+      },
+      {
+       "v": "lr12",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 109,
+        "h": 124
+       },
+       "only": [
+        "providence-bo"
+       ]
+      },
+      {
+       "v": "ll12",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 109,
+        "h": 124
+       },
+       "only": [
+        "providence-bo"
+       ]
+      },
+      {
+       "v": "lr13",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 109,
+        "h": 135
+       },
+       "only": [
+        "tattered-husk-bo"
+       ]
+      },
+      {
+       "v": "ll13",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 109,
+        "h": 135
+       },
+       "only": [
+        "tattered-husk-bo"
+       ]
+      },
+      {
+       "v": "lr14",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 109,
+        "h": 144
+       },
+       "only": [
+        "bravado-lf",
+        "delphine-bo"
+       ]
+      },
+      {
+       "v": "ll14",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 109,
+        "h": 144
+       },
+       "only": [
+        "bravado-lf",
+        "delphine-bo"
+       ]
+      },
+      {
+       "v": "lr15",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 110,
+        "h": 130
+       },
+       "only": [
+        "conservancy-bo"
+       ]
+      },
+      {
+       "v": "ll15",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 110,
+        "h": 130
+       },
+       "only": [
+        "conservancy-bo"
+       ]
+      },
+      {
+       "v": "lr16",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 113,
+        "h": 130
+       },
+       "only": [
+        "whittaker-bo"
+       ]
+      },
+      {
+       "v": "ll16",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 113,
+        "h": 130
+       },
+       "only": [
+        "whittaker-bo"
+       ]
+      },
+      {
+       "v": "lr17",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 113,
+        "h": 144
+       },
+       "only": [
+        "destin-bo"
+       ]
+      },
+      {
+       "v": "ll17",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 113,
+        "h": 144
+       },
+       "only": [
+        "destin-bo"
+       ]
+      },
+      {
+       "v": "lr18",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 114,
+        "h": 144
+       },
+       "only": [
+        "vancouver"
+       ]
+      },
+      {
+       "v": "ll18",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 114,
+        "h": 144
+       },
+       "only": [
+        "vancouver"
+       ]
+      },
+      {
+       "v": "lr19",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 115,
+        "h": 144
+       },
+       "only": [
+        "conservancy-lf",
+        "maritime-bo",
+        "maritime-lf",
+        "paving-stone",
+        "providence-lf",
+        "regent"
+       ]
+      },
+      {
+       "v": "ll19",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 115,
+        "h": 144
+       },
+       "only": [
+        "conservancy-lf",
+        "maritime-bo",
+        "maritime-lf",
+        "paving-stone",
+        "providence-lf",
+        "regent"
+       ]
+      },
+      {
+       "v": "lr20",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 141
+       },
+       "only": [
+        "velleity"
+       ]
+      },
+      {
+       "v": "ll20",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 141
+       },
+       "only": [
+        "velleity"
+       ]
+      },
+      {
+       "v": "lr21",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 144
+       },
+       "only": [
+        "fresco-bo",
+        "fresco-lf"
+       ]
+      },
+      {
+       "v": "ll21",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 144
+       },
+       "only": [
+        "fresco-bo",
+        "fresco-lf"
+       ]
+      },
+      {
+       "v": "lr22",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 117,
+        "h": 126
+       },
+       "only": [
+        "emerson"
+       ]
+      },
+      {
+       "v": "ll22",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 117,
+        "h": 126
+       },
+       "only": [
+        "emerson"
+       ]
+      },
+      {
+       "v": "lr23",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 117,
+        "h": 144
+       },
+       "only": [
+        "whitehall"
+       ]
+      },
+      {
+       "v": "ll23",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 117,
+        "h": 144
+       },
+       "only": [
+        "whitehall"
+       ]
+      },
+      {
+       "v": "lr24",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 119,
+        "h": 144
+       },
+       "only": [
+        "cloud-frost",
+        "cloud-frost-ss",
+        "harmony",
+        "inkblot"
+       ]
+      },
+      {
+       "v": "ll24",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 119,
+        "h": 144
+       },
+       "only": [
+        "cloud-frost",
+        "cloud-frost-ss",
+        "harmony",
+        "inkblot"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "top",
+     "label": "Top",
+     "choices": [
+      {
+       "v": "std",
+       "label": "No valance, standard roll (included)",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "rev",
+       "label": "No valance, reverse roll (fabric rolls over the front)",
+       "name": "reverse roll",
+       "add": 0
+      },
+      {
+       "v": "fw",
+       "label": "4\" fascia, white",
+       "name": "4\" fascia, white",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       },
+       "only": [
+        "aberdeen-lf",
+        "arboretum-lf",
+        "barathea-lf",
+        "bravado-lf",
+        "canyon-ridge-lf",
+        "cloud-frost",
+        "cloud-frost-ss",
+        "conservancy-lf",
+        "debonair",
+        "debonair-nw",
+        "delphine-lf",
+        "emporium",
+        "fresco-lf",
+        "harmony",
+        "inkblot",
+        "manifest-lf",
+        "maritime-lf",
+        "maritime-lf-ap",
+        "masonry",
+        "providence-lf",
+        "riverbend",
+        "riverbend-kn",
+        "sahara-ridge",
+        "sheffield",
+        "spring-bloom",
+        "tattered-husk-lf",
+        "terrain",
+        "vancouver",
+        "wayfinder",
+        "whitcomb",
+        "aberdeen-bo",
+        "arboretum-bo",
+        "barathea-bo",
+        "bravado-bo",
+        "canyon-ridge-bo",
+        "conservancy-bo",
+        "consummate-silk",
+        "delphine-bo",
+        "destin-bo",
+        "emerson",
+        "essential",
+        "fresco-bo",
+        "manifest-bo",
+        "maritime-bo",
+        "maritime-bo-ap",
+        "paving-stone",
+        "providence-bo",
+        "tattered-husk-bo",
+        "thesis",
+        "thesis-bcp",
+        "velleity",
+        "whitehall",
+        "whittaker-bo",
+        "mayfair",
+        "regent",
+        "tuvalu"
+       ]
+      },
+      {
+       "v": "fv",
+       "label": "4\" fascia, vanilla",
+       "name": "4\" fascia, vanilla",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       },
+       "only": [
+        "aberdeen-lf",
+        "arboretum-lf",
+        "barathea-lf",
+        "bravado-lf",
+        "canyon-ridge-lf",
+        "cloud-frost",
+        "cloud-frost-ss",
+        "conservancy-lf",
+        "debonair",
+        "debonair-nw",
+        "delphine-lf",
+        "emporium",
+        "fresco-lf",
+        "harmony",
+        "inkblot",
+        "manifest-lf",
+        "maritime-lf",
+        "maritime-lf-ap",
+        "masonry",
+        "providence-lf",
+        "riverbend",
+        "riverbend-kn",
+        "sahara-ridge",
+        "sheffield",
+        "spring-bloom",
+        "tattered-husk-lf",
+        "terrain",
+        "vancouver",
+        "wayfinder",
+        "whitcomb",
+        "aberdeen-bo",
+        "arboretum-bo",
+        "barathea-bo",
+        "bravado-bo",
+        "canyon-ridge-bo",
+        "conservancy-bo",
+        "consummate-silk",
+        "delphine-bo",
+        "destin-bo",
+        "emerson",
+        "essential",
+        "fresco-bo",
+        "manifest-bo",
+        "maritime-bo",
+        "maritime-bo-ap",
+        "paving-stone",
+        "providence-bo",
+        "tattered-husk-bo",
+        "thesis",
+        "thesis-bcp",
+        "velleity",
+        "whitehall",
+        "whittaker-bo",
+        "mayfair",
+        "regent",
+        "tuvalu"
+       ]
+      },
+      {
+       "v": "fs",
+       "label": "4\" fascia, clear anodized (silver)",
+       "name": "4\" fascia, clear anodized (silver)",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       },
+       "only": [
+        "aberdeen-lf",
+        "arboretum-lf",
+        "barathea-lf",
+        "bravado-lf",
+        "canyon-ridge-lf",
+        "cloud-frost",
+        "cloud-frost-ss",
+        "conservancy-lf",
+        "debonair",
+        "debonair-nw",
+        "delphine-lf",
+        "emporium",
+        "fresco-lf",
+        "harmony",
+        "inkblot",
+        "manifest-lf",
+        "maritime-lf",
+        "maritime-lf-ap",
+        "masonry",
+        "providence-lf",
+        "riverbend",
+        "riverbend-kn",
+        "sahara-ridge",
+        "sheffield",
+        "spring-bloom",
+        "tattered-husk-lf",
+        "terrain",
+        "vancouver",
+        "wayfinder",
+        "whitcomb",
+        "aberdeen-bo",
+        "arboretum-bo",
+        "barathea-bo",
+        "bravado-bo",
+        "canyon-ridge-bo",
+        "conservancy-bo",
+        "consummate-silk",
+        "delphine-bo",
+        "destin-bo",
+        "emerson",
+        "essential",
+        "fresco-bo",
+        "manifest-bo",
+        "maritime-bo",
+        "maritime-bo-ap",
+        "paving-stone",
+        "providence-bo",
+        "tattered-husk-bo",
+        "thesis",
+        "thesis-bcp",
+        "velleity",
+        "whitehall",
+        "whittaker-bo",
+        "mayfair",
+        "regent",
+        "tuvalu"
+       ]
+      },
+      {
+       "v": "fz",
+       "label": "4\" fascia, bronze",
+       "name": "4\" fascia, bronze",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       },
+       "only": [
+        "aberdeen-lf",
+        "arboretum-lf",
+        "barathea-lf",
+        "bravado-lf",
+        "canyon-ridge-lf",
+        "cloud-frost",
+        "cloud-frost-ss",
+        "conservancy-lf",
+        "debonair",
+        "debonair-nw",
+        "delphine-lf",
+        "emporium",
+        "fresco-lf",
+        "harmony",
+        "inkblot",
+        "manifest-lf",
+        "maritime-lf",
+        "maritime-lf-ap",
+        "masonry",
+        "providence-lf",
+        "riverbend",
+        "riverbend-kn",
+        "sahara-ridge",
+        "sheffield",
+        "spring-bloom",
+        "tattered-husk-lf",
+        "terrain",
+        "vancouver",
+        "wayfinder",
+        "whitcomb",
+        "aberdeen-bo",
+        "arboretum-bo",
+        "barathea-bo",
+        "bravado-bo",
+        "canyon-ridge-bo",
+        "conservancy-bo",
+        "consummate-silk",
+        "delphine-bo",
+        "destin-bo",
+        "emerson",
+        "essential",
+        "fresco-bo",
+        "manifest-bo",
+        "maritime-bo",
+        "maritime-bo-ap",
+        "paving-stone",
+        "providence-bo",
+        "tattered-husk-bo",
+        "thesis",
+        "thesis-bcp",
+        "velleity",
+        "whitehall",
+        "whittaker-bo",
+        "mayfair",
+        "regent",
+        "tuvalu"
+       ]
+      },
+      {
+       "v": "fb",
+       "label": "4\" fascia, black",
+       "name": "4\" fascia, black",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       },
+       "only": [
+        "aberdeen-lf",
+        "arboretum-lf",
+        "barathea-lf",
+        "bravado-lf",
+        "canyon-ridge-lf",
+        "cloud-frost",
+        "cloud-frost-ss",
+        "conservancy-lf",
+        "debonair",
+        "debonair-nw",
+        "delphine-lf",
+        "emporium",
+        "fresco-lf",
+        "harmony",
+        "inkblot",
+        "manifest-lf",
+        "maritime-lf",
+        "maritime-lf-ap",
+        "masonry",
+        "providence-lf",
+        "riverbend",
+        "riverbend-kn",
+        "sahara-ridge",
+        "sheffield",
+        "spring-bloom",
+        "tattered-husk-lf",
+        "terrain",
+        "vancouver",
+        "wayfinder",
+        "whitcomb",
+        "aberdeen-bo",
+        "arboretum-bo",
+        "barathea-bo",
+        "bravado-bo",
+        "canyon-ridge-bo",
+        "conservancy-bo",
+        "consummate-silk",
+        "delphine-bo",
+        "destin-bo",
+        "emerson",
+        "essential",
+        "fresco-bo",
+        "manifest-bo",
+        "maritime-bo",
+        "maritime-bo-ap",
+        "paving-stone",
+        "providence-bo",
+        "tattered-husk-bo",
+        "thesis",
+        "thesis-bcp",
+        "velleity",
+        "whitehall",
+        "whittaker-bo",
+        "mayfair",
+        "regent",
+        "tuvalu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "graber-solar-shades",
+   "name": "Solar Shades",
+   "kind": "shade",
+   "image": "/assets/img/windows/graber-solar-shades-1.jpg",
+   "images": [
+    "/assets/img/windows/graber-solar-shades-1.jpg",
+    "/assets/img/windows/graber-solar-shades-2.jpg",
+    "/assets/img/windows/graber-solar-shades-3.jpg",
+    "/assets/img/windows/graber-solar-shades-4.jpg"
+   ],
+   "blurb": "Solar screen shades cut glare and heat and block most UV rays while you keep your view outside. Made to your measurements in 1% to 11% openness, with a cordless lift or a beaded chain loop. A lower openness gives more privacy and glare control, a higher openness a clearer view.",
+   "material_label": "Fabric",
+   "min_w": 12,
+   "min_h": 13,
+   "max_w": 120,
+   "max_h": 120,
+   "depth": "at least ¾ inch if the brackets go on the sides of the frame. With the brackets on top of the frame, allow about 3 inches for the cordless lift, 4⅛ inches for the chain loop, or 3¾ inches with a fascia.",
+   "height_rule": "longest",
+   "materials": [
+    {
+     "id": "broadcast",
+     "label": "Broadcast",
+     "group": "1% to 2% openness",
+     "grid": "GSO-SA",
+     "colors": [
+      "Alfresco",
+      "Continental",
+      "Serenade",
+      "Austere",
+      "Genuine",
+      "Simplicity",
+      "Cashmere",
+      "Gourmet",
+      "Sonnet",
+      "Constellation",
+      "Motif",
+      "Taliesin"
+     ],
+     "swatches": {
+      "Alfresco": "/assets/img/graber/solar/broadcast-alfresco.jpg",
+      "Continental": "/assets/img/graber/solar/broadcast-continental.jpg",
+      "Serenade": "/assets/img/graber/solar/broadcast-serenade.jpg",
+      "Austere": "/assets/img/graber/solar/broadcast-austere.jpg",
+      "Genuine": "/assets/img/graber/solar/broadcast-genuine.jpg",
+      "Simplicity": "/assets/img/graber/solar/broadcast-simplicity.jpg",
+      "Cashmere": "/assets/img/graber/solar/broadcast-cashmere.jpg",
+      "Gourmet": "/assets/img/graber/solar/broadcast-gourmet.jpg",
+      "Sonnet": "/assets/img/graber/solar/broadcast-sonnet.jpg",
+      "Constellation": "/assets/img/graber/solar/broadcast-constellation.jpg",
+      "Motif": "/assets/img/graber/solar/broadcast-motif.jpg",
+      "Taliesin": "/assets/img/graber/solar/broadcast-taliesin.jpg"
+     },
+     "min_w": 13,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "ellington-1",
+     "label": "Ellington 1%",
+     "group": "1% to 2% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Dusky Moment",
+      "Misty Slate",
+      "Vintage Records",
+      "Georgia Brown",
+      "Tonal Taupe"
+     ],
+     "swatches": {
+      "Dusky Moment": "/assets/img/graber/solar/ellington-1pct-dusky-moment.jpg",
+      "Misty Slate": "/assets/img/graber/solar/ellington-1pct-misty-slate.jpg",
+      "Vintage Records": "/assets/img/graber/solar/ellington-1pct-vintage-records.jpg",
+      "Georgia Brown": "/assets/img/graber/solar/ellington-1pct-georgia-brown.jpg",
+      "Tonal Taupe": "/assets/img/graber/solar/ellington-1pct-tonal-taupe.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "livewell",
+     "label": "LiveWell",
+     "group": "1% to 2% openness",
+     "grid": "GSO-SF",
+     "colors": [
+      "Finely Frosted",
+      "Icelandic",
+      "Seaspray",
+      "Sandbar",
+      "Succulent"
+     ],
+     "swatches": {
+      "Finely Frosted": "/assets/img/graber/solar/livewell-finely-frosted.jpg",
+      "Icelandic": "/assets/img/graber/solar/livewell-icelandic.jpg",
+      "Seaspray": "/assets/img/graber/solar/livewell-seaspray.jpg",
+      "Sandbar": "/assets/img/graber/solar/livewell-sandbar.jpg",
+      "Succulent": "/assets/img/graber/solar/livewell-succulent.jpg"
+     },
+     "min_w": 13,
+     "max_w": 95.125,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "plexus-1",
+     "label": "Plexus 1%",
+     "group": "1% to 2% openness",
+     "grid": "GSO-SC",
+     "colors": [
+      "Black Granite",
+      "Penumbra",
+      "Sublime Gray",
+      "Chalcedony",
+      "Provisions",
+      "Tranquility",
+      "Landmark",
+      "Renewal",
+      "Travertine",
+      "Niche",
+      "Stately",
+      "Nutley Pier"
+     ],
+     "swatches": {
+      "Black Granite": "/assets/img/graber/solar/plexus-1pct-black-granite.jpg",
+      "Penumbra": "/assets/img/graber/solar/plexus-1pct-penumbra.jpg",
+      "Sublime Gray": "/assets/img/graber/solar/plexus-1pct-sublime-gray.jpg",
+      "Chalcedony": "/assets/img/graber/solar/plexus-1pct-chalcedony.jpg",
+      "Provisions": "/assets/img/graber/solar/plexus-1pct-provisions.jpg",
+      "Tranquility": "/assets/img/graber/solar/plexus-1pct-tranquility.jpg",
+      "Landmark": "/assets/img/graber/solar/plexus-1pct-landmark.jpg",
+      "Renewal": "/assets/img/graber/solar/plexus-1pct-renewal.jpg",
+      "Travertine": "/assets/img/graber/solar/plexus-1pct-travertine.jpg",
+      "Niche": "/assets/img/graber/solar/plexus-1pct-niche.jpg",
+      "Stately": "/assets/img/graber/solar/plexus-1pct-stately.jpg",
+      "Nutley Pier": "/assets/img/graber/solar/plexus-1pct-nutley-pier.jpg"
+     },
+     "min_w": 13,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 112
+    },
+    {
+     "id": "standard-weave-1",
+     "label": "Standard Weave 1%",
+     "group": "1% to 2% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Café Doppio",
+      "Daikon",
+      "Polished",
+      "Calcite",
+      "Infallible",
+      "Veranda",
+      "Chiseled",
+      "Once"
+     ],
+     "swatches": {
+      "Café Doppio": "/assets/img/graber/solar/standard-weave-1pct-caf-doppio.jpg",
+      "Daikon": "/assets/img/graber/solar/standard-weave-1pct-daikon.jpg",
+      "Polished": "/assets/img/graber/solar/standard-weave-1pct-polished.jpg",
+      "Calcite": "/assets/img/graber/solar/standard-weave-1pct-calcite.jpg",
+      "Infallible": "/assets/img/graber/solar/standard-weave-1pct-infallible.jpg",
+      "Veranda": "/assets/img/graber/solar/standard-weave-1pct-veranda.jpg",
+      "Chiseled": "/assets/img/graber/solar/standard-weave-1pct-chiseled.jpg",
+      "Once": "/assets/img/graber/solar/standard-weave-1pct-once.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "vanguard-1",
+     "label": "Vanguard 1%",
+     "group": "1% to 2% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Authentic",
+      "Elusive",
+      "Chrome",
+      "Gentle Beige",
+      "Peloton",
+      "Cortina",
+      "Homage",
+      "Pendulum",
+      "Dew",
+      "Macedonia"
+     ],
+     "swatches": {
+      "Authentic": "/assets/img/graber/solar/vanguard-1pct-authentic.jpg",
+      "Elusive": "/assets/img/graber/solar/vanguard-1pct-elusive.jpg",
+      "Chrome": "/assets/img/graber/solar/vanguard-1pct-chrome.jpg",
+      "Gentle Beige": "/assets/img/graber/solar/vanguard-1pct-gentle-beige.jpg",
+      "Peloton": "/assets/img/graber/solar/vanguard-1pct-peloton.jpg",
+      "Cortina": "/assets/img/graber/solar/vanguard-1pct-cortina.jpg",
+      "Homage": "/assets/img/graber/solar/vanguard-1pct-homage.jpg",
+      "Pendulum": "/assets/img/graber/solar/vanguard-1pct-pendulum.jpg",
+      "Dew": "/assets/img/graber/solar/vanguard-1pct-dew.jpg",
+      "Macedonia": "/assets/img/graber/solar/vanguard-1pct-macedonia.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "chronicles",
+     "label": "Chronicles",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SC",
+     "colors": [
+      "Feather",
+      "Sumatra",
+      "Tuxedo",
+      "Skyline"
+     ],
+     "swatches": {
+      "Feather": "/assets/img/graber/solar/chronicles-feather.jpg",
+      "Sumatra": "/assets/img/graber/solar/chronicles-sumatra.jpg",
+      "Tuxedo": "/assets/img/graber/solar/chronicles-tuxedo.jpg",
+      "Skyline": "/assets/img/graber/solar/chronicles-skyline.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "complex",
+     "label": "Complex",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Chance",
+      "Oceans",
+      "Visage",
+      "Couture"
+     ],
+     "swatches": {
+      "Chance": "/assets/img/graber/solar/complex-chance.jpg",
+      "Oceans": "/assets/img/graber/solar/complex-oceans.jpg",
+      "Visage": "/assets/img/graber/solar/complex-visage.jpg",
+      "Couture": "/assets/img/graber/solar/complex-couture.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "earth-synergy",
+     "label": "Earth Synergy",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SF",
+     "colors": [
+      "Caviar",
+      "Soft Down",
+      "Wild Oats",
+      "Quarry Gray",
+      "Taupe Secret"
+     ],
+     "swatches": {
+      "Caviar": "/assets/img/graber/solar/earth-synergy-caviar.jpg",
+      "Soft Down": "/assets/img/graber/solar/earth-synergy-soft-down.jpg",
+      "Wild Oats": "/assets/img/graber/solar/earth-synergy-wild-oats.jpg",
+      "Quarry Gray": "/assets/img/graber/solar/earth-synergy-quarry-gray.jpg",
+      "Taupe Secret": "/assets/img/graber/solar/earth-synergy-taupe-secret.jpg"
+     },
+     "min_w": 13,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "ecoencore",
+     "label": "EcoEncore",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SF",
+     "colors": [
+      "Cocoa Powder",
+      "Lunar Light",
+      "Mint Condition"
+     ],
+     "swatches": {
+      "Cocoa Powder": "/assets/img/graber/solar/ecoencore-cocoa-powder.jpg",
+      "Lunar Light": "/assets/img/graber/solar/ecoencore-lunar-light.jpg",
+      "Mint Condition": "/assets/img/graber/solar/ecoencore-mint-condition.jpg"
+     },
+     "min_w": 13,
+     "max_w": 99.5,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "ellington-3",
+     "label": "Ellington 3%",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Dusky Moment",
+      "Misty Slate",
+      "Vintage Records",
+      "Georgia Brown",
+      "Tonal Taupe"
+     ],
+     "swatches": {
+      "Dusky Moment": "/assets/img/graber/solar/ellington-3pct-dusky-moment.jpg",
+      "Misty Slate": "/assets/img/graber/solar/ellington-3pct-misty-slate.jpg",
+      "Vintage Records": "/assets/img/graber/solar/ellington-3pct-vintage-records.jpg",
+      "Georgia Brown": "/assets/img/graber/solar/ellington-3pct-georgia-brown.jpg",
+      "Tonal Taupe": "/assets/img/graber/solar/ellington-3pct-tonal-taupe.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "ellington-5",
+     "label": "Ellington 5%",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Dusky Moment",
+      "Misty Slate",
+      "Vintage Records",
+      "Georgia Brown",
+      "Tonal Taupe"
+     ],
+     "swatches": {
+      "Dusky Moment": "/assets/img/graber/solar/ellington-5pct-dusky-moment.jpg",
+      "Misty Slate": "/assets/img/graber/solar/ellington-5pct-misty-slate.jpg",
+      "Vintage Records": "/assets/img/graber/solar/ellington-5pct-vintage-records.jpg",
+      "Georgia Brown": "/assets/img/graber/solar/ellington-5pct-georgia-brown.jpg",
+      "Tonal Taupe": "/assets/img/graber/solar/ellington-5pct-tonal-taupe.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "enviroinfusion",
+     "label": "EnviroINFUSION",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SF",
+     "colors": [
+      "Brownstone",
+      "Column Gray",
+      "Modern Silver",
+      "Calle Lilly",
+      "Gray Fedora",
+      "Shoreline Sand"
+     ],
+     "swatches": {
+      "Brownstone": "/assets/img/graber/solar/enviroinfusion-brownstone.jpg",
+      "Column Gray": "/assets/img/graber/solar/enviroinfusion-column-gray.jpg",
+      "Modern Silver": "/assets/img/graber/solar/enviroinfusion-modern-silver.jpg",
+      "Calle Lilly": "/assets/img/graber/solar/enviroinfusion-calle-lilly.jpg",
+      "Gray Fedora": "/assets/img/graber/solar/enviroinfusion-gray-fedora.jpg",
+      "Shoreline Sand": "/assets/img/graber/solar/enviroinfusion-shoreline-sand.jpg"
+     },
+     "min_w": 13,
+     "max_w": 114.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "guildhall",
+     "label": "Guildhall",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SD",
+     "colors": [
+      "Armor",
+      "Montage",
+      "Tenor",
+      "Illusion",
+      "Mystery"
+     ],
+     "swatches": {
+      "Armor": "/assets/img/graber/solar/guildhall-armor.jpg",
+      "Montage": "/assets/img/graber/solar/guildhall-montage.jpg",
+      "Tenor": "/assets/img/graber/solar/guildhall-tenor.jpg",
+      "Illusion": "/assets/img/graber/solar/guildhall-illusion.jpg",
+      "Mystery": "/assets/img/graber/solar/guildhall-mystery.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "harmonics",
+     "label": "Harmonics",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SF",
+     "colors": [
+      "Deep Sapphire",
+      "Grounded Greige",
+      "Modern Moss",
+      "Fossil Gray",
+      "Mannered Gold",
+      "Titanium",
+      "Frosty White"
+     ],
+     "swatches": {
+      "Deep Sapphire": "/assets/img/graber/solar/harmonics-deep-sapphire.jpg",
+      "Grounded Greige": "/assets/img/graber/solar/harmonics-grounded-greige.jpg",
+      "Modern Moss": "/assets/img/graber/solar/harmonics-modern-moss.jpg",
+      "Fossil Gray": "/assets/img/graber/solar/harmonics-fossil-gray.jpg",
+      "Mannered Gold": "/assets/img/graber/solar/harmonics-mannered-gold.jpg",
+      "Titanium": "/assets/img/graber/solar/harmonics-titanium.jpg",
+      "Frosty White": "/assets/img/graber/solar/harmonics-frosty-white.jpg"
+     },
+     "min_w": 13,
+     "max_w": 114.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "merit",
+     "label": "Merit",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SD",
+     "colors": [
+      "Atmosphere",
+      "Clarity",
+      "Exquisite",
+      "Cavalier",
+      "Emulation",
+      "Panoramic"
+     ],
+     "swatches": {
+      "Atmosphere": "/assets/img/graber/solar/merit-atmosphere.jpg",
+      "Clarity": "/assets/img/graber/solar/merit-clarity.jpg",
+      "Exquisite": "/assets/img/graber/solar/merit-exquisite.jpg",
+      "Cavalier": "/assets/img/graber/solar/merit-cavalier.jpg",
+      "Emulation": "/assets/img/graber/solar/merit-emulation.jpg",
+      "Panoramic": "/assets/img/graber/solar/merit-panoramic.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "planetsafe",
+     "label": "PlanetSafe",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SF",
+     "colors": [
+      "Cool Cave",
+      "French Pastry",
+      "Gray Perfection"
+     ],
+     "swatches": {
+      "Cool Cave": "/assets/img/graber/solar/planetsafe-cool-cave.jpg",
+      "French Pastry": "/assets/img/graber/solar/planetsafe-french-pastry.jpg",
+      "Gray Perfection": "/assets/img/graber/solar/planetsafe-gray-perfection.jpg"
+     },
+     "min_w": 13,
+     "max_w": 103.125,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "plexus-3",
+     "label": "Plexus 3%",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SC",
+     "colors": [
+      "Black Granite",
+      "Penumbra",
+      "Sublime Gray",
+      "Chalcedony",
+      "Provisions",
+      "Tranquility",
+      "Landmark",
+      "Renewal",
+      "Travertine",
+      "Niche",
+      "Stately",
+      "Nutley Pier"
+     ],
+     "swatches": {
+      "Black Granite": "/assets/img/graber/solar/plexus-3pct-black-granite.jpg",
+      "Penumbra": "/assets/img/graber/solar/plexus-3pct-penumbra.jpg",
+      "Sublime Gray": "/assets/img/graber/solar/plexus-3pct-sublime-gray.jpg",
+      "Chalcedony": "/assets/img/graber/solar/plexus-3pct-chalcedony.jpg",
+      "Provisions": "/assets/img/graber/solar/plexus-3pct-provisions.jpg",
+      "Tranquility": "/assets/img/graber/solar/plexus-3pct-tranquility.jpg",
+      "Landmark": "/assets/img/graber/solar/plexus-3pct-landmark.jpg",
+      "Renewal": "/assets/img/graber/solar/plexus-3pct-renewal.jpg",
+      "Travertine": "/assets/img/graber/solar/plexus-3pct-travertine.jpg",
+      "Niche": "/assets/img/graber/solar/plexus-3pct-niche.jpg",
+      "Stately": "/assets/img/graber/solar/plexus-3pct-stately.jpg",
+      "Nutley Pier": "/assets/img/graber/solar/plexus-3pct-nutley-pier.jpg"
+     },
+     "min_w": 13,
+     "max_w": 108.875,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "plexus-5",
+     "label": "Plexus 5%",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SC",
+     "colors": [
+      "Black Granite",
+      "Penumbra",
+      "Sublime Gray",
+      "Chalcedony",
+      "Provisions",
+      "Tranquility",
+      "Landmark",
+      "Renewal",
+      "Travertine",
+      "Niche",
+      "Stately",
+      "Nutley Pier"
+     ],
+     "swatches": {
+      "Black Granite": "/assets/img/graber/solar/plexus-5pct-black-granite.jpg",
+      "Penumbra": "/assets/img/graber/solar/plexus-5pct-penumbra.jpg",
+      "Sublime Gray": "/assets/img/graber/solar/plexus-5pct-sublime-gray.jpg",
+      "Chalcedony": "/assets/img/graber/solar/plexus-5pct-chalcedony.jpg",
+      "Provisions": "/assets/img/graber/solar/plexus-5pct-provisions.jpg",
+      "Tranquility": "/assets/img/graber/solar/plexus-5pct-tranquility.jpg",
+      "Landmark": "/assets/img/graber/solar/plexus-5pct-landmark.jpg",
+      "Renewal": "/assets/img/graber/solar/plexus-5pct-renewal.jpg",
+      "Travertine": "/assets/img/graber/solar/plexus-5pct-travertine.jpg",
+      "Niche": "/assets/img/graber/solar/plexus-5pct-niche.jpg",
+      "Stately": "/assets/img/graber/solar/plexus-5pct-stately.jpg",
+      "Nutley Pier": "/assets/img/graber/solar/plexus-5pct-nutley-pier.jpg"
+     },
+     "min_w": 13,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "scenic-view",
+     "label": "Scenic View",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SC",
+     "colors": [
+      "December Gray",
+      "Mighty Gray",
+      "Riverbed Brown",
+      "Steel Harbor"
+     ],
+     "swatches": {
+      "December Gray": "/assets/img/graber/solar/scenic-view-december-gray.jpg",
+      "Mighty Gray": "/assets/img/graber/solar/scenic-view-mighty-gray.jpg",
+      "Riverbed Brown": "/assets/img/graber/solar/scenic-view-riverbed-brown.jpg",
+      "Steel Harbor": "/assets/img/graber/solar/scenic-view-steel-harbor.jpg"
+     },
+     "min_w": 12,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "standard-weave-3",
+     "label": "Standard Weave 3%",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Café Doppio",
+      "Daikon",
+      "Polished",
+      "Calcite",
+      "Infallible",
+      "Veranda",
+      "Chiseled",
+      "Once"
+     ],
+     "swatches": {
+      "Café Doppio": "/assets/img/graber/solar/standard-weave-3pct-caf-doppio.jpg",
+      "Daikon": "/assets/img/graber/solar/standard-weave-3pct-daikon.jpg",
+      "Polished": "/assets/img/graber/solar/standard-weave-3pct-polished.jpg",
+      "Calcite": "/assets/img/graber/solar/standard-weave-3pct-calcite.jpg",
+      "Infallible": "/assets/img/graber/solar/standard-weave-3pct-infallible.jpg",
+      "Veranda": "/assets/img/graber/solar/standard-weave-3pct-veranda.jpg",
+      "Chiseled": "/assets/img/graber/solar/standard-weave-3pct-chiseled.jpg",
+      "Once": "/assets/img/graber/solar/standard-weave-3pct-once.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "standard-weave-5",
+     "label": "Standard Weave 5%",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Café Doppio",
+      "Daikon",
+      "Polished",
+      "Calcite",
+      "Infallible",
+      "Veranda",
+      "Chiseled",
+      "Once"
+     ],
+     "swatches": {
+      "Café Doppio": "/assets/img/graber/solar/standard-weave-5pct-caf-doppio.jpg",
+      "Daikon": "/assets/img/graber/solar/standard-weave-5pct-daikon.jpg",
+      "Polished": "/assets/img/graber/solar/standard-weave-5pct-polished.jpg",
+      "Calcite": "/assets/img/graber/solar/standard-weave-5pct-calcite.jpg",
+      "Infallible": "/assets/img/graber/solar/standard-weave-5pct-infallible.jpg",
+      "Veranda": "/assets/img/graber/solar/standard-weave-5pct-veranda.jpg",
+      "Chiseled": "/assets/img/graber/solar/standard-weave-5pct-chiseled.jpg",
+      "Once": "/assets/img/graber/solar/standard-weave-5pct-once.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "unison",
+     "label": "Unison",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SD",
+     "colors": [
+      "Igloo",
+      "Malted Milk",
+      "Platinum",
+      "Khaki Sand",
+      "Mascarpone",
+      "Rivermist"
+     ],
+     "swatches": {
+      "Igloo": "/assets/img/graber/solar/unison-igloo.jpg",
+      "Malted Milk": "/assets/img/graber/solar/unison-malted-milk.jpg",
+      "Platinum": "/assets/img/graber/solar/unison-platinum.jpg",
+      "Khaki Sand": "/assets/img/graber/solar/unison-khaki-sand.jpg",
+      "Mascarpone": "/assets/img/graber/solar/unison-mascarpone.jpg",
+      "Rivermist": "/assets/img/graber/solar/unison-rivermist.jpg"
+     },
+     "min_w": 13,
+     "max_w": 114.75,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "vanguard-3",
+     "label": "Vanguard 3%",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Authentic",
+      "Elusive",
+      "Chrome",
+      "Gentle Beige",
+      "Peloton",
+      "Cortina",
+      "Homage",
+      "Pendulum",
+      "Dew",
+      "Macedonia"
+     ],
+     "swatches": {
+      "Authentic": "/assets/img/graber/solar/vanguard-3pct-authentic.jpg",
+      "Elusive": "/assets/img/graber/solar/vanguard-3pct-elusive.jpg",
+      "Chrome": "/assets/img/graber/solar/vanguard-3pct-chrome.jpg",
+      "Gentle Beige": "/assets/img/graber/solar/vanguard-3pct-gentle-beige.jpg",
+      "Peloton": "/assets/img/graber/solar/vanguard-3pct-peloton.jpg",
+      "Cortina": "/assets/img/graber/solar/vanguard-3pct-cortina.jpg",
+      "Homage": "/assets/img/graber/solar/vanguard-3pct-homage.jpg",
+      "Pendulum": "/assets/img/graber/solar/vanguard-3pct-pendulum.jpg",
+      "Dew": "/assets/img/graber/solar/vanguard-3pct-dew.jpg",
+      "Macedonia": "/assets/img/graber/solar/vanguard-3pct-macedonia.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "vanguard-5",
+     "label": "Vanguard 5%",
+     "group": "3% to 5% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Authentic",
+      "Elusive",
+      "Chrome",
+      "Gentle Beige",
+      "Peloton",
+      "Cortina",
+      "Homage",
+      "Pendulum",
+      "Dew",
+      "Macedonia"
+     ],
+     "swatches": {
+      "Authentic": "/assets/img/graber/solar/vanguard-5pct-authentic.jpg",
+      "Elusive": "/assets/img/graber/solar/vanguard-5pct-elusive.jpg",
+      "Chrome": "/assets/img/graber/solar/vanguard-5pct-chrome.jpg",
+      "Gentle Beige": "/assets/img/graber/solar/vanguard-5pct-gentle-beige.jpg",
+      "Peloton": "/assets/img/graber/solar/vanguard-5pct-peloton.jpg",
+      "Cortina": "/assets/img/graber/solar/vanguard-5pct-cortina.jpg",
+      "Homage": "/assets/img/graber/solar/vanguard-5pct-homage.jpg",
+      "Pendulum": "/assets/img/graber/solar/vanguard-5pct-pendulum.jpg",
+      "Dew": "/assets/img/graber/solar/vanguard-5pct-dew.jpg",
+      "Macedonia": "/assets/img/graber/solar/vanguard-5pct-macedonia.jpg"
+     },
+     "min_w": 13,
+     "max_w": 120,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "bradley",
+     "label": "Bradley",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SE",
+     "colors": [
+      "Antique Silver",
+      "Everest",
+      "Majesty",
+      "Azurine",
+      "Hearthstone",
+      "Midas"
+     ],
+     "swatches": {
+      "Antique Silver": "/assets/img/graber/solar/bradley-antique-silver.jpg",
+      "Majesty": "/assets/img/graber/solar/bradley-majesty.jpg",
+      "Azurine": "/assets/img/graber/solar/bradley-azurine.jpg",
+      "Hearthstone": "/assets/img/graber/solar/bradley-hearthstone.jpg",
+      "Midas": "/assets/img/graber/solar/bradley-midas.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "exposition",
+     "label": "Exposition",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SC",
+     "colors": [
+      "Consummate",
+      "Resonance",
+      "Wishlist",
+      "Genesis"
+     ],
+     "swatches": {
+      "Consummate": "/assets/img/graber/solar/exposition-consummate.jpg",
+      "Resonance": "/assets/img/graber/solar/exposition-resonance.jpg",
+      "Wishlist": "/assets/img/graber/solar/exposition-wishlist.jpg",
+      "Genesis": "/assets/img/graber/solar/exposition-genesis.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "monticello",
+     "label": "Monticello",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Burro",
+      "Mist",
+      "Tikki",
+      "Dune",
+      "Rust"
+     ],
+     "swatches": {
+      "Burro": "/assets/img/graber/solar/monticello-burro.jpg",
+      "Mist": "/assets/img/graber/solar/monticello-mist.jpg",
+      "Tikki": "/assets/img/graber/solar/monticello-tikki.jpg",
+      "Dune": "/assets/img/graber/solar/monticello-dune.jpg",
+      "Rust": "/assets/img/graber/solar/monticello-rust.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "nantucket",
+     "label": "Nantucket",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SD",
+     "colors": [
+      "Rich Sable",
+      "Taupe Utopia",
+      "Vintage Veil",
+      "Spice"
+     ],
+     "swatches": {
+      "Rich Sable": "/assets/img/graber/solar/nantucket-rich-sable.jpg",
+      "Vintage Veil": "/assets/img/graber/solar/nantucket-vintage-veil.jpg",
+      "Spice": "/assets/img/graber/solar/nantucket-spice.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "pannier",
+     "label": "Pannier",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SF",
+     "colors": [
+      "Black Dahlia",
+      "Creamy Mocha",
+      "Feather White",
+      "Riverbed Brown"
+     ],
+     "swatches": {
+      "Black Dahlia": "/assets/img/graber/solar/pannier-black-dahlia.jpg",
+      "Creamy Mocha": "/assets/img/graber/solar/pannier-creamy-mocha.jpg",
+      "Feather White": "/assets/img/graber/solar/pannier-feather-white.jpg",
+      "Riverbed Brown": "/assets/img/graber/solar/pannier-riverbed-brown.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "porter",
+     "label": "Porter",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SD",
+     "colors": [
+      "Classy Carbon",
+      "Fuji Fog",
+      "Rain",
+      "Executive Gray",
+      "Misty Marsh"
+     ],
+     "swatches": {
+      "Classy Carbon": "/assets/img/graber/solar/porter-classy-carbon.jpg",
+      "Fuji Fog": "/assets/img/graber/solar/porter-fuji-fog.jpg",
+      "Rain": "/assets/img/graber/solar/porter-rain.jpg",
+      "Executive Gray": "/assets/img/graber/solar/porter-executive-gray.jpg",
+      "Misty Marsh": "/assets/img/graber/solar/porter-misty-marsh.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "quintessence",
+     "label": "Quintessence",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SD",
+     "colors": [
+      "Black Facet",
+      "Gilded Linen",
+      "White Enchantment",
+      "Flecked Gray",
+      "Gray Alloy"
+     ],
+     "swatches": {
+      "Black Facet": "/assets/img/graber/solar/quintessence-black-facet.jpg",
+      "Gilded Linen": "/assets/img/graber/solar/quintessence-gilded-linen.jpg",
+      "White Enchantment": "/assets/img/graber/solar/quintessence-white-enchantment.jpg",
+      "Flecked Gray": "/assets/img/graber/solar/quintessence-flecked-gray.jpg",
+      "Gray Alloy": "/assets/img/graber/solar/quintessence-gray-alloy.jpg"
+     },
+     "min_w": 13,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "standard-weave-10",
+     "label": "Standard Weave 10%",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SB",
+     "colors": [
+      "Café Doppio",
+      "Daikon",
+      "Polished",
+      "Calcite",
+      "Infallible",
+      "Veranda",
+      "Chiseled",
+      "Once"
+     ],
+     "swatches": {
+      "Café Doppio": "/assets/img/graber/solar/standard-weave-10pct-caf-doppio.jpg",
+      "Daikon": "/assets/img/graber/solar/standard-weave-10pct-daikon.jpg",
+      "Polished": "/assets/img/graber/solar/standard-weave-10pct-polished.jpg",
+      "Calcite": "/assets/img/graber/solar/standard-weave-10pct-calcite.jpg",
+      "Infallible": "/assets/img/graber/solar/standard-weave-10pct-infallible.jpg",
+      "Veranda": "/assets/img/graber/solar/standard-weave-10pct-veranda.jpg",
+      "Chiseled": "/assets/img/graber/solar/standard-weave-10pct-chiseled.jpg",
+      "Once": "/assets/img/graber/solar/standard-weave-10pct-once.jpg"
+     },
+     "min_w": 13,
+     "max_w": 116,
+     "min_h": 13,
+     "max_h": 120
+    },
+    {
+     "id": "steel-house",
+     "label": "Steel House",
+     "group": "7% to 11% openness",
+     "grid": "GSO-SD",
+     "colors": [
+      "Buff",
+      "Cavern Floor",
+      "Chocolate Souffle",
+      "Cloud"
+     ],
+     "swatches": {
+      "Buff": "/assets/img/graber/solar/steel-house-buff.jpg",
+      "Cavern Floor": "/assets/img/graber/solar/steel-house-cavern-floor.jpg",
+      "Chocolate Souffle": "/assets/img/graber/solar/steel-house-chocolate-souffle.jpg",
+      "Cloud": "/assets/img/graber/solar/steel-house-cloud.jpg"
+     },
+     "min_w": 13,
+     "max_w": 96,
+     "min_h": 13,
+     "max_h": 120
+    }
+   ],
+   "options": [
+    {
+     "key": "lift",
+     "label": "Lift",
+     "choices": [
+      {
+       "v": "c1",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         30.875,
+         53
+        ],
+        [
+         39.875,
+         61
+        ],
+        [
+         58.875,
+         70
+        ],
+        [
+         83.875,
+         71
+        ],
+        [
+         95.875,
+         55
+        ],
+        [
+         115.875,
+         31
+        ]
+       ],
+       "only": [
+        "broadcast"
+       ]
+      },
+      {
+       "v": "c2",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         25.875,
+         67
+        ],
+        [
+         42.875,
+         82
+        ],
+        [
+         48.875,
+         103
+        ],
+        [
+         55.875,
+         94
+        ],
+        [
+         63.875,
+         81
+        ],
+        [
+         68.875,
+         99
+        ],
+        [
+         77.875,
+         86
+        ],
+        [
+         85.875,
+         100
+        ],
+        [
+         92.875,
+         87
+        ],
+        [
+         102.875,
+         67
+        ],
+        [
+         108.875,
+         53
+        ],
+        [
+         117.875,
+         34
+        ],
+        [
+         124,
+         16
+        ]
+       ],
+       "only": [
+        "ellington-1"
+       ]
+      },
+      {
+       "v": "c3",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         39.875,
+         69
+        ],
+        [
+         53.875,
+         94
+        ],
+        [
+         70.875,
+         84
+        ],
+        [
+         89.875,
+         87
+        ],
+        [
+         95.25,
+         75
+        ]
+       ],
+       "only": [
+        "livewell"
+       ]
+      },
+      {
+       "v": "c4",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 16,
+       "caps": [
+        [
+         29.875,
+         59
+        ],
+        [
+         44.875,
+         85
+        ],
+        [
+         56.875,
+         78
+        ],
+        [
+         72.875,
+         64
+        ],
+        [
+         86.875,
+         46
+        ],
+        [
+         102.875,
+         28
+        ]
+       ],
+       "only": [
+        "plexus-1"
+       ]
+      },
+      {
+       "v": "c5",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         25.875,
+         28
+        ],
+        [
+         43.875,
+         81
+        ],
+        [
+         64.875,
+         83
+        ],
+        [
+         79.875,
+         87
+        ],
+        [
+         98.875,
+         74
+        ],
+        [
+         111.875,
+         51
+        ]
+       ],
+       "only": [
+        "standard-weave-1"
+       ]
+      },
+      {
+       "v": "c6",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 18,
+       "caps": [
+        [
+         36.875,
+         68
+        ],
+        [
+         52.875,
+         81
+        ],
+        [
+         72.875,
+         84
+        ],
+        [
+         87.875,
+         88
+        ],
+        [
+         102.875,
+         69
+        ],
+        [
+         113.875,
+         46
+        ]
+       ],
+       "only": [
+        "vanguard-1"
+       ]
+      },
+      {
+       "v": "c7",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         26.875,
+         32
+        ],
+        [
+         46.875,
+         89
+        ],
+        [
+         67.875,
+         95
+        ],
+        [
+         84.875,
+         96
+        ],
+        [
+         96,
+         92
+        ]
+       ],
+       "only": [
+        "chronicles"
+       ]
+      },
+      {
+       "v": "c8",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         41.875,
+         82
+        ],
+        [
+         54.875,
+         109
+        ],
+        [
+         89.875,
+         86
+        ],
+        [
+         96,
+         59
+        ]
+       ],
+       "only": [
+        "complex"
+       ]
+      },
+      {
+       "v": "c9",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         21.875,
+         35
+        ],
+        [
+         34.875,
+         84
+        ],
+        [
+         50.875,
+         95
+        ],
+        [
+         74.875,
+         105
+        ],
+        [
+         98.875,
+         98
+        ],
+        [
+         116,
+         68
+        ]
+       ],
+       "only": [
+        "earth-synergy"
+       ]
+      },
+      {
+       "v": "c10",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         15.875,
+         54
+        ],
+        [
+         19.875,
+         62
+        ],
+        [
+         21.875,
+         86
+        ],
+        [
+         85.875,
+         125
+        ],
+        [
+         99.625,
+         108
+        ]
+       ],
+       "only": [
+        "ecoencore"
+       ]
+      },
+      {
+       "v": "c11",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         22.875,
+         33
+        ],
+        [
+         34.875,
+         76
+        ],
+        [
+         61.875,
+         89
+        ],
+        [
+         74.875,
+         98
+        ],
+        [
+         102.875,
+         82
+        ],
+        [
+         120.875,
+         28
+        ]
+       ],
+       "only": [
+        "ellington-3"
+       ]
+      },
+      {
+       "v": "c12",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         34
+        ],
+        [
+         21.875,
+         101
+        ],
+        [
+         26.875,
+         79
+        ],
+        [
+         34.875,
+         112
+        ],
+        [
+         41.875,
+         93
+        ],
+        [
+         47.875,
+         105
+        ],
+        [
+         58.875,
+         118
+        ],
+        [
+         69.875,
+         103
+        ],
+        [
+         75.875,
+         121
+        ],
+        [
+         83.875,
+         108
+        ],
+        [
+         106.875,
+         80
+        ],
+        [
+         110.875,
+         69
+        ],
+        [
+         117.875,
+         42
+        ]
+       ],
+       "only": [
+        "ellington-5"
+       ]
+      },
+      {
+       "v": "c13",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 14,
+       "caps": [
+        [
+         20.875,
+         56
+        ],
+        [
+         33.875,
+         144
+        ],
+        [
+         39.875,
+         120
+        ],
+        [
+         57.875,
+         144
+        ],
+        [
+         69.875,
+         141
+        ],
+        [
+         78.875,
+         126
+        ],
+        [
+         91.875,
+         107
+        ],
+        [
+         98.875,
+         134
+        ],
+        [
+         114.875,
+         125
+        ]
+       ],
+       "only": [
+        "enviroinfusion"
+       ]
+      },
+      {
+       "v": "c14",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         43.875,
+         64
+        ],
+        [
+         62.875,
+         80
+        ],
+        [
+         76.875,
+         84
+        ],
+        [
+         91,
+         82
+        ]
+       ],
+       "only": [
+        "guildhall"
+       ]
+      },
+      {
+       "v": "c15",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         35
+        ],
+        [
+         27.875,
+         88
+        ],
+        [
+         49.875,
+         99
+        ],
+        [
+         69.875,
+         115
+        ],
+        [
+         89.875,
+         103
+        ],
+        [
+         109.875,
+         90
+        ],
+        [
+         114.875,
+         57
+        ]
+       ],
+       "only": [
+        "harmonics"
+       ]
+      },
+      {
+       "v": "c16",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         32
+        ],
+        [
+         21.875,
+         89
+        ],
+        [
+         26.875,
+         73
+        ],
+        [
+         35.875,
+         100
+        ],
+        [
+         46.875,
+         89
+        ],
+        [
+         55.875,
+         109
+        ],
+        [
+         67.875,
+         94
+        ],
+        [
+         73.875,
+         112
+        ],
+        [
+         96,
+         91
+        ]
+       ],
+       "only": [
+        "merit"
+       ]
+      },
+      {
+       "v": "c17",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         35
+        ],
+        [
+         27.875,
+         88
+        ],
+        [
+         49.875,
+         99
+        ],
+        [
+         69.875,
+         115
+        ],
+        [
+         89.875,
+         103
+        ],
+        [
+         103.25,
+         90
+        ]
+       ],
+       "only": [
+        "planetsafe"
+       ]
+      },
+      {
+       "v": "c18",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 16,
+       "caps": [
+        [
+         29.875,
+         64
+        ],
+        [
+         46.875,
+         96
+        ],
+        [
+         57.875,
+         83
+        ],
+        [
+         72.875,
+         73
+        ],
+        [
+         83.875,
+         60
+        ],
+        [
+         108.875,
+         27
+        ]
+       ],
+       "only": [
+        "plexus-3"
+       ]
+      },
+      {
+       "v": "c19",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         32.875,
+         51
+        ],
+        [
+         38.875,
+         57
+        ],
+        [
+         60.875,
+         67
+        ],
+        [
+         78.875,
+         68
+        ],
+        [
+         91.875,
+         51
+        ],
+        [
+         106.875,
+         33
+        ]
+       ],
+       "only": [
+        "plexus-5"
+       ]
+      },
+      {
+       "v": "c20",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 12,
+       "caps": [
+        [
+         17.875,
+         56
+        ],
+        [
+         85.875,
+         144
+        ],
+        [
+         93.875,
+         128
+        ],
+        [
+         113.875,
+         96
+        ],
+        [
+         115.875,
+         52
+        ]
+       ],
+       "only": [
+        "scenic-view"
+       ]
+      },
+      {
+       "v": "c21",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         25.875,
+         28
+        ],
+        [
+         50.875,
+         82
+        ],
+        [
+         64.875,
+         81
+        ],
+        [
+         79.875,
+         85
+        ],
+        [
+         91.875,
+         88
+        ],
+        [
+         111.875,
+         51
+        ]
+       ],
+       "only": [
+        "standard-weave-3"
+       ]
+      },
+      {
+       "v": "c22",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         31
+        ],
+        [
+         26.875,
+         74
+        ],
+        [
+         36.875,
+         94
+        ],
+        [
+         45.875,
+         86
+        ],
+        [
+         58.875,
+         104
+        ],
+        [
+         67.875,
+         89
+        ],
+        [
+         75.875,
+         104
+        ],
+        [
+         82.875,
+         94
+        ],
+        [
+         98.875,
+         82
+        ],
+        [
+         105.875,
+         71
+        ],
+        [
+         110.875,
+         65
+        ],
+        [
+         120.875,
+         42
+        ],
+        [
+         124,
+         28
+        ]
+       ],
+       "only": [
+        "standard-weave-5"
+       ]
+      },
+      {
+       "v": "c23",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         19.875,
+         47
+        ],
+        [
+         26.875,
+         124
+        ],
+        [
+         46.875,
+         108
+        ],
+        [
+         65.875,
+         111
+        ],
+        [
+         91.875,
+         123
+        ],
+        [
+         113.875,
+         102
+        ]
+       ],
+       "only": [
+        "unison"
+       ]
+      },
+      {
+       "v": "c24",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         29
+        ],
+        [
+         25.875,
+         70
+        ],
+        [
+         44.875,
+         84
+        ],
+        [
+         52.875,
+         105
+        ],
+        [
+         57.875,
+         98
+        ],
+        [
+         65.875,
+         86
+        ],
+        [
+         70.875,
+         104
+        ],
+        [
+         80.875,
+         89
+        ],
+        [
+         90.875,
+         92
+        ],
+        [
+         98.875,
+         79
+        ],
+        [
+         107.875,
+         66
+        ],
+        [
+         113.875,
+         56
+        ],
+        [
+         123.875,
+         29
+        ]
+       ],
+       "only": [
+        "vanguard-3"
+       ]
+      },
+      {
+       "v": "c25",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         33
+        ],
+        [
+         26.875,
+         76
+        ],
+        [
+         36.875,
+         102
+        ],
+        [
+         42.875,
+         82
+        ],
+        [
+         47.875,
+         100
+        ],
+        [
+         62.875,
+         106
+        ],
+        [
+         82.875,
+         97
+        ],
+        [
+         90.875,
+         96
+        ],
+        [
+         91.875,
+         60
+        ],
+        [
+         104.875,
+         73
+        ],
+        [
+         110.875,
+         65
+        ],
+        [
+         116.875,
+         54
+        ],
+        [
+         124,
+         28
+        ]
+       ],
+       "only": [
+        "vanguard-5"
+       ]
+      },
+      {
+       "v": "c26",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         36.875,
+         68
+        ],
+        [
+         51.875,
+         83
+        ],
+        [
+         68.875,
+         84
+        ],
+        [
+         81.875,
+         88
+        ],
+        [
+         96,
+         71
+        ]
+       ],
+       "only": [
+        "bradley"
+       ]
+      },
+      {
+       "v": "c27",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         24.875,
+         74
+        ],
+        [
+         38.875,
+         88
+        ],
+        [
+         55.875,
+         100
+        ],
+        [
+         71.875,
+         93
+        ],
+        [
+         96,
+         77
+        ]
+       ],
+       "only": [
+        "exposition"
+       ]
+      },
+      {
+       "v": "c28",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 15,
+       "caps": [
+        [
+         17.875,
+         51
+        ],
+        [
+         23.875,
+         71
+        ],
+        [
+         36.875,
+         89
+        ],
+        [
+         40.875,
+         88
+        ],
+        [
+         49.875,
+         103
+        ],
+        [
+         60.875,
+         85
+        ],
+        [
+         69.875,
+         95
+        ],
+        [
+         84.875,
+         85
+        ],
+        [
+         90.875,
+         80
+        ],
+        [
+         96,
+         69
+        ]
+       ],
+       "only": [
+        "monticello"
+       ]
+      },
+      {
+       "v": "c29",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         24.875,
+         77
+        ],
+        [
+         42.875,
+         90
+        ],
+        [
+         62.875,
+         99
+        ],
+        [
+         79.875,
+         90
+        ],
+        [
+         96,
+         69
+        ]
+       ],
+       "only": [
+        "nantucket"
+       ]
+      },
+      {
+       "v": "c30",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         13.875,
+         40
+        ],
+        [
+         21.875,
+         100
+        ],
+        [
+         53.875,
+         124
+        ],
+        [
+         79.875,
+         96
+        ],
+        [
+         96,
+         76
+        ]
+       ],
+       "only": [
+        "pannier"
+       ]
+      },
+      {
+       "v": "c31",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 17,
+       "caps": [
+        [
+         19.875,
+         102
+        ],
+        [
+         24.875,
+         79
+        ],
+        [
+         32.875,
+         108
+        ],
+        [
+         38.875,
+         92
+        ],
+        [
+         43.875,
+         105
+        ],
+        [
+         54.875,
+         117
+        ],
+        [
+         60.875,
+         107
+        ],
+        [
+         67.875,
+         91
+        ],
+        [
+         78.875,
+         100
+        ],
+        [
+         96,
+         83
+        ]
+       ],
+       "only": [
+        "porter"
+       ]
+      },
+      {
+       "v": "c32",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         17.875,
+         36
+        ],
+        [
+         26.875,
+         83
+        ],
+        [
+         48.875,
+         95
+        ],
+        [
+         72.875,
+         103
+        ],
+        [
+         86.875,
+         110
+        ],
+        [
+         108.875,
+         80
+        ],
+        [
+         116,
+         49
+        ]
+       ],
+       "only": [
+        "quintessence"
+       ]
+      },
+      {
+       "v": "c33",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 16,
+       "caps": [
+        [
+         22.875,
+         67
+        ],
+        [
+         36.875,
+         76
+        ],
+        [
+         47.875,
+         82
+        ],
+        [
+         69.875,
+         95
+        ],
+        [
+         102.875,
+         83
+        ],
+        [
+         116,
+         51
+        ]
+       ],
+       "only": [
+        "standard-weave-10"
+       ]
+      },
+      {
+       "v": "c34",
+       "label": "Cordless lift",
+       "name": "cordless lift",
+       "add": 137,
+       "min_w": 13,
+       "caps": [
+        [
+         13.875,
+         48
+        ],
+        [
+         23.875,
+         116
+        ],
+        [
+         39.875,
+         144
+        ],
+        [
+         63.875,
+         140
+        ],
+        [
+         91.875,
+         108
+        ],
+        [
+         96,
+         100
+        ]
+       ],
+       "only": [
+        "steel-house"
+       ]
+      },
+      {
+       "v": "lr1",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 95,
+        "h": 144
+       },
+       "only": [
+        "livewell"
+       ]
+      },
+      {
+       "v": "ll1",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 95,
+        "h": 144
+       },
+       "only": [
+        "livewell"
+       ]
+      },
+      {
+       "v": "lr2",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 96,
+        "h": 136
+       },
+       "only": [
+        "porter"
+       ]
+      },
+      {
+       "v": "ll2",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 96,
+        "h": 136
+       },
+       "only": [
+        "porter"
+       ]
+      },
+      {
+       "v": "lr3",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 96,
+        "h": 144
+       },
+       "only": [
+        "bradley",
+        "chronicles",
+        "complex",
+        "exposition",
+        "guildhall",
+        "merit",
+        "monticello",
+        "nantucket",
+        "pannier",
+        "steel-house"
+       ]
+      },
+      {
+       "v": "ll3",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 96,
+        "h": 144
+       },
+       "only": [
+        "bradley",
+        "chronicles",
+        "complex",
+        "exposition",
+        "guildhall",
+        "merit",
+        "monticello",
+        "nantucket",
+        "pannier",
+        "steel-house"
+       ]
+      },
+      {
+       "v": "lr4",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 98,
+        "h": 133
+       },
+       "only": [
+        "plexus-3"
+       ]
+      },
+      {
+       "v": "ll4",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 98,
+        "h": 133
+       },
+       "only": [
+        "plexus-3"
+       ]
+      },
+      {
+       "v": "lr5",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 99,
+        "h": 144
+       },
+       "only": [
+        "ecoencore"
+       ]
+      },
+      {
+       "v": "ll5",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 99,
+        "h": 144
+       },
+       "only": [
+        "ecoencore"
+       ]
+      },
+      {
+       "v": "lr6",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 103,
+        "h": 144
+       },
+       "only": [
+        "planetsafe"
+       ]
+      },
+      {
+       "v": "ll6",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 103,
+        "h": 144
+       },
+       "only": [
+        "planetsafe"
+       ]
+      },
+      {
+       "v": "lr7",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 115,
+        "h": 144
+       },
+       "only": [
+        "enviroinfusion",
+        "harmonics",
+        "unison"
+       ]
+      },
+      {
+       "v": "ll7",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 115,
+        "h": 144
+       },
+       "only": [
+        "enviroinfusion",
+        "harmonics",
+        "unison"
+       ]
+      },
+      {
+       "v": "lr8",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 112
+       },
+       "only": [
+        "plexus-1"
+       ]
+      },
+      {
+       "v": "ll8",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 112
+       },
+       "only": [
+        "plexus-1"
+       ]
+      },
+      {
+       "v": "lr9",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 120
+       },
+       "only": [
+        "broadcast"
+       ]
+      },
+      {
+       "v": "ll9",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 120
+       },
+       "only": [
+        "broadcast"
+       ]
+      },
+      {
+       "v": "lr10",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 122
+       },
+       "only": [
+        "plexus-5"
+       ]
+      },
+      {
+       "v": "ll10",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 122
+       },
+       "only": [
+        "plexus-5"
+       ]
+      },
+      {
+       "v": "lr11",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 144
+       },
+       "only": [
+        "earth-synergy",
+        "quintessence",
+        "scenic-view",
+        "standard-weave-10"
+       ]
+      },
+      {
+       "v": "ll11",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 116,
+        "h": 144
+       },
+       "only": [
+        "earth-synergy",
+        "quintessence",
+        "scenic-view",
+        "standard-weave-10"
+       ]
+      },
+      {
+       "v": "lr12",
+       "label": "Beaded chain loop on the right",
+       "name": "chain loop on the right",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 124,
+        "h": 144
+       },
+       "only": [
+        "ellington-1",
+        "ellington-3",
+        "ellington-5",
+        "standard-weave-1",
+        "standard-weave-3",
+        "standard-weave-5",
+        "vanguard-1",
+        "vanguard-3",
+        "vanguard-5"
+       ]
+      },
+      {
+       "v": "ll12",
+       "label": "Beaded chain loop on the left",
+       "name": "chain loop on the left",
+       "add": 0,
+       "min_w": 13,
+       "limit": {
+        "w": 124,
+        "h": 144
+       },
+       "only": [
+        "ellington-1",
+        "ellington-3",
+        "ellington-5",
+        "standard-weave-1",
+        "standard-weave-3",
+        "standard-weave-5",
+        "vanguard-1",
+        "vanguard-3",
+        "vanguard-5"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "top",
+     "label": "Top",
+     "choices": [
+      {
+       "v": "std",
+       "label": "No valance, standard roll (included)",
+       "add": 0,
+       "quiet": true
+      },
+      {
+       "v": "rev",
+       "label": "No valance, reverse roll (fabric rolls over the front)",
+       "name": "reverse roll",
+       "add": 0
+      },
+      {
+       "v": "fw",
+       "label": "4\" fascia, white",
+       "name": "4\" fascia, white",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       }
+      },
+      {
+       "v": "fv",
+       "label": "4\" fascia, vanilla",
+       "name": "4\" fascia, vanilla",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       }
+      },
+      {
+       "v": "fs",
+       "label": "4\" fascia, clear anodized (silver)",
+       "name": "4\" fascia, clear anodized (silver)",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       }
+      },
+      {
+       "v": "fz",
+       "label": "4\" fascia, bronze",
+       "name": "4\" fascia, bronze",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       }
+      },
+      {
+       "v": "fb",
+       "label": "4\" fascia, black",
+       "name": "4\" fascia, black",
+       "add": {
+        "rules": [
+         [
+          48,
+          999,
+          133
+         ],
+         [
+          84,
+          999,
+          199
+         ],
+         [
+          120,
+          999,
+          329
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ]
   }
  ],
  "grids": {
@@ -28971,6 +36265,2060 @@
      2258,
      2290,
      2409
+    ]
+   ]
+  },
+  "GRS-RA": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     176,
+     207,
+     236,
+     266,
+     294,
+     324,
+     354,
+     383,
+     412,
+     489,
+     520,
+     586,
+     653,
+     719
+    ],
+    [
+     202,
+     238,
+     274,
+     309,
+     345,
+     381,
+     416,
+     452,
+     489,
+     570,
+     610,
+     688,
+     767,
+     845
+    ],
+    [
+     227,
+     269,
+     311,
+     354,
+     395,
+     438,
+     479,
+     521,
+     563,
+     651,
+     698,
+     788,
+     879,
+     971
+    ],
+    [
+     253,
+     301,
+     348,
+     397,
+     446,
+     494,
+     543,
+     592,
+     639,
+     733,
+     785,
+     889,
+     993,
+     1097
+    ],
+    [
+     277,
+     332,
+     387,
+     441,
+     496,
+     550,
+     605,
+     661,
+     715,
+     815,
+     873,
+     990,
+     1106,
+     1222
+    ],
+    [
+     303,
+     363,
+     425,
+     485,
+     546,
+     607,
+     668,
+     730,
+     789,
+     897,
+     961,
+     1090,
+     1219,
+     1349
+    ],
+    [
+     328,
+     395,
+     462,
+     530,
+     597,
+     664,
+     731,
+     799,
+     866,
+     979,
+     1049,
+     1192,
+     1332,
+     1474
+    ],
+    [
+     367,
+     444,
+     520,
+     598,
+     675,
+     753,
+     828,
+     906,
+     983,
+     1061,
+     1137,
+     1291,
+     1445,
+     1600
+    ]
+   ]
+  },
+  "GRS-RC": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     191,
+     225,
+     258,
+     292,
+     324,
+     358,
+     391,
+     425,
+     459,
+     536,
+     573,
+     648,
+     720,
+     794
+    ],
+    [
+     222,
+     263,
+     304,
+     344,
+     386,
+     426,
+     466,
+     508,
+     548,
+     635,
+     680,
+     768,
+     857,
+     945
+    ],
+    [
+     253,
+     301,
+     348,
+     397,
+     446,
+     494,
+     543,
+     592,
+     639,
+     733,
+     785,
+     889,
+     993,
+     1097
+    ],
+    [
+     282,
+     338,
+     395,
+     450,
+     506,
+     562,
+     618,
+     674,
+     730,
+     832,
+     891,
+     1010,
+     1129,
+     1248
+    ],
+    [
+     313,
+     376,
+     440,
+     503,
+     567,
+     630,
+     693,
+     757,
+     821,
+     929,
+     996,
+     1130,
+     1264,
+     1398
+    ],
+    [
+     343,
+     414,
+     485,
+     556,
+     627,
+     699,
+     769,
+     840,
+     911,
+     1027,
+     1102,
+     1251,
+     1400,
+     1549
+    ],
+    [
+     373,
+     451,
+     530,
+     609,
+     687,
+     766,
+     844,
+     922,
+     1000,
+     1126,
+     1207,
+     1372,
+     1537,
+     1700
+    ],
+    [
+     417,
+     507,
+     597,
+     686,
+     775,
+     866,
+     955,
+     1045,
+     1134,
+     1223,
+     1314,
+     1492,
+     1673,
+     1851
+    ]
+   ]
+  },
+  "GRS-RD": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     215,
+     254,
+     292,
+     331,
+     371,
+     409,
+     448,
+     487,
+     526,
+     611,
+     653,
+     738,
+     823,
+     907
+    ],
+    [
+     253,
+     301,
+     348,
+     397,
+     446,
+     494,
+     543,
+     592,
+     639,
+     733,
+     785,
+     889,
+     993,
+     1097
+    ],
+    [
+     290,
+     347,
+     406,
+     463,
+     520,
+     579,
+     637,
+     695,
+     753,
+     855,
+     918,
+     1040,
+     1163,
+     1285
+    ],
+    [
+     328,
+     395,
+     462,
+     530,
+     597,
+     664,
+     731,
+     799,
+     866,
+     979,
+     1049,
+     1192,
+     1332,
+     1474
+    ],
+    [
+     366,
+     442,
+     518,
+     596,
+     672,
+     749,
+     825,
+     902,
+     979,
+     1101,
+     1182,
+     1341,
+     1502,
+     1662
+    ],
+    [
+     402,
+     490,
+     575,
+     662,
+     748,
+     834,
+     920,
+     1006,
+     1092,
+     1223,
+     1314,
+     1492,
+     1673,
+     1851
+    ],
+    [
+     441,
+     536,
+     633,
+     727,
+     823,
+     919,
+     1014,
+     1110,
+     1205,
+     1347,
+     1445,
+     1644,
+     1843,
+     2040
+    ],
+    [
+     493,
+     601,
+     709,
+     819,
+     927,
+     1035,
+     1144,
+     1252,
+     1361,
+     1470,
+     1578,
+     1795,
+     2012,
+     2229
+    ]
+   ]
+  },
+  "GRS-RE": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     226,
+     268,
+     309,
+     350,
+     393,
+     434,
+     477,
+     518,
+     560,
+     648,
+     692,
+     783,
+     874,
+     964
+    ],
+    [
+     268,
+     320,
+     372,
+     424,
+     476,
+     528,
+     581,
+     633,
+     685,
+     783,
+     838,
+     948,
+     1061,
+     1171
+    ],
+    [
+     309,
+     372,
+     434,
+     496,
+     559,
+     621,
+     683,
+     747,
+     809,
+     918,
+     983,
+     1115,
+     1248,
+     1380
+    ],
+    [
+     350,
+     424,
+     496,
+     569,
+     641,
+     715,
+     787,
+     860,
+     933,
+     1052,
+     1129,
+     1282,
+     1435,
+     1588
+    ],
+    [
+     393,
+     476,
+     559,
+     641,
+     725,
+     808,
+     891,
+     974,
+     1059,
+     1186,
+     1274,
+     1448,
+     1621,
+     1795
+    ],
+    [
+     433,
+     528,
+     621,
+     715,
+     808,
+     902,
+     995,
+     1089,
+     1182,
+     1322,
+     1420,
+     1614,
+     1808,
+     2003
+    ],
+    [
+     475,
+     580,
+     683,
+     787,
+     891,
+     995,
+     1099,
+     1203,
+     1306,
+     1457,
+     1564,
+     1780,
+     1994,
+     2209
+    ],
+    [
+     531,
+     649,
+     767,
+     885,
+     1001,
+     1119,
+     1238,
+     1356,
+     1474,
+     1592,
+     1710,
+     1947,
+     2181,
+     2417
+    ]
+   ]
+  },
+  "GRS-RF": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     238,
+     282,
+     327,
+     372,
+     416,
+     461,
+     506,
+     550,
+     596,
+     686,
+     734,
+     830,
+     927,
+     1024
+    ],
+    [
+     282,
+     340,
+     395,
+     451,
+     508,
+     563,
+     620,
+     675,
+     732,
+     834,
+     893,
+     1012,
+     1131,
+     1251
+    ],
+    [
+     329,
+     396,
+     463,
+     531,
+     598,
+     666,
+     733,
+     801,
+     868,
+     981,
+     1052,
+     1195,
+     1337,
+     1477
+    ],
+    [
+     374,
+     452,
+     532,
+     611,
+     689,
+     768,
+     847,
+     926,
+     1005,
+     1129,
+     1211,
+     1376,
+     1541,
+     1705
+    ],
+    [
+     419,
+     510,
+     600,
+     690,
+     781,
+     871,
+     960,
+     1050,
+     1141,
+     1277,
+     1370,
+     1558,
+     1745,
+     1933
+    ],
+    [
+     465,
+     567,
+     668,
+     770,
+     872,
+     973,
+     1075,
+     1176,
+     1277,
+     1424,
+     1529,
+     1740,
+     1950,
+     2160
+    ],
+    [
+     510,
+     623,
+     736,
+     850,
+     961,
+     1075,
+     1187,
+     1301,
+     1415,
+     1572,
+     1689,
+     1922,
+     2154,
+     2387
+    ],
+    [
+     570,
+     699,
+     825,
+     954,
+     1081,
+     1209,
+     1337,
+     1464,
+     1592,
+     1720,
+     1848,
+     2103,
+     2360,
+     2615
+    ]
+   ]
+  },
+  "GRS-RG": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     266,
+     316,
+     369,
+     419,
+     470,
+     523,
+     573,
+     626,
+     678,
+     774,
+     830,
+     940,
+     1049,
+     1160
+    ],
+    [
+     320,
+     384,
+     450,
+     515,
+     581,
+     646,
+     709,
+     775,
+     840,
+     953,
+     1021,
+     1158,
+     1296,
+     1433
+    ],
+    [
+     374,
+     452,
+     532,
+     611,
+     689,
+     768,
+     847,
+     926,
+     1005,
+     1129,
+     1211,
+     1376,
+     1541,
+     1705
+    ],
+    [
+     428,
+     520,
+     613,
+     706,
+     799,
+     891,
+     983,
+     1076,
+     1168,
+     1306,
+     1403,
+     1594,
+     1786,
+     1979
+    ],
+    [
+     483,
+     588,
+     695,
+     801,
+     907,
+     1013,
+     1119,
+     1226,
+     1332,
+     1484,
+     1593,
+     1813,
+     2032,
+     2251
+    ],
+    [
+     538,
+     658,
+     777,
+     897,
+     1017,
+     1136,
+     1256,
+     1376,
+     1496,
+     1661,
+     1784,
+     2031,
+     2278,
+     2523
+    ],
+    [
+     593,
+     726,
+     859,
+     993,
+     1126,
+     1260,
+     1392,
+     1526,
+     1659,
+     1839,
+     1975,
+     2248,
+     2523,
+     2797
+    ],
+    [
+     662,
+     811,
+     961,
+     1113,
+     1263,
+     1415,
+     1564,
+     1714,
+     1866,
+     2016,
+     2166,
+     2467,
+     2769,
+     3069
+    ]
+   ]
+  },
+  "GRS-RH": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     297,
+     358,
+     416,
+     477,
+     536,
+     596,
+     655,
+     716,
+     775,
+     880,
+     944,
+     1070,
+     1197,
+     1324
+    ],
+    [
+     363,
+     439,
+     515,
+     592,
+     667,
+     743,
+     820,
+     895,
+     972,
+     1093,
+     1172,
+     1332,
+     1491,
+     1650
+    ],
+    [
+     428,
+     520,
+     613,
+     706,
+     799,
+     891,
+     983,
+     1076,
+     1168,
+     1306,
+     1403,
+     1594,
+     1786,
+     1979
+    ],
+    [
+     494,
+     602,
+     713,
+     821,
+     929,
+     1038,
+     1147,
+     1256,
+     1365,
+     1519,
+     1631,
+     1856,
+     2082,
+     2306
+    ],
+    [
+     560,
+     685,
+     810,
+     935,
+     1060,
+     1185,
+     1311,
+     1436,
+     1561,
+     1731,
+     1861,
+     2119,
+     2376,
+     2633
+    ],
+    [
+     624,
+     767,
+     908,
+     1049,
+     1192,
+     1333,
+     1474,
+     1616,
+     1757,
+     1946,
+     2089,
+     2380,
+     2670,
+     2960
+    ],
+    [
+     690,
+     849,
+     1007,
+     1165,
+     1322,
+     1479,
+     1638,
+     1796,
+     1954,
+     2158,
+     2319,
+     2642,
+     2964,
+     3288
+    ],
+    [
+     770,
+     947,
+     1126,
+     1303,
+     1481,
+     1659,
+     1836,
+     2015,
+     2192,
+     2370,
+     2548,
+     2905,
+     3260,
+     3615
+    ]
+   ]
+  },
+  "GSO-SA": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     181,
+     210,
+     241,
+     271,
+     303,
+     332,
+     362,
+     393,
+     424,
+     500,
+     533,
+     601,
+     669,
+     738
+    ],
+    [
+     207,
+     243,
+     281,
+     319,
+     356,
+     393,
+     430,
+     467,
+     504,
+     586,
+     628,
+     708,
+     791,
+     872
+    ],
+    [
+     234,
+     277,
+     321,
+     366,
+     410,
+     453,
+     497,
+     542,
+     585,
+     674,
+     721,
+     816,
+     911,
+     1007
+    ],
+    [
+     261,
+     310,
+     361,
+     412,
+     463,
+     514,
+     565,
+     616,
+     666,
+     761,
+     815,
+     924,
+     1032,
+     1141
+    ],
+    [
+     288,
+     345,
+     401,
+     460,
+     517,
+     573,
+     632,
+     689,
+     746,
+     849,
+     910,
+     1031,
+     1153,
+     1274
+    ],
+    [
+     314,
+     379,
+     442,
+     507,
+     570,
+     635,
+     699,
+     763,
+     826,
+     937,
+     1004,
+     1138,
+     1273,
+     1408
+    ],
+    [
+     341,
+     412,
+     482,
+     553,
+     624,
+     695,
+     766,
+     837,
+     907,
+     1023,
+     1098,
+     1246,
+     1394,
+     1543
+    ],
+    [
+     382,
+     463,
+     544,
+     624,
+     705,
+     786,
+     868,
+     949,
+     1030,
+     1111,
+     1192,
+     1353,
+     1515,
+     1677
+    ]
+   ]
+  },
+  "GSO-SB": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     194,
+     228,
+     263,
+     296,
+     331,
+     364,
+     399,
+     433,
+     467,
+     547,
+     584,
+     660,
+     735,
+     810
+    ],
+    [
+     226,
+     268,
+     310,
+     353,
+     395,
+     436,
+     478,
+     520,
+     562,
+     650,
+     695,
+     786,
+     877,
+     969
+    ],
+    [
+     257,
+     308,
+     358,
+     408,
+     457,
+     508,
+     558,
+     609,
+     658,
+     753,
+     806,
+     913,
+     1021,
+     1127
+    ],
+    [
+     290,
+     347,
+     406,
+     463,
+     520,
+     580,
+     637,
+     696,
+     753,
+     855,
+     917,
+     1040,
+     1163,
+     1285
+    ],
+    [
+     321,
+     387,
+     452,
+     518,
+     584,
+     650,
+     716,
+     782,
+     847,
+     958,
+     1027,
+     1167,
+     1305,
+     1444
+    ],
+    [
+     354,
+     426,
+     500,
+     573,
+     648,
+     721,
+     795,
+     870,
+     943,
+     1062,
+     1140,
+     1292,
+     1448,
+     1603
+    ],
+    [
+     384,
+     466,
+     548,
+     629,
+     712,
+     793,
+     875,
+     957,
+     1038,
+     1165,
+     1250,
+     1420,
+     1591,
+     1761
+    ],
+    [
+     429,
+     523,
+     616,
+     708,
+     802,
+     895,
+     988,
+     1081,
+     1174,
+     1267,
+     1361,
+     1547,
+     1733,
+     1919
+    ]
+   ]
+  },
+  "GSO-SC": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     221,
+     261,
+     302,
+     342,
+     382,
+     423,
+     463,
+     504,
+     545,
+     630,
+     674,
+     761,
+     851,
+     939
+    ],
+    [
+     260,
+     310,
+     361,
+     412,
+     463,
+     514,
+     565,
+     615,
+     665,
+     760,
+     815,
+     924,
+     1031,
+     1140
+    ],
+    [
+     301,
+     361,
+     422,
+     482,
+     544,
+     603,
+     665,
+     725,
+     786,
+     891,
+     956,
+     1084,
+     1212,
+     1340
+    ],
+    [
+     341,
+     411,
+     482,
+     553,
+     623,
+     695,
+     766,
+     836,
+     906,
+     1023,
+     1097,
+     1246,
+     1393,
+     1542
+    ],
+    [
+     381,
+     462,
+     543,
+     623,
+     704,
+     785,
+     866,
+     946,
+     1027,
+     1153,
+     1237,
+     1406,
+     1575,
+     1743
+    ],
+    [
+     422,
+     513,
+     602,
+     693,
+     785,
+     875,
+     966,
+     1058,
+     1149,
+     1284,
+     1378,
+     1566,
+     1755,
+     1943
+    ],
+    [
+     462,
+     562,
+     664,
+     765,
+     864,
+     966,
+     1066,
+     1168,
+     1269,
+     1416,
+     1519,
+     1728,
+     1937,
+     2146
+    ],
+    [
+     516,
+     630,
+     744,
+     859,
+     973,
+     1087,
+     1202,
+     1317,
+     1432,
+     1545,
+     1660,
+     1888,
+     2119,
+     2347
+    ]
+   ]
+  },
+  "GSO-SD": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     227,
+     270,
+     311,
+     355,
+     397,
+     439,
+     481,
+     525,
+     567,
+     653,
+     700,
+     791,
+     884,
+     974
+    ],
+    [
+     270,
+     323,
+     376,
+     429,
+     482,
+     535,
+     587,
+     640,
+     693,
+     792,
+     849,
+     961,
+     1075,
+     1187
+    ],
+    [
+     313,
+     376,
+     440,
+     503,
+     567,
+     632,
+     695,
+     758,
+     822,
+     930,
+     998,
+     1132,
+     1266,
+     1402
+    ],
+    [
+     356,
+     429,
+     504,
+     579,
+     652,
+     727,
+     801,
+     876,
+     950,
+     1070,
+     1147,
+     1303,
+     1459,
+     1614
+    ],
+    [
+     398,
+     482,
+     568,
+     653,
+     738,
+     823,
+     908,
+     993,
+     1078,
+     1209,
+     1297,
+     1474,
+     1650,
+     1828
+    ],
+    [
+     441,
+     535,
+     632,
+     727,
+     823,
+     919,
+     1014,
+     1111,
+     1206,
+     1347,
+     1446,
+     1644,
+     1843,
+     2041
+    ],
+    [
+     483,
+     589,
+     696,
+     802,
+     908,
+     1014,
+     1120,
+     1228,
+     1335,
+     1486,
+     1595,
+     1815,
+     2034,
+     2255
+    ],
+    [
+     539,
+     661,
+     781,
+     902,
+     1022,
+     1142,
+     1263,
+     1383,
+     1503,
+     1624,
+     1744,
+     1986,
+     2227,
+     2467
+    ]
+   ]
+  },
+  "GSO-SE": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     238,
+     282,
+     328,
+     373,
+     416,
+     462,
+     507,
+     552,
+     597,
+     687,
+     735,
+     833,
+     929,
+     1026
+    ],
+    [
+     284,
+     341,
+     396,
+     452,
+     509,
+     566,
+     622,
+     679,
+     735,
+     837,
+     897,
+     1016,
+     1136,
+     1256
+    ],
+    [
+     330,
+     397,
+     465,
+     533,
+     601,
+     669,
+     738,
+     806,
+     874,
+     986,
+     1058,
+     1200,
+     1343,
+     1487
+    ],
+    [
+     375,
+     455,
+     534,
+     614,
+     693,
+     773,
+     853,
+     932,
+     1011,
+     1136,
+     1219,
+     1385,
+     1551,
+     1716
+    ],
+    [
+     422,
+     513,
+     603,
+     695,
+     786,
+     877,
+     967,
+     1059,
+     1150,
+     1286,
+     1381,
+     1569,
+     1758,
+     1948
+    ],
+    [
+     467,
+     570,
+     673,
+     775,
+     877,
+     980,
+     1083,
+     1186,
+     1288,
+     1436,
+     1541,
+     1753,
+     1966,
+     2177
+    ],
+    [
+     514,
+     628,
+     742,
+     857,
+     970,
+     1084,
+     1198,
+     1312,
+     1425,
+     1585,
+     1702,
+     1938,
+     2173,
+     2408
+    ],
+    [
+     573,
+     703,
+     833,
+     960,
+     1090,
+     1219,
+     1349,
+     1477,
+     1606,
+     1735,
+     1864,
+     2122,
+     2380,
+     2638
+    ]
+   ]
+  },
+  "GSO-SF": {
+   "w": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    96,
+    108,
+    120
+   ],
+   "h": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    120
+   ],
+   "p": [
+    [
+     253,
+     302,
+     349,
+     399,
+     448,
+     496,
+     545,
+     594,
+     643,
+     736,
+     788,
+     893,
+     997,
+     1101
+    ],
+    [
+     304,
+     364,
+     427,
+     489,
+     549,
+     612,
+     673,
+     735,
+     797,
+     903,
+     967,
+     1098,
+     1227,
+     1357
+    ],
+    [
+     355,
+     429,
+     503,
+     579,
+     652,
+     726,
+     801,
+     875,
+     948,
+     1069,
+     1146,
+     1302,
+     1458,
+     1612
+    ],
+    [
+     407,
+     493,
+     581,
+     667,
+     755,
+     841,
+     928,
+     1015,
+     1102,
+     1235,
+     1325,
+     1506,
+     1688,
+     1869
+    ],
+    [
+     457,
+     558,
+     656,
+     757,
+     857,
+     957,
+     1057,
+     1157,
+     1256,
+     1402,
+     1504,
+     1711,
+     1917,
+     2124
+    ],
+    [
+     508,
+     621,
+     734,
+     846,
+     959,
+     1072,
+     1184,
+     1297,
+     1409,
+     1568,
+     1683,
+     1915,
+     2148,
+     2380
+    ],
+    [
+     560,
+     685,
+     810,
+     937,
+     1061,
+     1186,
+     1313,
+     1438,
+     1563,
+     1734,
+     1862,
+     2121,
+     2378,
+     2636
+    ],
+    [
+     624,
+     767,
+     907,
+     1049,
+     1192,
+     1333,
+     1474,
+     1616,
+     1758,
+     1900,
+     2041,
+     2325,
+     2607,
+     2892
     ]
    ]
   }
