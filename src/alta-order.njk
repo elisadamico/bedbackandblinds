@@ -75,7 +75,7 @@
           <ul class="perks">
             <li><strong>Final sale.</strong> Your {{ ap.kind }}s are made to the size you enter, so please follow our <a href="#measure">measuring guide</a>. Custom orders cannot be canceled, returned, or exchanged.</li>
             <li>Pick it up at our store, or have Alta ship it to you for {{ shop.alta.ship_each | money }} per {{ ap.kind }}</li>
-            <li>Easy to put up yourself. Brackets, screws, and Alta's instructions are in the box.</li>
+            <li>Easy to put up yourself. Brackets and screws are in the box, and installation videos are on <a href="https://www.youtube.com/c/altawindowfashions" target="_blank" rel="noopener">Alta's YouTube channel</a>.</li>
           </ul>
         </div>
         <div class="btn-row">
@@ -120,7 +120,7 @@
     </ol>
 
     <h3>Putting it up</h3>
-    <p>Each {{ ap.kind }} comes with its mounting brackets, screws, and Alta's step-by-step instructions. You will need a drill, a screwdriver, a pencil, and a level.</p>
+    <p>Each {{ ap.kind }} comes with its mounting brackets and screws. Step-by-step installation videos are on <a href="https://www.youtube.com/c/altawindowfashions" target="_blank" rel="noopener">Alta's YouTube channel</a>. You will need a drill, a screwdriver, a pencil, and a level.</p>
   </div>
 </section>
 <script type="application/json" id="alta-data">{{ ap | altaPageData(alta, shop) | dump | safe }}</script>

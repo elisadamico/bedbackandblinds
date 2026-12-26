@@ -59,7 +59,7 @@ description: Bed Back & Blinds policies for online and in-store orders, cancella
 <li><strong>Fit:</strong> if a blind or shade does not fit because of the measurements you entered, a remake is at your cost. If it does not fit because of a manufacturing error, or a measurement we took during an in-home consultation, we will have it remade at no charge.</li>
 <li><strong>Colors:</strong> colors on screen can look different from the real fabric. Samples are in our Dubuque showroom.</li>
 <li><strong>Getting it:</strong> pick it up at our store free, or have Alta ship it to you anywhere in the lower 48 states for {{ shop.alta.ship_each | money }} per blind. If you choose local delivery for your order, the blinds are dropped off with it.</li>
-<li><strong>Installing:</strong> you install your blinds and shades yourself. They come with mounting brackets, screws, and Alta's instructions.</li>
+<li><strong>Installing:</strong> you install your blinds and shades yourself. They come with mounting brackets and screws, and installation videos are on <a href="https://www.youtube.com/c/altawindowfashions" target="_blank" rel="noopener">Alta's YouTube channel</a>.</li>
 <li><strong>Warranty:</strong> Alta's limited lifetime warranty applies. Contact us, not Alta, about any problem and we will handle it.</li>
 </ul>
 
