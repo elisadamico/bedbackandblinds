@@ -7,8 +7,8 @@ description: Custom blinds, shades, draperies, and shutters for homes and busine
 <section class="promo-banner" aria-label="Order Alta blinds and shades online"><div class="container">
   <a class="promo-inner" href="/order-blinds-online/">
     <img src="/assets/img/windows/alta-honeycomb-shades-1.jpg" alt="" width="160" height="107">
-    <span class="promo-text"><b>New: order custom blinds and shades online</b>
-      <span>Enter your window size, pick a style and color, and see your price right away. Measure with our step-by-step guide, since online orders are final sale.</span></span>
+    <span class="promo-text"><b>New: order custom blinds and shades online, shipped to your door</b>
+      <span>Enter your window size, pick a style and color, and see your price right away. Alta and Graber ship it straight to your home. Measure with our step-by-step guide, since online orders are final sale.</span></span>
     <span class="btn">Price my windows</span>
   </a>
 </div></section>
