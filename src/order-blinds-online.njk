@@ -49,9 +49,12 @@ categories:
 <nav class="chip-list" aria-label="Categories">{% for c in categories %}<a class="chip" href="#{{ c.id }}">{{ c.name }}</a>{% endfor %}</nav>
 </div>
 </section>
+{% macro card(ap, cfg, brand) %}<article class="product-card"><a class="product-thumb" href="{{ cfg.base }}{{ ap.slug }}/"><img src="{{ ap.image }}" alt="{{ cfg.brand or 'Alta' }} {{ ap.name }}" loading="lazy"></a><div class="product-body"><p class="product-brand">{{ cfg.brand or "Alta" }} · Made to measure</p><h3><a href="{{ cfg.base }}{{ ap.slug }}/">{{ ap.name }}</a></h3><p class="product-price"><span class="from">From</span> {{ ap | altaFrom(brand, cfg) | money }}</p><div class="card-cart"><a class="btn" href="{{ cfg.base }}{{ ap.slug }}/">Price my windows</a></div></div></article>{% endmacro %}
 {% for c in categories %}
 <section class="section{% if loop.index is odd %} section-soft{% endif %}" id="{{ c.id }}"><div class="container">
 <div class="section-head"><h2>{{ c.name }}</h2><p>{{ c.blurb }}</p></div>
-<div class="product-grid">{% for slug in c.slugs %}{% if slug.startsWith("alta-") %}{% set brand = alta %}{% set cfg = shop.alta %}{% else %}{% set brand = graber %}{% set cfg = shop.graber %}{% endif %}{% if cfg.online %}{% for ap in brand.products %}{% if ap.slug == slug %}<article class="product-card"><a class="product-thumb" href="{{ cfg.base }}{{ ap.slug }}/"><img src="{{ ap.image }}" alt="{{ cfg.brand or 'Alta' }} {{ ap.name }}" loading="lazy"></a><div class="product-body"><p class="product-brand">{{ cfg.brand or "Alta" }} · Made to measure</p><h3><a href="{{ cfg.base }}{{ ap.slug }}/">{{ ap.name }}</a></h3><p class="product-price"><span class="from">From</span> {{ ap | altaFrom(brand, cfg) | money }}</p><div class="card-cart"><a class="btn" href="{{ cfg.base }}{{ ap.slug }}/">Price my windows</a></div></div></article>{% endif %}{% endfor %}{% endif %}{% endfor %}</div>
+<div class="brand-cols">
+{% for b in [["Alta", "alta-", alta, shop.alta, "/alta-window-fashions/"], ["Graber", "graber-", graber, shop.graber, "/graber-blinds/"]] %}{% if b[3].online %}<div class="brand-col"><h3 class="brand-col-head"><a href="{{ b[4] }}">{{ b[0] }}</a></h3><div class="product-grid">{% for slug in c.slugs %}{% if slug.startsWith(b[1]) %}{% for ap in b[2].products %}{% if ap.slug == slug %}{{ card(ap, b[3], b[2]) }}{% endif %}{% endfor %}{% endif %}{% endfor %}</div></div>{% endif %}{% endfor %}
+</div>
 </div></section>
 {% endfor %}
