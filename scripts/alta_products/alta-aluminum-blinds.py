@@ -138,7 +138,7 @@ product = {
     "images": ["/assets/img/windows/alta-aluminum-blinds-1.jpg", "/assets/img/windows/alta-aluminum-blinds-2.jpg"],
     "blurb": "Durable metal blinds with 1\" slats, made to your measurements. Cordless, with a wand to tilt the slats.",
     "material_label": "Collection", "min_w": 13, "min_h": 12, "materials": materials, "kind": "blind", "height_rule": "longest",
-    "depth": 'at least 1-3/4" deep (2-1/4" with a channel valance) for the blind to sit fully inside, flush with the frame. A shallower frame can still work with the blind sticking out a little. We\'ll go over it when we call.',
+    "depth": 'at least 1-3/4" deep (2-1/4" with a channel valance) for the blind to sit fully inside, flush with the frame. A shallower frame can still work with the blind sticking out a little. Measure the depth before you order.',
     "options": [
         {"key": "lift", "label": "Lift", "choices": [{"v": "cl", "label": "Cordless (included)", "add": 0}]},
         {"key": "val", "label": "Valance", "choices": [

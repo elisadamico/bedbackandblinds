@@ -41,6 +41,9 @@
       if (c.only && c.only.indexOf(m.id) < 0) return null;   // choice not made for this fabric/collection
       // "limit": {w, h, unless: {key, v}} — largest size for this choice, unless another option
       // has the given value (e.g. cordless lifts stop at 84" tall, but a motor can go taller).
+      // "min_w": narrowest width for this choice; "caps": [[width up to, tallest height], ...], first that fits the width.
+      if (c.min_w && W < c.min_w) return null;
+      if (c.caps) { var cap = c.caps.filter(function (r) { return W <= r[0]; })[0]; if (!cap || H > cap[1]) return null; }
       var lim = c.limit;
       if (lim && !(lim.unless && parts[6 + optIndex(p, lim.unless.key)] === lim.unless.v) &&
           ((lim.w && W > lim.w) || (lim.h && H > lim.h))) return null;

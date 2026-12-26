@@ -171,9 +171,10 @@ product = {
         {"key": "lift", "label": "Lift", "choices": [
             {"v": "loop", "label": "Continuous cord loop (included)", "add": 0, "quiet_with": {"key": "motor", "v": "m"}},
             {"v": "wand", "label": "Retractable wand", "add": 100},
-            # Cordless lift: 18" wide and up, 84" tall at most. Alta also caps it at 60" tall up to 22"
-            # wide and 72" up to 24" wide; the size rules can't say that, so we check it when we call.
-            {"v": "cl", "label": 'Cordless lift (18" wide and up)', "add": {"rules": [[120, 84, 100]]}}]},
+            # Cordless lift: 18" wide and up, 84" tall at most, and Alta caps it at 60" tall up to 22"
+            # wide and 72" up to 24" wide (min_w and caps, checked by alta-price.js).
+            {"v": "cl", "label": 'Cordless lift (18" wide and up)', "add": {"rules": [[120, 84, 100]]},
+             "min_w": 18, "caps": [[22, 60], [24, 72], [120, 84]]}]},
         {"key": "motor", "label": "Motor", "choices": [
             {"v": "n", "label": "No motor", "add": 0, "quiet": True},
             {"v": "m", "label": "Motorized, rechargeable battery", "add": {"motor": motor}, "allow": {"lift": ["loop"]}}]},

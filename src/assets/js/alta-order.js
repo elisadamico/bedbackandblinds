@@ -135,6 +135,7 @@ document.addEventListener("DOMContentLoaded", function () {
   q("[data-alta-add]").addEventListener("click", function () {
     var m = material(), problem = "";
     if (m.colors.length && !colorSel.value) problem = "Please choose a color.";
+    else if (!m.colors.length && !window.altaClean(colorFree.value, 40)) problem = "Please enter a color from Alta's sample book.";
     else if (!w.value || !h.value) problem = "Please enter the width and height.";
     var key = id(), item = !problem && window.altaItem(alta, key);
     if (!problem && !item) problem = "We can't make that size in this " + (p.material_label || "fabric").toLowerCase() + ". Check the measurements, or call us and we'll help.";
