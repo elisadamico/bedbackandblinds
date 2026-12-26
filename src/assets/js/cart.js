@@ -228,7 +228,7 @@
       track("InitiateCheckout", { value: orderTotal, currency: "USD", num_items: load().length });
       location.href = res.url;
     }).catch(function (e) {
-      error.textContent = e.message + " Please call us and we'll take your order by phone.";
+      error.textContent = e.message + " Please call us and we will take your order by phone.";
       error.hidden = false;
       payBtn.textContent = "Check out";
       render();
