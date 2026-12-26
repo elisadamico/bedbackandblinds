@@ -94,7 +94,7 @@ async function createCheckout({ items, method, zip, agreed, assembly }, env) {
     }
     params.metadata.zip = zip;
     params.shipping_address_collection = { allowed_countries: ["US"] };
-    params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: catalog.ship_label, fixed_amount: { amount: shipFee, currency: "usd" } } }];
+    params.shipping_options = [{ shipping_rate_data: { type: "fixed_amount", display_name: blinds ? "Shipping and handling" : catalog.ship_label, fixed_amount: { amount: shipFee, currency: "usd" } } }];
     params.custom_text = { shipping_address: { message: `Tax was worked out for ZIP code ${zip}, so please ship to an address in that ZIP code. Your order ships straight from the manufacturer. We will send tracking or delivery details once it ships.` } };
   } else if (method === "pickup") {
     params.custom_text = { submit: { message: `${catalog.pickup_label}. We will call when your order is ready.${blinds ? " Blinds and shades are made to the sizes you entered and are final sale." : ""}` } };

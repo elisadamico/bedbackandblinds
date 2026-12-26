@@ -189,7 +189,7 @@
     var taxed = m !== "ship" || iowa(zip);
     var tax = taxed ? Math.round(subtotal * catalog.tax_rate * 100) / 100 : 0;
     var fee = m === "delivery" && d ? d.fee : m === "ship" ? shipFee + altaShip : 0;
-    var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? ["Shipping", shipFee + altaShip ? money(shipFee + altaShip) : "Free"] : ["Delivery", d ? money(d.fee) : "Enter your ZIP code"];
+    var feeRow = m === "pickup" ? ["Store pickup", "Free"] : m === "ship" ? [blinds ? "Shipping and handling" : "Shipping", shipFee + altaShip ? money(shipFee + altaShip) : "Free"] : ["Delivery", d ? money(d.fee) : "Enter your ZIP code"];
     var rows = [["Subtotal", money(subtotal)], feeRow];
     totals.innerHTML = "";
     orderTotal = Math.round((subtotal + fee + tax) * 100) / 100;
