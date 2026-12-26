@@ -89,7 +89,7 @@ featured: [sealy-golden-elegance-featherton-hybrid, tempur-adapt-medium, tempur-
 {% if shop.alta.online and shop.checkout_url %}
 <section class="section">
   <div class="container">
-    <div class="section-head"><h2>Blinds &amp; Shades, Made to Measure</h2><p>Order online and see your price right away. Pick up at our store or have it shipped. Measure with our step-by-step guide, since online orders are final sale.</p></div>
+    <div class="section-head"><h2>Blinds &amp; Shades, Made to Measure</h2><p>Order online, see your price right away, and have it shipped to your home. Measure with our step-by-step guide, since online orders are final sale.</p></div>
     <div class="product-grid">
       {% for slug in ["alta-honeycomb-shades", "alta-faux-wood-blinds", "alta-roller-shades", "alta-natural-woven-shades"] %}{% for ap in alta.products %}{% if ap.slug == slug %}<article class="product-card"><a class="product-thumb" href="{{ shop.alta.base }}{{ ap.slug }}/"><img src="{{ ap.image }}" alt="Alta {{ ap.name }}" loading="lazy"></a><div class="product-body"><p class="product-brand">Alta · Made to measure</p><h3><a href="{{ shop.alta.base }}{{ ap.slug }}/">{{ ap.name }}</a></h3><p class="product-price"><span class="from">From</span> {{ ap | altaFrom(alta, shop) | money }}</p><div class="card-cart"><a class="btn" href="{{ shop.alta.base }}{{ ap.slug }}/">Price my windows</a></div></div></article>{% endif %}{% endfor %}{% endfor %}
     </div>
