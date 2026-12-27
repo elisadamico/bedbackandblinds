@@ -2624,13 +2624,15 @@
 
 # Coaster budget mattresses (added Dec 26, 2026, OK'd by Dad). Prices are twice the CH column of the
 # 2026-27 Coaster Pricebook, Tier 1, same rule as Coaster furniture. Eastern King and Cal King cost the same.
-# Pickup or local delivery only for now (Coaster drop-ship needs our own UPS/FedEx account).
+# Boxed and shipped free to the lower 48 by Coaster drop-ship (our UPS/FedEx account; being set up Dec 26, 2026), or pickup/local delivery.
 - slug: coaster-kenyon-firm-foam
   name: "Kenyon 7\" Firm Foam"
   brand: "Coaster"
   brand_page: /mattresses/
   collection: "Budget"
   type: mattress
+  boxed: true
+  ship_free: true   # Coaster drop-ship, free to the lower 48 (decided 2026-12-26)
   feel: Firm
   price: 346
   price_label: "Queen mattress"
@@ -2652,6 +2654,8 @@
   brand_page: /mattresses/
   collection: "Budget"
   type: mattress
+  boxed: true
+  ship_free: true   # Coaster drop-ship, free to the lower 48 (decided 2026-12-26)
   feel: Plush
   price: 634
   price_label: "Queen mattress"
@@ -2674,6 +2678,8 @@
   brand_page: /mattresses/
   collection: "Budget"
   type: mattress
+  boxed: true
+  ship_free: true   # Coaster drop-ship, free to the lower 48 (decided 2026-12-26)
   feel: Firm
   price: 690
   price_label: "Queen mattress"
