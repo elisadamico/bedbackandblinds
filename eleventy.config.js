@@ -260,7 +260,10 @@ ${out.join("\n")}
   eleventyConfig.addFilter("shipsFree", (products) => products.filter((p) => p.ship_free));
   // Bed in a Box: mattresses that come compressed in a box (the Malouf line).
   // Lowest price first, by the price each card shows ("From" the smallest size for Malouf, else the listed price).
-  const cardPrice = (p) => (maloufSizes[p.slug] ? maloufSizes[p.slug].min : p.price);
+  // Boxed mattresses priced by size (Coaster) show "From" their smallest size, like Malouf.
+  const sizeFrom = (p) => (p.boxed && p.size_prices ? Math.min(...p.size_prices.map((r) => r.mattress)) : null);
+  eleventyConfig.addFilter("sizeFrom", sizeFrom);
+  const cardPrice = (p) => (maloufSizes[p.slug] ? maloufSizes[p.slug].min : sizeFrom(p) || p.price);
   eleventyConfig.addFilter("boxedShip", (products) => products.filter((p) => p.boxed).sort((a, b) => cardPrice(a) - cardPrice(b)));
   eleventyConfig.addFilter("mattressesOnly", (products) => products.filter((p) => p.section !== "bedding"));
   eleventyConfig.addFilter("inCollection", (products, c) => products.filter((p) => p.collection === c));
