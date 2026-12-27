@@ -259,7 +259,7 @@ ${out.join("\n")}
   eleventyConfig.addFilter("ofType", (products, types) => products.filter((p) => types.includes(p.type)));
   eleventyConfig.addFilter("shipsFree", (products) => products.filter((p) => p.ship_free));
   // Bed in a Box: mattresses that come compressed in a box (the Malouf line).
-  eleventyConfig.addFilter("boxedShip", (products) => products.filter((p) => p.boxed));
+  eleventyConfig.addFilter("boxedShip", (products) => products.filter((p) => p.boxed).sort((a, b) => a.price - b.price));   // lowest price first
   eleventyConfig.addFilter("mattressesOnly", (products) => products.filter((p) => p.section !== "bedding"));
   eleventyConfig.addFilter("inCollection", (products, c) => products.filter((p) => p.collection === c));
   // Everything the site search looks through, built to /search-index.json and loaded by /search/.
