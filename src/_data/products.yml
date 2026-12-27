@@ -2621,3 +2621,70 @@
     - "Gel Dough memory foam is cooler and softer"
     - "Removable TENCEL Lyocell cover, measures 27 x 27 x 5 inches"
     - "5-year limited warranty"
+
+# Coaster budget mattresses (added Dec 26, 2026, OK'd by Dad). Prices are twice the CH column of the
+# 2026-27 Coaster Pricebook, Tier 1, same rule as Coaster furniture. Eastern King and Cal King cost the same.
+# Pickup or local delivery only for now (Coaster drop-ship needs our own UPS/FedEx account).
+- slug: coaster-kenyon-firm-foam
+  name: "Kenyon 7\" Firm Foam"
+  brand: "Coaster"
+  brand_page: /mattresses/
+  collection: "Budget"
+  type: mattress
+  feel: Firm
+  price: 346
+  price_label: "Queen mattress"
+  size_prices:
+    - { size: "Twin", mattress: 222 }
+    - { size: "Twin XL", mattress: 278 }
+    - { size: "Full", mattress: 310 }
+    - { size: "Queen", mattress: 346 }
+  images:
+    - /assets/img/products/coaster-350361Q.jpg
+  features:
+    - "Firm support: a 7-inch high-density foam core gives steady support for back and stomach sleepers."
+    - "Cool cover: a quilted bamboo blend cover adds a little cushioning and helps you sleep cool."
+    - "Made in the USA: a good fit for guest rooms, kids' rooms, and anyone on a budget."
+
+- slug: coaster-hayes-pillow-top-hybrid
+  name: "Hayes 11\" Pillow Top Hybrid"
+  brand: "Coaster"
+  brand_page: /mattresses/
+  collection: "Budget"
+  type: mattress
+  feel: Plush
+  price: 634
+  price_label: "Queen mattress"
+  size_prices:
+    - { size: "Twin", mattress: 510 }
+    - { size: "Twin XL", mattress: 590 }
+    - { size: "Full", mattress: 590 }
+    - { size: "Queen", mattress: 634 }
+    - { size: "King / CA King", mattress: 902 }
+  images:
+    - /assets/img/products/coaster-350362Q.jpg
+  features:
+    - "Coils and gel foam: open contoured coils give support, and gel memory foam eases pressure points."
+    - "Pillow top: quilted foam built into the cover adds a soft layer on top."
+    - "Breathable cover: a Tencel fabric cover wicks moisture for cooler sleep. Made in the USA with CertiPUR-US certified foam."
+
+- slug: coaster-sommet-euro-top-hybrid
+  name: "Sommet 13\" Euro Top Hybrid"
+  brand: "Coaster"
+  brand_page: /mattresses/
+  collection: "Budget"
+  type: mattress
+  feel: Firm
+  price: 690
+  price_label: "Queen mattress"
+  size_prices:
+    - { size: "Twin", mattress: 478 }
+    - { size: "Full", mattress: 634 }
+    - { size: "Queen", mattress: 690 }
+    - { size: "King / CA King", mattress: 934 }
+  images:
+    - /assets/img/products/coaster-350363Q.jpg
+  features:
+    - "Wrapped coils: individually wrapped coils with foam all around cut down on motion, so you feel your partner move less."
+    - "Lumbar support: gel memory foam supports your lower back and relieves pressure points."
+    - "Euro top: plush quilted foam on a firm hybrid, with a cool, hypoallergenic bamboo cover. Made in the USA with CertiPUR-US certified foam."
