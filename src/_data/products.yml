@@ -701,10 +701,11 @@
   type: base
   price: 999
   price_label: "Queen base"
-  variants:   # Sealy price sheet for our account (Tim Giles, 2026-12-28). Twin XL: call for price
+  variants:   # Ease 4.0 (630177), Sealy price sheet for our account (Tim Giles, 2026-12-28). Twin XL: no price on the sheet, call
+    - { size: "Twin", sku: "630177-T", price: 899 }
     - { size: "Full", sku: "630177-F", price: 999 }
     - { size: "Queen", sku: "630177-Q", price: 999 }
-    - { size: "Split California King (each half)", sku: "630178", price: 899 }
+    - { size: "Split California King (each half)", sku: "630177-CT", price: 899 }
   images:
     - /assets/img/products/sealy/sealy-ease-power-base-1.jpg
     - /assets/img/products/sealy/sealy-ease-power-base-2.jpg
