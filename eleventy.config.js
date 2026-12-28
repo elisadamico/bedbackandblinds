@@ -18,9 +18,20 @@ export default function (eleventyConfig) {
     let tsi = {};
     try { tsi = JSON.parse(readFileSync("src/_data/tsi.json", "utf8")).models || {}; } catch { return data; }
     const norm = (s) => s.toLowerCase().split(/\s+/).join(" ").trim();
+    // A Tempur-Pedic or Sealy mattress shows only while Tempur Sealy's API lists it for our account
+    // (our catalog follows our floor models). Skipped if the API data looks broken (under 10 models).
+    if (Object.keys(tsi).length >= 10) {
+      for (let i = data.length - 1; i >= 0; i--) {
+        const p = data[i];
+        if (p.type === "mattress" && /^(sealy|tempur)/i.test(p.brand || "") && !(p.tsi && tsi[norm(p.tsi)])) {
+          console.log(`[tsi] hiding ${p.slug}: not in Tempur Sealy's API for our account`);
+          data.splice(i, 1);
+        }
+      }
+    }
     for (const p of data) {
       const m = p.tsi && tsi[norm(p.tsi)];
-      if (!m || /non-?mapp/i.test(m.pricing) || !p.size_prices) continue;
+      if (!m || /non-?mapp/i.test(m.pricing) || p.tsi_prices === false || !p.size_prices) continue;
       const half = { "Split King": m.sizes["Twin XL"], "Split California King": m.sizes["Split California King half"] };
       for (const r of p.size_prices) {
         const price = m.sizes[r.size] ?? (half[r.size] && half[r.size] * 2);

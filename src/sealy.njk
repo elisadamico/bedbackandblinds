@@ -1,18 +1,17 @@
 ---
 layout: base.njk
 title: Sealy Mattresses
-description: Shop Sealy Golden Elegance, Posturepedic, and Posturepedic Elite mattresses at Bed Back & Blinds in Dubuque, Iowa.
+description: Shop Sealy Golden Elegance and Posturepedic Elite mattresses at Bed Back & Blinds in Dubuque, Iowa.
 sealyGroups:
-  - { id: golden-elegance, title: "Golden Elegance", blurb: "Sealy's line for local mattress stores, including the Featherton, Bridgerton, and Remington models.", collections: ["Golden Elegance"] }
-  - { id: posturepedic, title: "Posturepedic", blurb: "Sealy's classic Posturepedic support, as an innerspring or a hybrid.", collections: ["Posturepedic Spring", "Posturepedic Hybrid"] }
-  - { id: posturepedic-elite, title: "Posturepedic Elite", blurb: "The Albany II, Brenham II, and High Point II, in spring and hybrid builds.", collections: ["Posturepedic Elite"] }
+  - { id: golden-elegance, title: "Golden Elegance", blurb: "Sealy's line for local mattress stores: the Erie, Stately, Featherton, Bridgerton, and Remington, in foam, innerspring, and hybrid builds.", collections: ["Golden Elegance"] }
+  - { id: posturepedic-elite, title: "Posturepedic Elite", blurb: "The Brenham II, with encased coils and gel memory foam, as a tight top or a Euro pillow top.", collections: ["Posturepedic Elite"] }
   - { id: bases, title: "Bases & Foundations", blurb: "The Ease power base and StableSupport foundations.", collections: ["Ease Power Base", "StableSupport Foundation"] }
 ---
 {% set onSalePage = true %}{% include "promo-banner.njk" %}
 <section class="section">
   <div class="container">
     <img class="brand-logo" src="/assets/img/brands/sealy.png" alt="Sealy" width="340">
-    <div class="section-head"><h1>Sealy Mattresses</h1><p>We carry Sealy's Golden Elegance, Posturepedic, and Posturepedic Elite mattresses. Prices listed are for Queen size. Open any mattress to see every size and order online.</p></div>
+    <div class="section-head"><h1>Sealy Mattresses</h1><p>We carry Sealy's Golden Elegance and Posturepedic Elite mattresses. Prices listed are for Queen size. Open any mattress to see every size and order online.</p></div>
     <nav class="sub-nav" aria-label="Sealy collections">{% for c in sealyGroups %}<a href="#{{ c.id }}">{{ c.title }}</a>{% endfor %}</nav>
   </div>
 </section>

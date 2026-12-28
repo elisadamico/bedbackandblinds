@@ -6,6 +6,7 @@
 # Golden Elegance prices come from the 2026 Sealy price sheets (effective Jul 9, 2026).
 # Stately Firm and Soft: prices from Dad, Dec 18, 2026 (same for both; split king is 2 x $449).
 - slug: sealy-golden-elegance-stately
+  tsi: "Stately Firm Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
   name: "Golden Elegance Stately Firm"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -33,6 +34,7 @@
     - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
 
 - slug: sealy-golden-elegance-stately-soft
+  tsi: "Stately Soft Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
   name: "Golden Elegance Stately Soft"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -60,6 +62,7 @@
     - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
 
 - slug: sealy-golden-elegance-featherton-hybrid
+  tsi: "Featherton Firm Hybrid"   # in Tempur Sealy's API; Golden Elegance keeps store prices
   name: "Golden Elegance Featherton Hybrid"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -88,6 +91,7 @@
     - "SolidEdge™ System: Reinforced edges deliver durability and additional sleep space, letting you stretch out in comfort.QUALITY YOU CAN TRUST—This Sealy mattress was proudly built, assembled, and tested in the USA, and is backed by a 10-year limited warranty."
 
 - slug: sealy-golden-elegance-bridgerton
+  tsi: "Bridgerton Firm Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
   name: "Golden Elegance Bridgerton"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -125,6 +129,7 @@
 
 # Featherton Soft: prices from Dad, Dec 18, 2026 (split king is 2 Twin XL at $549).
 - slug: sealy-golden-elegance-featherton
+  tsi: "Featherton Soft Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
   name: "Golden Elegance Featherton Soft"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -153,6 +158,7 @@
     - "This innerspring mattress features cushioning comfort, thanks to a balance of our SealyComfort™ and SealySupport™ Gel Foams. The upgraded innerspring system reinforced with our SolidEdge™ foam border delivers soft support across the entire mattress, and the moisture-wicking, antibacterial cover helps keep you comfortable."
 
 - slug: sealy-golden-elegance-featherton-euro-pillow-top
+  tsi: "Featherton Soft Euro Pillow Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
   name: "Golden Elegance Featherton Euro Pillow Top"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -177,6 +183,7 @@
     - "Soft knit cover with MoistureProtect and Surface-Guard Technology wicks moisture away and helps protect against odors and stains"
     - "Designed, assembled, and tested in the USA"
 - slug: sealy-remington-soft-hybrid
+  tsi: "Remmington Soft Hybrid"   # in Tempur Sealy's API; Golden Elegance keeps store prices
   name: "Remmington Soft Hybrid"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -202,6 +209,7 @@
     - "The Remington Collection from Sealy includes a revolutionary line of mattresses designed with cutting-edge features that prioritize your comfort and well-being. With a range of soft to ultra firm, it’s easy to find the feel that’s right for you. Each mattress includes moisture protect technology to help regulate your body temperature throughout the night. The Duraflex Edge replaces the traditional foam rail with a double row of edge coils that provide superior durability, while also enhancing the compatibility with adjustable bases by 25%! The Sealy Stability Plus Coil is an advanced version of the standard coils you’d find in other Sealy mattresses. Standard coil is 660 while the Stability Plus is 911 coils for increased support and more personalized comfort. The thoughtful construction of these mattress help you discover a world of luxurious rest- it’s time to invest in the future of your sleep"
 
 - slug: sealy-remington-euro-pillow-top
+  tsi: "Remmington Soft Euro Pillow Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
   name: "Remmington Euro Pillow Top"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -234,6 +242,7 @@
     - "SealySupport Gel Foam"
     - "15\" Height"
 - slug: sealy-posturepedic-spring-medium-tight-top
+  tsi: "Posturepedic Spring Medium Tight Top"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Spring Medium (Tight Top)"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -264,6 +273,7 @@
     - "Coil edge for a solid seating surface"
 
 - slug: sealy-posturepedic-hybrid-firm
+  tsi: "Posturepedic Hybrid Firm"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Hybrid Firm"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -293,6 +303,7 @@
     - "Coil edge for a solid seating surface"
 
 - slug: sealy-posturepedic-hybrid-medium
+  tsi: "Posturepedic Hybrid Medium"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Hybrid Medium"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -323,6 +334,7 @@
     - "Coil edge for a solid seating surface"
 
 - slug: sealy-posturepedic-elite-hybrid-brenham-ii-firm
+  tsi: "Brenham II Firm Hybrid"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Elite Hybrid Brenham II Firm"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -352,6 +364,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-hybrid-high-point-ii-firm
+  tsi: "High Point II Firm Hybrid"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Elite Hybrid High Point II Firm"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -381,6 +394,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-hybrid-albany-ii-medium
+  tsi: "Albany II Medium Hybrid"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Elite Hybrid Albany II Medium"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -410,6 +424,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-hybrid-high-point-ii-medium
+  tsi: "High Point II Medium Hybrid"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Elite Hybrid High Point II Medium"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -439,6 +454,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-hybrid-brenham-ii-soft
+  tsi: "Brenham II Soft Hybrid"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Elite Hybrid Brenham II Soft"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -468,6 +484,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-hybrid-high-point-ii-soft
+  tsi: "High Point II Soft Hybrid"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Elite Hybrid High Point II Soft"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -497,6 +514,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-spring-albany-ii-tight-top-firm
+  tsi: "Albany II Tight Top Firm"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Elite Spring Albany II Tight Top Firm"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -616,6 +634,7 @@
     - "Coil edge support"
 
 - slug: sealy-posturepedic-elite-spring-albany-ii-pillow-top-soft
+  tsi: "Albany II Euro Pillow Top Soft"   # not in our Tempur Sealy API catalog yet, so hidden; shows again by itself if it appears
   name: "Posturepedic Elite Spring Albany II Pillow Top Soft"
   brand: "Sealy®"
   brand_page: /sealy/
@@ -1140,6 +1159,8 @@
     - "Adaptive TEMPUR-Material™ pressure relief"
 
 - slug: tempur-activebreeze-smart-bed
+  tsi: "TEMPUR-ActiveBreeze® Medium Hybrid"   # in Tempur Sealy's API; keeps its smart bed prices (tsi_prices: false)
+  tsi_prices: false
   name: "TEMPUR-ActiveBreeze® Smart Bed"
   brand: "Tempur-Pedic®"
   brand_page: /tempur-pedic/
@@ -2694,3 +2715,303 @@
     - "Wrapped coils: individually wrapped coils with foam all around cut down on motion, so you feel your partner move less."
     - "Lumbar support: gel memory foam supports your lower back and relieves pressure points."
     - "Euro top: plush quilted foam on a firm hybrid, with a cool, hypoallergenic bamboo cover. Made in the USA with CertiPUR-US certified foam."
+
+- slug: sealy-golden-elegance-erie
+  tsi: "Erie Foam Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Erie Foam"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Medium"
+  price: 499
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-golden-elegance-stately (2026-12-28)
+    - { size: "Twin", mattress: 279 }
+    - { size: "Twin XL", mattress: 339 }
+    - { size: "Full", mattress: 449 }
+    - { size: "Queen", mattress: 499 }
+    - { size: "King / CA King", mattress: 769 }
+  images:
+    - /assets/img/products/sealy/sealy-golden-elegance-erie-1.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-erie-2.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-erie-3.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-erie-4.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-erie-5.jpg
+  features:
+    - "Tight Top Foam Comfort: SealyComfort™ Gel Foam and SealySupport™ Foam work together to deliver breathable comfort with a deeper level of conforming support for a medium feel."
+    - "Knit Cover: This mattress includes a durable, soft knit-fabric cover."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-golden-elegance-stately-foam
+  tsi: "Stately Foam Medium"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Stately Foam Medium"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Medium"
+  price: 749
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-golden-elegance-featherton (2026-12-28)
+    - { size: "Twin", mattress: 499 }
+    - { size: "Twin XL", mattress: 549 }
+    - { size: "Full", mattress: 649 }
+    - { size: "Queen", mattress: 749 }
+    - { size: "King / CA King", mattress: 999 }
+  images:
+    - /assets/img/products/sealy/sealy-golden-elegance-stately-foam-1.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-stately-foam-2.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-stately-foam-3.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-stately-foam-4.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-stately-foam-5.jpg
+  features:
+    - "Medium Foam Comfort: SealyComfort™ Gel Foam and SealySupport™ Foam combine to deliver breathable comfort and a deeper level of conforming support for a medium feel."
+    - "Protective Stretch-Knit Cover: A durable, soft knit-fabric cover made with Surface-Guard Technology™ helps protect the mattress surface from odors and stains."
+    - "Shippable Convenience: A mattress with the quality, durability, and comfort you expect from Sealy® that comes conveniently compressed in a box for easy shipping and transportation."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-golden-elegance-featherton-firm
+  tsi: "Featherton Firm Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Featherton Firm"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Firm"
+  price: 749
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-golden-elegance-featherton (2026-12-28)
+    - { size: "Twin", mattress: 499 }
+    - { size: "Twin XL", mattress: 549 }
+    - { size: "Full", mattress: 649 }
+    - { size: "Queen", mattress: 749 }
+    - { size: "King / CA King", mattress: 999 }
+    - { size: "Split King", mattress: 1098 }
+  images:
+    - /assets/img/products/sealy/sealy-golden-elegance-featherton-firm-1.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-featherton-firm-2.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-featherton-firm-3.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-featherton-firm-4.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-featherton-firm-5.jpg
+  features:
+    - "Coil Comfort: Precisely engineered open coils provide a firm feel and respond to movement to support you throughout the night."
+    - "Gel Foam Support: SealySupport™ Gel Foam provides foundational support, and SealyComfort™ Gel Foam helps cushion the body for added comfort."
+    - "Durable Cover: The soft knit-fabric cover with MoistureProtect™ and Surface-Guard Technology™ is designed to wick moisture away and help protect from odors and stains."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-golden-elegance-bridgerton-foam
+  tsi: "Bridgerton Medium Foam"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Bridgerton Foam Medium"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Medium"
+  price: 899
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-golden-elegance-bridgerton (2026-12-28)
+    - { size: "Twin", mattress: 649 }
+    - { size: "Twin XL", mattress: 699 }
+    - { size: "Full", mattress: 799 }
+    - { size: "Queen", mattress: 899 }
+    - { size: "King / CA King, 1 base", mattress: 1199 }
+    - { size: "King / CA King, 2 bases", mattress: 1199 }
+  images:
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-foam-1.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-foam-2.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-foam-3.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-foam-4.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-foam-5.jpg
+  features:
+    - "Medium Memory Foam Comfort: SealyComfort™ Gel Memory Foam combines with SealyComfort™ Gel Foam and SealySupport™ Foam to deliver breathable comfort and a deeper level of conforming support for a medium feel."
+    - "Protective Stretch-Knit Cover: A soft knit-fabric cover with MoistureProtect™ helps you stay cool and comfortable, and Surface-Guard Technology™ protects the mattress surface from odors and staining caused by bacteria and common allergens."
+    - "Shippable Convenience: A mattress with the quality, durability, and comfort you expect from Sealy® that comes conveniently compressed in a box for easy shipping and transportation."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-golden-elegance-bridgerton-hybrid
+  tsi: "Bridgerton Medium Hybrid"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Bridgerton Medium Hybrid"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Medium"
+  price: 899
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-golden-elegance-bridgerton (2026-12-28)
+    - { size: "Twin", mattress: 639 }
+    - { size: "Twin XL", mattress: 699 }
+    - { size: "Full", mattress: 799 }
+    - { size: "Queen", mattress: 899 }
+    - { size: "King / CA King, 1 base", mattress: 1199 }
+    - { size: "King / CA King, 2 bases", mattress: 1199 }
+    - { size: "Split King / CA King", mattress: 1398 }
+  images:
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-hybrid-1.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-hybrid-2.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-hybrid-3.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-hybrid-4.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-hybrid-5.jpg
+  features:
+    - "Hybrid Comfort: It’s the best of both worlds: the medium cushioning, cooling conformance of our SealyComfort™ Gel Memory Foam and the all-over support of an open coil system with a reinforced edge."
+    - "Conforming Comfort: Layers of Sealy® gel foam work together with SealyComfort™ Gel Memory Foam to deliver breathable comfort and a deeper level of conforming support."
+    - "Responsive Support: Precisely engineered open coils respond to your movement to support you throughout the night."
+    - "Protective Cover: A durable, soft knit-fabric cover with moisture-wicking MoistureProtect™ helps you stay cool and comfortable, and Surface-Guard Technology™ protects the mattress surface from odors and staining caused by bacteria and common allergens."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-golden-elegance-bridgerton-euro-pillow-top
+  tsi: "Bridgerton Soft Euro Pillow Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Bridgerton Soft Euro Pillow Top"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Soft"
+  price: 899
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-golden-elegance-bridgerton (2026-12-28)
+    - { size: "Twin", mattress: 649 }
+    - { size: "Twin XL", mattress: 699 }
+    - { size: "Full", mattress: 799 }
+    - { size: "Queen", mattress: 899 }
+    - { size: "King / CA King, 1 base", mattress: 1199 }
+    - { size: "King / CA King, 2 bases", mattress: 1199 }
+    - { size: "Split King / CA King", mattress: 1398 }
+  images:
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-euro-pillow-top-1.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-euro-pillow-top-2.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-euro-pillow-top-3.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-euro-pillow-top-4.jpg
+    - /assets/img/products/sealy/sealy-golden-elegance-bridgerton-euro-pillow-top-5.jpg
+  features:
+    - "Soft Euro Pillow Top Comfort: Layers of Sealy® gel foams combine with densely packed encased coils to deliver personalized, flexible, breathable comfort with conforming support and a soft feel."
+    - "Adaptive Support: The coils are individually encased in fabric to allow each to move independently, which reduces motion transfer and provides a more stable surface."
+    - "Protective Cover: A durable, soft knit-fabric cover with moisture-wicking MoistureProtect™ helps you stay cool and comfortable, and Surface-Guard Technology™ protects the mattress surface from odors and staining caused by bacteria and common allergens."
+    - "StableEdge™ Pro: These encased coils reinforce the edges of the mattress for improved durability and better flexibility when paired with an adjustable base."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-remington-medium
+  tsi: "Remmington Medium Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Remington Medium"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Medium"
+  price: 999
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-remington-soft-hybrid (2026-12-28)
+    - { size: "Twin", mattress: 709 }
+    - { size: "Twin XL", mattress: 749 }
+    - { size: "Full", mattress: 899 }
+    - { size: "Queen", mattress: 999 }
+    - { size: "King / CA King, 1 base", mattress: 1299 }
+    - { size: "King / CA King, 2 bases", mattress: 1299 }
+    - { size: "Split King / CA King", mattress: 1498 }
+  images:
+    - /assets/img/products/sealy/sealy-remington-medium-1.jpg
+    - /assets/img/products/sealy/sealy-remington-medium-2.jpg
+    - /assets/img/products/sealy/sealy-remington-medium-3.jpg
+    - /assets/img/products/sealy/sealy-remington-medium-4.jpg
+    - /assets/img/products/sealy/sealy-remington-medium-5.jpg
+  features:
+    - "Medium Tight Top Comfort: Layers of Sealy® gel foams combine with densely packed encased coils to deliver personalized, flexible, breathable comfort with conforming support and a medium feel."
+    - "Adaptive Support: The encased coils offer increased stability and support, more flexibility for personalized comfort, and reduced motion transfer so you’ll feel less movement from your partner throughout the night."
+    - "Protective Cover: A durable, soft knit-fabric cover with moisture-wicking MoistureProtect™ helps you stay cool and comfortable, and Surface-Guard Technology™ protects the mattress surface from odors and staining caused by bacteria and common allergens."
+    - "DuraFlex™ Coil Edge System: Densely packed coils surround the edge of this mattress for improved durability and better flexibility when paired with an adjustable base."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-remington-soft
+  tsi: "Remmington Soft Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Remington Soft"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Soft"
+  price: 999
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-remington-soft-hybrid (2026-12-28)
+    - { size: "Twin", mattress: 709 }
+    - { size: "Twin XL", mattress: 749 }
+    - { size: "Full", mattress: 899 }
+    - { size: "Queen", mattress: 999 }
+    - { size: "King / CA King, 1 base", mattress: 1299 }
+    - { size: "King / CA King, 2 bases", mattress: 1299 }
+    - { size: "Split King / CA King", mattress: 1498 }
+  images:
+    - /assets/img/products/sealy/sealy-remington-soft-1.jpg
+    - /assets/img/products/sealy/sealy-remington-soft-2.jpg
+    - /assets/img/products/sealy/sealy-remington-soft-3.jpg
+    - /assets/img/products/sealy/sealy-remington-soft-4.jpg
+    - /assets/img/products/sealy/sealy-remington-soft-5.jpg
+  features:
+    - "Soft Tight Top Comfort: Layers of Sealy® gel foams combine with densely packed encased coils to deliver personalized, flexible, breathable comfort with conforming support and a soft feel."
+    - "Adaptive Support: The encased coils offer increased stability and support, more flexibility for personalized comfort, and reduced motion transfer so you’ll feel less movement from your partner throughout the night."
+    - "Protective Cover: A durable, soft knit-fabric cover with moisture-wicking MoistureProtect™ helps you stay cool and comfortable, and Surface-Guard Technology™ protects the mattress surface from odors and staining caused by bacteria and common allergens."
+    - "DuraFlex™ Coil Edge System: Densely packed coils surround the edge of this mattress for improved durability and better flexibility when paired with an adjustable base."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-remington-ultra-firm
+  tsi: "Remmington Ultra Firm Tight Top"   # in Tempur Sealy's API; Golden Elegance keeps store prices
+  name: "Golden Elegance Remington Ultra Firm"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Golden Elegance"
+  type: mattress
+  feel: "Ultra Firm"
+  price: 999
+  price_label: "Queen mattress"
+  size_prices:   # store prices set like sealy-remington-soft-hybrid (2026-12-28)
+    - { size: "Twin", mattress: 709 }
+    - { size: "Twin XL", mattress: 749 }
+    - { size: "Full", mattress: 899 }
+    - { size: "Queen", mattress: 999 }
+    - { size: "King / CA King, 1 base", mattress: 1299 }
+    - { size: "King / CA King, 2 bases", mattress: 1299 }
+    - { size: "Split King / CA King", mattress: 1498 }
+  images:
+    - /assets/img/products/sealy/sealy-remington-ultra-firm-1.jpg
+    - /assets/img/products/sealy/sealy-remington-ultra-firm-2.jpg
+    - /assets/img/products/sealy/sealy-remington-ultra-firm-3.jpg
+    - /assets/img/products/sealy/sealy-remington-ultra-firm-4.jpg
+    - /assets/img/products/sealy/sealy-remington-ultra-firm-5.jpg
+  features:
+    - "Ultra Firm Tight Top Comfort: Layers of Sealy® gel foams combine with densely packed encased coils to deliver personalized, flexible, breathable comfort with conforming support and an ultra-firm feel."
+    - "Adaptive Support: The encased coils offer increased stability and support, more flexibility for personalized comfort, and reduced motion transfer so you’ll feel less movement from your partner throughout the night."
+    - "Protective Cover: A durable, soft knit-fabric cover with moisture-wicking MoistureProtect™ helps you stay cool and comfortable, and Surface-Guard Technology™ protects the mattress surface from odors and staining caused by bacteria and common allergens."
+    - "DuraFlex™ Coil Edge System: Densely packed coils surround the edge of this mattress for improved durability and better flexibility when paired with an adjustable base."
+    - "Quality You Can Trust: Sealy® mattresses have been proudly designed, carefully assembled, and thoroughly tested right here in the USA."
+
+- slug: sealy-posturepedic-elite-spring-brenham-ii-tight-top-ultra-firm
+  tsi: "Brenham II Tight Top Ultra Firm"   # prices update daily from Tempur Sealy (scripts/sync-tsi.py)
+  name: "Posturepedic Elite Spring Brenham II Tight Top Ultra Firm"
+  brand: "Sealy®"
+  brand_page: /sealy/
+  collection: "Posturepedic Elite"
+  type: mattress
+  feel: "Ultra Firm"
+  price: 2099
+  price_label: "Queen mattress"
+  size_prices:   # mattress only, from Tempur Sealy's API (2026-12-28)
+    - { size: "Twin XL", mattress: 2019 }
+    - { size: "Full", mattress: 2049 }
+    - { size: "Queen", mattress: 2099 }
+    - { size: "King", mattress: 2599 }
+    - { size: "California King", mattress: 2599 }
+    - { size: "Split King", mattress: 4038 }
+    - { size: "Split California King", mattress: 4038 }
+  images:
+    - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-tight-top-ultra-firm-1.jpg
+    - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-tight-top-ultra-firm-2.jpg
+    - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-tight-top-ultra-firm-3.jpg
+    - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-tight-top-ultra-firm-4.jpg
+    - /assets/img/products/sealy/sealy-posturepedic-elite-spring-brenham-ii-tight-top-ultra-firm-5.jpg
+  features:
+    - "Superior targeted support: PrecisionFit™ Coil adapts to your body's natural alignment, while MaxSupport™ Technology provides ultimate all-night targeted support right where you need it."
+    - "Motion cancellation for sounder sleep: Encased coils offer robust support by reducing motion transfer, helping you feel less movement from your partner."
+    - "Cooling comfort the moment you lie down: SealyChill™ Technology helps keep you cool and comfortable all night long."
+    - "Maximum conforming comfort: ComfortSense™ Gel Memory Foam adapts to your body by evenly distributing weight across the mattress to relieve pressure points."
+    - "Durability you can count on: The DuraFlex™ Coil Edge provides a solid seating surface that’s more durable and flexible when paired with an adjustable base."
+    - "Unmatched reliability: Rest assured night after night with a 10-year warranty."

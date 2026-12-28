@@ -106,6 +106,14 @@ def main():
                 notes.append("- Sale: %s, $%g off %s, %s to %s" % (pname, pr["off"], m["name"], pr["start"], pr["end"]))
             elif (o["promos"][pname]) != pr:
                 notes.append("- Sale changed: %s on %s, now $%g off, %s to %s" % (pname, m["name"], pr["off"], pr["start"], pr["end"]))
+    # Models added to or dropped from our catalog (it follows our floor models). The site shows a
+    # Tempur-Pedic or Sealy mattress only while its `tsi:` name is here, so a new one needs a page.
+    for k in out["models"]:
+        if oldm and k not in oldm:
+            notes.append("- New model in our catalog: %s (add it to products.yml with this tsi name to sell it)" % out["models"][k]["name"])
+    for k in oldm:
+        if k not in out["models"]:
+            notes.append("- Model dropped from our catalog: %s (its page is now hidden)" % oldm[k]["name"])
     if oldm != out["models"]:
         open(OUT, "w").write(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
         print("Updated", OUT, "with", len(models), "models")
