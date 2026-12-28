@@ -15,15 +15,17 @@ export default function (eleventyConfig) {
   eleventyConfig.addDataExtension("yml", (contents, filePath) => {
     const data = loadYaml(contents);
     if (!String(filePath).endsWith("products.yml") || !Array.isArray(data)) return data;
-    let tsi = {};
-    try { tsi = JSON.parse(readFileSync("src/_data/tsi.json", "utf8")).models || {}; } catch { return data; }
+    let tsi = {}, items = {};
+    try { ({ models: tsi = {}, items = {} } = JSON.parse(readFileSync("src/_data/tsi.json", "utf8"))); } catch { return data; }
     const norm = (s) => s.toLowerCase().split(/\s+/).join(" ").trim();
     // A Tempur-Pedic or Sealy mattress shows only while Tempur Sealy's API lists it for our account
     // (our catalog follows our floor models). Skipped if the API data looks broken (under 10 models).
     if (Object.keys(tsi).length >= 10) {
       for (let i = data.length - 1; i >= 0; i--) {
         const p = data[i];
-        if (p.type === "mattress" && /^(sealy|tempur)/i.test(p.brand || "") && !(p.tsi && tsi[norm(p.tsi)])) {
+        const gone = p.tsi_items ? !Object.keys(items).some((k) => Object.keys(p.tsi_items.prefixes).some((x) => k.startsWith(x)))
+          : p.type === "mattress" && /^(sealy|tempur)/i.test(p.brand || "") && !(p.tsi && tsi[norm(p.tsi)]);
+        if (gone) {
           console.log(`[tsi] hiding ${p.slug}: not in Tempur Sealy's API for our account`);
           data.splice(i, 1);
         }
@@ -99,6 +101,40 @@ export default function (eleventyConfig) {
   eleventyConfig.addGlobalData("salePromos", promos);
   // Every Malouf size with its SKU and minimum advertised price (scripts/import-malouf-sizes.py).
   const maloufSizes = JSON.parse(readFileSync("src/_data/malouf_sizes.json", "utf8"));
+  // The same size-and-option lists for Tempur Sealy items in our catalog (tsi.json "items", refreshed
+  // daily) and for products that list their own `variants:` (from a price sheet).
+  // `tsi_items: { option_label, prefixes: { "<SKU prefix>": "<option name, or 'color'>" } }`.
+  const SIZE_ORDER = ["Twin", "Twin XL", "Full", "Queen", "King", "California King", "Split King", "Split Head King", "Split Queen", "Split California King", "Standard", "One size"];
+  const SIZE_NAMES = { "twin xl": "Twin XL", "twin long": "Twin XL", "cal king": "California King", "split cal king": "Split California King",
+    "double": "Full", "small": "One size", "medium": "One size", "large": "One size", "": "One size" };
+  const COLOR_NAMES = { Gray: "Cool Gray", Blue: "Sleepy Blue", Mist: "Silver Mist", Indigo: "Vintage Indigo" };
+  const tsiItems = (() => { try { return JSON.parse(readFileSync("src/_data/tsi.json", "utf8")).items || {}; } catch { return {}; } })();
+  for (const p of loadYaml(readFileSync("src/_data/products.yml", "utf8")) || []) {
+    let variants = (p.variants || []).map((v) => ({ ...v }));
+    if (p.tsi_items) {
+      for (const [sku, it] of Object.entries(tsiItems)) {
+        const pre = Object.keys(p.tsi_items.prefixes).find((x) => sku.startsWith(x));
+        if (!pre || !it.price) continue;
+        const raw = it.size.toLowerCase().replace(/\s+/g, " ").trim();
+        let size = SIZE_NAMES[raw] || it.size.replace(/\b\w/g, (c) => c.toUpperCase());
+        // Split bases and foundations are sold by the half.
+        if (/^split/i.test(size) && ["base", "foundation"].includes(p.type) && !/head/i.test(size)) size += " (each half)";
+        let option = p.tsi_items.prefixes[pre];
+        if (option === "color") option = COLOR_NAMES[it.color] || it.color;
+        variants.push({ size, option: option || null, sku, price: it.price });
+      }
+    }
+    if (!variants.length) continue;
+    const rank = (s) => { const i = SIZE_ORDER.indexOf(s.replace(" (each half)", "")); return i < 0 ? 99 : i; };
+    variants.sort((a, b) => rank(a.size) - rank(b.size) || String(a.option).localeCompare(String(b.option)));
+    const options = [...new Set(variants.map((v) => v.option).filter(Boolean))];
+    const sizes = [...new Set(variants.map((v) => v.size))];
+    const q = variants.findIndex((v) => v.size === "Queen");
+    maloufSizes[p.slug] = { label: p.price_label.replace(/^Queen /, "").replace(/^\w/, (c) => c.toUpperCase()),
+      ...(options.length > 1 && { option_label: (p.tsi_items && p.tsi_items.option_label) || "Option", options }),
+      sizes, min: Math.min(...variants.map((v) => v.price)), default: q < 0 ? 0 : q,
+      variants: variants.map((v) => ({ size: v.size, option: options.length > 1 ? v.option : null, sku: v.sku, price: v.price })) };
+  }
   eleventyConfig.addFilter("sizes", (p) => maloufSizes[p.slug] || null);
 
   eleventyConfig.addFilter("promo", (p) => {
@@ -124,7 +160,8 @@ export default function (eleventyConfig) {
     const url = (p) => `/${p.section || "mattresses"}/${p.slug}/`;
     for (const p of products) {
       // Bedding needs a Malouf SKU (or a choice of SKUs) so the order can be placed on the WRC.
-      if (p.section === "bedding" && !p.sku && !p.options) continue;
+      if (p.section === "bedding" && !p.sku && !p.options && !maloufSizes[p.slug]) continue;
+      if (p.call_for_price) continue;
       if (p.price_from && !p.options) continue;
       const found = promoFor(p.slug);
       const promo = found && { off: found.offer.off, start: found.pr.start, end: found.pr.end };

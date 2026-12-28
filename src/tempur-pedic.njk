@@ -1,16 +1,21 @@
 ---
 layout: base.njk
-title: Tempur-Pedic Mattresses & Bases
-description: Shop Tempur-Pedic TEMPUR-Adapt, ProAdapt, and LuxeAdapt mattresses and TEMPUR-Ergo adjustable bases at Bed Back & Blinds in Dubuque, Iowa.
+title: Tempur-Pedic Mattresses, Bases & Bedding
+description: Shop Tempur-Pedic TEMPUR-Adapt, ProAdapt, and LuxeAdapt mattresses, TEMPUR-Ergo adjustable bases, and Tempur-Pedic pillows, sheets, protectors, and toppers at Bed Back & Blinds in Dubuque, Iowa.
 ---
 {% set onSalePage = true %}{% include "promo-banner.njk" %}
 <section class="section">
   <div class="container">
     <img class="brand-logo" src="/assets/img/brands/tempurpedic-01.png" alt="Tempur-Pedic" width="340">
-    <div class="section-head"><h1>Tempur-Pedic Mattresses &amp; Bases</h1><p>Prices listed are for Queen size. Open any mattress to see every size and order online.</p></div>
+    <div class="section-head"><h1>Tempur-Pedic Mattresses, Bases &amp; Bedding</h1><p>Prices listed are for Queen size. Open anything to see every size and order online. All Tempur-Pedic ships free.</p></div>
+    {% set tpGroups = [["Mattresses", ["mattress"]], ["Adjustable Bases & Foundations", ["base", "foundation"]], ["Pillows", ["pillow"]], ["Sheets & Pillowcases", ["sheets"]], ["Mattress Protectors", ["protector"]], ["Toppers", ["topper"]]] %}
+    <nav class="gallery-nav" aria-label="Tempur-Pedic categories">{% for g in tpGroups %}<a class="chip" href="#{{ g[0] | slugify }}">{{ g[0] }}</a>{% endfor %}</nav>
+    {% for g in tpGroups %}
+    <h2 id="{{ g[0] | slugify }}" style="margin-top:2rem">{{ g[0] }}</h2>
     <div class="product-grid">
-      {% for p in products | byBrand("Tempur-Pedic®") %}{% include "product-card.njk" %}{% endfor %}
+      {% for p in products | byBrand("Tempur-Pedic®") | ofType(g[1]) %}{% include "product-card.njk" %}{% endfor %}
     </div>
+    {% endfor %}
   </div>
 </section>
 

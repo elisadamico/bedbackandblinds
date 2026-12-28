@@ -12,7 +12,7 @@ eleventyComputed:
 ---
 <section class="section">
   <div class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb">{% if product.section == "bedding" %}<a href="/malouf/">Malouf Bedding</a> › {{ product.collection }}{% else %}<a href="/mattresses/">Mattresses</a> › <a href="{{ product.brand_page }}">{{ product.brand }}</a>{% endif %} › {{ product.name }}</nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb">{% if product.section == "bedding" and product.brand == "Malouf" %}<a href="/malouf/">Malouf Bedding</a> › {{ product.collection }}{% elif product.section == "bedding" %}<a href="{{ product.brand_page }}">{{ product.brand }}</a> › <a href="{{ product.brand_page }}#{{ ('Sheets & Pillowcases' if product.collection == 'Sheets' else ('Mattress Protectors' if product.collection == 'Protectors' else product.collection)) | slugify }}">{{ product.collection }}</a>{% else %}<a href="/mattresses/">Mattresses</a> › <a href="{{ product.brand_page }}">{{ product.brand }}</a>{% endif %} › {{ product.name }}</nav>
     <div class="product-layout">
       <div>
         <div class="photo-main"><img data-main-photo src="{{ product.images[0] }}" alt="{{ product.brand }} {{ product.name }}"></div>
@@ -34,7 +34,10 @@ eleventyComputed:
         {% set promo = product | promo %}
         <div class="buy-box{% if promo and promo.live %} promo-live{% endif %}"{% if promo %} data-promo="{{ promo.dates }}"{% endif %}>
           {% if promo %}<p class="sale-line promo-only"><span class="sale-tag inline">Save {{ promo.off | money }}</span> {{ promo.name }} {{ promo.ends }}.{% if promo.details %} <a href="{{ promo.details }}">See offer details</a>{% endif %}</p>{% endif %}
-          {% set sz = product | sizes %}{% if sz %}{% set dv = sz.variants[sz.default] %}
+          {% set sz = product | sizes %}{% if product.call_for_price %}
+          <p class="big-price">Call for price</p>
+          <p class="price-note">Call us at <a href="tel:5635821828">563-582-1828</a> or stop by the store for current pricing.</p>
+          {% elif sz %}{% set dv = sz.variants[sz.default] %}
           <p class="big-price"><span data-size-price>{{ dv.price | money }}</span> <span data-size-label>{{ dv.size }}{% if dv.option %}, {{ dv.option }}{% endif %}</span></p>
           <p class="price-note">Pick a size{% if sz.options %} and {{ sz.option_label | lower }}{% endif %} to see its price.</p>
           <div class="size-pick" data-size-pick data-slug="{{ product.slug }}" data-variants="{{ sz.variants | dump }}">

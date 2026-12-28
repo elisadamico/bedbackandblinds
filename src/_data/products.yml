@@ -701,6 +701,10 @@
   type: base
   price: 999
   price_label: "Queen base"
+  variants:   # Sealy price sheet for our account (Tim Giles, 2026-12-28). Twin XL: call for price
+    - { size: "Full", sku: "630177-F", price: 999 }
+    - { size: "Queen", sku: "630177-Q", price: 999 }
+    - { size: "Split California King (each half)", sku: "630178", price: 899 }
   images:
     - /assets/img/products/sealy/sealy-ease-power-base-1.jpg
     - /assets/img/products/sealy/sealy-ease-power-base-2.jpg
@@ -721,6 +725,12 @@
   type: foundation
   price: 250
   price_label: "Queen foundation"
+  variants:   # Sealy price sheet for our account (Tim Giles, 2026-12-28)
+    - { size: "Twin", sku: "632008-T", price: 175 }
+    - { size: "Twin XL", sku: "632008-TX", price: 175 }
+    - { size: "Full", sku: "632008-F", price: 250 }
+    - { size: "Queen", sku: "632008-Q", price: 250 }
+    - { size: "Split Queen (each half)", sku: "632008-SQ", price: 175 }
   images:
     - /assets/img/products/sealy/sealy-stablesupport-foundation-5-1.jpg
     - /assets/img/products/sealy/sealy-stablesupport-foundation-5-2.jpg
@@ -740,6 +750,12 @@
   type: foundation
   price: 250
   price_label: "Queen foundation"
+  variants:   # Sealy price sheet for our account (Tim Giles, 2026-12-28)
+    - { size: "Twin", sku: "632007-T", price: 175 }
+    - { size: "Twin XL", sku: "632007-TX", price: 175 }
+    - { size: "Full", sku: "632007-F", price: 250 }
+    - { size: "Queen", sku: "632007-Q", price: 250 }
+    - { size: "Split Queen (each half)", sku: "632007-SQ", price: 175 }
   images:
     - /assets/img/products/sealy/sealy-stablesupport-foundation-9-1.jpg
     - /assets/img/products/sealy/sealy-stablesupport-foundation-9-2.jpg
@@ -1193,6 +1209,7 @@
   price: 999
   price_label: "Queen base"
   ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  call_for_price: true   # not in our Tempur Sealy catalog or on a price sheet (2026-12-28)
   images:
     - /assets/img/products/tp-tempur-ease-power-base.png
   features:
@@ -1210,6 +1227,8 @@
   price: 1699
   price_label: "Queen base"
   ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"25552": ""}
   images:
     - /assets/img/products/tp-tempur-ergo-base.png
     - /assets/img/products/frspfpiabsvt.jpg
@@ -1231,6 +1250,8 @@
   price: 2199
   price_label: "Queen base"
   ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"25553": ""}
   images:
     - /assets/img/products/tp-tempur-ergo-smart-base.png
     - /assets/img/products/frrmazvcfuyl.jpg
@@ -1251,6 +1272,8 @@
   price: 2699
   price_label: "Queen base"
   ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"25554": ""}
   images:
     - /assets/img/products/tp-tempur-ergo-prosmart-base.png
   features:
@@ -1267,6 +1290,9 @@
   price: 380
   price_label: "Queen foundation"
   ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Profile
+    prefixes: {"20514": "High profile, 9\"", "21514": "Low profile, 5\"", "22514": "Ultra-low profile, 2\""}
   images:
     - /assets/img/products/tp-tempur-flat-foundation.png
     - /assets/img/products/freefybuvpmx.jpg
@@ -3015,3 +3041,549 @@
     - "Maximum conforming comfort: ComfortSense™ Gel Memory Foam adapts to your body by evenly distributing weight across the mattress to relieve pressure points."
     - "Durability you can count on: The DuraFlex™ Coil Edge provides a solid seating surface that’s more durable and flexible when paired with an adjustable base."
     - "Unmatched reliability: Rest assured night after night with a 10-year warranty."
+
+- slug: tempur-ergo-prosmart-air-base
+  name: "TEMPUR-Ergo® ProSmart® Air Base"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  collection: "Power Bases"
+  type: base
+  price: 3699
+  price_label: "Queen base"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"25556": ""}
+  images:
+    - /assets/img/products/tempur/tempur-ergo-prosmart-air-base-1.jpg
+    - /assets/img/products/tempur/tempur-ergo-prosmart-air-base-2.jpg
+    - /assets/img/products/tempur/tempur-ergo-prosmart-air-base-3.jpg
+    - /assets/img/products/tempur/tempur-ergo-prosmart-air-base-4.jpg
+  features:
+    - "Raising up to 6 inches, this feature gives extra support for your lower back to help you stay comfortable all night — for every position, including stomach sleepers."
+    - "Take complete control of your comfort with endless ergonomic positions to give you the ultimate support and customization while sleeping, reading, watching TV, and more."
+    - "Intensify your mattress massage with two massage zones — one at the head and one at the feet, with three levels of intensity."
+    - "Recharge your device while you recharge your body with USB and USB C ports on each side of the base."
+    - "Navigate your bedroom at night without tripping or disturbing your partner with LED underbed lighting, easily activated with your wireless remote."
+    - "Adapt your bed to your ideal height at any time by shortening or elongating the adjustable legs on your base to flat, 3, 6, 9, or 12 inches, so it can fit easily into your existing bedroom furniture. Or remove the legs completely to make the base compatible with platform beds."
+
+- slug: tempur-classic-cotton-sheet-set
+  name: "TEMPUR Classic Cotton Sheet Set"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Sheets"
+  type: sheets
+  price: 119
+  price_label: "Queen sheet set"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Color
+    prefixes: {"40100": "color"}
+  images:
+    - /assets/img/products/tempur/tempur-classic-cotton-sheet-set-1.jpg
+    - /assets/img/products/tempur/tempur-classic-cotton-sheet-set-2.jpg
+    - /assets/img/products/tempur/tempur-classic-cotton-sheet-set-3.jpg
+    - /assets/img/products/tempur/tempur-classic-cotton-sheet-set-4.jpg
+  features:
+    - "Provides you a with a premium super soft fabric that is also incredibly strong"
+    - "Helps promote a more comfortable sleep environment"
+    - "Helps ensure that your sheets maintain long-lasting comfort, quality, and durability"
+    - "Ensures your mattress protector maintains shape over time, providing the ultimate fit and a smooth finish over your mattress"
+    - "Signature fitted-sheet corner straps create a secure, non-slip application, eliminating shifting and wrinkles while you sleep. Straps ensure the protector stays in place night after night, so you don’t even notice it’s there"
+
+- slug: tempur-luxe-egyptian-cotton-sheet-set
+  name: "TEMPUR Luxe Egyptian Cotton Sheet Set"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Sheets"
+  type: sheets
+  price: 289
+  price_label: "Queen sheet set"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Color
+    prefixes: {"40101": "color"}
+  images:
+    - /assets/img/products/tempur/tempur-luxe-egyptian-cotton-sheet-set-1.jpg
+    - /assets/img/products/tempur/tempur-luxe-egyptian-cotton-sheet-set-2.jpg
+    - /assets/img/products/tempur/tempur-luxe-egyptian-cotton-sheet-set-3.jpg
+    - /assets/img/products/tempur/tempur-luxe-egyptian-cotton-sheet-set-4.jpg
+  features:
+    - "400-thread count provides you a with a of premium super soft fabric that is also incredibly strong"
+    - "Helps ensure that your sheets maintain long-lasting comfort, quality, and durability"
+    - "Ensures your mattress protector maintains shape over time, providing the ultimate fit and a smooth finish over your mattress"
+    - "Signature fitted-sheet corner straps create a secure, non-slip application, eliminating shifting and wrinkles while you sleep. Straps ensure the protector stays in place night after night, so you don’t even notice it’s there"
+
+- slug: tempur-rayon-from-bamboo-sheet-set
+  name: "TEMPUR Rayon from Bamboo Sheet Set"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Sheets"
+  type: sheets
+  price: 149
+  price_label: "Queen sheet set"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Color
+    prefixes: {"40102": "color"}
+  images:
+    - /assets/img/products/tempur/tempur-rayon-from-bamboo-sheet-set-1.jpg
+    - /assets/img/products/tempur/tempur-rayon-from-bamboo-sheet-set-2.jpg
+    - /assets/img/products/tempur/tempur-rayon-from-bamboo-sheet-set-3.jpg
+    - /assets/img/products/tempur/tempur-rayon-from-bamboo-sheet-set-4.jpg
+  features:
+    - "To keep you cool and comfortable while you sleep"
+    - "Helps promote a more comfortable sleep environment"
+    - "Signature fitted-sheet corner straps create a secure, non-slip application, eliminating shifting and wrinkles while you sleep. Straps ensure the protector stays in place night after night, so you don’t even notice it’s there"
+
+- slug: tempur-breeze-cooling-sheet-set
+  name: "TEMPUR-Breeze® Cooling Sheet Set"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Sheets"
+  type: sheets
+  price: 419
+  price_label: "Queen sheet set"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Color
+    prefixes: {"40103": "color"}
+  images:
+    - /assets/img/products/tempur/tempur-breeze-cooling-sheet-set-1.jpg
+    - /assets/img/products/tempur/tempur-breeze-cooling-sheet-set-2.jpg
+    - /assets/img/products/tempur/tempur-breeze-cooling-sheet-set-3.jpg
+    - /assets/img/products/tempur/tempur-breeze-cooling-sheet-set-4.jpg
+  features:
+    - "Fabric promotes a more comfortable sleep experience that won’t leave you feeling overheated"
+    - "To keep you cool and comfortable while you sleep"
+    - "Helps promote a more comfortable sleep environment"
+    - "Sheets are designed to complement and not interfere with Tempur-Pedic breeze cooling technology"
+    - "Ensures your mattress protector maintains shape over time, providing the ultimate fit and a smooth finish over your mattress"
+    - "Signature fitted-sheet corner straps create a secure, non-slip application, eliminating shifting and wrinkles while you sleep. Straps ensure the protector stays in place night after night, so you don’t even notice it’s there"
+
+- slug: tempur-adapt-luxe-egyptian-cotton-sheets
+  name: "TEMPUR-Adapt® Luxe Egyptian Cotton Sheet Set"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Sheets"
+  type: sheets
+  price: 349
+  price_label: "Queen sheet set"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Color
+    prefixes: {"40119": "color"}
+  images:
+    - /assets/img/products/tempur/tempur-adapt-luxe-egyptian-cotton-sheets-1.jpg
+    - /assets/img/products/tempur/tempur-adapt-luxe-egyptian-cotton-sheets-2.jpg
+    - /assets/img/products/tempur/tempur-adapt-luxe-egyptian-cotton-sheets-3.jpg
+    - /assets/img/products/tempur/tempur-adapt-luxe-egyptian-cotton-sheets-4.jpg
+  features:
+    - "400-thread count provides you a with a of premium super soft fabric that is also incredibly strong"
+    - "Helps ensure that your sheets maintain long-lasting comfort, quality, and durability"
+    - "Ensures your mattress protector maintains shape over time, providing the ultimate fit and a smooth finish over your mattress"
+    - "Signature fitted-sheet corner straps create a secure, non-slip application, eliminating shifting and wrinkles while you sleep. Straps ensure the protector stays in place night after night, so you don’t even notice it’s there"
+
+- slug: tempur-luxe-egyptian-cotton-pillowcase-set
+  name: "TEMPUR Luxe Egyptian Cotton Pillowcase Set"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Sheets"
+  type: sheets
+  price: 79
+  price_label: "Queen pillowcase set"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Color
+    prefixes: {"40107": "color"}
+  images:
+    - /assets/img/products/tempur/tempur-luxe-egyptian-cotton-pillowcase-set-1.jpg
+    - /assets/img/products/tempur/tempur-luxe-egyptian-cotton-pillowcase-set-2.jpg
+    - /assets/img/products/tempur/tempur-luxe-egyptian-cotton-pillowcase-set-3.jpg
+    - /assets/img/products/tempur/tempur-luxe-egyptian-cotton-pillowcase-set-4.jpg
+  features:
+    - "400-thread count provides you a with a of premium super soft fabric that is also incredibly strong"
+    - "Helps ensure that your sheets maintain long-lasting comfort, quality, and durability"
+    - "Ensures your mattress protector maintains shape over time, providing the ultimate fit and a smooth finish over your mattress"
+    - "Signature fitted-sheet corner straps create a secure, non-slip application, eliminating shifting and wrinkles while you sleep. Straps ensure the protector stays in place night after night, so you don’t even notice it’s there"
+
+- slug: tempur-breeze-pillowcase-set
+  name: "TEMPUR-Breeze® Pillowcase Set"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Sheets"
+  type: sheets
+  price: 99
+  price_label: "Queen pillowcase set"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Color
+    prefixes: {"40109": "color"}
+  images:
+    - /assets/img/products/tempur/tempur-breeze-pillowcase-set-1.jpg
+    - /assets/img/products/tempur/tempur-breeze-pillowcase-set-2.jpg
+    - /assets/img/products/tempur/tempur-breeze-pillowcase-set-3.jpg
+    - /assets/img/products/tempur/tempur-breeze-pillowcase-set-4.jpg
+  features:
+    - "Fabric promotes a more comfortable sleep experience that won’t leave you feeling overheated"
+    - "To keep you cool and comfortable while you sleep"
+    - "Helps promote a more comfortable sleep environment"
+    - "Sheets are designed to complement and not interfere with Tempur-Pedic breeze cooling technology"
+    - "Ensures your mattress protector maintains shape over time, providing the ultimate fit and a smooth finish over your mattress"
+    - "Signature fitted-sheet corner straps create a secure, non-slip application, eliminating shifting and wrinkles while you sleep. Straps ensure the protector stays in place night after night, so you don’t even notice it’s there"
+
+- slug: tempur-mattress-protector
+  name: "TEMPUR-Protect® Mattress Protector"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Protectors"
+  type: protector
+  price: 229
+  price_label: "Queen protector"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"45928": ""}
+  images:
+    - /assets/img/products/tempur/tempur-mattress-protector-1.jpg
+    - /assets/img/products/tempur/tempur-mattress-protector-2.jpg
+    - /assets/img/products/tempur/tempur-mattress-protector-3.jpg
+    - /assets/img/products/tempur/tempur-mattress-protector-4.jpg
+  features:
+    - "To help keep you cool and comfortable while you sleep."
+    - "Protector shields your mattress from spills, stains, and accidents."
+    - "Protects against common allergens such as dust mite dander and mold, helping it stay fresh."
+    - "Ensures your mattress protector maintains shape over time, providing the ultimate fit and a smooth finish over your mattress."
+    - "Signature fitted-sheet corner straps create a secure, non-slip application, eliminating shifting and wrinkles while you sleep. Straps ensure the protector stays in place night after night, so you don’t even notice it’s there."
+
+- slug: tempur-breeze-mattress-protector
+  name: "TEMPUR-Protect® Breeze Mattress Protector"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Protectors"
+  type: protector
+  price: 289
+  price_label: "Queen protector"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"45918": ""}
+  images:
+    - /assets/img/products/tempur/tempur-breeze-mattress-protector-1.jpg
+    - /assets/img/products/tempur/tempur-breeze-mattress-protector-2.jpg
+    - /assets/img/products/tempur/tempur-breeze-mattress-protector-3.jpg
+    - /assets/img/products/tempur/tempur-breeze-mattress-protector-4.jpg
+  features:
+    - "Fabric promotes a more comfortable sleep experience that won’t leave you feeling overheated."
+    - "Sheets are designed to complement and not interfere with Tempur-Pedic breeze cooling technology."
+    - "To help keep you cool and comfortable while you sleep."
+    - "Protector shields your mattress from spills, stains, and accidents."
+    - "Protects against common allergens such as dust mite dander and mold, helping it stay fresh."
+    - "Ensures your mattress protector maintains shape over time, providing the ultimate fit and a smooth finish over your mattress."
+
+- slug: tempur-adapt-topper
+  name: "TEMPUR-Adapt® Topper"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Toppers"
+  type: topper
+  price: 359
+  price_label: "Queen topper"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"11182": ""}
+  images:
+    - /assets/img/products/tempur/tempur-adapt-topper-1.jpg
+    - /assets/img/products/tempur/tempur-adapt-topper-2.jpg
+    - /assets/img/products/tempur/tempur-adapt-topper-3.jpg
+    - /assets/img/products/tempur/tempur-adapt-topper-4.jpg
+  features:
+    - "Made with 3 inches of the same one-of-a-kind technology found in all of our mattresses with truly personalized support that instantly responds to your weight, shape, and temperature. Improve the feel and support of any mattress."
+    - "Breathable, high-stretch knit cover is enhanced with moisture-wicking properties to help you feel cool and dry."
+    - "Signature Staytight™ corner straps create a secure, non-slip application on your mattress, helping to eliminate shifting while you sleep. Keeps your topper in place night after night."
+    - "Completely removable and washable cover zips off for easy cleaning. Plus, it's dust-mite and allergen-resistant. Machine Washable."
+
+- slug: tempur-adapt-cooling-topper
+  name: "TEMPUR-Adapt® + Cooling Topper"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Toppers"
+  type: topper
+  price: 439
+  price_label: "Queen topper"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"11989": ""}
+  images:
+    - /assets/img/products/tempur/tempur-adapt-cooling-topper-1.jpg
+    - /assets/img/products/tempur/tempur-adapt-cooling-topper-2.jpg
+    - /assets/img/products/tempur/tempur-adapt-cooling-topper-3.jpg
+    - /assets/img/products/tempur/tempur-adapt-cooling-topper-4.jpg
+  features:
+    - "Made with 3 inches of the same one-of-a-kind technology found in all of our mattresses with truly personalized support that instantly responds to your weight, shape, and temperature. Improve the feel and support of any mattress."
+    - "Completely removable and washable cover zips off for easy cleaning. Plus, it's dust-mite and allergen-resistant. Machine Washable."
+    - "Signature Staytight™ corner straps create a secure, non-slip application on your mattress, helping to eliminate shifting while you sleep. Keeps your topper in place night after night."
+    - "Breathable, high-stretch knit cover is enhanced with moisture-wicking properties to help you feel cool and dry."
+
+- slug: tempur-cloud-topper
+  name: "TEMPUR-Cloud® Topper"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Toppers"
+  type: topper
+  price: 164
+  price_label: "Queen topper"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"11987": ""}
+  images:
+    - /assets/img/products/tempur/tempur-cloud-topper-1.jpg
+    - /assets/img/products/tempur/tempur-cloud-topper-2.jpg
+    - /assets/img/products/tempur/tempur-cloud-topper-3.jpg
+    - /assets/img/products/tempur/tempur-cloud-topper-4.jpg
+  features:
+    - "Premium memory foam improves the comfort of a mattress"
+    - "Our proprietary formulation adapts to your body for personalized support"
+    - "2\" of TEMPUR-Material provides best-in-class support to achieve optimal sleep"
+    - "Adapts to your weight for targeted, personalized comfort every time"
+    - "Removable and washable as well as dust-mite and allergen resistant"
+    - "The Cloud topper features a fitted cover for a more secure fit, so you can sleep comfortable all night long."
+
+- slug: tempur-adapt-proadjust-pillow
+  name: "TEMPUR-Adapt® ProAdjust Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 125
+  price_label: "Queen pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15132": ""}
+  images:
+    - /assets/img/products/tempur/tempur-adapt-proadjust-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-adapt-proadjust-pillow-2.jpg
+    - /assets/img/products/tempur/tempur-adapt-proadjust-pillow-3.jpg
+    - /assets/img/products/tempur/tempur-adapt-proadjust-pillow-4.jpg
+  features:
+    - "Exclusive TEMPUR-Material™ can be added or removed for exceptional support and comfort."
+    - "Designed to adapt to your head, neck, and shoulders, TEMPUR-Material™ delivers exceptional pressure relief to help reduce aches and pains."
+    - "The removable, machine-washable SmartClimate® Cover is woven with special fibers that draw heat away from the body for all-night cooling comfort."
+
+- slug: tempur-adapt-prohi-pillow
+  name: "TEMPUR-Adapt® ProHi 2.0 Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 175
+  price_label: "Queen pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15376": ""}
+  images:
+    - /assets/img/products/tempur/tempur-adapt-prohi-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-adapt-prohi-pillow-2.jpg
+    - /assets/img/products/tempur/tempur-adapt-prohi-pillow-3.jpg
+    - /assets/img/products/tempur/tempur-adapt-prohi-pillow-4.jpg
+  features:
+    - "TEMPUR-Material™ adapts to your shape for all-night comfort, personalized support, and exceptional pressure relief."
+    - "The high 6.6\" profile is designed to provide the most comfort and support for side and combination sleepers."
+    - "Designed to adapt to your head, neck, and shoulders, TEMPUR-Material™ delivers exceptional pressure relief to help reduce aches and pains."
+    - "The removable, machine-washable SmartClimate® Cover is woven with special fibers that draw heat away from the body for all-night cooling comfort."
+    - "Complete your sleep system with a pillow specifically designed to complement the innovative sleep technologies brought to you by the Tempur-Pedic® Adapt collection."
+
+- slug: tempur-adapt-prolo-pillow
+  name: "TEMPUR-Adapt® ProLo 2.0 Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 175
+  price_label: "Queen pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15374": ""}
+  images:
+    - /assets/img/products/tempur/tempur-adapt-prolo-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-adapt-prolo-pillow-2.jpg
+    - /assets/img/products/tempur/tempur-adapt-prolo-pillow-3.jpg
+    - /assets/img/products/tempur/tempur-adapt-prolo-pillow-4.jpg
+  features:
+    - "The low 5\" profile with a medium-firm feel allows stomach and back sleepers to enjoy deeply comfortable, supportive sleep every single night."
+    - "A single piece of proprietary TEMPUR-Material™ adapts to your shape for all-night comfort, personalized support, and exceptional pressure relief to help reduce aches and pains."
+
+- slug: tempur-breeze-prohi-pillow
+  name: "TEMPUR-Breeze® ProHi 2.0 Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 225
+  price_label: "Queen pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15382": ""}
+  images:
+    - /assets/img/products/tempur/tempur-breeze-prohi-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-breeze-prohi-pillow-2.jpg
+    - /assets/img/products/tempur/tempur-breeze-prohi-pillow-3.jpg
+    - /assets/img/products/tempur/tempur-breeze-prohi-pillow-4.jpg
+  features:
+    - "Innovative cooling Breeze® technology helps absorb excess body heat throughout the night for an enhanced cooling effect perfect for hot sleepers."
+    - "A high 6.6\" profile delivers maximum comfort and support for those who sleep on their back or side."
+    - "Designed to adapt to your head, neck, and shoulders, TEMPUR-Material™ delivers exceptional pressure relief to help reduce aches and pains."
+    - "The removable, machine-washable SmartClimate® Cover is woven with special fibers that draw heat away from the body for all-night cooling comfort."
+    - "Designed to complement the TEMPUR-Breeze® collection, TEMPUR-Breeze® ProHi Pillows enhance your sleep system with cooling comfort and all-night targeted support."
+
+- slug: tempur-breeze-prolo-pillow
+  name: "TEMPUR-Breeze® ProLo 2.0 Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 225
+  price_label: "Queen pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15381": ""}
+  images:
+    - /assets/img/products/tempur/tempur-breeze-prolo-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-breeze-prolo-pillow-2.jpg
+    - /assets/img/products/tempur/tempur-breeze-prolo-pillow-3.jpg
+    - /assets/img/products/tempur/tempur-breeze-prolo-pillow-4.jpg
+  features:
+    - "Innovative cooling Breeze® technology helps absorb excess body heat throughout the night for an enhanced cooling effect perfect for anyone who sleeps hot."
+    - "The low 5\" profile provides maximum comfort and support for stomach and back sleepers every single night."
+    - "Designed to adapt to your head, neck, and shoulders, TEMPUR-Material™ delivers exceptional pressure relief to help reduce aches and pains."
+    - "The removable, machine-washable SmartClimate® Cover is woven with special fibers that draw heat away from the body for all-night cooling comfort."
+    - "Complete your sleep system with a pillow specifically designed to complement the innovative sleep technologies brought to you by the Tempur-Pedic® Breeze collection."
+
+- slug: tempur-neck-pillow
+  name: "TEMPUR-Neck™ Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 104
+  price_label: "Pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    option_label: Profile
+    prefixes: {"1530015": "High profile, 4.5\"", "1530041": "Low profile, 3\"", "1530111": "Medium profile, 4\""}
+  images:
+    - /assets/img/products/tempur/tempur-neck-pillow-1.jpg
+  features:
+    - "The contoured design supports the curve created by your head, neck and shoulders for comforting therapeutic support."
+    - "Shaped"
+    - "Contoured TEMPUR® material"
+    - "Removable and washable cover"
+    - "Dust mite and allergen-resistant"
+    - "Given the personal nature of this product, we cannot accept returns."
+
+- slug: tempur-symphony-pillow
+  name: "TEMPUR-Symphony™ Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 104
+  price_label: "Pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15390": ""}
+  images:
+    - /assets/img/products/tempur/tempur-symphony-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-symphony-pillow-2.jpg
+    - /assets/img/products/tempur/tempur-symphony-pillow-3.jpg
+  features:
+    - "Made with TEMPUR® Material that adapts to your head and neck"
+    - "Two sides: a contoured side for back and side sleepers and a traditional side"
+
+- slug: tempur-everyday-comfort-pillow
+  name: "TEMPUR Everyday Comfort Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 99
+  price_label: "Pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15178": ""}
+  images:
+    - /assets/img/products/tempur/tempur-everyday-comfort-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-everyday-comfort-pillow-2.jpg
+    - /assets/img/products/tempur/tempur-everyday-comfort-pillow-3.jpg
+    - /assets/img/products/tempur/tempur-everyday-comfort-pillow-4.jpg
+  features:
+    - "Adapts to your unique shape for pressure-relieving alignment of your head, neck, and shoulders."
+    - "Designed with a lighter-weight blend of one-of-a-kind TEMPUR-Material®."
+    - "A removable, washable SmartClimate® cover features heat-absorbing fibers to help keep you cool and comfortable."
+    - "Perfect for Twin- or Queen-size beds."
+    - "Pair the Tempur-Pedic® Comfort Pillow with any Tempur-Pedic® mattress and adjustable base for a complete sleep system designed to deliver deep, undisturbed rest."
+
+- slug: tempur-body-pillow
+  name: "TEMPUR Body Pillow"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 129
+  price_label: "Pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15153": ""}
+  images:
+    - /assets/img/products/tempur/tempur-body-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-body-pillow-2.jpg
+    - /assets/img/products/tempur/tempur-body-pillow-3.jpg
+    - /assets/img/products/tempur/tempur-body-pillow-4.jpg
+  features:
+    - "Developed by NASA, perfected by TempurPedic® scientists, this unique adjustable blend delivers personalized comfort and pressure-relieving support."
+    - "Developed by NASA, perfected by TempurPedic® scientists, this unique adjustable blend delivers personalized comfort and pressure-relieving support."
+    - "Adaptable design allows users to remove or adjust the Tempur® Material inside for personalized support and comfort."
+    - "Adaptable design allows users to remove or adjust the Tempur® Material inside for personalized support and comfort."
+    - "Maintains its shape over time – without flattening or shifting – to keep you aligned night after night."
+    - "Maintains its shape over time – without flattening or shifting – to keep you aligned night after night."
+
+- slug: tempur-travel-neck-pillow
+  name: "TEMPUR NeckPillow, Travel"
+  brand: "Tempur-Pedic®"
+  brand_page: /tempur-pedic/
+  section: bedding
+  collection: "Pillows"
+  type: pillow
+  price: 84
+  price_label: "Pillow"
+  ship_free: true   # free shipping on all Tempur-Pedic, lower 48 (decided 2026-12-17)
+  tsi_items:   # every size and color in our Tempur Sealy catalog, prices update daily (scripts/sync-tsi.py)
+    prefixes: {"15325": ""}
+  images:
+    - /assets/img/products/tempur/tempur-travel-neck-pillow-1.jpg
+    - /assets/img/products/tempur/tempur-travel-neck-pillow-2.jpg
+  features:
+    - "TEMPUR-Neck Pillow in a smaller format designed for packing, the ridged design supports your head, neck and shoulders."
+    - "Shaped"
+    - "Contoured TEMPUR® material"
+    - "Removable and washable cover"
+    - "Dust mite and allergen-resistant"
+    - "Includes a storage pouch"

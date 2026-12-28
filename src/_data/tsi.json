@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/sync-tsi.py from Tempur Sealy's S1 product API. Don't edit by hand.",
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "models": {
   "brenham ii euro pillow top firm": {
    "name": "Brenham II Euro Pillow Top Firm",
@@ -894,6 +894,1754 @@
      "off": 300
     }
    }
+  }
+ },
+ "items": {
+  "11182130": {
+   "name": "TEMPUR-Adapt Topper, Twin",
+   "size": "Twin",
+   "color": "",
+   "price": 269.0
+  },
+  "11182131": {
+   "name": "TEMPUR-Adapt Topper, Twin XL",
+   "size": "Twin Xl",
+   "color": "",
+   "price": 269.0
+  },
+  "11182140": {
+   "name": "TEMPUR-Adapt Topper, Full",
+   "size": "Full",
+   "color": "",
+   "price": 319.0
+  },
+  "11182151": {
+   "name": "TEMPUR-Adapt Topper, Queen",
+   "size": "Queen",
+   "color": "",
+   "price": 359.0
+  },
+  "11182161": {
+   "name": "TEMPUR-Adapt Topper, King",
+   "size": "King",
+   "color": "",
+   "price": 409.0
+  },
+  "11182162": {
+   "name": "TEMPUR-Adapt Topper, California King",
+   "size": "Cal King",
+   "color": "",
+   "price": 409.0
+  },
+  "11987130": {
+   "name": "TEMPUR-Cloud Topper, Twin",
+   "size": "Twin",
+   "color": "",
+   "price": 144.0
+  },
+  "11987131": {
+   "name": "TEMPUR-Cloud Topper, Twin XL",
+   "size": "Twin Xl",
+   "color": "",
+   "price": 144.0
+  },
+  "11987140": {
+   "name": "TEMPUR-Cloud Topper, Full",
+   "size": "Full",
+   "color": "",
+   "price": 154.0
+  },
+  "11987151": {
+   "name": "TEMPUR-Cloud Topper, Queen",
+   "size": "Queen",
+   "color": "",
+   "price": 164.0
+  },
+  "11987161": {
+   "name": "TEMPUR-Cloud Topper, King",
+   "size": "King",
+   "color": "",
+   "price": 214.0
+  },
+  "11987162": {
+   "name": "TEMPUR-Cloud Topper, California King",
+   "size": "Cal King",
+   "color": "",
+   "price": 214.0
+  },
+  "11989130": {
+   "name": "TEMPUR-Adapt + Cooling Topper, Twin",
+   "size": "Twin",
+   "color": "",
+   "price": 339.0
+  },
+  "11989131": {
+   "name": "TEMPUR-Adapt + Cooling Topper, Twin XL",
+   "size": "Twin Xl",
+   "color": "",
+   "price": 339.0
+  },
+  "11989140": {
+   "name": "TEMPUR-Adapt + Cooling Topper, Full",
+   "size": "Full",
+   "color": "",
+   "price": 389.0
+  },
+  "11989151": {
+   "name": "TEMPUR-Adapt + Cooling Topper, Queen",
+   "size": "Queen",
+   "color": "",
+   "price": 439.0
+  },
+  "11989161": {
+   "name": "TEMPUR-Adapt + Cooling Topper, King",
+   "size": "King",
+   "color": "",
+   "price": 509.0
+  },
+  "11989162": {
+   "name": "TEMPUR-Adapt + Cooling Topper, California King",
+   "size": "Cal King",
+   "color": "",
+   "price": 509.0
+  },
+  "151321P5": {
+   "name": "Tempur-Pedic Adapt ProAdjust",
+   "size": "Queen",
+   "color": "",
+   "price": 125.0
+  },
+  "151321P6": {
+   "name": "Tempur-Pedic Adapt ProAdjust",
+   "size": "King",
+   "color": "",
+   "price": 165.0
+  },
+  "151531P4": {
+   "name": "TempurPedic Body Pillow",
+   "size": "",
+   "color": "",
+   "price": 129.0
+  },
+  "151781P4": {
+   "name": "Tempur-Pedic Everyday Comfort Pillow",
+   "size": "",
+   "color": "",
+   "price": 99.0
+  },
+  "15300154": {
+   "name": "TEMPUR-Neck™ Pillow - High Profile 4.5\"",
+   "size": "Large",
+   "color": "",
+   "price": 134.0
+  },
+  "15300414": {
+   "name": "TEMPUR-Neck™ Pillow - Low Profile 3\"",
+   "size": "Small",
+   "color": "",
+   "price": 104.0
+  },
+  "15301115": {
+   "name": "TEMPUR-Neck™ Pillow - Medium Profile 4\"",
+   "size": "Medium",
+   "color": "",
+   "price": 114.0
+  },
+  "15325144": {
+   "name": "The NeckPillow by Tempur-Pedic®- Travel 4\"",
+   "size": "Standard",
+   "color": "",
+   "price": 84.0
+  },
+  "153742P5": {
+   "name": "Tempur-Pedic Adapt ProLo 2.0",
+   "size": "Queen",
+   "color": "",
+   "price": 175.0
+  },
+  "153742P6": {
+   "name": "Tempur-Pedic Adapt ProLo 2.0",
+   "size": "King",
+   "color": "",
+   "price": 215.0
+  },
+  "153762P5": {
+   "name": "Tempur-Pedic Adapt ProHi 2.0",
+   "size": "Queen",
+   "color": "",
+   "price": 175.0
+  },
+  "153762P6": {
+   "name": "Tempur-Pedic Adapt ProHi 2.0",
+   "size": "King",
+   "color": "",
+   "price": 215.0
+  },
+  "153812P5": {
+   "name": "Tempur-Pedic Breeze ProLo 2.0",
+   "size": "Queen",
+   "color": "",
+   "price": 225.0
+  },
+  "153812P6": {
+   "name": "Tempur-Pedic Breeze ProLo 2.0",
+   "size": "King",
+   "color": "",
+   "price": 275.0
+  },
+  "153822P5": {
+   "name": "Tempur-Pedic Breeze ProHi 2.0",
+   "size": "Queen",
+   "color": "",
+   "price": 225.0
+  },
+  "153822P6": {
+   "name": "Tempur-Pedic Breeze ProHi 2.0",
+   "size": "King",
+   "color": "",
+   "price": 275.0
+  },
+  "15390515": {
+   "name": "TEMPUR-Symphony™ Pillow",
+   "size": "Standard",
+   "color": "",
+   "price": 104.0
+  },
+  "20514110": {
+   "name": "TEMPUR-Flat® High Profile Foundation",
+   "size": "Twin",
+   "color": "",
+   "price": 255.0
+  },
+  "20514120": {
+   "name": "TEMPUR-Flat® High Profile Foundation",
+   "size": "Twin Long",
+   "color": "",
+   "price": 255.0
+  },
+  "20514130": {
+   "name": "TEMPUR-Flat® High Profile Foundation",
+   "size": "Full",
+   "color": "",
+   "price": 380.0
+  },
+  "20514150": {
+   "name": "TEMPUR-Flat® High Profile Foundation",
+   "size": "Queen",
+   "color": "",
+   "price": 380.0
+  },
+  "20514160": {
+   "name": "TEMPUR-Flat® High Profile Foundation",
+   "size": "Split Queen",
+   "color": "",
+   "price": 255.0
+  },
+  "20514190": {
+   "name": "TEMPUR-Flat® High Profile Foundation",
+   "size": "Split Cal King",
+   "color": "",
+   "price": 255.0
+  },
+  "21514120": {
+   "name": "TEMPUR-Flat® Low Profile Foundation",
+   "size": "Twin Long",
+   "color": "",
+   "price": 255.0
+  },
+  "21514130": {
+   "name": "TEMPUR-Flat® Low Profile Foundation",
+   "size": "Full",
+   "color": "",
+   "price": 380.0
+  },
+  "21514150": {
+   "name": "TEMPUR-Flat® Low Profile Foundation",
+   "size": "Queen",
+   "color": "",
+   "price": 380.0
+  },
+  "21514160": {
+   "name": "TEMPUR-Flat® Low Profile Foundation",
+   "size": "Split Queen",
+   "color": "",
+   "price": 255.0
+  },
+  "21514190": {
+   "name": "TEMPUR-Flat® Low Profile Foundation",
+   "size": "Split Cal King",
+   "color": "",
+   "price": 255.0
+  },
+  "22514110": {
+   "name": "TEMPUR-Flat® Ultra Low Profile Foundation",
+   "size": "Twin",
+   "color": "",
+   "price": 255.0
+  },
+  "22514120": {
+   "name": "TEMPUR-Flat® Ultra Low Profile Foundation",
+   "size": "Twin Long",
+   "color": "",
+   "price": 255.0
+  },
+  "22514130": {
+   "name": "TEMPUR-Flat® Ultra Low Profile Foundation",
+   "size": "Full",
+   "color": "",
+   "price": 380.0
+  },
+  "22514150": {
+   "name": "TEMPUR-Flat® Ultra Low Profile Foundation",
+   "size": "Queen",
+   "color": "",
+   "price": 380.0
+  },
+  "22514190": {
+   "name": "TEMPUR-Flat® Ultra Low Profile Foundation",
+   "size": "Split Cal King",
+   "color": "",
+   "price": 255.0
+  },
+  "25552131": {
+   "name": "TEMPUR-Ergo® Twin XL",
+   "size": "Twin Xl",
+   "color": "Black",
+   "price": 1599.0
+  },
+  "25552132": {
+   "name": "TEMPUR-Ergo® Split Cal King",
+   "size": "Split Cal King",
+   "color": "Black",
+   "price": 1599.0
+  },
+  "25552140": {
+   "name": "TEMPUR-Ergo® Full",
+   "size": "Full",
+   "color": "Black",
+   "price": 1699.0
+  },
+  "25552151": {
+   "name": "TEMPUR-Ergo® Queen",
+   "size": "Queen",
+   "color": "Black",
+   "price": 1699.0
+  },
+  "25552161": {
+   "name": "TEMPUR-Ergo® King",
+   "size": "King",
+   "color": "Black",
+   "price": 2399.0
+  },
+  "25552162": {
+   "name": "TEMPUR-Ergo® Cal King",
+   "size": "Cal King",
+   "color": "Black",
+   "price": 2399.0
+  },
+  "25553131": {
+   "name": "TEMPUR-Ergo® Smart Base Twin XL",
+   "size": "Twin Xl",
+   "color": "Black",
+   "price": 2099.0
+  },
+  "25553132": {
+   "name": "TEMPUR-Ergo® Smart Base SPLIT Cal King",
+   "size": "Split Cal King",
+   "color": "Black",
+   "price": 2099.0
+  },
+  "25553140": {
+   "name": "TEMPUR-Ergo® Smart Base",
+   "size": "Full",
+   "color": "Black",
+   "price": 2199.0
+  },
+  "25553151": {
+   "name": "TEMPUR-Ergo® Smart Base Queen",
+   "size": "Queen",
+   "color": "Black",
+   "price": 2199.0
+  },
+  "25553161": {
+   "name": "TEMPUR-Ergo® Smart Base",
+   "size": "King",
+   "color": "Black",
+   "price": 2899.0
+  },
+  "25553162": {
+   "name": "TEMPUR-Ergo® Smart Base Cal King",
+   "size": "Cal King",
+   "color": "Black",
+   "price": 2899.0
+  },
+  "25554131": {
+   "name": "TEMPUR-Ergo® ProSmart™ Base Twin XL",
+   "size": "Twin Xl",
+   "color": "Black",
+   "price": 2599.0
+  },
+  "25554132": {
+   "name": "TEMPUR-Ergo® ProSmart™ Base Split Cal King",
+   "size": "Split Cal King",
+   "color": "Black",
+   "price": 2599.0
+  },
+  "25554151": {
+   "name": "TEMPUR-Ergo® ProSmart™ Base Queen",
+   "size": "Queen",
+   "color": "Black",
+   "price": 2699.0
+  },
+  "25554161": {
+   "name": "TEMPUR-Ergo® ProSmart™ Base King",
+   "size": "King",
+   "color": "Black",
+   "price": 3399.0
+  },
+  "25554162": {
+   "name": "TEMPUR-Ergo® ProSmart™ Base Cal King",
+   "size": "Cal King",
+   "color": "Black",
+   "price": 3399.0
+  },
+  "25556131": {
+   "name": "TEMPUR-Ergo® ProSmart® Air Base Twin XL",
+   "size": "Twin XL",
+   "color": "Black",
+   "price": 3499.0
+  },
+  "25556132": {
+   "name": "TEMPUR-Ergo® ProSmart® Air Base Split Cal King",
+   "size": "Split Cal King",
+   "color": "Black",
+   "price": 3499.0
+  },
+  "25556151": {
+   "name": "TEMPUR-Ergo® ProSmart® Air Base Queen",
+   "size": "Queen",
+   "color": "Black",
+   "price": 3699.0
+  },
+  "40100130": {
+   "name": "TEMPUR Classic Cotton Sheet Set White",
+   "size": "Twin",
+   "color": "White",
+   "price": 109.0
+  },
+  "40100131": {
+   "name": "TEMPUR Classic Cotton Sheet Set White",
+   "size": "Twin Xl",
+   "color": "White",
+   "price": 109.0
+  },
+  "40100132": {
+   "name": "TEMPUR Classic Cotton Sheet Set White",
+   "size": "Split Cal King",
+   "color": "White",
+   "price": 169.0
+  },
+  "40100140": {
+   "name": "TEMPUR Classic Cotton Sheet Set White",
+   "size": "Full",
+   "color": "White",
+   "price": 119.0
+  },
+  "40100151": {
+   "name": "TEMPUR Classic Cotton Sheet Set White",
+   "size": "Queen",
+   "color": "White",
+   "price": 119.0
+  },
+  "40100161": {
+   "name": "TEMPUR Classic Cotton Sheet Set White",
+   "size": "King",
+   "color": "White",
+   "price": 139.0
+  },
+  "40100162": {
+   "name": "TEMPUR Classic Cotton Sheet Set White",
+   "size": "Cal King",
+   "color": "White",
+   "price": 139.0
+  },
+  "40100193": {
+   "name": "TEMPUR Classic Cotton Sheet Set White",
+   "size": "Split King",
+   "color": "White",
+   "price": 169.0
+  },
+  "40100230": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sandstone",
+   "size": "Twin",
+   "color": "Sandstone",
+   "price": 109.0
+  },
+  "40100231": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sandstone",
+   "size": "Twin Xl",
+   "color": "Sandstone",
+   "price": 109.0
+  },
+  "40100232": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sandstone",
+   "size": "Split Cal King",
+   "color": "Sandstone",
+   "price": 169.0
+  },
+  "40100240": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sandstone",
+   "size": "Full",
+   "color": "Sandstone",
+   "price": 119.0
+  },
+  "40100251": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sandstone",
+   "size": "Queen",
+   "color": "Sandstone",
+   "price": 119.0
+  },
+  "40100261": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sandstone",
+   "size": "King",
+   "color": "Sandstone",
+   "price": 139.0
+  },
+  "40100262": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sandstone",
+   "size": "Cal King",
+   "color": "Sandstone",
+   "price": 139.0
+  },
+  "40100293": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sandstone",
+   "size": "Split King",
+   "color": "Sandstone",
+   "price": 169.0
+  },
+  "40100330": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Blue",
+   "size": "Twin",
+   "color": "Blue",
+   "price": 109.0
+  },
+  "40100331": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Blue",
+   "size": "Twin Xl",
+   "color": "Blue",
+   "price": 109.0
+  },
+  "40100332": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Blue",
+   "size": "Split Cal King",
+   "color": "Blue",
+   "price": 169.0
+  },
+  "40100340": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Blue",
+   "size": "Full",
+   "color": "Blue",
+   "price": 119.0
+  },
+  "40100351": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Blue",
+   "size": "Queen",
+   "color": "Blue",
+   "price": 119.0
+  },
+  "40100361": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Blue",
+   "size": "King",
+   "color": "Blue",
+   "price": 139.0
+  },
+  "40100362": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Blue",
+   "size": "Cal King",
+   "color": "Blue",
+   "price": 139.0
+  },
+  "40100393": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Blue",
+   "size": "Split King",
+   "color": "Blue",
+   "price": 169.0
+  },
+  "40100430": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Silver Mist",
+   "size": "Twin",
+   "color": "Mist",
+   "price": 109.0
+  },
+  "40100431": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Silver Mist",
+   "size": "Twin Xl",
+   "color": "Mist",
+   "price": 109.0
+  },
+  "40100432": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Silver Mist",
+   "size": "Split Cal King",
+   "color": "Mist",
+   "price": 169.0
+  },
+  "40100440": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Silver Mist",
+   "size": "Full",
+   "color": "Mist",
+   "price": 119.0
+  },
+  "40100451": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Silver Mist",
+   "size": "Queen",
+   "color": "Mist",
+   "price": 119.0
+  },
+  "40100461": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Silver Mist",
+   "size": "King",
+   "color": "Mist",
+   "price": 139.0
+  },
+  "40100462": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Silver Mist",
+   "size": "Cal King",
+   "color": "Mist",
+   "price": 139.0
+  },
+  "40100493": {
+   "name": "TEMPUR Classic Cotton Sheet Set Sleepy Silver Mist",
+   "size": "Split King",
+   "color": "Mist",
+   "price": 169.0
+  },
+  "40100530": {
+   "name": "TEMPUR Classic Cotton Sheet Set Cool Gray",
+   "size": "Twin",
+   "color": "Gray",
+   "price": 109.0
+  },
+  "40100531": {
+   "name": "TEMPUR Classic Cotton Sheet Set Cool Gray",
+   "size": "Twin Xl",
+   "color": "Gray",
+   "price": 109.0
+  },
+  "40100532": {
+   "name": "TEMPUR Classic Cotton Sheet Set Cool Gray",
+   "size": "Split Cal King",
+   "color": "Gray",
+   "price": 169.0
+  },
+  "40100540": {
+   "name": "TEMPUR Classic Cotton Sheet Set Cool Gray",
+   "size": "Full",
+   "color": "Gray",
+   "price": 119.0
+  },
+  "40100551": {
+   "name": "TEMPUR Classic Cotton Sheet Set Cool Gray",
+   "size": "Queen",
+   "color": "Gray",
+   "price": 119.0
+  },
+  "40100561": {
+   "name": "TEMPUR Classic Cotton Sheet Set Cool Gray",
+   "size": "King",
+   "color": "Gray",
+   "price": 139.0
+  },
+  "40100562": {
+   "name": "TEMPUR Classic Cotton Sheet Set Cool Gray",
+   "size": "Cal King",
+   "color": "Gray",
+   "price": 139.0
+  },
+  "40100593": {
+   "name": "TEMPUR Classic Cotton Sheet Set Cool Gray",
+   "size": "Split King",
+   "color": "Gray",
+   "price": 169.0
+  },
+  "40101130": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set White",
+   "size": "Twin",
+   "color": "White",
+   "price": 239.0
+  },
+  "40101131": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set White",
+   "size": "Twin Xl",
+   "color": "White",
+   "price": 239.0
+  },
+  "40101132": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set White",
+   "size": "Split Cal King",
+   "color": "White",
+   "price": 369.0
+  },
+  "40101140": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set White",
+   "size": "Full",
+   "color": "White",
+   "price": 289.0
+  },
+  "40101151": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set White",
+   "size": "Queen",
+   "color": "White",
+   "price": 289.0
+  },
+  "40101161": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set White",
+   "size": "King",
+   "color": "White",
+   "price": 339.0
+  },
+  "40101162": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set White",
+   "size": "Cal King",
+   "color": "White",
+   "price": 339.0
+  },
+  "40101193": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set White",
+   "size": "Split King",
+   "color": "White",
+   "price": 369.0
+  },
+  "40101230": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sandstone",
+   "size": "Twin",
+   "color": "Sandstone",
+   "price": 239.0
+  },
+  "40101231": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sandstone",
+   "size": "Twin Xl",
+   "color": "Sandstone",
+   "price": 239.0
+  },
+  "40101232": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sandstone",
+   "size": "Split Cal King",
+   "color": "Sandstone",
+   "price": 369.0
+  },
+  "40101240": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sandstone",
+   "size": "Full",
+   "color": "Sandstone",
+   "price": 289.0
+  },
+  "40101251": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sandstone",
+   "size": "Queen",
+   "color": "Sandstone",
+   "price": 289.0
+  },
+  "40101261": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sandstone",
+   "size": "King",
+   "color": "Sandstone",
+   "price": 339.0
+  },
+  "40101262": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sandstone",
+   "size": "Cal King",
+   "color": "Sandstone",
+   "price": 339.0
+  },
+  "40101293": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sandstone",
+   "size": "Split King",
+   "color": "Sandstone",
+   "price": 369.0
+  },
+  "40101330": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sleepy Blue",
+   "size": "Twin",
+   "color": "Blue",
+   "price": 239.0
+  },
+  "40101331": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sleepy Blue",
+   "size": "Twin Xl",
+   "color": "Blue",
+   "price": 239.0
+  },
+  "40101332": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sleepy Blue",
+   "size": "Split Cal King",
+   "color": "Blue",
+   "price": 369.0
+  },
+  "40101340": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sleepy Blue",
+   "size": "Full",
+   "color": "Blue",
+   "price": 289.0
+  },
+  "40101351": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sleepy Blue",
+   "size": "Queen",
+   "color": "Blue",
+   "price": 289.0
+  },
+  "40101361": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sleepy Blue",
+   "size": "King",
+   "color": "Blue",
+   "price": 339.0
+  },
+  "40101362": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sleepy Blue",
+   "size": "Cal King",
+   "color": "Blue",
+   "price": 339.0
+  },
+  "40101393": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Sleepy Blue",
+   "size": "Split King",
+   "color": "Blue",
+   "price": 369.0
+  },
+  "40101430": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Silver Mist",
+   "size": "Twin",
+   "color": "Mist",
+   "price": 239.0
+  },
+  "40101431": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Silver Mist",
+   "size": "Twin Xl",
+   "color": "Mist",
+   "price": 239.0
+  },
+  "40101432": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Silver Mist",
+   "size": "Split Cal King",
+   "color": "Mist",
+   "price": 369.0
+  },
+  "40101440": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Silver Mist",
+   "size": "Full",
+   "color": "Mist",
+   "price": 289.0
+  },
+  "40101451": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Silver Mist",
+   "size": "Queen",
+   "color": "Mist",
+   "price": 289.0
+  },
+  "40101461": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Silver Mist",
+   "size": "King",
+   "color": "Mist",
+   "price": 339.0
+  },
+  "40101462": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Silver Mist",
+   "size": "Cal King",
+   "color": "Mist",
+   "price": 339.0
+  },
+  "40101493": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Silver Mist",
+   "size": "Split King",
+   "color": "Mist",
+   "price": 369.0
+  },
+  "40101530": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Cool Gray",
+   "size": "Twin",
+   "color": "Gray",
+   "price": 239.0
+  },
+  "40101531": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Cool Gray",
+   "size": "Twin Xl",
+   "color": "Gray",
+   "price": 239.0
+  },
+  "40101532": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Cool Gray",
+   "size": "Split Cal King",
+   "color": "Gray",
+   "price": 369.0
+  },
+  "40101540": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Cool Gray",
+   "size": "Full",
+   "color": "Gray",
+   "price": 289.0
+  },
+  "40101551": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Cool Gray",
+   "size": "Queen",
+   "color": "Gray",
+   "price": 289.0
+  },
+  "40101561": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Cool Gray",
+   "size": "King",
+   "color": "Gray",
+   "price": 339.0
+  },
+  "40101562": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Cool Gray",
+   "size": "Cal King",
+   "color": "Gray",
+   "price": 339.0
+  },
+  "40101593": {
+   "name": "TEMPUR Luxe Egyptian Cotton Sheet Set Cool Gray",
+   "size": "Split King",
+   "color": "Gray",
+   "price": 369.0
+  },
+  "40102130": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set White",
+   "size": "Twin",
+   "color": "White",
+   "price": 129.0
+  },
+  "40102131": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set White",
+   "size": "Twin Xl",
+   "color": "White",
+   "price": 129.0
+  },
+  "40102132": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set White",
+   "size": "Split Cal King",
+   "color": "White",
+   "price": 209.0
+  },
+  "40102140": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set White",
+   "size": "Full",
+   "color": "White",
+   "price": 149.0
+  },
+  "40102151": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set White",
+   "size": "Queen",
+   "color": "White",
+   "price": 149.0
+  },
+  "40102161": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set White",
+   "size": "King",
+   "color": "White",
+   "price": 179.0
+  },
+  "40102162": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set White",
+   "size": "Cal King",
+   "color": "White",
+   "price": 179.0
+  },
+  "40102193": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set White",
+   "size": "Split King",
+   "color": "White",
+   "price": 209.0
+  },
+  "40102230": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sandstone",
+   "size": "Twin",
+   "color": "Sandstone",
+   "price": 129.0
+  },
+  "40102231": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sandstone",
+   "size": "Twin Xl",
+   "color": "Sandstone",
+   "price": 129.0
+  },
+  "40102232": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sandstone",
+   "size": "Split Cal King",
+   "color": "Sandstone",
+   "price": 209.0
+  },
+  "40102240": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sandstone",
+   "size": "Full",
+   "color": "Sandstone",
+   "price": 149.0
+  },
+  "40102251": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sandstone",
+   "size": "Queen",
+   "color": "Sandstone",
+   "price": 149.0
+  },
+  "40102261": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sandstone",
+   "size": "King",
+   "color": "Sandstone",
+   "price": 179.0
+  },
+  "40102262": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sandstone",
+   "size": "Cal King",
+   "color": "Sandstone",
+   "price": 179.0
+  },
+  "40102293": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sandstone",
+   "size": "Split King",
+   "color": "Sandstone",
+   "price": 209.0
+  },
+  "40102330": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sleepy Blue",
+   "size": "Twin",
+   "color": "Blue",
+   "price": 129.0
+  },
+  "40102331": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sleepy Blue",
+   "size": "Twin Xl",
+   "color": "Blue",
+   "price": 129.0
+  },
+  "40102332": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sleepy Blue",
+   "size": "Split Cal King",
+   "color": "Blue",
+   "price": 209.0
+  },
+  "40102340": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sleepy Blue",
+   "size": "Full",
+   "color": "Blue",
+   "price": 149.0
+  },
+  "40102351": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sleepy Blue",
+   "size": "Queen",
+   "color": "Blue",
+   "price": 149.0
+  },
+  "40102361": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sleepy Blue",
+   "size": "King",
+   "color": "Blue",
+   "price": 179.0
+  },
+  "40102362": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sleepy Blue",
+   "size": "Cal King",
+   "color": "Blue",
+   "price": 179.0
+  },
+  "40102393": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Sleepy Blue",
+   "size": "Split King",
+   "color": "Blue",
+   "price": 209.0
+  },
+  "40102430": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Cool Gray",
+   "size": "Twin",
+   "color": "Gray",
+   "price": 129.0
+  },
+  "40102431": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Cool Gray",
+   "size": "Twin Xl",
+   "color": "Gray",
+   "price": 129.0
+  },
+  "40102432": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Cool Gray",
+   "size": "Split Cal King",
+   "color": "Gray",
+   "price": 209.0
+  },
+  "40102440": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Cool Gray",
+   "size": "Full",
+   "color": "Gray",
+   "price": 149.0
+  },
+  "40102451": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Cool Gray",
+   "size": "Queen",
+   "color": "Gray",
+   "price": 149.0
+  },
+  "40102461": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Cool Gray",
+   "size": "King",
+   "color": "Gray",
+   "price": 179.0
+  },
+  "40102462": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Cool Gray",
+   "size": "Cal King",
+   "color": "Gray",
+   "price": 179.0
+  },
+  "40102493": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Cool Gray",
+   "size": "Split King",
+   "color": "Gray",
+   "price": 209.0
+  },
+  "40102530": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Vintage Indigo",
+   "size": "Twin",
+   "color": "Indigo",
+   "price": 129.0
+  },
+  "40102531": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Vintage Indigo",
+   "size": "Twin Xl",
+   "color": "Indigo",
+   "price": 129.0
+  },
+  "40102532": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Vintage Indigo",
+   "size": "Split Cal King",
+   "color": "Indigo",
+   "price": 209.0
+  },
+  "40102540": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Vintage Indigo",
+   "size": "Full",
+   "color": "Indigo",
+   "price": 149.0
+  },
+  "40102551": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Vintage Indigo",
+   "size": "Queen",
+   "color": "Indigo",
+   "price": 149.0
+  },
+  "40102561": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Vintage Indigo",
+   "size": "King",
+   "color": "Indigo",
+   "price": 179.0
+  },
+  "40102562": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Vintage Indigo",
+   "size": "Cal King",
+   "color": "Indigo",
+   "price": 179.0
+  },
+  "40102593": {
+   "name": "TEMPUR Rayon from Bamboo Sheet Set Vintage Indigo",
+   "size": "Split King",
+   "color": "Indigo",
+   "price": 209.0
+  },
+  "40103130": {
+   "name": "TEMPUR breeze cooling Sheet Set Graphite",
+   "size": "Twin",
+   "color": "Graphite",
+   "price": 399.0
+  },
+  "40103131": {
+   "name": "TEMPUR breeze cooling Sheet Set Graphite",
+   "size": "Twin Xl",
+   "color": "Graphite",
+   "price": 399.0
+  },
+  "40103132": {
+   "name": "TEMPUR breeze cooling Sheet Set Graphite",
+   "size": "Split Cal King",
+   "color": "Graphite",
+   "price": 469.0
+  },
+  "40103140": {
+   "name": "TEMPUR breeze cooling Sheet Set Graphite",
+   "size": "Full",
+   "color": "Graphite",
+   "price": 419.0
+  },
+  "40103151": {
+   "name": "TEMPUR breeze cooling Sheet Set Graphite",
+   "size": "Queen",
+   "color": "Graphite",
+   "price": 419.0
+  },
+  "40103161": {
+   "name": "TEMPUR breeze cooling Sheet Set Graphite",
+   "size": "King",
+   "color": "Graphite",
+   "price": 449.0
+  },
+  "40103162": {
+   "name": "TEMPUR breeze cooling Sheet Set Graphite",
+   "size": "Cal King",
+   "color": "Graphite",
+   "price": 449.0
+  },
+  "40103193": {
+   "name": "TEMPUR breeze cooling Sheet Set Graphite",
+   "size": "Split King",
+   "color": "Graphite",
+   "price": 469.0
+  },
+  "40103230": {
+   "name": "TEMPUR breeze cooling Sheet Set Sleepy Blue",
+   "size": "Twin",
+   "color": "Blue",
+   "price": 399.0
+  },
+  "40103231": {
+   "name": "TEMPUR breeze cooling Sheet Set Sleepy Blue",
+   "size": "Twin Xl",
+   "color": "Blue",
+   "price": 399.0
+  },
+  "40103232": {
+   "name": "TEMPUR breeze cooling Sheet Set Sleepy Blue",
+   "size": "Split Cal King",
+   "color": "Blue",
+   "price": 469.0
+  },
+  "40103240": {
+   "name": "TEMPUR breeze cooling Sheet Set Sleepy Blue",
+   "size": "Full",
+   "color": "Blue",
+   "price": 419.0
+  },
+  "40103251": {
+   "name": "TEMPUR breeze cooling Sheet Set Sleepy Blue",
+   "size": "Queen",
+   "color": "Blue",
+   "price": 419.0
+  },
+  "40103261": {
+   "name": "TEMPUR breeze cooling Sheet Set Sleepy Blue",
+   "size": "King",
+   "color": "Blue",
+   "price": 449.0
+  },
+  "40103262": {
+   "name": "TEMPUR breeze cooling Sheet Set Sleepy Blue",
+   "size": "Cal King",
+   "color": "Blue",
+   "price": 449.0
+  },
+  "40103293": {
+   "name": "TEMPUR breeze cooling Sheet Set Sleepy Blue",
+   "size": "Split King",
+   "color": "Blue",
+   "price": 469.0
+  },
+  "40103330": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "Twin",
+   "color": "White",
+   "price": 399.0
+  },
+  "40103331": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "Twin Xl",
+   "color": "White",
+   "price": 399.0
+  },
+  "40103332": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "Split Cal King",
+   "color": "White",
+   "price": 469.0
+  },
+  "40103340": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "Full",
+   "color": "White",
+   "price": 419.0
+  },
+  "40103351": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "Queen",
+   "color": "White",
+   "price": 419.0
+  },
+  "40103361": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "King",
+   "color": "White",
+   "price": 449.0
+  },
+  "40103362": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "Cal King",
+   "color": "White",
+   "price": 449.0
+  },
+  "4010336K": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "Split Head King",
+   "color": "White",
+   "price": 469.0
+  },
+  "40103393": {
+   "name": "TEMPUR breeze cooling Sheet Set White",
+   "size": "Split King",
+   "color": "White",
+   "price": 469.0
+  },
+  "40103430": {
+   "name": "TEMPUR breeze cooling Sheet Set Sandstone",
+   "size": "Twin",
+   "color": "Sandstone",
+   "price": 399.0
+  },
+  "40103431": {
+   "name": "TEMPUR breeze cooling Sheet Set Sandstone",
+   "size": "Twin Xl",
+   "color": "Sandstone",
+   "price": 399.0
+  },
+  "40103432": {
+   "name": "TEMPUR breeze cooling Sheet Set Sandstone",
+   "size": "Split Cal King",
+   "color": "Sandstone",
+   "price": 469.0
+  },
+  "40103440": {
+   "name": "TEMPUR breeze cooling Sheet Set Sandstone",
+   "size": "Full",
+   "color": "Sandstone",
+   "price": 419.0
+  },
+  "40103451": {
+   "name": "TEMPUR breeze cooling Sheet Set Sandstone",
+   "size": "Queen",
+   "color": "Sandstone",
+   "price": 419.0
+  },
+  "40103461": {
+   "name": "TEMPUR breeze cooling Sheet Set Sandstone",
+   "size": "King",
+   "color": "Sandstone",
+   "price": 449.0
+  },
+  "40103462": {
+   "name": "TEMPUR breeze cooling Sheet Set Sandstone",
+   "size": "Cal King",
+   "color": "Sandstone",
+   "price": 449.0
+  },
+  "40103493": {
+   "name": "TEMPUR breeze cooling Sheet Set Sandstone",
+   "size": "Split King",
+   "color": "Sandstone",
+   "price": 469.0
+  },
+  "40107151": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set White",
+   "size": "Queen",
+   "color": "White",
+   "price": 79.0
+  },
+  "40107161": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set White",
+   "size": "King",
+   "color": "White",
+   "price": 89.0
+  },
+  "40107251": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set Sandstone",
+   "size": "Queen",
+   "color": "Sandstone",
+   "price": 79.0
+  },
+  "40107261": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set Sandstone",
+   "size": "King",
+   "color": "Sandstone",
+   "price": 89.0
+  },
+  "40107351": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set Sleepy Blue",
+   "size": "Queen",
+   "color": "Blue",
+   "price": 79.0
+  },
+  "40107361": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set Sleepy Blue",
+   "size": "King",
+   "color": "Blue",
+   "price": 89.0
+  },
+  "40107451": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set Silver Mist",
+   "size": "Queen",
+   "color": "Mist",
+   "price": 79.0
+  },
+  "40107461": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set Silver Mist",
+   "size": "King",
+   "color": "Mist",
+   "price": 89.0
+  },
+  "40107551": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set Cool Gray",
+   "size": "Queen",
+   "color": "Gray",
+   "price": 79.0
+  },
+  "40107561": {
+   "name": "TEMPUR Luxe Egyptian Cotton Pillowcase Set Cool Gray",
+   "size": "King",
+   "color": "Gray",
+   "price": 89.0
+  },
+  "40109151": {
+   "name": "Tempur-Pedic Breeze Pillowcase Set - White",
+   "size": "Queen",
+   "color": "White",
+   "price": 99.0
+  },
+  "40109161": {
+   "name": "Tempur-Pedic Breeze Pillowcase Set - White",
+   "size": "King",
+   "color": "White",
+   "price": 109.0
+  },
+  "40109251": {
+   "name": "Tempur-Pedic Breeze Pillowcase Set - Sleepy Blue",
+   "size": "Queen",
+   "color": "Blue",
+   "price": 99.0
+  },
+  "40109261": {
+   "name": "Tempur-Pedic Breeze Pillowcase Set - Sleepy Blue",
+   "size": "King",
+   "color": "Blue",
+   "price": 109.0
+  },
+  "40109351": {
+   "name": "Tempur-Pedic Breeze Pillowcase Set - Graphite",
+   "size": "Queen",
+   "color": "Graphite",
+   "price": 99.0
+  },
+  "40109361": {
+   "name": "Tempur-Pedic Breeze Pillowcase Set - Graphite",
+   "size": "King",
+   "color": "Graphite",
+   "price": 109.0
+  },
+  "40109451": {
+   "name": "Tempur-Pedic Breeze Pillowcase Set - Sandstone",
+   "size": "Queen",
+   "color": "Sandstone",
+   "price": 99.0
+  },
+  "40109461": {
+   "name": "Tempur-Pedic Breeze Pillowcase Set - Sandstone",
+   "size": "King",
+   "color": "Sandstone",
+   "price": 109.0
+  },
+  "40119130": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - White",
+   "size": "Twin",
+   "color": "White",
+   "price": 299.0
+  },
+  "40119131": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - White",
+   "size": "Twin Xl",
+   "color": "White",
+   "price": 299.0
+  },
+  "40119132": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - White",
+   "size": "Split Cal King",
+   "color": "White",
+   "price": 429.0
+  },
+  "40119140": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - White",
+   "size": "Full",
+   "color": "White",
+   "price": 349.0
+  },
+  "40119151": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - White",
+   "size": "Queen",
+   "color": "White",
+   "price": 349.0
+  },
+  "40119161": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - White",
+   "size": "King",
+   "color": "White",
+   "price": 399.0
+  },
+  "40119162": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - White",
+   "size": "Cal King",
+   "color": "White",
+   "price": 399.0
+  },
+  "4011916H": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - White",
+   "size": "Split King",
+   "color": "White",
+   "price": 429.0
+  },
+  "40119230": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Graphite",
+   "size": "Twin",
+   "color": "Graphite",
+   "price": 299.0
+  },
+  "40119231": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Graphite",
+   "size": "Twin Xl",
+   "color": "Graphite",
+   "price": 299.0
+  },
+  "40119232": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Graphite",
+   "size": "Split Cal King",
+   "color": "Graphite",
+   "price": 429.0
+  },
+  "40119240": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Graphite",
+   "size": "Full",
+   "color": "Graphite",
+   "price": 349.0
+  },
+  "40119251": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Graphite",
+   "size": "Queen",
+   "color": "Graphite",
+   "price": 349.0
+  },
+  "40119261": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Graphite",
+   "size": "King",
+   "color": "Graphite",
+   "price": 399.0
+  },
+  "40119262": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Graphite",
+   "size": "Cal King",
+   "color": "Graphite",
+   "price": 399.0
+  },
+  "4011926H": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Graphite",
+   "size": "Split King",
+   "color": "Graphite",
+   "price": 429.0
+  },
+  "40119330": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sleepy Blue",
+   "size": "Twin",
+   "color": "Blue",
+   "price": 299.0
+  },
+  "40119331": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sleepy Blue",
+   "size": "Twin Xl",
+   "color": "Blue",
+   "price": 299.0
+  },
+  "40119332": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sleepy Blue",
+   "size": "Split Cal King",
+   "color": "Blue",
+   "price": 429.0
+  },
+  "40119340": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sleepy Blue",
+   "size": "Full",
+   "color": "Blue",
+   "price": 349.0
+  },
+  "40119351": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sleepy Blue",
+   "size": "Queen",
+   "color": "Blue",
+   "price": 349.0
+  },
+  "40119361": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sleepy Blue",
+   "size": "King",
+   "color": "Blue",
+   "price": 399.0
+  },
+  "40119362": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sleepy Blue",
+   "size": "Cal King",
+   "color": "Blue",
+   "price": 399.0
+  },
+  "4011936H": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sleepy Blue",
+   "size": "Split King",
+   "color": "Blue",
+   "price": 429.0
+  },
+  "40119430": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sandstone",
+   "size": "Twin",
+   "color": "Sandstone",
+   "price": 299.0
+  },
+  "40119431": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sandstone",
+   "size": "Twin Xl",
+   "color": "Sandstone",
+   "price": 299.0
+  },
+  "40119432": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sandstone",
+   "size": "Split Cal King",
+   "color": "Sandstone",
+   "price": 429.0
+  },
+  "40119440": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sandstone",
+   "size": "Full",
+   "color": "Sandstone",
+   "price": 349.0
+  },
+  "40119451": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sandstone",
+   "size": "Queen",
+   "color": "Sandstone",
+   "price": 349.0
+  },
+  "40119461": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sandstone",
+   "size": "King",
+   "color": "Sandstone",
+   "price": 399.0
+  },
+  "40119462": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sandstone",
+   "size": "Cal King",
+   "color": "Sandstone",
+   "price": 399.0
+  },
+  "4011946H": {
+   "name": "TEMPUR-Adapt Luxe Egyptian Cotton Sheets - Sandstone",
+   "size": "Split King",
+   "color": "Sandstone",
+   "price": 429.0
+  },
+  "45918130": {
+   "name": "Tempur Breeze Mattress Protector - Twin",
+   "size": "Twin",
+   "color": "White",
+   "price": 249.0
+  },
+  "45918131": {
+   "name": "Tempur Breeze Mattress Protector - Twin XL",
+   "size": "Twin Xl",
+   "color": "White",
+   "price": 259.0
+  },
+  "45918132": {
+   "name": "Tempur Breeze Mattress Protector - Split Cal King",
+   "size": "Split Cal King",
+   "color": "White",
+   "price": 329.0
+  },
+  "45918140": {
+   "name": "Tempur Breeze Mattress Protector - Full",
+   "size": "Full",
+   "color": "White",
+   "price": 269.0
+  },
+  "45918151": {
+   "name": "Tempur Breeze Mattress Protector - Queen",
+   "size": "Queen",
+   "color": "White",
+   "price": 289.0
+  },
+  "45918161": {
+   "name": "Tempur Breeze Mattress Protector - King",
+   "size": "King",
+   "color": "White",
+   "price": 309.0
+  },
+  "45918162": {
+   "name": "Tempur Breeze Mattress Protector - Cal King",
+   "size": "Cal King",
+   "color": "White",
+   "price": 309.0
+  },
+  "4591816K": {
+   "name": "Tempur-Protect Breeze Mattress Protector - Split Head King",
+   "size": "Split Head King",
+   "color": "White",
+   "price": 329.0
+  },
+  "45918193": {
+   "name": "Tempur Breeze Mattress Protector - Split King",
+   "size": "Split King",
+   "color": "White",
+   "price": 329.0
+  },
+  "45928130": {
+   "name": "Tempur Mattress Protector - Twin",
+   "size": "Twin",
+   "color": "White",
+   "price": 189.0
+  },
+  "45928131": {
+   "name": "Tempur Mattress Protector - Twin XL",
+   "size": "Twin Xl",
+   "color": "White",
+   "price": 199.0
+  },
+  "45928132": {
+   "name": "Tempur-Protect Mattress Protector - Split Cal King",
+   "size": "Split Cal King",
+   "color": "White",
+   "price": 289.0
+  },
+  "45928140": {
+   "name": "Tempur Mattress Protector - Full",
+   "size": "Full",
+   "color": "White",
+   "price": 229.0
+  },
+  "45928151": {
+   "name": "Tempur Mattress Protector - Queen",
+   "size": "Queen",
+   "color": "White",
+   "price": 229.0
+  },
+  "45928161": {
+   "name": "Tempur Mattress Protector - King",
+   "size": "King",
+   "color": "White",
+   "price": 249.0
+  },
+  "45928162": {
+   "name": "Tempur Mattress Protector - Cal King",
+   "size": "Cal King",
+   "color": "White",
+   "price": 249.0
+  },
+  "45928193": {
+   "name": "Tempur Mattress Protector - Split King",
+   "size": "Split King",
+   "color": "White",
+   "price": 289.0
   }
  }
 }

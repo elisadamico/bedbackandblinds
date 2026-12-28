@@ -55,9 +55,15 @@ def main():
         recs = fetch(k)
     except Exception as e:
         print("S1 API failed (%s); keeping %s" % (type(e).__name__, OUT)); return
-    models = {}
+    models, items = {}, {}
     for r in recs:
         kind = r.get("attributeSetName")
+        # Everything else in our catalog (bases, foundations, pillows, sheets, protectors, toppers), by SKU.
+        # products.yml picks these up with `tsi_items:` (SKU prefixes); the site lists each size and color.
+        if r.get("status") == "Active" and kind != "Mattresses":
+            price = next((p["price"] for p in r.get("pricePoints") or [] if p.get("name") == "MSRP"), None)
+            items[r["sku"].strip()] = {"name": " ".join(r["name"].split()), "size": (attr(r, "Size") or "").strip(),
+                                       "color": (attr(r, "Color") or "").strip(), "price": price}
         if r.get("status") != "Active" or (kind not in ("Mattresses", "Adjustable Bed Frames") and "Ergo" not in r.get("name", "")):
             continue
         size = SIZES.get(attr(r, "Size") or "")
@@ -91,7 +97,8 @@ def main():
     if len(models) < 10:
         print("Only %d models came back; keeping %s" % (len(models), OUT)); return
     out = {"note": "Written by scripts/sync-tsi.py from Tempur Sealy's S1 product API. Don't edit by hand.",
-           "updated": datetime.date.today().isoformat(), "models": dict(sorted(models.items()))}
+           "updated": datetime.date.today().isoformat(), "models": dict(sorted(models.items())),
+           "items": dict(sorted(items.items()))}
     old = json.loads(open(OUT).read()) if os.path.exists(OUT) else {}
     oldm = old.get("models", {})
     notes = []
@@ -114,7 +121,17 @@ def main():
     for k in oldm:
         if k not in out["models"]:
             notes.append("- Model dropped from our catalog: %s (its page is now hidden)" % oldm[k]["name"])
-    if oldm != out["models"]:
+    oldi = old.get("items", {})
+    for k, it in out["items"].items():
+        o = oldi.get(k)
+        if oldi and not o:
+            notes.append("- New item in our catalog: %s %s (SKU %s)" % (it["name"], it["size"], k))
+        elif o and o.get("price") != it["price"]:
+            notes.append("- Price change: %s %s, $%s to $%s" % (it["name"], it["size"], o.get("price"), it["price"]))
+    for k in oldi:
+        if k not in out["items"]:
+            notes.append("- Item dropped from our catalog: %s %s (SKU %s)" % (oldi[k]["name"], oldi[k]["size"], k))
+    if oldm != out["models"] or oldi != out["items"]:
         open(OUT, "w").write(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
         print("Updated", OUT, "with", len(models), "models")
     else:
